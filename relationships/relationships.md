@@ -135,7 +135,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0654 | LD-C0251 | follows | LD-C0154 | The CCP's default management of the defaulter's house and client accounts not ported. Corrected 2026-11 (was step_in). Kept for ID stability: LD-C0251 is deprecated (decision 28); the auction is now a step value of LD-C0154. |
 | LD-R0655 | LD-C0251 | is_distinct_from | LD-C0155 | Kept for ID stability: LD-C0251 is deprecated (decision 28); auction and porting are now separate step values of LD-C0154. |
 | LD-R0656 | LD-C0252 | uses | LD-C0250 | Assessment is one loss allocation tool, where the clearing service's rules place it. |
-| LD-R0657 | LD-C0252 | follows | LD-C0248 | For losses from a member default only; non-default losses are allocated under the rules directly. |
+| LD-R0657 | LD-C0252 | follows | LD-C0248 | For losses from a member default, per tool as the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up follow its prefunded resources; non-default losses are allocated under the rules directly. |
 | LD-R0658 | LD-C0245 | observed_by | LD-C0006 | Where it is not the giving clearing member. |
 | LD-R0659 | LD-C0245 | arises_in | LD-C0133 | Or where a give-up designated in advance is not accepted. |
 | LD-R0660 | LD-C0248 | is_changed_by | LD-C0064 | A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules. |
@@ -714,7 +714,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0598 | LD-C0230 | values | LD-C0026 | — |
 | LD-R0599 | LD-C0230 | uses | LD-C0103 | Listed positions; cleared OTC positions are valued by the CCP's own valuation, not by a settlement price. |
 | LD-R0600 | LD-C0045 | is_based_on | LD-C0230 | — |
-| LD-R0601 | LD-C0226 | gives_rise_to | LD-C0028 | Premium-style options; futures-style options carry no upfront premium. |
+| LD-R0601 | LD-C0226 | gives_rise_to | LD-C0028 | Premium-style options, on the settlement of the trade; futures-style options only where the CCP's rules settle a premium on exercise, assignment or expiry. |
 | LD-R0602 | LD-C0226 | is_owed_on | LD-C0018 | The option trade. |
 | LD-R0603 | LD-C0205 | has_as_a_kind | LD-C0227 | — |
 | LD-R0604 | LD-C0227 | is_issued_by | LD-C0005 | Clearing or executing broker, to its client. |

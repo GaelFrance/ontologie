@@ -18,7 +18,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Order](#client-order) (kind of), [Child Order](#child-order) (kind of)
 
-**Values (draft list):** order state: received; rejected; working; partly filled; filled; cancelled; expired (a cancel request is not a cancellation until the venue confirms it; when our record and the venue's differ, the venue's record prevails, see Source Record LD-C0205); trading capacity: agency; principal; riskless principal (vocabulary in the modelling guidelines)
+**Values (draft list):** order state: received; rejected; working; partly filled; filled; cancelled; expired (a cancel request is not a cancellation until confirmed: by the venue for a venue-facing order; for a client order the broker holds, by the broker's acknowledgement once its child orders are cancelled or reconciled; one cancelled child order does not cancel the parent; when our record and the venue's differ, the venue's record prevails, see Source Record LD-C0205); trading capacity: agency; principal; riskless principal (vocabulary in the modelling guidelines)
 
 **Words people use:** “market order” (Execution): ambiguous, Child Order (an order sent to the venue) or the market order type (a value of Order); ask
 

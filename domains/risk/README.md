@@ -40,7 +40,7 @@ Three areas, read separately. Risk we take on the clients we clear: [Client Cred
 - **[CCP Risk Assessment](concepts.md#ccp-risk-assessment)** — Our review of a CCP before and while we are a member.
 - **[Default Waterfall](concepts.md#default-waterfall)** — The order in which a CCP uses its resources to absorb a defaulting member's losses.
 - **[Default Fund Assessment](concepts.md#default-fund-assessment)** — A further payment a CCP can demand from surviving members after the default fund is used.
-- **[CCP Loss Allocation](concepts.md#ccp-loss-allocation)** — How a CCP passes on losses once its prefunded resources are used.
+- **[CCP Loss Allocation](concepts.md#ccp-loss-allocation)** — How a CCP passes losses on to its members, at the stage its rules or the resolution regime set.
 - **[Funding Requirement](concepts.md#funding-requirement)** — Cash we must find to pay a CCP or other creditor before our clients pay us.
 - **[Risk Appetite Statement](concepts.md#risk-appetite-statement)** — The board-approved statement of how much risk the firm accepts.
 - **[Prudential Capital Requirement](concepts.md#prudential-capital-requirement)** — The capital a bank must keep for a risk it takes, under banking rules.

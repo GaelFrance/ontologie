@@ -155,9 +155,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Pass-through Charge
 
-*A third-party fee that the broker recharges to its client.*
+*A third-party fee that the broker owes or pays on the client's behalf and recharges to the client.*
 
-**Definition.** Fee charge owed by a client to its broker that passes on, at cost or with a stated mark-up, an identified charge the broker owes a third party (a venue, a CCP, a regulator or self-regulatory body, another executing broker or a third-party clearing member) for the client's activity; it keeps a link to the charge it passes on.
+**Definition.** Fee charge owed by a client to its broker that passes on, at cost or with a stated mark-up, an identified charge that the broker owes a third party, or pays it on the client's behalf (a venue, a CCP, a regulator or self-regulatory body, another executing broker or a third-party clearing member), for the client's activity; it keeps a link to the charge it passes on, the party that owes that charge and the party that pays it.
 
 **Example.** Clearing Broker Y owes CCP Z a fee for Client A's lots and recharges it to Client A at cost on the monthly statement.
 
@@ -169,7 +169,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “recharge” (any); “exchange and clearing fees” (client statement usage, contextual); “give-up payment” (contextual, executing brokerage paid on the client's behalf)
 
-**Before using it, know:** The charge passed on, its creditor, the recharge treatment, and the gross or net rule of the reporting basis.
+**Before using it, know:** The charge passed on, its creditor, its original debtor and actual payer, the recharge treatment, and the gross or net rule of the reporting basis.
 
 **Connected to:**
 
