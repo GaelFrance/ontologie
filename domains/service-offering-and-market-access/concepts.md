@@ -133,7 +133,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid)
+**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid); “sponsored” (ambiguous: execution or clearing)
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 

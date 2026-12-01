@@ -417,7 +417,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Regulatory Category](../parties-and-roles/concepts.md#client-regulatory-category) (kind of), [Counterparty Regulatory Status](../parties-and-roles/concepts.md#counterparty-regulatory-status) (kind of), [Regulatory Authorisation](#regulatory-authorisation) (kind of)
 
-**Words people use:** “FCM” (US); “DCO” (US)
+**Words people use:** “DCO” (US)
 
 **Before using it, know:** Regime, asset class where relevant, basis, effective period, evidence, as-of and record time
 
@@ -528,7 +528,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The party a regulation names as responsible for a given report on a trade.*
 
-**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report object itself stays in the backlog.
+**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
 
 **Example.** For Client A's execution on Venue V, Executing Broker X is the executing entity in the transaction report, while Member M entered the order and Clearing Broker Y cleared it.
 

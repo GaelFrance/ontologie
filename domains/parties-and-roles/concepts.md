@@ -44,7 +44,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Branch](#branch) (part of)
 
-**Words people use:** “market operator” (MiFID II); “exchange” (Any)
+**Words people use:** “market operator” (MiFID II)
 
 **Note.** Identified by LEI (ISO 17442); certain international branches can also hold an LEI (to verify). An LEI never identifies an account, desk or commercial group, and public parent data describe accounting consolidation, not a commercial group. Holder of entity-level regulatory classifications. [06, 07]
 
@@ -267,7 +267,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Client](#client)
 
-**Words people use:** “NCM” (listed markets); “trading member without clearing rights” (venue usage)
+**Words people use:** “non-clearing member” (Listed markets); “NCM” (listed markets); “trading member without clearing rights” (venue usage)
 
 **Before using it, know:** Clearing service and the CCP's rules: whether the status is formally recognised there or the firm is simply a client.
 
@@ -475,6 +475,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Not to be confused with.** Trading Venue: the venue is the trading system; the operator is the company that runs it. 'The exchange' can mean either, or the group.
 
 **Kind of:** [Party Role](#party-role)
+
+**Words people use:** “exchange” (Any)
 
 **Before using it, know:** Venue or venues operated, period.
 

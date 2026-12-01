@@ -127,6 +127,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Market Access Arrangement: that says what the client is allowed to do (for example use direct electronic access); the channel says how this particular order was actually handled.
 
+**Words people use:** “DMA” (ambiguous: also any low-touch electronic flow)
+
 **Connected to:**
 
 - [Order](#order) *has handling channel* Order Handling Channel — Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed.
@@ -550,7 +552,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Third-party Executing Member](#third-party-executing-member) (kind of)
 
-**Words people use:** “non-clearing member” (Listed markets); “executing firm” (Execution)
+**Words people use:** “executing firm” (Execution)
 
 **Connected to:**
 

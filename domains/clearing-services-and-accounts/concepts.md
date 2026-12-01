@@ -63,7 +63,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “non-clearing member” (Listed markets); “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
+**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
 
 **Note.** Membership is per clearing service. A non-clearing member is a venue member without this role. FCM is a US registration, not this role. [02, 03]
 
@@ -103,7 +103,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Broker](../parties-and-roles/concepts.md#broker)
 
-**Words people use:** “clearing broker” (Client clearing); “FCM” (US)
+**Words people use:** “clearing broker” (Client clearing)
 
 **Connected to:**
 
@@ -655,7 +655,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: ported, closed out, partly ported; leg: positions, collateral
 
-**Words people use:** “portability” (regulatory, the property of being portable); “transfer of client positions on default” (EMIR)
+**Words people use:** “transfer of client positions on default” (EMIR)
 
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, legal form of collateral; whether it actually succeeds is a Legal and CCP fact, never inferred from the account kind.
 
@@ -841,6 +841,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Not to be confused with.** Porting: the transfer itself after a default.
 
 **Values (draft list):** porting unit: one account; one client; one omnibus group · outcome: portable; portable with conditions; not portable
+
+**Words people use:** “portability” (regulatory, the property of being portable)
 
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, date.
 

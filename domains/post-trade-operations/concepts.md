@@ -429,7 +429,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A problem someone must act on, because something expected did not happen or a rule was not met.*
 
-**Definition.** Situation, raised against one or more identified business objects (trade, give-up line, position, settlement obligation, cash movement, reconciliation break), in which an expected outcome or rule has not been met and which needs action by an identified owner, usually before a stated deadline; it holds from when it is raised until it is resolved or closed. A reconciliation break, a rejected or lapsed give-up, a missed cut-off or a settlement fail can raise one but is not one. Its handling is recorded in an exception case. Technology incidents are out of scope.
+**Definition.** Situation, raised against one or more identified business objects (trade, give-up line, position, settlement obligation, cash movement, reconciliation break), in which an expected outcome or rule has not been met and which needs action by an identified owner, usually before a stated deadline; it holds from when it is raised until it is resolved or closed. A reconciliation break, a rejected or lapsed give-up, a missed cut-off or a settlement fail can raise one but is not one. Its handling is recorded in an exception case. A technology incident is a [Service Incident](#service-incident), which may raise one.
 
 **Example.** A give-up line to Clearing Broker Y lapsed at the cut-off; operations raises an exception to agree with Client A how to rebook the 40 lots.
 
