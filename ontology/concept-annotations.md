@@ -1510,7 +1510,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 
 ## Knowledge layers
 
-Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer: proposed on 2026-12-01 and awaiting the Ontology Lead's decision, they are not covered by decision 32. Layer 0 is kept to the main roles and objects every task shares.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
