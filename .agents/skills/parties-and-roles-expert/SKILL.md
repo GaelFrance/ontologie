@@ -18,6 +18,7 @@ In scope (this domain's owner, Reference & Client Data, approves these):
 - **Commercial Group**: how a provider groups parties into one commercial relationship.
 - **Account**: a record-keeping unit with a function, a maintaining party and a holder.
 - The level-2 layer below them: natural persons, branches, funds, LEIs, parent entities, contracting entity, authorised representatives and investment managers, economic beneficiary, indirect, intra-group and non-clearing-member clients, sponsored clearing participants, membership category, trading capacity, client regulatory categories, counterparty statuses, client relationship status, client accounts and account identifiers.
+- Knowledge layers: load layer 0 and 1 concepts for any parties and roles question; open layer 2 cards (for example commercial group, branch, investment fund, authorised representative, investment manager, economic beneficiary) only when the question names them; look up layer 3 (natural person, account identifier) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** owns Executing Broker and Trading Venue Member, and the order-to-allocation flow.

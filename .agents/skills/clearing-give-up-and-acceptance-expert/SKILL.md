@@ -17,6 +17,7 @@ In scope (the ETD Clearing product owner approves these):
 - **CCP Interposition**: the legal moment the CCP becomes counterparty, by novation, open offer or another mechanism.
 - **Novation**: the generic legal replacement of a contract by new ones.
 - The level-2 layer proposed in 2026-11: give-up line, give-up status, give-up at registration, give-up after registration, giving and receiving clearing member, take-up, submission acceptance, clearing limit, give-up registration, give-up rejection reason, take-up deadline, clearing submission, CCP-facing trade, member-client trade, clearing novation, execution agreement for cleared trades.
+- Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question; open layer 2 cards (for example CCP interposition, novation, give-up designated in advance, give-up after first registration, clearing limit, execution agreement for cleared trades) only when the question names them; look up layer 3 (take-up deadline) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** ends at the allocation instruction and the allocation line; it reviews the giving side of a give-up and the clearing designation on an order. This page starts where a quantity is handed to another clearing member.
