@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Reference & Client Data  
 **Reviewers:** Listed Execution product owner; ETD post-trade operations lead; ETD Clearing product owner; OTC Clearing product owner  
 **Review wave:** 3  
-**Concepts:** 18 to approve, 2 shown for context, all Draft
+**Concepts:** 18 to confirm, 2 shown for context; status: all Approved (interim)
 
 **Scope:** "Product" here means a traded product; a service sold to clients is a Service Offering (Service Offering, ambiguity the open question “Product”).
 

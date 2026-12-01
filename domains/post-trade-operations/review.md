@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** ETD post-trade operations lead  
 **Reviewers:** Reference & Client Data; ETD Clearing product owner; Collateral Manager; OTC Clearing product owner  
 **Review wave:** 1  
-**Concepts:** 28 to approve, 15 shown for context, all Draft
+**Concepts:** 28 to confirm, 15 shown for context; status: all Approved (interim)
 
 ## What you are asked to review
 

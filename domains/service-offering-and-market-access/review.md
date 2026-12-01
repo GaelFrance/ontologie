@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Product development lead (sponsor or delegate)  
 **Reviewers:** Listed Execution product owner; ETD Clearing product owner; Legal; Revenue domain owner  
 **Review wave:** 2  
-**Concepts:** 14 to approve, 14 shown for context, all Draft
+**Concepts:** 14 to confirm, 14 shown for context; status: all Approved (interim)
 
 **Scope:** Generic concepts only. Which services the firm actually offers, to whom and on which terms stays in the internal layer.
 

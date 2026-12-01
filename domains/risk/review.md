@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Head of clearing risk (risk function) or delegate  
 **Reviewers:** ETD Clearing product owner; OTC Clearing product owner; Listed Execution product owner; Collateral Manager; Legal; Compliance; Regulatory Affairs (for Risk Limit, Default Waterfall, Default Fund Assessment and CCP Loss Allocation)  
 **Review wave:** 2  
-**Concepts:** 24 to approve, 25 shown for context, all Draft
+**Concepts:** 24 to confirm, 25 shown for context; status: all Approved (interim)
 
 **Scope:** Opened 2026-11-26 at the Ontology Lead's request (decision 25). Meanings only: no risk model, stress scenario, limit value, risk appetite or calculation is set at this phase. Limits, ratings and appetite of the firm stay in the internal layer. Existing concepts on limits, defaults and default resources keep their primary domain and are shown here.
 

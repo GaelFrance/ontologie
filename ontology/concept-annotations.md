@@ -1,6 +1,6 @@
 # Concept annotations
 
-Status: Draft. Companion to the [concept catalogue](foundation.md), which stays the single index of IDs and definitions.
+Status: Approved (interim) for the annotations of the approved concepts (decision 32, see [approval status](#approval-status)); annotations added later are Draft. Companion to the [concept catalogue](foundation.md), which stays the single index of IDs and definitions.
 
 This page holds per-concept data that does not fit the catalogue's five-column table: specialisations, aliases, resolution flags, usage notes, required context, priorities and standard alignments. It is kept separate because downstream tools currently parse the catalogue table by cell position. When detailed concept fiches are written (template fields `parents`, `aliases`, `required_context`, `label_fr`, `alignments`, `resolution`), the content below moves into them and this page is retired.
 
@@ -1511,7 +1511,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 
 ## Knowledge layers
 
-Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1576,3 +1576,11 @@ Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers 
 | LD-C0274 Default Fund | 2 | Only for member default questions. |
 | LD-C0275 Position Limit Exceedance | 2 | Only for position limit questions. |
 | LD-C0276 Post-trade Control Check | 2 | Only for post-trade control questions. |
+
+## Approval status
+
+Concepts not listed here are Draft; deprecated concepts are never approved. "Approved (interim)" means the Ontology Lead, as arbiter while the domain owners are not named, accepted the definition and its annotations (aliases, required context, summaries, values, knowledge layers) and relationships as they stood on that date. A domain owner may confirm it or reopen it with a meaning change. A concept added or changed later is Draft again until it is approved.
+
+| Concepts | Status | Approved by | Date | Evidence |
+|---|---|---|---|---|
+| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32 |

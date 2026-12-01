@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Collateral Manager  
 **Reviewers:** Risk; Legal; ETD Clearing product owner; OTC Clearing product owner; ETD post-trade operations lead  
 **Review wave:** 2  
-**Concepts:** 30 to approve, 17 shown for context, all Draft
+**Concepts:** 30 to confirm, 17 shown for context; status: all Approved (interim)
 
 **Scope:** Two tiers: CCP to clearing member, and clearing member to client. Collateral income is reviewed on the fees page.
 

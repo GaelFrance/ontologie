@@ -1,6 +1,6 @@
 # Major relationships
 
-Status: Draft. All concept IDs refer to the [foundation catalogue](../ontology/foundation.md).
+Status: Approved (interim) by the Ontology Lead for the rows that exist on 2026-12-01 (LD-R0001 to LD-R0703, decision 32); later rows are Draft. All concept IDs refer to the [foundation catalogue](../ontology/foundation.md).
 
 These are logical relation proposals, not database foreign keys. Source/target alternatives are not equivalence assertions. Cardinalities remain unapproved unless stated as qualified examples. Inverse labels, full constraints and contextual relation objects will be defined in Phase 2.
 

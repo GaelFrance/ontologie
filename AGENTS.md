@@ -6,7 +6,7 @@ This file is read automatically by OpenCode, Roo Code and other coding agents. I
 
 A governed business ontology for listed derivatives execution, ETD clearing and OTC client clearing: what each business word means, how concepts connect, and which questions are still open. It is Markdown only. People read the pages in `domains/`; AI agents use the registers to answer questions without guessing.
 
-Domain owners approve meanings; the sponsor arbitrates across domains. **Nothing you do approves a meaning.** Every definition is Draft until its owner approves it, and that approval is recorded by a person in the decision log.
+Domain owners approve meanings; the sponsor arbitrates across domains. **Nothing you do approves a meaning.** A definition is Draft until it is approved, and an approval is recorded by a person in the decision log. On 2026-12-01 the Ontology Lead approved LD-C0001 to LD-C0276 for now (decision 32, "Approved (interim)" in the Approval status section of `ontology/concept-annotations.md`); a concept you add is Draft, and a concept whose meaning you change must leave the approved range and become Draft again.
 
 ### Who you are working for
 

@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Revenue domain owner  
 **Reviewers:** Collateral Manager (collateral revenue); Business Finance; Listed Execution product owner; ETD Clearing product owner; OTC Clearing product owner  
 **Review wave:** 2  
-**Concepts:** 29 to approve, 8 shown for context, all Draft
+**Concepts:** 29 to confirm, 8 shown for context; status: all Approved (interim)
 
 **Scope:** No metric formula is set at this phase; the page reviews meanings only.
 

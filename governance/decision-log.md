@@ -203,3 +203,14 @@ Evidence: Ontology Lead instruction in the project conversation, 2026-12-01 ("Ch
 | 31. Backlog items already covered | Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. | LD-C0016, LD-C0017, LD-C0112, LD-C0115, LD-C0154, LD-C0155, LD-C0162, LD-C0182, LD-C0183, LD-C0222, LD-C0093, LD-C0201, LD-C0074, LD-C0189 |
 
 This decision removes the agent-need trigger only. It approves no definition: every concept, including the 22 new ones, stays Draft until its domain owner approves it.
+
+## Ontology Lead decision — 2026-12-01 (interim approval of all concepts)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("for now approve everything"), after being told that concepts stay Draft until their domain owner approves them and that the Ontology Lead could approve them as arbiter.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 32. Interim approval | As arbiter while the domain owners are not named, the Ontology Lead approves for now every active concept as it stands on 2026-12-01, with its annotations (aliases, required context, summaries, values, knowledge layers) and the relationships that exist on that date. Deprecated concepts are not approved. | New status "Approved (interim)" in the governance guide; an Approval status section in the concept annotations lists the approved range, and the generated pages show each concept's status. Domain owners may confirm a concept or reopen it with a meaning change; a concept added or changed later is Draft until approved. | LD-C0001 to LD-C0276 (except the ten deprecated), LD-R0001 to LD-R0703 |
+| 32. Calls in decision 31 | OTC execution on MTFs, OTFs and swap execution facilities stays outside the scope (decision 21); prime-brokerage give-up is not added. | No change. | — |
+
+This decision does not answer the open questions for the owner or the ambiguity register: their proposed answers stay proposals.

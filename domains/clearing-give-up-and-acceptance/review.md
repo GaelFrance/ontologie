@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** ETD Clearing product owner  
 **Reviewers:** ETD post-trade operations lead; Listed Execution product owner; OTC Clearing product owner; Legal  
 **Review wave:** 1  
-**Concepts:** 18 to approve, 19 shown for context, all Draft
+**Concepts:** 18 to confirm, 19 shown for context; status: all Approved (interim)
 
 **Scope:** Decision 5 applies: a give-up is complete only when the full quantity is registered to the receiving member's CCP account, and the CCP record is authoritative. In OTC clearing, "give-up" usually means prime-brokerage give-up.
 

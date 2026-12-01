@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** ETD Clearing product owner (OTC Clearing product owner once the OTC module opens)  
 **Reviewers:** OTC Clearing product owner; Legal; Collateral Manager; Reference & Client Data  
 **Review wave:** 1  
-**Concepts:** 29 to approve, 15 shown for context, all Draft
+**Concepts:** 29 to confirm, 15 shown for context; status: all Approved (interim)
 
 **Scope:** Covers ETD and OTC. A separate OTC page will be considered when Clearing Submission, Porting and Compression are promoted. Client credit risk (external review M02) is covered by the risk domain (decision 25).
 

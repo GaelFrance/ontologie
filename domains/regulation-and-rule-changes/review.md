@@ -5,7 +5,7 @@
 **Owner (approves the concepts in section 1):** Regulatory Affairs  
 **Reviewers:** Legal; Compliance; business management; Listed Execution product owner; OTC Clearing product owner  
 **Review wave:** 1  
-**Concepts:** 22 to approve, 13 shown for context, all Draft
+**Concepts:** 22 to confirm, 13 shown for context; status: all Approved (interim)
 
 **Scope:** Readings marked "interpretation required" are signed off by Regulatory Affairs and business management, with Legal and Compliance (decision 9).
 

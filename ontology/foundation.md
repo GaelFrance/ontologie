@@ -1,6 +1,6 @@
 # Foundational concept catalogue
 
-Status: Draft for all entries (LD-C0001 to LD-C0253); LD-C0235, LD-C0238, LD-C0240 to LD-C0243, LD-C0249 and LD-C0251 are deprecated (decision 28) and keep their IDs. Type assignments and definitions are proposals.
+Status: Approved (interim) by the Ontology Lead for all active entries LD-C0001 to LD-C0276 (decision 32, 2026-12-01; see [approval status](concept-annotations.md#approval-status)); domain owners may confirm or reopen them. LD-C0019, LD-C0128, LD-C0235, LD-C0238, LD-C0240 to LD-C0243, LD-C0249 and LD-C0251 are deprecated (decisions 28 and 29) and keep their IDs. New entries are Draft.
 
 This catalogue is the single index of concept IDs: one row per ID, including later additions and any future deprecations. It does not claim to complete the full concept record described in the [modelling guidelines](../docs/modelling-guidelines.md#authoring). IDs are stable across future renaming, relocation and format migration. Common means shared stewardship, not exclusive domain use.
 
