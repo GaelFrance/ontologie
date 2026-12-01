@@ -25,11 +25,13 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 | Fees, revenue and contribution | Fee schedule (published tariffs change by notice), regulatory transaction fees. |
 | Clearing services and accounts | Clearing service, CCP account, segregation model, client clearing legal model. Regulation requires segregation offers; the account and model meanings are theirs. |
 | Clearing give-up and acceptance | CCP interposition, novation, member acceptance timing rules. |
-| Parties and roles | Legal entity, party role, client regulatory category, counterparty regulatory status (kinds of Regulatory Classification proposed there), branch, group. |
-| Service offering and market access | Access requirement (a kind of rule provision proposed there), market access arrangement. |
+| Parties and roles | Legal entity, party role, client regulatory category, counterparty regulatory status (kinds of Regulatory Classification), branch, group. |
+| Service offering and market access | Access requirement (a kind of rule provision), market access arrangement. |
 | Execution | Execution method, order handling channel, trading capacity; the regulatory executing entity of a transaction report. |
 
 **Not in the ontology at all:** which rules apply to the firm, the firm's own procedures as instances, legal conclusions on a named party, and any internal tracking data. Those live in the internal layer.
+
+Also primary here: Regulatory Reporting Role, Position Limit, Regulatory Report and Position Limit Exceedance (decision 31). A position limit is not a firm risk limit (LD-A0037).
 
 ## 2. Distinctions you must never blur
 
@@ -37,7 +39,7 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 2. **Provision versus change versus notice.** The provision is the rule (versioned). The change is the move from one version to another, followed from proposal to application. The notice (circular, market notice, consultation paper, Official Journal act, Federal Register release, self-certification filing) is the published document that announces one or more changes. One circular often carries several changes with different dates; one change often appears in several notices.
 3. **Status of a change.** Proposed or in consultation, adopted, approved or self-certified where approval is needed, in force, applicable, superseded, withdrawn. "Not yet in force" must always be visible (sponsor decision). A consultation is analysed as a rule change, never presented as law.
 4. **Date roles.** Publication, consultation close, adoption, entry into force, application, phase-in, end of transition, and the date the firm recorded the change. "Effective date" with no role is ambiguous. EU acts commonly enter into force some days after publication and apply later; US rules carry an effective date and often a separate compliance date.
-5. **Classification versus obligation versus applicability.** A classification is a status (an entity is a financial counterparty above the clearing threshold for one asset class; a venue is a regulated market; a CCP is recognised). An obligation is a duty the regime imposes on those holding a status, for a product scope, from a date. Whether the obligation applies to a named client is a conclusion signed off internally, never stated in this repository.
+5. **Classification versus obligation versus applicability.** A classification is a status (an entity is a financial counterparty above the clearing threshold, which under EU EMIR makes it subject in all asset classes, whereas a non-financial counterparty is subject only in the classes whose threshold it exceeds; a venue is a regulated market; a CCP is recognised). An obligation is a duty the regime imposes on those holding a status, for a product scope, from a date. Whether the obligation applies to a named client is a conclusion signed off internally, never stated in this repository.
 6. **Attachment level of a classification.** Entity-level statuses attach to the legal entity; relationship-level statuses (MiFID client category, opt-up or opt-down) attach to the role assignment toward a provider; account statuses to the account; product statuses (clearing obligation class, US future versus swap versus security-based swap) to the instrument, contract specification or product family. Never to the client role generically, never to a commercial group.
 7. **Authorisation versus membership versus service role.** FCM, DCO, swap dealer, CCP authorisation, third-country CCP recognition are regulatory authorisations of a legal entity. Clearing membership is admission by a CCP. Clearing broker is a service role toward a client. Never infer one from another.
 8. **Eligible, mandatory, offered.** Clearing eligibility is a CCP fact. A clearing obligation applies to a counterparty pair, a product class with trade-term ranges, and a date. Offering is a firm fact. None implies another.
@@ -52,7 +54,7 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 
 | Point | EU | UK | US | Asia-Pacific (priority 2) |
 |---|---|---|---|---|
-| Main frameworks | EMIR (with Refit and EMIR 3), MiFID II and MiFIR (with the MiFIR review), CRR | UK EMIR and UK MiFIR (onshored, then amended by UK law), UK CRR | Commodity Exchange Act and CFTC regulations (futures, swaps); Securities Exchange Act and SEC rules (security-based swaps, securities clearing agencies) | Each jurisdiction its own (for example Japan, Singapore, Hong Kong, Australia); scope to be set |
+| Main frameworks | EMIR (with Refit and EMIR 3), MiFID II and MiFIR (with the MiFIR review), CRR | UK EMIR and UK MiFIR (onshored, then amended by UK law; being restated in FCA and Bank of England rules under the Financial Services and Markets Act 2023, to verify), UK CRR | Commodity Exchange Act and CFTC regulations (futures, swaps); Securities Exchange Act and SEC rules (security-based swaps, securities clearing agencies) | Each jurisdiction its own (for example Japan, Singapore, Hong Kong, Australia); scope to be set |
 | How law is made | Level 1 act; delegated and implementing technical standards drafted by ESMA; ESMA guidelines and Q&A | Acts and statutory instruments; FCA and Bank of England rules and guidance | Statute; Commission rules in the Code of Federal Regulations; staff letters and no-action relief | Statute plus regulator rules and guidelines |
 | Who supervises CCPs | National authority, with ESMA and a college; ESMA for third-country CCPs | Bank of England | CFTC for DCOs; SEC for clearing agencies | Local regulator or central bank |
 | How CCP and venue rule changes become effective | Per national law; material model changes need validation | Per Bank of England and FCA regimes | DCOs and DCMs self-certify or seek approval under CFTC rules; SEC self-regulatory organisations file proposed rule changes | Varies |
@@ -99,13 +101,13 @@ Never invent an article number, paragraph, date, threshold or URL. If unsure, na
 | Clearing Obligation | The duty for in-scope pairs to clear a declared class | kind of obligation |
 | Regulated Product Class | A legally defined group of derivatives a rule refers to | part of a regime |
 | Phase-in Step | One dated stage at which a rule starts to apply to one group | part of an obligation |
-| Rulebook | The full versioned rules of one CCP, venue or the firm | kind of rule provision |
+| Rulebook | The full versioned rules of one CCP or trading venue | kind of rule provision |
 | Regulatory Relief | Exemption, no-action relief, transition or forbearance | kind of rule provision |
 | Equivalence Decision | One regime's finding about another regime's rules | kind of rule provision |
 | Change Notice | The circular or publication that announces changes | evidence of rule changes |
 | Consultation | The public comment stage of a proposed change | step in a rule change |
 | Rule Change Approval | The supervisor's approval, or self-certification, of an infrastructure's change | step in a rule change |
-| Change Impact Assessment | The firm's view of what a change touches and what it will do | step in handling a change |
+| Change Impact Assessment | The firm's view of what a change touches and what it will do | step in a rule change |
 | Regulatory Interpretation | A documented reading of a rule, by an authority, association, counsel or the firm | part of an assessment |
 | Regulatory Authorisation | A licence, registration or recognition of an entity | kind of classification |
 | Regulatory Authority | A public body that makes, supervises or relieves rules | kind of party role |
@@ -137,7 +139,7 @@ Never invent an article number, paragraph, date, threshold or URL. If unsure, na
 ## 9. How to propose a change in this repository
 
 - Read the ontology README, the review-domains file, the domain page, the catalogue, the annotations, the relationship register, the ambiguity register, the decision log and the arbitration records first.
-- Every definition stays **Draft**. Say whether a change is a *clarification* (same meaning, better words) or a *meaning change* (scope, type or rule). Meaning changes go to the sponsor; concepts shown on several pages need their owners' comments.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Say whether a change is a *clarification* (same meaning, better words) or a *meaning change* (scope, type or rule). Meaning changes go to the sponsor; concepts shown on several pages need their owners' comments.
 - **Do not invent IDs.** Refer to existing concepts by their ID in machine fields and by name in human text. New concepts get a temporary key `<page>:<name>`; the Ontology Lead assigns IDs. Never reuse a retired ID.
 - **Respect phase gates.** Phase 2 (concept development) only: no metric formulas, no physical or source mappings, no worked question-to-answer demonstrations. Detailed taxonomies are Phase 3: list values on a concept, do not create a concept per value.
 - **Confidentiality.** No employer name, internal system, team jargon, client, or internal fact. Use synthetic examples (Client A, Executing Broker X, Clearing Broker Y, CCP Z, Venue V, Regulator R).

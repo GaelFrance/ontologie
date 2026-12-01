@@ -18,7 +18,7 @@ In this domain (approved by the Reference & Client Data owner role):
 - **Instrument**: the standardised, counterparty-independent tradeable thing; for listed derivatives, the series; for OTC, only where a standard instrument identifier exists.
 - **Trading Venue**: the organised multilateral marketplace, distinct from its operator and from the CCP.
 - **Business Date** and **Business Calendar**: every date has a role and is read against a named calendar in a time zone.
-- Knowledge layers: load layer 0 and 1 concepts for any instrument, venue or calendar question; open layer 2 cards (for example trading venue segment, listed strategy, flexible series, underlying, contract adjustment) only when the question names them; look up layer 3 (business calendar, identifier scheme, key-date rule, clearing eligibility schedule, trading session, processing window) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any instrument, venue or calendar question; open layer 2 cards (for example trading venue segment, listed strategy, flexible series, underlying, contract adjustment) only when the question names them; look up layer 3 (identifier scheme, key-date rule, clearing eligibility schedule, trading session, processing window) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Level 2 work in this domain covers: venue segments, listed strategies and legs, flexible series, the underlying, key-date rules, listing status, contract adjustments, the CCP's view of a contract, clearing eligibility schedules, identifier schemes, trading sessions, calendar days, date roles and official settlement prices.
 
@@ -83,7 +83,7 @@ Mark every standard alignment "to verify" until someone has checked the publishe
 - Turning every enumeration (settlement method, exercise style, day status) into a concept; they are values of a concept until Phase 3.
 - Stating a date without its role, calendar and time zone.
 
-## 7. Level-2 map of the domain (proposed, Draft, temporary keys)
+## 7. Level-2 map of the domain
 
 | Concept | Link | Parent | Why it is a concept, not a value |
 |---|---|---|---|
@@ -131,7 +131,7 @@ Values, not concepts (until Phase 3): settlement method, exercise style, option 
 
 ## 10. How to propose a change in this repository
 
-- Every definition stays **Draft**. Meaning changes go to the sponsor and the owner role; never present them as decided.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Meaning changes go to the owner role and the Ontology Lead; never present them as decided.
 - Respect the phase gates: Phase 2 concept development only. No formulas, no calculations, no physical or source mappings, no worked question-and-answer demonstrations. Enumerations are listed as values of a concept, not as concepts.
 - Never invent LD-C, LD-R or LD-A IDs. Refer to existing concepts by ID in machine fields and by name in text; give new concepts a temporary key `instruments-venues-and-calendars:<kebab-name>`. The Ontology Lead assigns IDs.
 - Confidentiality: no employer name, internal system names, team jargon, client names, coverage lists or internal figures. Use synthetic examples (Client A, Venue V, CCP Z, Contract K). Company-specific facts go to the internal overlay, never here.

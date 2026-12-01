@@ -31,6 +31,8 @@ Neighbouring domains (comment, do not approve):
 - **Regulation** owns transaction reporting, best execution and algorithmic-trading obligations; **Post-trade operations** owns cut-offs, reconciliations, breaks and identifier schemes.
 - OTC derivatives executed on swap execution facilities, MTFs or OTFs are covered by no page yet. Say so; do not assume this page covers them.
 
+Also primary here (decision 31): Execution Quality Assessment, Market Conduct Alert and Post-trade Control Check (layer 2).
+
 ## 2. Distinctions an expert never blurs
 
 1. **Client order versus venue order.** One client order can become many child orders on several venues; under DMA one order may pass straight through. Count each as its own order, linked parent to child.
@@ -51,7 +53,7 @@ State the venue or CCP and regime before stating any rule; a rule true at one is
 - **Off-book trades.** Venues define their own negotiated-trade types, minimum sizes, reporting windows and permitted related positions for EFRPs (for example CME rules on block trades and on exchange for related positions; ICE Futures Europe block and EFRP policies; Eurex off-book entry through its trade entry services). Treat minimum sizes and windows as rule provisions per contract, never as concept properties.
 - **Average pricing.** Some venues or CCPs offer an average-price facility that registers trades at the average; elsewhere only the broker averages for the client. US rules on bunched orders and their allocation (CFTC Regulation 1.35) set conditions; verify the current text.
 - **Direct electronic access and algorithms.** EU and UK: MiFID II defines algorithmic trading and DEA (covering DMA and sponsored access) and requires controls (with the delegated regulation on organisational requirements for algorithmic trading, known as RTS 6). US: CFTC and venue rules on risk controls apply. Verify the regime's current text.
-- **Reporting.** EU and UK transaction reporting (MiFIR, with the delegated regulation known as RTS 22) names an executing entity and a trading capacity; order record-keeping (RTS 24) and clock synchronisation (RTS 25) affect order and execution timestamps. US: CFTC recordkeeping and swap data rules differ. Asia-Pacific is priority 2.
+- **Reporting.** EU and UK transaction reporting (MiFIR, with the delegated regulation known as RTS 22) names an executing entity and a trading capacity; order record-keeping (RTS 24, which applies to venues; investment firms keep order records under Delegated Regulation (EU) 2017/565, Art. 74 and 75, to verify) and clock synchronisation (RTS 25) affect order and execution timestamps. US: CFTC recordkeeping and swap data rules differ. Asia-Pacific is priority 2.
 - **Trade date.** Evening and overnight sessions assign trade dates by venue calendar; the date can differ from the calendar date of the timestamp. The ontology's default operational date is the CCP clearing date (sponsor decision); other date roles must be asked for.
 
 ## 4. Public standards and sources to consult
@@ -129,7 +131,7 @@ Use this sequence to place a question, never as a worked answer.
 
 ## 10. How to propose a change in this repository
 
-- Every definition stays **Draft**. Separate clarification (same meaning, better words) from meaning change (scope, type or rule), and flag meaning changes to the sponsor; a concept shown on several pages needs comments from those owners.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Separate clarification (same meaning, better words) from meaning change (scope, type or rule), and flag meaning changes to the sponsor; a concept shown on several pages needs comments from those owners.
 - **Phase gates**: Phase 2 concept work is authorised. No metric formulas, calculations, physical or source mappings, or worked question-and-answer demonstrations. Detailed taxonomies are Phase 3: list values on a concept, do not make each value a concept.
 - **IDs**: never invent concept, relationship or ambiguity IDs. Refer to existing concepts by ID only in machine fields; give new ones a temporary key `execution:<name>`. The Ontology Lead assigns IDs. Never reuse a retired ID.
 - **Confidentiality**: no employer name, internal system, internal team jargon, client or internal fact. Use synthetic actors (Client A, Executing Broker X, Clearing Broker Y, CCP Z, Venue V). How the firm works goes in company questions, never in definitions.

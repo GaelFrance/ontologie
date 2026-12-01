@@ -17,7 +17,7 @@ In scope (the Revenue domain owner approves these; the Collateral Manager approv
 - **Revenue**, **Execution Revenue**, **Clearing Revenue**, and at level 2 **Collateral Revenue** and the **Management Reporting Basis** that every revenue figure needs.
 - **Cost**, **Contribution** and the **Cost Perimeter** that says which costs a contribution measure deducts.
 - **Activity Volume** (contract sides, round turns, tickets, notional) and **Cash Collateral Interest** as building blocks the revenue owner needs.
-- Knowledge layers: load layer 0 and 1 concepts for any fee, revenue or contribution question; open layer 2 cards (for example executing broker brokerage charge, published fee schedule, fee incentive programme, pass-through charge, bundled execution and clearing fee, regulatory transaction fee) only when the question names them; look up layer 3 (commission, fee rate, management reporting basis, cost perimeter) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any fee, revenue or contribution question; open layer 2 cards (for example executing broker brokerage charge, published fee schedule, fee incentive programme, pass-through charge, bundled execution and clearing fee, regulatory transaction fee) only when the question names them; look up layer 3 (commission, fee rate, cost perimeter) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** supplies the chargeable events (client execution, venue execution), the order handling channel and average price residuals. A residual is not a fee.
@@ -29,6 +29,8 @@ Neighbouring domains (comment, do not approve):
 - **Regulation** owns cost-and-charges disclosure duties, fair and transparent commercial terms and fee-structure rules; fee schedule changes are rule changes reviewed there.
 - **Post-trade operations** owns Cash Movement, fee reconciliations, breaks and exceptions.
 
+Also primary here (decision 31): Attributed Capital Cost.
+
 ## 2. Distinctions an expert never blurs
 
 1. **Charge, revenue, cash.** A fee charge is what a debtor owes a creditor. Revenue is a management measure built under a stated basis. A cash movement is money that actually moved. A charge can be accrued, invoiced, disputed, waived, settled or written off; revenue may be shown before cash arrives.
@@ -39,7 +41,7 @@ Neighbouring domains (comment, do not approve):
 6. **Execution versus clearing versus bundled.** Revenue is attributed per service to that service's contractual client (sponsor decision). A bundled execute-and-clear charge must be split by a stated rule before it feeds execution or clearing revenue.
 7. **Rebate, discount, waiver, adjustment.** A discount is a lower rate in the schedule. A rebate is an amount credited back after conditions over a period are met. A waiver is a decision not to charge. An adjustment changes a charge already accrued or invoiced and refers to the original.
 8. **Revenue, contribution, profitability.** Contribution is revenue less the costs inside an approved cost perimeter. Profitability after shared costs, funding and capital is a further step not modelled yet. No formula and no default perimeter is approved.
-9. **Clearing fee income versus collateral income.** Interest earned on client cash and fees on non-cash collateral are a separate stream owned by the Collateral Manager. Price alignment amounts are a margin flow, not revenue.
+9. **Clearing fee income versus collateral income.** Interest earned on client cash and fees on non-cash collateral are a separate stream owned by the Collateral Manager. Price alignment amounts passed on are a margin flow, not revenue; amounts kept count as Collateral Revenue only if the Management Reporting Basis says so.
 10. **Volume units.** Contract side versus round turn versus ticket versus notional; single versus double counting; executed versus cleared; published versus firm data. Never mix units in one figure.
 
 ## 3. How reference venues, CCPs and regimes differ where it matters
@@ -48,7 +50,7 @@ Patterns to verify against the current public fee schedule or rulebook; never st
 - **Who bills whom.** At some venue groups the exchange fee and the clearing fee are billed together per lot by the CCP; elsewhere they are separate bills from separate legal entities. Record creditor and collector separately (ICE Futures Europe with ICE Clear Europe, CME Group exchanges with CME Clearing, Eurex with Eurex Clearing, Euronext with Euronext Clearing).
 - **Fee drivers.** Listed fees are usually per contract side, varying by product, account type (house or client), membership status, execution method (order book versus negotiated block or off-book registration) and incentive programme. OTC clearing fees at services such as LCH SwapClear are typically per ticket at registration plus periodic maintenance on open trades or notional, sometimes with alternative tariff packages for clients. Verify each structure.
 - **Incentive programmes.** Venues run liquidity provider and market-making programmes with rebates or reduced rates; EU and UK venues must keep fee structures transparent and non-discriminatory. Programme terms are public parts of a fee schedule; the firm's participation is internal.
-- **Regulatory transaction fees.** In the US some transactions carry fees whose creditor is a self-regulatory organisation or regulator (for example the NFA assessment fee on futures, and SEC transaction fees on security futures; to verify). They are neither venue nor CCP fees.
+- **Regulatory transaction fees.** In the US some trades carry fees whose creditor is a self-regulatory organisation or regulator (for example the NFA assessment fee on futures, and SEC transaction fees on security futures; to verify). They are neither venue nor CCP fees.
 - **Disclosure.** EU and UK: MiFID II costs-and-charges disclosure to clients (ex ante and ex post); EMIR requires CCPs and clearing members to disclose prices and fees per service, including discounts and rebates; EMIR 3 and the delegated regulation on fair, reasonable, non-discriminatory and transparent clearing terms (Commission Delegated Regulation (EU) 2021/1456) shape client clearing pricing. US: CFTC and NFA rules on FCM disclosures apply. Asia-Pacific is priority 2.
 - **Dates.** The default operational date is the CCP clearing date (sponsor decision). A finance period may follow another date role; ask which one before stating "last month".
 
@@ -74,7 +76,7 @@ All alignments are "to verify"; never cite a section number or URL you have not 
 - Including collateral income in clearing revenue by default, or excluding it silently.
 - Reporting contribution with an unstated cost perimeter, or calling contribution "profit".
 - Mixing currencies or periods; using cash receipts as revenue.
-- Treating average price residuals, price alignment amounts or default fund contributions as fees.
+- Treating average price residuals, price alignment amounts or default fund contributions as fees, or price alignment amounts passed on as revenue.
 
 ## 6. Review checklist for a definition in this domain
 
@@ -122,7 +124,7 @@ Use this sequence to place a question, never as a worked answer.
 
 ## 10. How to propose a change in this repository
 
-- Every definition stays **Draft**. Separate clarification (same meaning, better words) from meaning change (scope, type or rule) and flag meaning changes to the sponsor. Concepts shown on several pages need comments from those owners.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Separate clarification (same meaning, better words) from meaning change (scope, type or rule) and flag meaning changes to the sponsor. Concepts shown on several pages need comments from those owners.
 - **Phase gates**: Phase 2 concept work is authorised. No metric formulas, calculations, physical or source mappings, or worked question-and-answer demonstrations. Detailed taxonomies are Phase 3: list values on a concept, do not make each value a concept.
 - **IDs**: never invent concept, relationship or ambiguity IDs. Refer to existing concepts by ID only in machine fields; give new ones a temporary key `fees-revenue-and-contribution:<name>`. The Ontology Lead assigns IDs. Never reuse a retired ID.
 - **Confidentiality**: no employer name, internal system, team jargon, client, rate or internal fact. Use synthetic actors (Client A, Executing Broker X, Clearing Broker Y, CCP Z, Venue V). How the firm prices and reports goes in company questions, never in definitions.

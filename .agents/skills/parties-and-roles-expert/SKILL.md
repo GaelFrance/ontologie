@@ -17,7 +17,7 @@ In scope (this domain's owner, Reference & Client Data, approves these):
 - **Broker**: the provider of execution or clearing as a service; Executing Broker and Clearing Broker are its kinds.
 - **Commercial Group**: how a provider groups parties into one commercial relationship.
 - **Account**: a record-keeping unit with a function, a maintaining party and a holder.
-- The level-2 layer below them: natural persons, branches, funds, LEIs, parent entities, contracting entity, authorised representatives and investment managers, economic beneficiary, indirect, intra-group and non-clearing-member clients, sponsored clearing participants, membership category, trading capacity, client regulatory categories, counterparty statuses, client relationship status, client accounts and account identifiers.
+- The level-2 layer below them: natural persons, branches, funds, LEIs, parent entities, contracting entity, authorised representatives and investment managers, economic beneficiary, indirect, intra-group and non-clearing-member clients, sponsored clearing participants, membership category, client regulatory categories, counterparty statuses, client relationship lifecycle, introducing broker, client accounts and account identifiers.
 - Knowledge layers: load layer 0 and 1 concepts for any parties and roles question; open layer 2 cards (for example commercial group, branch, investment fund, authorised representative, investment manager, economic beneficiary) only when the question names them; look up layer 3 (natural person, account identifier) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
@@ -27,6 +27,8 @@ Neighbouring domains (comment, do not approve):
 - **Regulation** owns Regulatory Regime and Regulatory Classification; this domain proposes *which party or role* a classification attaches to.
 - **Fees, revenue and contribution** owns revenue attribution; this domain supplies the client, the contracting entity and the commercial group it rolls up to.
 - **Post-trade operations** and **Instruments** own identifier schemes in general; this domain owns what an LEI and an account identifier mean.
+
+Market Operator (LD-C0091) and Settlement or Custody Agent are also primary here (kinds of Party Role).
 
 ## 2. Distinctions an expert never blurs
 
@@ -43,7 +45,7 @@ Neighbouring domains (comment, do not approve):
 11. **Party type versus client segment.** "Fund", "bank", "natural person" say what the party is; "hedge fund segment", "corporate segment" are a provider's commercial classification.
 12. **House versus client versus affiliate.** The CCP account type does not decide the economic relationship: an affiliate may be cleared as a client or in the house account depending on CCP rules and regime.
 
-## 2a. Level-2 map of the domain (Draft proposals, temporary keys)
+## 2a. Level-2 map of the domain
 
 | Concept | A kind of / part of | Why it exists |
 |---|---|---|
@@ -61,10 +63,10 @@ Neighbouring domains (comment, do not approve):
 | Non-Clearing Member | kind of Client | venue member clearing through a general clearing member |
 | Sponsored Clearing Participant | kind of Party Role | direct CCP participant with a sponsor |
 | Membership Category | part of a membership role | rulebook category deciding what a member may do |
-| Trading Capacity | part of a role on an order or trade | agency, principal, riskless principal |
+| Trading capacity | a value on Execution (LD-C0017), owned by execution, not a concept | agency, principal, riskless principal |
 | Client Regulatory Category | kind of Regulatory Classification | conduct category, per relationship |
 | Counterparty Regulatory Status | kind of Regulatory Classification | entity's own status, per regime and asset class |
-| Client Relationship Status | state of Client | onboarding, active, restricted, closed |
+| Client Relationship Lifecycle | process concerning Client | admission, review, restriction, exit |
 | Client Account | kind of Account | the broker's account for one client |
 | Account Identifier | part of Account | code pointing to an account, unique per issuer |
 
@@ -142,7 +144,7 @@ For each definition, check and write a verdict (ok, clarify, meaning change):
 
 ## 7. How to propose a change in this repository
 
-- All definitions stay **Draft**. The domain owner reviews; the sponsor decides meaning changes.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. The domain owner reviews; meaning changes are decided by the domain owner or, until owners are named, the Ontology Lead.
 - Respect phase gates: Phase 2 concept work only. No metric formulas, no physical or source mappings, no worked question-to-answer demonstrations. Detailed value lists are Phase 3: record them as values of a concept, not as concepts.
 - Never invent concept, relationship or ambiguity IDs. Use existing IDs for existing concepts; give new ones a temporary key `parties-and-roles:<name>`; the Ontology Lead assigns IDs.
 - Reuse before you create; if another domain owns the natural home, suggest it there.

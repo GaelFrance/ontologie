@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Margin Methodology](#margin-methodology) · [Margin Parameter Set](#margin-parameter-set) · [Client Margin Uplift](#client-margin-uplift) · [Margin Requirement](#margin-requirement) · [Initial Margin Requirement](#initial-margin-requirement) · [Variation Margin Requirement](#variation-margin-requirement) · [Margin Requirement Component](#margin-requirement-component) · [Margin Excess or Shortfall](#margin-excess-or-shortfall) · [Margin Call](#margin-call) · [Collateral](#collateral) · [Collateral Asset](#collateral-asset) · [Collateral Eligibility Schedule](#collateral-eligibility-schedule) · [Collateral Haircut](#collateral-haircut) · [Concentration Limit](#concentration-limit) · [Collateral Arrangement](#collateral-arrangement) · [Margin Call Terms](#margin-call-terms) · [Cash Collateral Interest](#cash-collateral-interest) · [Collateral Movement](#collateral-movement) · [Collateral Instruction](#collateral-instruction) · [Portfolio](#portfolio) · [Margin Portfolio](#margin-portfolio) · [Margin Run](#margin-run) · [Price Alignment Amount](#price-alignment-amount) · [Default Fund Contribution](#default-fund-contribution) · [Margin Provider](#margin-provider) · [Margin Taker](#margin-taker) · [Account Equity](#account-equity) · [Open Trade Equity](#open-trade-equity) · [Account Cash Balance](#account-cash-balance) · [Position Valuation](#position-valuation)
+**Contents:** [Margin Methodology](#margin-methodology) · [Margin Parameter Set](#margin-parameter-set) · [Client Margin Uplift](#client-margin-uplift) · [Margin Requirement](#margin-requirement) · [Initial Margin Requirement](#initial-margin-requirement) · [Variation Margin Requirement](#variation-margin-requirement) · [Margin Requirement Component](#margin-requirement-component) · [Margin Excess or Shortfall](#margin-excess-or-shortfall) · [Margin Call](#margin-call) · [Collateral](#collateral) · [Collateral Asset](#collateral-asset) · [Collateral Eligibility Schedule](#collateral-eligibility-schedule) · [Collateral Haircut](#collateral-haircut) · [Concentration Limit](#concentration-limit) · [Collateral Arrangement](#collateral-arrangement) · [Margin Call Terms](#margin-call-terms) · [Cash Collateral Interest](#cash-collateral-interest) · [Collateral Movement](#collateral-movement) · [Portfolio](#portfolio) · [Margin Portfolio](#margin-portfolio) · [Margin Run](#margin-run) · [Collateral Instruction](#collateral-instruction) · [Price Alignment Amount](#price-alignment-amount) · [Default Fund Contribution](#default-fund-contribution) · [Margin Provider](#margin-provider) · [Margin Taker](#margin-taker) · [Account Equity](#account-equity) · [Open Trade Equity](#open-trade-equity) · [Account Cash Balance](#account-cash-balance) · [Position Valuation](#position-valuation)
 
 ### Margin Methodology
 
@@ -22,6 +22,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Margin Methodology — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - [Margin Requirement](#margin-requirement) *determined under* Margin Methodology — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
 - [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) *is margined under* Margin Methodology
 - [Margin Run](#margin-run) *applies* Margin Methodology
@@ -51,7 +52,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is changed by a rule change* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
+- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — Relabelled 2026-12-01 (decision 37; was is_changed_by_a_rule_change).
 - *is published for a clearing service* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *is applied in a margin run* [Margin Run](#margin-run)
 
@@ -61,17 +62,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The extra margin a clearing broker asks from a client on top of what the CCP requires.*
 
-**Definition.** Rule in a member-to-client margin methodology by which a clearing broker requires from a client more margin than the CCP-derived figure, set per client, per group of clients defined by the clearing broker for risk purposes (not necessarily the commercial group), per product or per clearing service. Its basis is either a mandated minimum set by a regime or CCP rule (for example customer initial margin above the clearing house level for non-hedge accounts in the US, to verify) or a discretionary choice under broker policy or client terms. Part of the member-to-client methodology, as the expert-review arbitration intended, not a separate policy object.
+**Definition.** Rule in a member-to-client margin methodology by which a clearing broker requires from a client more margin than the CCP-derived figure, set per client, per group of clients defined by the clearing broker for risk purposes (not necessarily the commercial group), per product or per clearing service. Its basis is either a mandated minimum set by a regime or CCP rule (for example customer initial margin above the clearing house level for non-hedge accounts in the US, to verify) or a discretionary choice under broker policy or client terms. Part of the member-to-client margin methodology, not a separate policy object.
 
 **Example.** Clearing Broker Y requires 1.2 times CCP Z's initial margin from Client A on its energy futures.
 
-**Not to be confused with.** Margin Add-on: set by the CCP on the clearing member; the uplift is set by the broker on the client.
+**Not to be confused with.** Margin Requirement Component (add-on): set by the CCP on the clearing member; the uplift is set by the broker on the client.
 
 **Part of:** [Margin Methodology](#margin-methodology)
 
 **Values (draft list):** basis: mandated minimum (regime or CCP rule); discretionary (broker policy or client terms); form: multiplier; fixed add-on; own model; none (pure replication, only where no mandated minimum applies)
 
-**Words people use:** “client margin multiplier” (contextual); “house margin” (ambiguous with margin on the house account; avoid)
+**Words people use:** “client margin multiplier” (contextual); “house margin” (Any; avoid)
 
 **Before using it, know:** Client, product scope, clearing service, effective date and the CCP figure it is applied to.
 
@@ -103,14 +104,14 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *assessed for* [Portfolio](#portfolio), [Account](../parties-and-roles/concepts.md#account) — Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account.
+- *assessed for* [Margin Portfolio](#margin-portfolio), [Account](../parties-and-roles/concepts.md#account) — Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account. Corrected 2026-12-01 (decision 37; was Portfolio / Account).
 - [Margin Call](#margin-call) *requests satisfaction of* Margin Requirement — Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Margin Requirement — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - *determined under* [Margin Methodology](#margin-methodology) — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
 - [Collateral](#collateral) *covers* Margin Requirement — Same provider-taker pair, account, as-of time and currency basis; the difference is the excess or shortfall.
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *is distinct from* Margin Requirement
 - [Client Funds Requirement](../clearing-services-and-accounts/concepts.md#client-funds-requirement) *is distinct from* Margin Requirement — Kept aside for clients versus owed by a margin provider.
 - [Margin Run](#margin-run) *determines* Margin Requirement — A margin run states margin requirements as of its run time. Corrected 2026-11-09 (was step_in: a run is not a step of a measure).
-- [Margin Portfolio](#margin-portfolio) *is the scope of* Margin Requirement
 - [Margin Provider](#margin-provider) *owes* Margin Requirement
 
 **Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -151,7 +152,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Margin Requirement](#margin-requirement)
 
-**Words people use:** “mark-to-market, MTM” (Any)
+**Words people use:** “daily settlement” (CCP); “mark-to-market, MTM” (Any)
 
 **Note.** Price alignment is a separate flow. Premium-style options carry no VM; futures-style options do. [04, 03]
 
@@ -206,7 +207,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** excess; shortfall; fully covered
 
-**Words people use:** “excess” (contextual); “deficit” (contextual, US futures); “margin surplus” (contextual); “MED, margin excess or deficit” (US futures statements)
+**Words people use:** “excess” (margin statements and calls); “deficit” (contextual, US futures); “margin surplus” (contextual); “MED, margin excess or deficit” (US futures statements)
 
 **Note.** On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is [Account Equity](#account-equity).
 
@@ -240,6 +241,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *requests satisfaction of* [Margin Requirement](#margin-requirement) — Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Margin Call — A step of the process or obligation concerned; versioned by supersession.
 - [Limit Breach](../risk/concepts.md#limit-breach) *may lead to* Margin Call — Through an ad hoc margin run or a raised client margin uplift whose resulting shortfall is called.
 - [Margin Run](#margin-run) *may lead to* Margin Call
 - [Margin Call Terms](#margin-call-terms) *governs* Margin Call
@@ -254,9 +256,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Collateral
 
-*Cash or securities actually held by one party from another to cover margin.*
+*Cash or securities actually held by one party from another to cover margin or a default fund contribution.*
 
-**Definition.** Quantity of a collateral asset provided by a collateral provider to a collateral taker at a stated tier, under an identified collateral arrangement, by title transfer or security interest, for an account as of a time, with its market value and its value after haircuts and concentration limits; distinct from assets that are merely eligible. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Quantity of a collateral asset provided by a collateral provider to a collateral taker at a stated tier, under an identified collateral arrangement, by title transfer or security interest, for an account as of a time, with its market value and its value after haircuts and concentration limits; distinct from assets that are merely eligible. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Clearing Broker Y holds government bonds from Client A under a security interest, valued after haircut.
 
@@ -267,6 +269,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Collateral Movement](#collateral-movement) *changes* Collateral — A movement transfers asset quantities and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because Collateral is now a State.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Collateral — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - *provided under* [Collateral Arrangement](#collateral-arrangement) — Legal form (title transfer or security interest) comes from the arrangement.
 - *of asset* [Collateral Asset](#collateral-asset) — Quantity of the asset, with market value and value after haircut as of a time.
 - *held for* [Account](../parties-and-roles/concepts.md#account) — Account or segregation unit for which the collateral is held.
@@ -322,6 +325,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Collateral Eligibility Schedule — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - *admits* [Collateral Asset](#collateral-asset) — Per schedule version, with haircut, limits and validity; eligibility is not commitment.
 - [Collateral Arrangement](#collateral-arrangement) *references* Collateral Eligibility Schedule — The eligibility schedule version applicable under the arrangement.
 
@@ -351,7 +355,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *applies to* [Collateral Asset](#collateral-asset)
 - *gives the value after haircut of* [Collateral](#collateral)
-- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 
 <sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0167 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -435,7 +438,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *may be set in* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
-- *names the deadline as* [Cut-off](../post-trade-operations/concepts.md#cut-off)
+- *names the deadline as* [Settlement Deadline](../post-trade-operations/concepts.md#settlement-deadline) — Corrected 2026-12-01 (decision 37; was Cut-off).
 - *governs* [Margin Call](#margin-call)
 
 **Open questions on its meaning:** “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -446,7 +449,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *Interest paid or charged on cash given as margin.*
 
-**Definition.** Interest, positive or negative, owed for a period on cash held as collateral, at the rate and terms set by the collateral arrangement or the CCP's rules, by the collateral taker to the provider or, under a negative rate, the reverse; stated at each tier (CCP to clearing member, clearing member to client). When it falls due it gives rise to a Settlement Obligation with purpose 'interest'. Distinct from price alignment amounts. Promotion of the backlog item is conditional on open question 9 (collateral income) or a sponsor waiver.
+**Definition.** Interest, positive or negative, owed for a period on cash held as collateral, at the rate and terms set by the collateral arrangement or the CCP's rules, by the collateral taker to the provider or, under a negative rate, the reverse; stated at each tier (CCP to clearing member, clearing member to client). When it falls due it gives rise to a Settlement Obligation with purpose 'interest'. Distinct from price alignment amounts.
 
 **Example.** CCP Z pays Clearing Broker Y interest on euro cash posted as initial margin; Clearing Broker Y pays Client A interest on its cash under their agreement.
 
@@ -464,7 +467,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *accrues on* [Collateral](#collateral)
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation)
-- *feeds* [Collateral Revenue](../fees-revenue-and-contribution/concepts.md#collateral-revenue)
+- [Collateral Revenue](../fees-revenue-and-contribution/concepts.md#collateral-revenue) *is built in part from* Cash Collateral Interest
 
 <sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0171 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -478,43 +481,18 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Margin Call: the call is the demand; the movement is what actually happened.
 
-**Breaks down into:** [Collateral Instruction](#collateral-instruction) (step in)
+**Words people use:** “transfer” (Any)
 
 **Connected to:**
 
 - *changes* [Collateral](#collateral) — A movement transfers asset quantities and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because Collateral is now a State.
 - *transfers* [Collateral Asset](#collateral-asset) — Asset quantities moved; a “changes” link records the resulting change in collateral held.
 - [Settlement or Custody Agent](../parties-and-roles/concepts.md#settlement-or-custody-agent) *evidences* Collateral Movement
+- [Collateral Instruction](#collateral-instruction) *requests* Collateral Movement — Relabelled 2026-12-01 (decision 37; was step_in).
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0049 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
-
-### Collateral Instruction
-
-*A request to deliver, return or swap collateral, before anything has moved.*
-
-**Definition.** Request by a collateral provider or taker to deliver, return, substitute or reallocate collateral under an arrangement, which the counterparty or an agent can accept or reject. For cash collateral, it is carried out through a Payment Instruction; the two are linked and form one pending transfer, not two.
-
-**Example.** Client A asks Clearing Broker Y to substitute bonds for cash; Clearing Broker Y accepts and the substitution settles the next day.
-
-**Not to be confused with.** Collateral Movement: the instruction is the request; the movement is the observed transfer.
-
-**Step in:** [Collateral Movement](#collateral-movement)
-
-**Values (draft list):** delivery; return of excess; substitution; reallocation between accounts
-
-**Words people use:** “collateral request” (contextual); “substitution request” (contextual)
-
-**Before using it, know:** Arrangement, provider, taker, asset and quantity, requested date, status.
-
-**Connected to:**
-
-- *is made under* [Collateral Arrangement](#collateral-arrangement)
-- *may respond to* [Margin Call](#margin-call)
-- [Payment Instruction](../post-trade-operations/concepts.md#payment-instruction) *carries out for cash collateral* Collateral Instruction
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0169 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Portfolio
 
@@ -528,11 +506,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Margin Portfolio](#margin-portfolio) (kind of)
 
+**Words people use:** “cleared portfolio” (OTC)
+
 **Connected to:**
 
 - [Position](../clearing-services-and-accounts/concepts.md#position) *included in* Portfolio — Membership is purpose-specific and time-bound.
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *applies to* Portfolio — For the stress loss basis: a portfolio, or an account, counterparty or clearing service. Moved 2026-11 from Stress Loss.
-- [Cleared OTC Position](../clearing-services-and-accounts/concepts.md#cleared-otc-position) *may be included in a margin portfolio* Portfolio
 
 <sub>Entity · layer 2 (specialist) · added in review round 1 · Approved (interim) · reference LD-C0027 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -556,6 +535,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Cleared OTC Position](../clearing-services-and-accounts/concepts.md#cleared-otc-position) *may be included in* Margin Portfolio — Corrected 2026-12-01 (decision 37; was may_be_included_in_a_margin_portfolio Portfolio).
 - [Margin Run](#margin-run) *is calculated over* Margin Portfolio
 - *is defined within or across* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *contains* [Position](../clearing-services-and-accounts/concepts.md#position)
@@ -571,7 +551,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** CCP Z's midday run recalculates Clearing Broker Y's requirement on current prices; no call follows because the increase is below the threshold.
 
-**Not to be confused with.** Intraday Margin Call: an intraday run is a calculation; a call is a demand that only some runs trigger.
+**Not to be confused with.** Margin Call: an intraday run is a calculation; an intraday call is a demand that only some runs trigger.
 
 **Values (draft list):** scheduled end-of-day; scheduled intraday; ad hoc
 
@@ -591,6 +571,31 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0161 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
+
+### Collateral Instruction
+
+*A request to deliver, return or swap collateral, before anything has moved.*
+
+**Definition.** Request by a collateral provider or taker to deliver, return, substitute or reallocate collateral under an arrangement, which the counterparty or an agent can accept or reject. For cash collateral, it is carried out through a Payment Instruction; the two are linked and form one pending transfer, not two.
+
+**Example.** Client A asks Clearing Broker Y to substitute bonds for cash; Clearing Broker Y accepts and the substitution settles the next day.
+
+**Not to be confused with.** Collateral Movement: the instruction is the request; the movement is the observed transfer.
+
+**Values (draft list):** delivery; return of excess; substitution; reallocation between accounts
+
+**Words people use:** “collateral request” (contextual); “substitution request” (contextual)
+
+**Before using it, know:** Arrangement, provider, taker, asset and quantity, requested date, status.
+
+**Connected to:**
+
+- *requests* [Collateral Movement](#collateral-movement) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *is made under* [Collateral Arrangement](#collateral-arrangement)
+- *may respond to* [Margin Call](#margin-call)
+- [Payment Instruction](../post-trade-operations/concepts.md#payment-instruction) *carries out for cash collateral* Collateral Instruction
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0169 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Price Alignment Amount
 
@@ -622,28 +627,27 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A clearing member's share of the CCP's shared pool for covering another member's default.*
 
-**Definition.** Contribution that the holder of a Clearing Member role must make, under the rules of a clearing service, to the mutualised default fund that covers losses beyond the defaulter's own collateral and contribution and any CCP dedicated own resources ranked before it; sized and recalibrated by the CCP and covered by eligible collateral. It may be paid by a sponsoring clearing member for a sponsored participant. Distinct from margin, from CCP fees and from a Default Fund Assessment, the further contribution a CCP may call after its prefunded default fund is used.
+**Definition.** Contribution that the holder of a Clearing Member role must make, under the rules of a clearing service, to the Default Fund of the clearing service or services it covers, a mutualised pool for losses beyond the defaulter's own collateral and contribution and any CCP dedicated own resources ranked before it; sized and recalibrated by the CCP and covered by eligible collateral. It may be paid by a sponsoring clearing member for a sponsored participant. Distinct from margin, from CCP fees and from a Default Fund Assessment, the further contribution a CCP may call after its prefunded default fund is used.
 
 **Example.** CCP Z recalibrates Clearing Broker Y's contribution to its listed derivatives default fund each month.
 
 **Not to be confused with.** Initial Margin Requirement: margin covers the member's own positions; the default fund is shared among members.
 
-**Part of:** [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
+**Part of:** [Default Fund](../risk/concepts.md#default-fund), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 
 **Values (draft list):** required contribution; contribution held; replenishment after use
 
-**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US); “default fund, guarantee fund, clearing fund” (CCP)
+**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US); “default fund, guarantee fund, guaranty fund, clearing fund” (CCP)
 
 **Before using it, know:** Clearing service, clearing member, recalibration date, currency.
 
 **Connected to:**
 
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *includes* Default Fund Contribution — In all cases, since it can be used for another member's default.
-- *is used in* [Default Waterfall](../risk/concepts.md#default-waterfall) — The defaulter's own contribution, then the non-defaulters' mutualised layer. Corrected 2026-11 (was part_of).
-- *is part of* [Default Fund](../risk/concepts.md#default-fund) — One member's share of the pool.
+- *is used in* [Default Waterfall](../risk/concepts.md#default-waterfall) — One member's share, used through the Default Fund. Corrected 2026-11 (was part_of).
 - [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) *may use* Default Fund Contribution
+- [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) *may pay for the participant* Default Fund Contribution
 - *is owed by the holder of* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
-- *may be paid by* [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member)
 - *may be required by* [Access Requirement](../service-offering-and-market-access/concepts.md#access-requirement)
 - *is covered by* [Collateral](#collateral)
 - *gives rise to a funding cost in* [Cost](../fees-revenue-and-contribution/concepts.md#cost)
@@ -719,7 +723,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** total equity; net liquidating value; with or without securities collateral
 
-**Words people use:** “total equity” (US futures statements); “net liquidating value, NLV, net liq” (statements with options)
+**Words people use:** “margin held, margin posted” (Any); “total equity” (US futures statements); “net liquidating value, NLV, net liq” (statements with options)
 
 **Before using it, know:** Account and maintaining party, as-of time, currency basis, which measure (total equity or net liquidating value), whether securities collateral is counted.
 
@@ -758,7 +762,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The cash recorded in an account: deposits, withdrawals, realised results, premiums, fees and interest.*
 
-**Definition.** Cash recorded in an identified account, by currency, as of a stated time, on the books of the account's maintaining party (clearing broker, CCP or the observing firm): deposits and withdrawals, realised gains and losses, option premiums paid or received, fees, commissions, interest and other posted cash amounts. Also called ledger balance. It excludes the unrealised value of open positions (Open Trade Equity, option market value). The cash itself, where it secures a requirement, is [Collateral](#collateral); the balance is the account's record of it.
+**Definition.** Cash recorded in an identified account, by currency, as of a stated time, on the books of the account's maintaining party (clearing broker, CCP or the observing firm): deposits and withdrawals, realised gains and losses, option premiums paid or received, fee charges, interest and other posted cash amounts. Also called ledger balance. It excludes the unrealised value of open positions (Open Trade Equity, option market value). The cash itself, where it secures a requirement, is [Collateral](#collateral); the balance is the account's record of it.
 
 **Example.** Client A's cash balance at Clearing Broker Y falls when it pays an option premium and rises when it closes a futures position at a gain.
 

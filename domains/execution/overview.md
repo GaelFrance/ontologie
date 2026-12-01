@@ -32,4 +32,4 @@ The broker then reports executions back to the client, sometimes at one average 
 
 ## What is deliberately elsewhere
 
-Clearing acceptance and CCP registration are on the clearing pages; fees, brokerage and revenue on the fees page; venues, contracts and trading calendars on the instruments page; client permissions for electronic access on the market access page; transaction reporting and best execution on the regulation page. Execution of OTC derivatives on swap facilities is not covered by any page yet.
+Clearing acceptance and CCP registration are on the clearing pages; fees, brokerage and revenue on the fees page; venues, contracts and trading calendars on the instruments page; client permissions for electronic access on the market access page; transaction reporting and best execution obligations on the regulation page (the best execution review itself, Execution Quality Assessment, is here). Execution of OTC derivatives on swap facilities is not covered by any page yet.

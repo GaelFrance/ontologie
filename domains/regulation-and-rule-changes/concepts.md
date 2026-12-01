@@ -49,6 +49,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](#rule-change) *changes* Rule Provision — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - *supersedes* [Rule Provision](#rule-provision) — Temporal succession of versions; answers what changed and from which effective date.
 - *issued by* [Party](../parties-and-roles/concepts.md#party) — Regulator, CCP, venue operator or the firm.
 - [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check) *may apply* Rule Provision — A venue's order controls published for all participants (for example a price band or a maximum order quantity).
@@ -60,6 +61,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulated Product Class](#regulated-product-class) *is defined in* Rule Provision
 - [Regulatory Interpretation](#regulatory-interpretation) *is a reading of* Rule Provision
 - [Regulatory Authority](#regulatory-authority) *issues* Rule Provision
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *set by* Rule Provision — A cut-off is set by a rule provision or by a term of an agreement (sponsor decision 2026-11-01); only rule-set cut-offs follow the rule change lifecycle.
 - [Position Limit](#position-limit) *set by* Rule Provision — A regulator's or a venue's rule.
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -272,7 +274,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A change to a rule or to a published specification, followed from proposal or consultation until it applies, with its status and its dates.*
 
-**Definition.** Proposed or adopted change to one rule provision, or to another published, versioned specification (fee schedule, contract specification, business calendar, cut-off set by a rule, margin methodology, margin parameter set announced by notice, collateral eligibility schedule, clearing eligibility schedule, access requirement), by which it is created, amended, replaced or withdrawn. It is followed from proposal to application, with a lifecycle status (proposed or in consultation, adopted, approved or self-certified where the issuer's supervisor must act, in force, applicable, superseded, withdrawn) and dates qualified by their role (publication, consultation close, adoption, entry into force, application, phase-in, end of transition, and the date the firm recorded it). Contract terms agreed with a client, routine parameter publications under an unchanged method (including a periodic recalculation of default fund size or of a CCP's dedicated own resources), changes to limits a firm sets, and new series listed under an unchanged contract specification are not rule changes; nor is a change of one party's regulatory classification. One published notice can announce several rule changes, and one rule change can be announced in several notices. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Proposed or adopted change to one rule provision, or to another published, versioned specification (fee schedule, contract specification, business calendar, cut-off set by a rule, margin methodology, margin parameter set announced by notice, collateral eligibility schedule, clearing eligibility schedule, access requirement), by which it is created, amended, replaced or withdrawn. It is followed from proposal to application, with a lifecycle status and dates qualified by their role (both listed in its values). Contract terms agreed with a client, routine parameter publications under an unchanged method (including a periodic recalculation of default fund size or of a CCP's dedicated own resources), changes to limits a firm sets, and new series listed under an unchanged contract specification are not rule changes; nor is a change of one party's regulatory classification. One published notice can announce several rule changes, and one rule change can be announced in several notices. — *meaning changed in 2026-11, accepted by decision 16*
 
 **Example.** CCP Z proposes to move its give-up take-up deadline thirty minutes earlier; the change is adopted, approved by its supervisor and applies from a stated clearing date.
 
@@ -280,21 +282,19 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Consultation](#consultation) (step in), [Rule Change Approval](#rule-change-approval) (step in), [Change Impact Assessment](#change-impact-assessment) (step in)
 
-**Words people use:** “circular, market notice” (Change impact)
+**Values (draft list):** status: proposed or in consultation; adopted; approved or self-certified (where the issuer's supervisor must act); in force; applicable; superseded; withdrawn · date role: publication; consultation close; adoption; entry into force; application; phase-in; end of transition; date the firm recorded it · change type: new; amend; replace; withdraw
 
 **Connected to:**
 
-- *changes* [Rule Provision](#rule-provision), [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Collateral Eligibility Schedule](../margin-and-collateral/concepts.md#collateral-eligibility-schedule) — Change type new, amend, withdraw or propose; dates qualified by date role (the ambiguity “Dates of a rule change”).
+- *changes* [Rule Provision](#rule-provision), [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Collateral Eligibility Schedule](../margin-and-collateral/concepts.md#collateral-eligibility-schedule) — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - *affects* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account), [Segregation Model](../clearing-services-and-accounts/concepts.md#segregation-model), [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance), [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement), [Collateral](../margin-and-collateral/concepts.md#collateral) — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - [Default Waterfall](../risk/concepts.md#default-waterfall) *is changed by* Rule Change — A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules.
-- [Key-Date Rule](../instruments-venues-and-calendars/concepts.md#key-date-rule) *is changed by and a calendar change can move its results* Rule Change
+- [Key-Date Rule](../instruments-venues-and-calendars/concepts.md#key-date-rule) *is changed by* Rule Change — A calendar change can also move its results. Relabelled 2026-12-01 (decision 37; was is_changed_by_and_a_calendar_change_can_move_its_results).
 - [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is changed by* Rule Change
-- [Trading Session](../instruments-venues-and-calendars/concepts.md#trading-session) *is changed by hours extensions* Rule Change
-- [Margin Parameter Set](../margin-and-collateral/concepts.md#margin-parameter-set) *is changed by a rule change* Rule Change
-- [Collateral Haircut](../margin-and-collateral/concepts.md#collateral-haircut) *is changed by* Rule Change
-- [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule) *is changed by* Rule Change
-- [Fee Rate](../fees-revenue-and-contribution/concepts.md#fee-rate) *may be changed by* Rule Change
-- [Fee Incentive Programme](../fees-revenue-and-contribution/concepts.md#fee-incentive-programme) *is introduced or changed by* Rule Change
+- [Trading Session](../instruments-venues-and-calendars/concepts.md#trading-session) *is changed by* Rule Change — For example an extension of trading hours. Relabelled 2026-12-01 (decision 37; was is_changed_by_hours_extensions).
+- [Margin Parameter Set](../margin-and-collateral/concepts.md#margin-parameter-set) *is changed by* Rule Change — Relabelled 2026-12-01 (decision 37; was is_changed_by_a_rule_change).
+- [Fee Rate](../fees-revenue-and-contribution/concepts.md#fee-rate) *is changed by* Rule Change — Only for rates set by a published rule. Relabelled 2026-12-01 (decision 37; was may_be_changed_by).
+- [Fee Incentive Programme](../fees-revenue-and-contribution/concepts.md#fee-incentive-programme) *is changed by* Rule Change — Including its introduction. Relabelled 2026-12-01 (decision 37; was is_introduced_or_changed_by).
 - [Phase-in Step](#phase-in-step) *can also stage* Rule Change
 - [Change Notice](#change-notice) *announces* Rule Change — One notice can announce several rule changes and one change several notices. Corrected 2026-11-09 (was part_of).
 
@@ -411,19 +411,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Definition.** Time-bounded status that a named regulatory regime gives to a legal entity (or a branch where the regime says so), a role assignment, an account, a trading venue or venue segment, a CCP or clearing service, an instrument, contract specification or product family, a trade, or a pair of legal entities where the regime gives the status to the pair (for example an intragroup exemption), with its basis (authority decision or registration, notification, calculation, self-assessment, representation by the counterparty), the source that asserts it and the evidence; valid time and record time are both kept, and 'unknown' is a value, never a default. — *meaning changed in 2026-11, accepted by decision 16*
 
-**Example.** Client A represents that it is a financial counterparty above the clearing threshold for interest rate derivatives under EU EMIR from a stated date.
+**Example.** Client A represents that it is a financial counterparty above the clearing threshold under EU EMIR from a stated date, so the clearing obligation applies to it in every class subject to it.
 
 **Not to be confused with.** Regulatory Obligation: the duty that follows from a status; and a commercial client segment, which carries no regulatory meaning.
 
 **Breaks down into:** [Client Regulatory Category](../parties-and-roles/concepts.md#client-regulatory-category) (kind of), [Counterparty Regulatory Status](../parties-and-roles/concepts.md#counterparty-regulatory-status) (kind of), [Regulatory Authorisation](#regulatory-authorisation) (kind of)
 
-**Words people use:** “DCO” (US)
-
 **Before using it, know:** Regime, asset class where relevant, basis, effective period, evidence, as-of and record time
 
 **Connected to:**
 
-- *classifies* [Legal Entity](../parties-and-roles/concepts.md#legal-entity), [Party Role](../parties-and-roles/concepts.md#party-role), [Account](../parties-and-roles/concepts.md#account), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Instrument](../instruments-venues-and-calendars/concepts.md#instrument), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Product Family](../instruments-venues-and-calendars/concepts.md#product-family), [Trade](../execution/concepts.md#trade) — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to the Client role generically or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- *classifies* [Legal Entity](../parties-and-roles/concepts.md#legal-entity), [Party Role](../parties-and-roles/concepts.md#party-role), [Account](../parties-and-roles/concepts.md#account), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Instrument](../instruments-venues-and-calendars/concepts.md#instrument), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Product Family](../instruments-venues-and-calendars/concepts.md#product-family), [Trade](../execution/concepts.md#trade) — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - *under* [Regulatory Regime](#regulatory-regime) — Record regime, asset class where relevant, basis, effective period and evidence; valid time and record time both kept.
 - [Client Credit Assessment](../risk/concepts.md#client-credit-assessment) *is distinct from* Regulatory Classification — The client risk rating it records is an internal grade, not a regulatory status. Moved 2026-11 from Client Risk Rating.
 - [Trading Venue Segment](../instruments-venues-and-calendars/concepts.md#trading-venue-segment) *can carry its own regulatory classification* Regulatory Classification
@@ -451,7 +449,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** CCP authorisation; third-country CCP recognition (with tier where applicable); derivatives clearing organisation registration or exemption; futures commission merchant registration; swap dealer registration; designated contract market or swap execution facility designation; regulated market, MTF or OTF authorisation; investment firm or bank authorisation
 
-**Words people use:** “FCM” (US, contextual); “DCO” (US, contextual); “licence”; “registration”; “recognition”
+**Words people use:** “DCO” (US); “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
 
 **Before using it, know:** Regime, granting authority, holder entity, scope (activity, clearing services, asset classes), period, standing, public register consulted and its as-of date.
 
@@ -502,7 +500,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Regulator R supervises CCP Z, approves its rule changes and publishes guidance on the clearing obligation.
 
-**Not to be confused with.** CCP or venue operator: they issue rulebooks but do not hold this role.
+**Not to be confused with.** CCP or venue operator: they issue rulebooks but are not Regulatory Authorities, except when exercising delegated self-regulatory powers.
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
@@ -544,7 +542,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Regulatory Report](#regulatory-report) *is produced by the holder of* Regulatory Reporting Role — Or by its delegate.
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
-- *is held on* [Execution](../execution/concepts.md#execution)
+- *is held on* [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade) — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -555,7 +553,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A cap, set by a regulator or a venue, on how many contracts one holder may hold, or a level above which it is watched or reported.*
 
-**Definition.** Maximum position, or a position level that triggers scrutiny (accountability level) or reporting (reportable level), in a commodity derivative or other listed contract, set by a regulator or by a trading venue under its rules for the positions held or controlled by one person or group, aggregated across accounts and firms as the rule states, for a stated period (spot month, single month or all months) and net or by side, with the exemptions the rule allows (for example bona fide hedging). Each level states its kind: a limit (exceeding it is a breach), an accountability level (exceeding it lets the venue ask for information or require action, but is not in itself a breach) or a reportable level (reaching it triggers reporting); the consequence follows the kind and the rule, never the amount alone. It applies to the holder of the positions; monitoring it for clients is a firm duty recorded in the internal layer. Distinct from a Risk Limit (for example a Clearing Limit or a pre-trade position cap), which a firm sets for its own risk control, even when it is set to keep a holder within a Position Limit.
+**Definition.** Maximum position, or a position level that triggers scrutiny (accountability level) or reporting (reportable level), in a commodity derivative or other listed contract, set by a regulator or by a trading venue under its rules for the positions held or controlled by one person or group, aggregated across accounts and firms as the rule states, for a stated period and net or by side, with the exemptions the rule allows (for example bona fide hedging). Each level states its kind: a limit (exceeding it is a breach), an accountability level (exceeding it lets the venue ask for information or require action, but is not in itself a breach) or a reportable level (reaching it triggers reporting); the consequence follows the kind and the rule, never the amount alone. It applies to the holder of the positions. Distinct from a Risk Limit (for example a Clearing Limit or a pre-trade position cap), which a firm sets for its own risk control, even when it is set to keep a holder within a Position Limit.
 
 **Example.** Fund F approaches the spot-month limit on a commodity future at Exchange X and must reduce its position before expiry.
 
@@ -564,6 +562,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Values (draft list):** level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined
 
 **Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any); “position limit breach, position limit excess” (regulator or venue limits)
+
+**Note.** Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition.
 
 **Before using it, know:** Regime or venue, contract, limit kind (limit, accountability or reportable level), period, aggregation basis, exemptions.
 
@@ -603,7 +603,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0260 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0260 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Position Limit Exceedance
 
@@ -628,4 +628,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0275 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0275 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>

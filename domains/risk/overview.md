@@ -30,7 +30,7 @@ The domain describes these risks in words: who could lose, toward whom, what lim
 1. **Who could lose, toward whom.** Our exposure to a client, our exposure on trades not yet taken up, and our exposure to a CCP are three different measures; the CCP's exposure to us is what the CCP covers with the collateral we post.
 2. **Exposure versus margin.** What we could lose is not the margin that must be posted.
 3. **A firm limit versus a rule.** A limit our risk function sets is a decision; a position limit set by a regulator or venue is a rule; a concentration limit caps collateral.
-4. **A check versus a breach.** A pre-trade check stops an order before a limit is exceeded; a breach is a limit already exceeded.
+4. **A check versus a breach.** A pre-trade check stops one order, whether or not a limit is already exceeded; a breach is a limit already exceeded.
 5. **Which default.** A client defaulting toward us, a clearing member declared in default by the CCP, and a CCP in recovery are three different events.
 6. **Prefunded versus committed.** The default fund contribution is paid in advance; an assessment is a further payment the CCP may call after a default.
 7. **Internal rating versus external rating.** Our grade of a client is not an agency rating or a regulatory classification.
@@ -38,4 +38,4 @@ The domain describes these risks in words: who could lose, toward whom, what lim
 
 ## What is deliberately elsewhere
 
-The clearing limit itself is on the give-up page, and the pre-trade control check on the execution page; both are shown here. Client default, clearing member default and porting are on the clearing services page. Margin, client margin uplifts and default fund contributions are on the margin page. Regulatory position limits are on the regulation page. Risk models, scenarios, limit values, risk appetite and capital requirements are not described at this phase.
+The clearing limit itself is on the give-up page, and the pre-trade control check on the execution page; both are shown here. Client default, clearing member default and porting are on the clearing services page. Margin, client margin uplifts and default fund contributions are on the margin page. Regulatory position limits are on the regulation page. Risk models, scenarios, limit values, appetite figures and how capital is calculated are not described at this phase.

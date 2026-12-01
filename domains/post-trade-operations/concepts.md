@@ -4,11 +4,11 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Delivery Notice](#delivery-notice) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Payment Instruction](#payment-instruction) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Settlement Account](#settlement-account) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
+**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Payment Instruction](#payment-instruction) · [Settlement Account](#settlement-account) · [Delivery Notice](#delivery-notice) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
 
 ### Lifecycle Event
 
-*Anything that happens to a trade, position or obligation after it exists and changes it: a take-up, a transfer, an exercise, an expiry, a correction.*
+*Anything that happens to a trade, position or obligation and creates, changes or ends it: a take-up, a transfer, an exercise, an expiry, a correction.*
 
 **Definition.** Dated occurrence that creates, changes or ends a trade, position, give-up, obligation or other business object of the trading and clearing lifecycle, or its legal effect, recorded with when it happened, when it takes effect and when it was recorded, plus business dates by role. A correction or cancellation is a new event that references the original; nothing is deleted. Changes to rules, calendars or fee schedules are Rule Changes, not lifecycle events.
 
@@ -19,6 +19,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Breaks down into:** [Execution](../execution/concepts.md#execution) (kind of), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) (kind of), [Novation](../clearing-give-up-and-acceptance/concepts.md#novation) (kind of), [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) (kind of), [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) (kind of), [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) (kind of), [Execution Correction](../execution/concepts.md#execution-correction) (kind of), [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) (kind of), [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) (kind of), [Position Adjustment](../clearing-services-and-accounts/concepts.md#position-adjustment) (kind of), [Client Default](../clearing-services-and-accounts/concepts.md#client-default) (kind of), [Expiry](#expiry) (kind of), [Exercise](#exercise) (kind of), [Assignment](#assignment) (kind of), [Final Settlement](#final-settlement) (kind of), [Trade Amendment](#trade-amendment) (kind of), [Portfolio Compression](../clearing-services-and-accounts/concepts.md#portfolio-compression) (kind of)
 
 **Note.** Carries occurrence time, effective time and recording time, plus business dates by role. Corrections and cancellations reference the original; nothing is deleted. Event kinds are a taxonomy facet. [07, 03]
+
+**Connected to:**
+
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Lifecycle Event — The chargeable event; periodic charges arise from a period rather than an event.
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -66,8 +70,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Breaks down into:** [Exercise Instruction](#exercise-instruction) (step in)
 
 **Values (draft list):** exercise at expiry (automatic or instructed); early exercise (American style)
-
-**Words people use:** “exercise notice” (the instruction, contextual)
 
 **Before using it, know:** Series, style (American, European), CCP rule on automatic exercise and threshold, tier.
 
@@ -145,8 +147,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](#lifecycle-event)
 
-**Breaks down into:** [Delivery Notice](#delivery-notice) (step in)
-
 **Values (draft list):** cash settlement; physical delivery
 
 **Words people use:** “delivery” (physical, contextual)
@@ -157,33 +157,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Expiry](#expiry) *leads to* Final Settlement
 - *uses the final kind of* [Settlement Price](../instruments-venues-and-calendars/concepts.md#settlement-price)
+- [Delivery Notice](#delivery-notice) *requests* Final Settlement — Relabelled 2026-12-01 (decision 37; was step_in).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0220 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
-
-### Delivery Notice
-
-*The notice that starts the physical delivery of a futures contract.*
-
-**Definition.** Notice, for a physically delivered futures contract, by which a short position holder declares its intention to deliver (and, where the rules require, a long holder states its readiness or preferences), within the notice period set by the contract specification, after which the CCP allocates the delivery to long positions.
-
-**Example.** Client B, short a physically delivered commodity future at CCP Z, gives notice of intention to deliver through Clearing Broker Y on a notice day.
-
-**Not to be confused with.** Exercise Instruction: exercise is an option holder's right; a delivery notice starts the delivery of a future.
-
-**Step in:** [Final Settlement](#final-settlement)
-
-**Values (draft list):** notice of intention to deliver; delivery allocation to longs
-
-**Words people use:** “notice of intention”; “tender” (contextual)
-
-**Before using it, know:** Contract, notice period dates by role (first notice day), tier.
-
-**Connected to:**
-
-- *must arrive before* [Cut-off](#cut-off)
-- *is governed by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Trade Amendment
 
@@ -193,13 +169,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Clearing Broker Y corrects the client reference on a registered trade at CCP Z; a cleared swap of Client A is partially terminated, reducing its notional.
 
-**Not to be confused with.** Execution Correction: corrects a venue execution before clearing; a trade amendment acts on the registered trade.
+**Not to be confused with.** Execution Correction: the venue's or broker's correction of an execution, which can happen at any time; a trade amendment acts on the registered trade.
 
 **Kind of:** [Lifecycle Event](#lifecycle-event)
 
 **Values (draft list):** non-economic correction; economic change; partial termination; full termination (unwind)
 
-**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (contextual)
+**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (Any)
 
 **Before using it, know:** Clearing tier of the trade, whether a successor trade is created, which source records the change.
 
@@ -233,7 +209,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Processing Window](../instruments-venues-and-calendars/concepts.md#processing-window) *frames* Cut-off
 - [Allocation Line](../execution/concepts.md#allocation-line) *must be completed by* Cut-off
 - [Position Adjustment](../clearing-services-and-accounts/concepts.md#position-adjustment) *must be done before* Cut-off
-- [Margin Call Terms](../margin-and-collateral/concepts.md#margin-call-terms) *names the deadline as* Cut-off
 - [Exercise Instruction](#exercise-instruction) *must arrive before* Cut-off
 - [Delivery Notice](#delivery-notice) *must arrive before* Cut-off
 - *set by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision), [Agreement](../clearing-services-and-accounts/concepts.md#agreement) — A cut-off is set by a rule provision or by a term of an agreement (sponsor decision 2026-11-01); only rule-set cut-offs follow the rule change lifecycle.
@@ -246,7 +221,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The latest time a payment or delivery must reach the other side.*
 
-**Definition.** Cut-off by which a settlement obligation must be settled, set by the creditor's rules (CCP rulebook, payment system rules) or by a term of an agreement (for example a client clearing agreement); a margin call deadline is one. Its place under Cut-off depends on the sponsor's decision on the Cut-off meaning change.
+**Definition.** Cut-off by which a settlement obligation must be settled, set by the creditor's rules (CCP rulebook, payment system rules) or by a term of an agreement (for example a client clearing agreement); a margin call deadline is one.
 
 **Example.** CCP Z requires its morning cash call in euro to be settled by a stated local time on the clearing date.
 
@@ -262,6 +237,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Margin Call Terms](../margin-and-collateral/concepts.md#margin-call-terms) *names the deadline as* Settlement Deadline — Corrected 2026-12-01 (decision 37; was Cut-off).
 - [Settlement Fail](#settlement-fail) *is assessed against* Settlement Deadline
 - *applies to* [Settlement Obligation](#settlement-obligation)
 - *is set for the obligation created by* [Margin Call](../margin-and-collateral/concepts.md#margin-call)
@@ -273,7 +249,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An earlier deadline the firm gives clients or its own teams so that the market deadline can be met.*
 
-**Definition.** Cut-off set by the observing firm, in its own procedure or in a client agreement, for a client or an internal team ahead of the market cut-off it protects (for example an allocation, give-up, take-up, exercise-instruction, delivery or payment deadline), so that the firm can complete its own step in time. Its place under Cut-off depends on the sponsor's decision on the Cut-off meaning change.
+**Definition.** Cut-off set by the observing firm, in its own procedure or in a client agreement, for a client or an internal team ahead of the market cut-off it protects (for example an allocation, give-up, take-up, exercise-instruction, delivery or payment deadline), so that the firm can complete its own step in time.
 
 **Example.** Clearing Broker Y asks clients to send contrary exercise instructions well before CCP Z's exercise deadline on expiry day.
 
@@ -303,21 +279,26 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Cash Movement: the obligation is what is owed; the cash movement is what was actually paid.
 
-**Breaks down into:** [Netted Settlement Obligation](#netted-settlement-obligation) (kind of), [Settlement Fail](#settlement-fail) (state of), [Payment Instruction](#payment-instruction) (step in)
+**Breaks down into:** [Netted Settlement Obligation](#netted-settlement-obligation) (kind of), [Settlement Fail](#settlement-fail) (state of)
 
 **Note.** Purpose facet includes price alignment (never part of VM) and cash or physical settlement. [04, 02]
 
 **Connected to:**
 
 - [Cash Movement](#cash-movement) *settles* Settlement Obligation — May be partial; net payment may cover several obligations.
+- [Cut-off](#cut-off) *applies to* Settlement Obligation — A step of the process or obligation concerned; versioned by supersession.
 - [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the ambiguity “Variation margin”).
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 - [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
 - [Cashflow Schedule](#cashflow-schedule) *gives rise to* Settlement Obligation — Once a cashflow is fixed.
+- [Netted Settlement Obligation](#netted-settlement-obligation) *nets* Settlement Obligation — The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *gives rise to* Settlement Obligation — When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement.
 - [Average Price Residual](../execution/concepts.md#average-price-residual) *may give rise to a settlement obligation settled by a cash movement* Settlement Obligation
 - [Price Alignment Amount](../margin-and-collateral/concepts.md#price-alignment-amount) *gives rise to* Settlement Obligation
 - [Cash Collateral Interest](../margin-and-collateral/concepts.md#cash-collateral-interest) *gives rise to* Settlement Obligation
+- [Fee Rebate](../fees-revenue-and-contribution/concepts.md#fee-rebate) *gives rise to* Settlement Obligation — When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement).
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *gives rise to* Settlement Obligation
+- [Payment Instruction](#payment-instruction) *is given to settle* Settlement Obligation — Relabelled 2026-12-01 (decision 37; was step_in).
 - [Settlement Deadline](#settlement-deadline) *applies to* Settlement Obligation
 - [Exercise](#exercise) *creates* Settlement Obligation
 - [Assignment](#assignment) *creates* Settlement Obligation
@@ -339,12 +320,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Settlement Obligation](#settlement-obligation)
 
-**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP, contextual); “cash call” (Any)
+**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP); “cash call” (Any)
 
 **Before using it, know:** Parties and tier, currency, cycle, settlement route, list of underlying obligations.
 
 **Connected to:**
 
+- *nets* [Settlement Obligation](#settlement-obligation) — The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states.
 - *is settled by* [Cash Movement](#cash-movement)
 - *is stated in* [CCP Report](#ccp-report)
 
@@ -354,7 +336,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An amount or asset that should have been paid or delivered by the deadline and was not.*
 
-**Definition.** The record of one settlement obligation not settled in full by its settlement deadline: the unsettled amount or quantity, the deadline missed, its age, and how it ended (settled late, cancelled, replaced by a close-out or default procedure). A partial settlement leaves the unsettled part in fail. The general settlement status of an obligation (pending, settled, partially settled, failed, cancelled, unknown) is a value list on Settlement Obligation, not this concept.
+**Definition.** State of a settlement obligation not settled in full by its settlement deadline, recorded with the unsettled amount or quantity, the deadline missed, its age, and how it ended (settled late, cancelled, replaced by a close-out or default procedure). A partial settlement leaves the unsettled part in fail. The general settlement status of an obligation (pending, settled, partially settled, failed, cancelled, unknown) is a value list on Settlement Obligation, not this concept.
 
 **Example.** Client A's variation margin payment to Clearing Broker Y due by the client deadline on date D is still unpaid at the deadline: settlement fail.
 
@@ -377,31 +359,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0210 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
-### Payment Instruction
-
-*The order given to a bank or system to make a payment.*
-
-**Definition.** Instruction given by or for the payer (or, under a direct debit arrangement, by the payee) to a settlement bank, payment system or the firm's own ledger, to transfer a stated amount in a currency on a value date in order to settle one or more settlement obligations. It can be released, rejected, amended or cancelled; it is not the cash movement it asks for.
-
-**Example.** Clearing Broker Y's settlement bank receives CCP Z's direct debit for the net euro amount of the morning cycle.
-
-**Not to be confused with.** Cash Movement: the instruction asks for the payment; the cash movement is the payment that happened.
-
-**Step in:** [Settlement Obligation](#settlement-obligation)
-
-**Values (draft list):** created; released; rejected; cancelled; executed
-
-**Words people use:** “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
-
-**Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
-
-**Connected to:**
-
-- *carries out for cash collateral* [Collateral Instruction](../margin-and-collateral/concepts.md#collateral-instruction)
-- [Settlement Account](#settlement-account) *is named in* Payment Instruction
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
-
 ### Cash Movement
 
 *Money that actually moved from one account to another, with the evidence that says so.*
@@ -416,8 +373,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *settles* [Settlement Obligation](#settlement-obligation) — May be partial; net payment may cover several obligations.
 - [Settlement or Custody Agent](../parties-and-roles/concepts.md#settlement-or-custody-agent) *evidences* Cash Movement
-- [Fee Rebate](../fees-revenue-and-contribution/concepts.md#fee-rebate) *is settled by* Cash Movement
-- [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is settled by* Cash Movement
 - [Netted Settlement Obligation](#netted-settlement-obligation) *is settled by* Cash Movement
 - [Settlement Account](#settlement-account) *is debited or credited by* Cash Movement
 
@@ -435,12 +390,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Reconciliation Break: a break says two records differ; it becomes an exception only if someone must act on it.
 
-**Note.** Type State kept. Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
+**Note.** Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
 
 **Connected to:**
 
-- [Reconciliation](#reconciliation) *identifies* Operational Exception — A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure.
-- Execution Error (retired) *may raise* Operational Exception — Kept for ID stability: Execution Error is deprecated (decision 28); a “may raise” link links Execution Correction to Operational Exception.
+- [Service Incident](#service-incident) *may raise* Operational Exception — The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case).
 - [Execution Correction](../execution/concepts.md#execution-correction) *may raise* Operational Exception
 - [Fee Adjustment](../fees-revenue-and-contribution/concepts.md#fee-adjustment) *may resolve* Operational Exception
 - [Reconciliation Break](#reconciliation-break) *may raise* Operational Exception
@@ -466,8 +420,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *identifies* [Operational Exception](#operational-exception) — A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure.
-- [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is compared in position reconciliation* Reconciliation
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is checked by a fee reconciliation* Reconciliation
 - [Source Record](#source-record) *is compared in* Reconciliation
 - [CCP Report](#ccp-report) *is the counterpart record in* Reconciliation
@@ -492,6 +444,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is compared in* Position Reconciliation — Corrected 2026-12-01 (decision 37; was is_compared_in_position_reconciliation Reconciliation).
 - *uses* [CCP Report](#ccp-report)
 - *compares* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *is keyed by* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
@@ -532,7 +485,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *One source's version of a trade, position or amount, with its own references and status.*
 
-**Definition.** A record of a business object (trade, give-up line, position, margin requirement, margin call, settlement obligation, cash movement, access arrangement status) as held or reported by one identified source (a function of the observing firm's own books, a CCP, a venue, an executing or clearing broker, a settlement bank or a client), with that source's identifiers, native status and record time. Every harmonised status in the ontology is asserted in a source record, with the native status kept beside it; other pages refer to this rule instead of restating it. New level-1 concept promoting the backlog item.
+**Definition.** A record of a business object (trade, give-up line, position, margin requirement, margin call, settlement obligation, cash movement, access arrangement status) as held or reported by one identified source (a function of the observing firm's own books, a CCP, a venue, an executing or clearing broker, a settlement bank or a client), with that source's identifiers, native status and record time. Every harmonised status in the ontology is asserted in a source record, with the native status kept beside it; other pages refer to this rule instead of restating it.
 
 **Example.** Client A's 100-lot trade appears in the firm's clearing books and in CCP Z's trade register: two source records of one trade.
 
@@ -592,7 +545,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The daily or monthly report a broker sends a client on its accounts.*
 
-**Definition.** Source record issued by a clearing broker or executing broker to a client for one or more of the client's accounts and a business date or period (daily, monthly), stating as the broker has recorded them the trades and executions, positions, cash balance, open trade equity and account equity, margin requirement and excess or shortfall, fees, commissions and cash movements. Its minimum content and frequency are set partly by regulation (to verify per regime) and by the client agreement. It is the broker's record toward the client, not the CCP's record (CCP Report), and not a demand for payment (Fee Invoice).
+**Definition.** Source record issued by a clearing broker or executing broker to a client for one or more of the client's accounts and a business date or period (daily, monthly), stating as the broker has recorded them the trades and executions, positions, cash balance, open trade equity and account equity, margin requirement and excess or shortfall, fee charges and cash movements. Its minimum content and frequency are set partly by regulation (to verify per regime) and by the client agreement. It is the broker's record toward the client, not the CCP's record (CCP Report), and not a demand for payment (Fee Invoice).
 
 **Example.** Each morning Client A receives from Clearing Broker Y a statement of yesterday's trades, positions, cash, equity and margin excess.
 
@@ -618,7 +571,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The ticket that tracks who is fixing an exception, what was done and when it was closed.*
 
-**Definition.** The record of handling one or more operational exceptions: owner, priority, the business objects and counterparties concerned, actions taken, handling state, deadline and outcome. One case can group several exceptions with the same cause. Closing a case does not change any source record; corrections are made by new lifecycle events or source corrections.
+**Definition.** Process of handling one or more operational exceptions, recorded with owner, priority, the business objects and counterparties concerned, actions taken, handling state, deadline and outcome. One case can group several exceptions with the same cause. Closing a case does not change any source record; corrections are made by new lifecycle events or source corrections.
 
 **Example.** One case groups the three give-up lines to Clearing Broker Y that lapsed on the same clearing date because the give-up reference was wrong.
 
@@ -632,7 +585,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Service Incident](#service-incident) *causes* Exception Case — Exception cases are linked to the incident.
 - *handles* [Operational Exception](#operational-exception) — One case can handle several exceptions. Corrected 2026-11-09 (was part_of).
 - *may concern* [Reconciliation Break](#reconciliation-break)
 - *may concern* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
@@ -640,6 +592,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0209 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+
+### Payment Instruction
+
+*The order given to a bank or system to make a payment.*
+
+**Definition.** Instruction given by or for the payer (or, under a direct debit arrangement, by the payee) to a settlement bank, payment system or the firm's own ledger, to transfer a stated amount in a currency on a value date in order to settle one or more settlement obligations. It can be released, rejected, amended or cancelled; it is not the cash movement it asks for.
+
+**Example.** Clearing Broker Y's settlement bank receives CCP Z's direct debit for the net euro amount of the morning cycle.
+
+**Not to be confused with.** Cash Movement: the instruction asks for the payment; the cash movement is the payment that happened.
+
+**Values (draft list):** created; released; rejected; cancelled; executed
+
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
+
+**Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
+
+**Connected to:**
+
+- *is given to settle* [Settlement Obligation](#settlement-obligation) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *carries out for cash collateral* [Collateral Instruction](../margin-and-collateral/concepts.md#collateral-instruction)
+- [Settlement Account](#settlement-account) *is named in* Payment Instruction
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Account
 
@@ -669,6 +645,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+
+### Delivery Notice
+
+*The notice that starts the physical delivery of a futures contract.*
+
+**Definition.** Notice, for a physically delivered futures contract, by which a short position holder declares its intention to deliver (and, where the rules require, a long holder states its readiness or preferences), within the notice period set by the contract specification, after which the CCP allocates the delivery to long positions.
+
+**Example.** Client B, short a physically delivered commodity future at CCP Z, gives notice of intention to deliver through Clearing Broker Y on a notice day.
+
+**Not to be confused with.** Exercise Instruction: exercise is an option holder's right; a delivery notice starts the delivery of a future.
+
+**Values (draft list):** notice of intention to deliver; delivery allocation to longs
+
+**Words people use:** “notice of intention”; “tender” (contextual)
+
+**Before using it, know:** Contract, notice period dates by role (first notice day), tier.
+
+**Connected to:**
+
+- *requests* [Final Settlement](#final-settlement) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *must arrive before* [Cut-off](#cut-off)
+- *is governed by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Option Premium
 
@@ -712,17 +712,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is derived from* [Trade](../execution/concepts.md#trade) — Its economic terms and the conventions they reference; OTC trades only.
 - *gives rise to* [Settlement Obligation](#settlement-obligation) — Once a cashflow is fixed.
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Service Incident
 
 *An outage or failure that causes many problems at once.*
 
-**Definition.** Event in which a service or process of the firm, a venue, a CCP or another provider is unavailable, degraded or wrong for a period (for example a feed outage, a late CCP report, a failed batch), affecting several business objects at once; it is recorded with its provider, start and end, scope and the exception cases it caused, which are linked to it rather than handled one by one. Distinct from an Exception Case, which is one situation someone must act on.
+**Definition.** Event in which a service or process of the firm, a venue, a CCP or another provider is unavailable, degraded or wrong for a period (for example a feed outage, a late CCP report, a failed batch), affecting several business objects at once; it is recorded with its provider, start and end, scope and the operational exceptions it raised, whose exception cases are linked to it rather than handled one by one. Distinct from an Operational Exception, which it may raise but is not, and from an Exception Case, which is one situation someone must act on.
 
 **Example.** CCP Z's end-of-day report arrives three hours late, so every give-up and position check of that night is held under one incident.
 
-**Not to be confused with.** Exception Case: one item to act on; an incident groups many.
+**Not to be confused with.** Operational Exception: one break or failure to act on; an incident may raise many but is not one.
 
 **Values (draft list):** kind: unavailable; degraded; wrong output · provider: firm; venue; CCP; other
 
@@ -732,8 +732,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *causes* [Exception Case](#exception-case) — Exception cases are linked to the incident.
+- *may raise* [Operational Exception](#operational-exception) — The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case).
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>

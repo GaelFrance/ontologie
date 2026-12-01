@@ -36,17 +36,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The hand-over of an executed listed trade, in whole or in part, from the clearing member that holds it to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver.*
 
-**Definition.** Process by which all or part of an executed listed-derivative trade, including a trade registered on a venue after private negotiation and leg executions of a listed strategy, is attributed for clearing from the clearing member to which it was first registered or would be registered (the giving clearing member) to a receiving clearing member, through one give-up line per allocation line routed to another clearing member, and that member's acceptance or rejection. Depending on the clearing service it is designated in advance, so that the CCP registers the trade straight to the receiving member, or happens after first registration to the giving member. Each give-up line records the receiving member's decision (accepted in full, accepted in part, rejected, or lapsed when no decision is made by the deadline) apart from its registration in the CCP record, and can be cancelled or reversed; a give-up is complete when the full quantity is registered to the receiving member's CCP account per the CCP record, and a decision to accept does not by itself complete it. Give-in is the same process seen by the receiving side. Instructions, acceptance decisions, registrations and legal effects remain distinct. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Process by which all or part of an executed listed-derivative trade, including a trade registered on a venue after private negotiation and leg executions of a listed strategy, is attributed for clearing from the clearing member to which it was first registered or would be registered (the giving clearing member) to a receiving clearing member, through one give-up line per allocation line routed to another clearing member, and that member's acceptance or rejection. Depending on the clearing service it is designated in advance, so that the CCP registers the trade straight to the receiving member, or happens after first registration to the giving member. Each give-up line records the receiving member's decision apart from its registration in the CCP record (values on Give-up Line), and can be cancelled or reversed; a give-up is complete when the full quantity is registered to the receiving member's CCP account per the CCP record, and a decision to accept does not by itself complete it. Give-in is the same process seen by the receiving side. Instructions, acceptance decisions, registrations and legal effects remain distinct. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Executing Broker X fills 100 futures for Client A on Venue V; X's clearing member gives them up to Clearing Broker Y, which takes them up before the deadline.
 
 **Not to be confused with.** Position Transfer: a transfer moves open positions between accounts later, under transfer rules; a give-up attributes a newly executed trade.
 
-**Breaks down into:** [Clearing Member Acceptance](#clearing-member-acceptance) (part of), [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
+**Breaks down into:** [Clearing Member Acceptance](#clearing-member-acceptance) (part of), [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
 
 **Words people use:** “give-in” (Listed give-up, receiving side's view); “give-up (OTC or FX)” (OTC and FX prime brokerage)
 
-**Note.** Listed derivatives. Qualifier "attribution timing": at registration (member designated at trade time) or after registration to the executing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by clearing submission (backlog). [01, 02, 03]
+**Note.** Listed derivatives. Two kinds by attribution timing: [Give-up Designated in Advance](#give-up-designated-in-advance) and [Give-up after First Registration](#give-up-after-first-registration), the latter registered first to the executing side's clearing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by [Clearing Submission](#clearing-submission). [01, 02, 03]
 
 **Connected to:**
 
@@ -55,6 +55,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *has giving member* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — The clearing member holding the trade before give-up, normally the executing side's clearing member.
 - *governed by* [Give-up Agreement](#give-up-agreement) — Where one exists; a missing or inapplicable agreement is a common rejection cause.
 - [Allocation](../execution/concepts.md#allocation) *may initiate* Give-up / Take-up Process — Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Give-up / Take-up Process — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Give-up / Take-up Process — A step of the process or obligation concerned; versioned by supersession.
 - [Account Identifier](../parties-and-roles/concepts.md#account-identifier) *is used to route* Give-up / Take-up Process
 - [Block Trade](../execution/concepts.md#block-trade) *can be given up like any other execution* Give-up / Take-up Process
 - [Executed Trade](../execution/concepts.md#executed-trade) *may be given up through* Give-up / Take-up Process
@@ -82,8 +84,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Take-up](#take-up) (kind of), [Submission Acceptance](#submission-acceptance) (kind of)
 
-**Words people use:** “take-up, claim” (Listed give-up, receiving member)
-
 **Connected to:**
 
 - *decided by* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — Record outcome (accepted, partially accepted, rejected), quantity and time.
@@ -99,17 +99,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).*
 
-**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member explicitly accepts (claims) all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
+**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member accepts (claims), explicitly or automatically under a standing rule within a clearing limit, all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
 
 **Example.** Clearing Broker Y claims 60 of the 100 lots on Client A's give-up line and rejects 40 because the account is not set up.
 
 **Not to be confused with.** Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart.
 
-**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance)
+**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
 
 **Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
 
-**Words people use:** “claim” (listed, contextual); “accept give-in” (contextual)
+**Words people use:** “take-up, claim” (Listed give-up, receiving member); “claim” (listed, contextual); “accept give-in” (contextual)
 
 **Before using it, know:** Clearing service, deadline, whether the facility is the CCP's own or a third party's, partial take-up allowed or not.
 
@@ -159,7 +159,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Client A's order on Venue V names Clearing Broker Y; Y has pre-approved Client A within a limit, so CCP Z registers the fill directly in Y's account.
 
-**Not to be confused with.** Give-up after Registration: there the executing side's clearing member holds the trade first and hands it over later.
+**Not to be confused with.** Give-up after First Registration: there the executing side's clearing member holds the trade first and hands it over later.
 
 **Kind of:** [Give-up / Take-up Process](#give-up--take-up-process)
 
@@ -203,7 +203,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *One request to hand a stated quantity of a trade to one other clearing member's account; give-up progress is tracked line by line.*
 
-**Definition.** Part of a Give-up / Take-up Process: the request, made by or for the giving clearing member through the CCP or a give-up facility, to attribute a stated quantity of an identified trade, at a stated price, to a named receiving clearing member and account (usually through a give-up reference). One give-up line arises from one allocation line routed to another clearing member, or from a designation made before execution. It is the unit at which give-up status, member acceptance and registration are recorded. It carries two statuses that are never merged: the receiving member's decision (from its take-up or automatic acceptance) and the registration status (from the CCP record); and three quantities: the line quantity, the quantity registered to the receiving member's account and the remaining quantity (line quantity less registered quantity). Each status takes the harmonised values below, is asserted by a named source record with the source's native status kept beside it, and is never set by inference; an accepted line is never read as registered. The registered quantity is counted over the CCP's registration records that are valid at the as-of time, net of reversals and corrections, so that a corrected record is not counted twice. The line is complete only when its registered quantity equals its full quantity, as the CCP record shows; until a quantity is registered to the receiving member it stays with the giving member.
+**Definition.** Part of a Give-up / Take-up Process: the request, made by or for the giving clearing member through the CCP or a give-up facility, to attribute a stated quantity of an identified trade, at a stated price, to a named receiving clearing member and account (usually through a give-up reference). One give-up line arises from one allocation line routed to another clearing member, or from a designation made before execution. It is the unit at which give-up status, member acceptance and registration are recorded. It carries two statuses that are never merged: the receiving member's decision (from its take-up or automatic acceptance) and the registration status (from the CCP record); and three quantities: the line quantity, the quantity registered to the receiving member's account and the remaining quantity (line quantity less registered quantity). Each status takes the harmonised values listed in its values, is asserted by a named source record with the source's native status kept beside it, and is never set by inference; an accepted line is never read as registered. The registered quantity is counted over the CCP's registration records that are valid at the as-of time, net of reversals and corrections, so that a corrected record is not counted twice. The line is complete only when its registered quantity equals its full quantity, as the CCP record shows; until a quantity is registered to the receiving member it stays with the giving member.
 
 **Example.** Client A's 100 lots are allocated 60 to Clearing Broker Y and 40 to Clearing Broker W: the giving member sends two give-up lines.
 
@@ -213,13 +213,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (no record, which is not pending) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break
 
-**Words people use:** “give-up instruction” (listed, giving side); “allocation” (CCP or give-up facility screens, contextual); “alleged give-in” (receiving side, contextual)
+**Words people use:** “give-up instruction” (listed, giving side); “allocation” (Any); “alleged give-in” (receiving side, contextual)
 
 **Before using it, know:** Clearing service and clearing date; which side the firm is on (giving or receiving); for each status, whether it comes from the CCP record or an internal record; line, registered and remaining quantities at the as-of time.
 
 **Connected to:**
 
-- *is created from* [Allocation Line](../execution/concepts.md#allocation-line)
+- [Allocation Line](../execution/concepts.md#allocation-line) *gives rise to* Give-up Line — When the allocation line is routed to another clearing member; exactly one give-up line per allocation line routed. Relabelled 2026-12-01 (decision 37; was gives_rise_to_when_routed_to_another_clearing_member).
 - *carries out part of* [Allocation Instruction](../execution/concepts.md#allocation-instruction)
 - *concerns a quantity of* [Trade](../execution/concepts.md#trade)
 - *names* [Receiving Clearing Member](#receiving-clearing-member)
@@ -235,7 +235,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The moment the CCP actually books the given-up quantity into the receiving member's account; this is what makes a give-up complete.*
 
-**Definition.** Step in a Give-up / Take-up Process: the CCP's recording of an accepted quantity of a give-up line in the receiving clearing member's CCP account. Under the CCP's rules it ends or reduces the giving member's CCP-facing trade and creates a linked successor CCP-facing trade for the receiving member. Completion is measured on it, per the CCP record. A reversal of an accepted give-up, or a late give-up, is a further step of the give-up process under the CCP's rules, not a Trade Amendment or a Position Transfer.
+**Definition.** Step in a Give-up / Take-up Process: the CCP's recording of an accepted quantity of a give-up line in the receiving clearing member's CCP account. For a give-up after first registration, under the CCP's rules it ends or reduces the giving member's CCP-facing trade and creates a linked successor CCP-facing trade for the receiving member; for a give-up designated in advance, the first registration to the receiving member is the give-up registration. Completion is measured on it, per the CCP record. A reversal of an accepted give-up, or a late give-up, is a further step of the give-up process under the CCP's rules, not a Trade Amendment or a Position Transfer.
 
 **Example.** After Clearing Broker Y's claim, CCP Z moves the 60 lots from Clearing Member M's account to Y's client account.
 
@@ -243,7 +243,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Step in:** [Give-up / Take-up Process](#give-up--take-up-process)
 
-**Words people use:** “transfer” (CCP reports, contextual); “claim processed” (contextual)
+**Words people use:** “transfer” (Any); “claim processed” (contextual)
 
 **Before using it, know:** Clearing service; clearing date; CCP record as the authoritative source.
 
@@ -263,7 +263,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The CCP accepting a trade into one of its clearing services and registering it in a clearing member's account.*
 
-**Definition.** Acceptance or registration of a trade by a central counterparty into a specified clearing service, in an identified clearing member's CCP account, under the service's acceptance criteria; rejection is an outcome value. It is evidence of, not identical to, CCP Interposition. The later recording of a given-up quantity in the receiving member's account is a Give-up Registration, and a clearing member's take-up or consent is a Clearing Member Acceptance. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Acceptance or registration of a trade by a central counterparty into a specified clearing service, in an identified clearing member's CCP account, under the service's acceptance criteria; rejection is an outcome value. It is evidence of, not identical to, CCP Interposition. The later recording of a given-up quantity in the receiving member's account is a Give-up Registration, and a clearing member's take-up or consent is a Clearing Member Acceptance. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** CCP Z registers the trade matched on Venue V in the house account of Executing Broker X's clearing member.
 
@@ -280,6 +280,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Trade](../execution/concepts.md#trade) — Specify service, acceptance criteria and time.
 - *accepted by* [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty) — Within an identified Clearing Service and for an identified member account; acceptance is evidence of, not identical to, CCP Interposition.
 - [CCP Interposition](#ccp-interposition) *evidenced by* Clearing Acceptance — Order and timing are set per clearing service; under open offer interposition can precede the acceptance message.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Clearing Acceptance — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Clearing Acceptance — A step of the process or obligation concerned; versioned by supersession.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Clearing Acceptance — The chargeable event; periodic charges arise from a period rather than an event.
 - [Give-up Designated in Advance](#give-up-designated-in-advance) *coincides with* Clearing Acceptance
 - [Submission Acceptance](#submission-acceptance) *precedes* Clearing Acceptance
 - [Clearing Submission](#clearing-submission) *leads to* Clearing Acceptance
@@ -358,7 +361,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Unaccepted Give-up Exposure](../risk/concepts.md#unaccepted-give-up-exposure) *observed by* Giving Clearing Member — The giving clearing member, which carries the quantities at the CCP; where the executing broker is not that member, it bears them under the give-up agreement (see the observed_by Executing Broker row).
 - [Give-up after First Registration](#give-up-after-first-registration) *is carried meanwhile by* Giving Clearing Member
-- *clears for* [Executing Broker](../execution/concepts.md#executing-broker)
+- *clears for* [Trading Venue Member](../execution/concepts.md#trading-venue-member) — The venue member that executed the trade. Corrected 2026-12-01 (decision 37; was Executing Broker).
 - *gives up in* [Give-up / Take-up Process](#give-up--take-up-process)
 - *holds the trade in until registration to the receiving member* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account) — Per quantity: the giving member keeps each quantity in its CCP account until the CCP records it in the receiving member's account; a take-up decision alone does not move it. Corrected 2026-11-09 (was until take-up).
 
@@ -451,7 +454,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The request sent to a CCP, usually for an OTC trade, asking it to clear the trade through named clearing brokers.*
 
-**Definition.** Instruction, sent by an executing party, a trading venue or an affirmation or middleware platform, requesting that an identified OTC trade, or the allocated parts of a block, be cleared in a named clearing service for named clearing members and accounts; it is answered by each clearing member's Submission Acceptance and then by the CCP's Clearing Acceptance. New level-1 concept promoting the backlog item for the OTC phase.
+**Definition.** Instruction, sent by an executing party, a trading venue or an affirmation or middleware platform, requesting that an identified OTC trade, or the allocated parts of a block, be cleared in a named clearing service for named clearing members and accounts; it is answered by each clearing member's Submission Acceptance and then by the CCP's Clearing Acceptance.
 
 **Example.** A swap between Client A and Dealer D is affirmed on a platform and submitted to CCP Z naming Clearing Broker Y for Client A.
 

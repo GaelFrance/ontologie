@@ -1,8 +1,8 @@
 # Major relationships
 
-Status: Approved (interim) by the Ontology Lead for the rows that exist on 2026-12-01 (LD-R0001 to LD-R0703, decision 32); later rows are Draft. All concept IDs refer to the [foundation catalogue](../ontology/foundation.md).
+Status: Approved (interim) by the Ontology Lead for the rows that exist on 2026-12-01 (LD-R0001 to LD-R0703, decision 32), and for the rows added or changed by decision 37 (LD-R0704 to LD-R0707 included); later rows are Draft. All concept IDs refer to the [foundation catalogue](../ontology/foundation.md).
 
-These are logical relation proposals, not database foreign keys. Source/target alternatives are not equivalence assertions. Cardinalities remain unapproved unless stated as qualified examples. Inverse labels, full constraints and contextual relation objects will be defined in Phase 2.
+These are logical relation proposals, not database foreign keys. Source/target alternatives are not equivalence assertions. Cardinalities remain unapproved unless stated as qualified examples. Inverse labels, full constraints and contextual relation objects will be defined in Phase 2. Each relationship is recorded in one direction only. `step_in` targets a Process; `part_of` targets a whole.
 
 | ID | Source concept | Relation | Target concept | Meaning and conditions |
 |---|---|---|---|---|
@@ -22,19 +22,19 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0014 | LD-C0024 | transforms | LD-C0018 | Preserve predecessor and successor obligations/trades with directional lineage. |
 | LD-R0015 | LD-C0026 | recorded_in | LD-C0010 | Recording does not assert beneficial ownership. |
 | LD-R0016 | LD-C0026 | included_in | LD-C0027 | Membership is purpose-specific and time-bound. |
-| LD-R0017 | LD-C0043 | assessed_for | LD-C0027 / LD-C0010 | Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account (LD-C0069). |
+| LD-R0017 | LD-C0043 | assessed_for | LD-C0164 / LD-C0010 | Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account (LD-C0069). Corrected 2026-12-01 (decision 37; was Portfolio / Account). |
 | LD-R0018 | LD-C0046 | requests_satisfaction_of | LD-C0043 | Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding. |
 | LD-R0019 | LD-C0049 | changes | LD-C0047 | A movement transfers asset quantities (LD-R0074) and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because LD-C0047 is now a State. |
 | LD-R0020 | LD-C0029 | settles | LD-C0028 | May be partial; net payment may cover several obligations. |
 | LD-R0021 | LD-C0031 | has_debtor | LD-C0001 | Debtor may differ from actual payer. |
 | LD-R0022 | LD-C0031 | has_creditor | LD-C0001 | Creditor may differ from collector or ultimate beneficiary. |
 | LD-R0023 | LD-C0031 | calculated_under | LD-C0032 | Use the applicable tariff version and conditions; calculation is not recognition. |
-| LD-R0024 | LD-C0050 | identifies | LD-C0030 | A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure. |
+| LD-R0024 | LD-C0050 | identifies | LD-C0030 | Deprecated 2026-12-01 (decision 37): the path is a Reconciliation Break, part of the reconciliation (LD-R0545), which may raise an Operational Exception (LD-R0547). |
 | LD-R0025 | LD-C0051 | operated_by | LD-C0008 | Exactly one CCP per clearing service (definitional); a CCP operates one or more services. |
 | LD-R0026 | LD-C0007 | admitted_to | LD-C0051 | Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members). |
 | LD-R0027 | LD-C0053 | decided_by | LD-C0007 | Record outcome (accepted, partially accepted, rejected), quantity and time. |
 | LD-R0028 | LD-C0053 | concerns | LD-C0018 | Or an allocated quantity of it; designation of a member is not its acceptance (LD-R0011). |
-| LD-R0029 | LD-C0053 | part_of | LD-C0022 | In listed give-up workflows; in OTC clearing it answers a Clearing Submission (LD-C0141). Precedes or coincides with CCP acceptance; the order is stated per clearing service. |
+| LD-R0029 | LD-C0053 | part_of | LD-C0022 | Deprecated 2026-12-01 (decision 37): replaced by LD-R0704 (Take-up part of Give-up / Take-up Process), which keeps Clearing Member Acceptance neutral for OTC clearing, where it answers a Clearing Submission (LD-C0141). |
 | LD-R0030 | LD-C0054 | concerns | LD-C0018 | Interposition creates the CCP-facing trades; under novation the predecessor is extinguished (LD-R0014). |
 | LD-R0031 | LD-C0054 | evidenced_by | LD-C0023 | Order and timing are set per clearing service; under open offer interposition can precede the acceptance message. |
 | LD-R0032 | LD-C0054 | effected_through | LD-C0024 | Only when the mechanism is novation; open offer replaces no prior bilateral contract. |
@@ -43,7 +43,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0035 | LD-C0022 | has_giving_member | LD-C0007 | The clearing member holding the trade before give-up, normally the executing side's clearing member. |
 | LD-R0036 | LD-C0022 | governed_by | LD-C0055 | Where one exists; a missing or inapplicable agreement is a common rejection cause. |
 | LD-R0037 | LD-C0056 | elects | LD-C0011 | Per clearing service and time-bounded; legal protection is a Legal conclusion, never inferred from the model name. |
-| LD-R0038 | LD-C0057 | clears_through | LD-C0007 | When the clearing broker is not itself a member of the clearing service; at most one per service and period. |
+| LD-R0038 | LD-C0057 | clears_through | LD-C0007 | When the clearing broker is not itself a member of the clearing service; one or more, each with its effective period. |
 | LD-R0039 | LD-C0059 | grants_access_to | LD-C0009 / LD-C0051 | Execution access to a venue or clearing access to a clearing service. Coverage is never inferred from memberships alone. |
 | LD-R0040 | LD-C0059 | confers | LD-C0003 | For example a Trading Venue Member, Clearing Member or Client role assignment; the arrangement and the resulting role are distinct. |
 | LD-R0041 | LD-C0059 | intermediated_by | LD-C0003 | The intermediary's role assignment (venue member, clearing member or clearing broker); zero or one. |
@@ -56,8 +56,8 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0048 | LD-C0062 | classified_as | LD-C0013 | A classification code such as CFI is a classification value, not an identity. |
 | LD-R0049 | LD-C0062 | defined_by | LD-C0009 | The venue that lists the contract; time-bounded. |
 | LD-R0050 | LD-C0062 / LD-C0013 | eligible_in | LD-C0051 | Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (LD-A0029). |
-| LD-R0051 | LD-C0009 | operated_by | LD-C0002 | The venue is distinct from its legal operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use). |
-| LD-R0052 | LD-C0064 | changes | LD-C0063 / LD-C0032 / LD-C0062 / LD-C0066 / LD-C0070 / LD-C0072 | Change type new, amend, withdraw or propose; dates qualified by date role (LD-A0022). |
+| LD-R0051 | LD-C0009 | operated_by | LD-C0002 | Deprecated 2026-12-01 (decision 37): duplicate of LD-R0129 (Market Operator operates Trading Venue); the MIC note moved there. |
+| LD-R0052 | LD-C0064 | changes | LD-C0063 / LD-C0175 / LD-C0062 / LD-C0066 / LD-C0070 / LD-C0072 | Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (LD-A0022). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37). |
 | LD-R0053 | LD-C0064 | affects | LD-C0051 / LD-C0009 / LD-C0069 / LD-C0011 / LD-C0022 / LD-C0023 / LD-C0043 / LD-C0047 | Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation. |
 | LD-R0054 | LD-C0063 | supersedes | LD-C0063 | Temporal succession of versions; answers what changed and from which effective date. |
 | LD-R0055 | LD-C0063 | part_of | LD-C0067 | For regulatory provisions; rulebook provisions belong to their issuing CCP or venue (LD-R0056), not to a regime. |
@@ -65,9 +65,9 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0057 | LD-C0065 | applies_to | LD-C0020 / LD-C0022 / LD-C0023 / LD-C0046 / LD-C0028 | A step of the process or obligation concerned; versioned by supersession. |
 | LD-R0058 | LD-C0065 | relative_to | LD-C0066 | Deadline in local time against the named calendar's business date. |
 | LD-R0059 | LD-C0015 | resolved_against | LD-C0066 | Together with a date-role value and time zone; both mandatory in operational queries. |
-| LD-R0060 | LD-C0068 | classifies | LD-C0002 / LD-C0003 / LD-C0010 / LD-C0009 / LD-C0008 / LD-C0051 / LD-C0014 / LD-C0062 / LD-C0013 / LD-C0018 | Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to the Client role generically or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09. |
+| LD-R0060 | LD-C0068 | classifies | LD-C0002 / LD-C0003 / LD-C0010 / LD-C0009 / LD-C0008 / LD-C0051 / LD-C0014 / LD-C0062 / LD-C0013 / LD-C0018 | Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09. |
 | LD-R0061 | LD-C0068 | under | LD-C0067 | Record regime, asset class where relevant, basis, effective period and evidence; valid time and record time both kept. |
-| LD-R0062 | LD-C0069 | held_in_name_of | LD-C0007 | The clearing member in whose name the CCP opens the account. |
+| LD-R0062 | LD-C0069 | held_in_name_of | LD-C0007 | The clearing member in whose name the CCP opens the account; under a sponsored or direct-client model, the account may be in the sponsored participant's name (LD-C0087). |
 | LD-R0063 | LD-C0069 | within | LD-C0051 | Account types and their margining basis are defined per clearing service. |
 | LD-R0064 | LD-C0069 | implements | LD-C0011 | Together with the clearing service, the model determines the margining basis (gross or net) and collateral attribution. |
 | LD-R0065 | LD-C0010 | mapped_to | LD-C0010 | Explicit, time-bounded correspondence maintained by an identified party (for example internal client accounts to a CCP omnibus account); never by name equality; many-to-one is typical, not universal. |
@@ -81,8 +81,8 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0073 | LD-C0071 | references | LD-C0072 | The eligibility schedule version applicable under the arrangement. |
 | LD-R0074 | LD-C0049 | transfers | LD-C0048 | Asset quantities moved; LD-R0019 records the resulting change in collateral held. |
 | LD-R0075 | LD-C0001 | member_of | LD-C0073 | Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (LD-A0031). |
-| LD-R0076 | LD-C0074 | derived_from | LD-C0039 / LD-C0040 | Only under an approved semantic contract and cost perimeter; no formula approved. |
-| LD-R0077 | LD-C0039 | attributed_to | LD-C0003 / LD-C0073 / LD-C0052 | Only under a semantic contract; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01). |
+| LD-R0076 | LD-C0074 | derived_from | LD-C0039 / LD-C0040 | Only under an approved Management Reporting Basis (LD-C0188) and cost perimeter; no formula approved. |
+| LD-R0077 | LD-C0039 | attributed_to | LD-C0003 / LD-C0073 / LD-C0052 | Only under a Management Reporting Basis (LD-C0188); observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01). |
 | LD-R0078 | LD-C0031 | arises_from | LD-C0017 / LD-C0018 / LD-C0023 / LD-C0025 | The chargeable event; periodic charges arise from a period rather than an event. |
 | LD-R0079 | LD-C0031 | charged_for | LD-C0052 | The service concerned; service nature is a mandatory facet. |
 | LD-R0080 | LD-C0031 | recharges | LD-C0031 | A charge passed on to another debtor, for example executing brokerage paid by the clearing broker and recharged to the client; zero or more. |
@@ -116,7 +116,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0635 | LD-C0242 | cancels | LD-C0016 | Kept for ID stability: LD-C0242 is deprecated (decision 28); kill switch practice is described in the risk-expert skill. |
 | LD-R0636 | LD-C0243 | concerns | LD-C0017 | Kept for ID stability: LD-C0243 is deprecated (decision 28); LD-R0260 links Execution Correction to the original execution. |
 | LD-R0637 | LD-C0243 | may_give_rise_to | LD-C0244 | Kept for ID stability: LD-C0243 is deprecated (decision 28); the cause is now a value on LD-C0244. |
-| LD-R0638 | LD-C0243 | may_raise | LD-C0030 | Kept for ID stability: LD-C0243 is deprecated (decision 28); LD-R0262 links Execution Correction to Operational Exception. |
+| LD-R0638 | LD-C0243 | may_raise | LD-C0030 | Deprecated 2026-11-26 (decision 28): LD-C0243 is retired; LD-R0262 links Execution Correction to Operational Exception. |
 | LD-R0639 | LD-C0244 | is_held_by | LD-C0006 | Or by the third-party executing member responsible; not a client account. |
 | LD-R0640 | LD-C0245 | observed_by | LD-C0134 | The giving clearing member, which carries the quantities at the CCP; where the executing broker is not that member, it bears them under the give-up agreement (see the observed_by Executing Broker row). |
 | LD-R0641 | LD-C0245 | ends_with | LD-C0139 | For each quantity registered to the receiving member's CCP account, per the CCP record (decision 5). Corrected 2026-11 (was LD-C0053). |
@@ -129,7 +129,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0648 | LD-C0248 | is_defined_by | LD-C0194 | The clearing service's rulebook; a change is a Rule Change (LD-C0064). |
 | LD-R0649 | LD-C0248 | applies_to | LD-C0051 | — |
 | LD-R0650 | LD-C0249 | is_used_in | LD-C0248 | A stated layer. Corrected 2026-11 (was part_of). Kept for ID stability: LD-C0249 is deprecated (decision 28); the layer is now a value of LD-C0248. |
-| LD-R0651 | LD-C0172 | is_used_in | LD-C0248 | The defaulter's own contribution, then the non-defaulters' mutualised layer. Corrected 2026-11 (was part_of). |
+| LD-R0651 | LD-C0172 | is_used_in | LD-C0248 | One member's share, used through the Default Fund (LD-C0274). Corrected 2026-11 (was part_of). |
 | LD-R0652 | LD-C0250 | is_used_in | LD-C0248 | After the prefunded default fund, where the clearing service's rules place it. Corrected 2026-11 (was part_of). |
 | LD-R0653 | LD-C0250 | is_owed_by_the_holder_of | LD-C0007 | A non-defaulting clearing member of the clearing service. Corrected 2026-11 (was is_owed_by), aligned with LD-R0422. |
 | LD-R0654 | LD-C0251 | follows | LD-C0154 | The CCP's default management of the defaulter's house and client accounts not ported. Corrected 2026-11 (was step_in). Kept for ID stability: LD-C0251 is deprecated (decision 28); the auction is now a step value of LD-C0154. |
@@ -166,22 +166,26 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0685 | LD-C0264 | is_the_cost_of | LD-C0270 | Over a period, at a stated cost of capital. |
 | LD-R0686 | LD-C0265 | is_derived_from | LD-C0018 | Its economic terms and the conventions they reference; OTC trades only. |
 | LD-R0687 | LD-C0265 | gives_rise_to | LD-C0028 | Once a cashflow is fixed. |
-| LD-R0688 | LD-C0266 | causes | LD-C0209 | Exception cases are linked to the incident. |
+| LD-R0688 | LD-C0266 | may_raise | LD-C0030 | The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case). |
 | LD-R0689 | LD-C0232 | is_derived_from | LD-C0267 | Limits are set within the appetite. |
-| LD-R0690 | LD-C0268 | measures | LD-C0231 / LD-C0233 | During the business day, with the as-of time stated. |
-| LD-R0691 | LD-C0269 | qualifies | LD-C0231 | Not a separate amount. |
+| LD-R0690 | LD-C0268 | measures | LD-C0231 / LD-C0233 | Kept for ID stability: LD-C0268 is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time. |
+| LD-R0691 | LD-C0269 | qualifies | LD-C0231 | Kept for ID stability: LD-C0269 is deprecated (decision 37); wrong-way risk is now a value of Risk Exposure. |
 | LD-R0692 | LD-C0270 | is_held_for | LD-C0246 / LD-C0231 | Under the prudential regime of the entity. |
-| LD-R0693 | LD-C0271 | follows | LD-C0252 | When loss allocation is used up or cannot work. |
+| LD-R0693 | LD-C0271 | follows | LD-C0252 | Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. |
 | LD-R0694 | LD-C0271 | may_be_led_by | LD-C0203 | As resolution authority. |
 | LD-R0695 | LD-C0272 | is_measured_on | LD-C0026 | The firm's own positions only. |
 | LD-R0696 | LD-C0273 | arises_from | LD-C0141 | Until acceptance, resubmission or termination. |
 | LD-R0697 | LD-C0273 | is_distinct_from | LD-C0245 | OTC submission versus listed give-up. |
-| LD-R0698 | LD-C0172 | is_part_of | LD-C0274 | One member's share of the pool. |
-| LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | As the non-defaulting members' layer. |
+| LD-R0698 | LD-C0172 | part_of | LD-C0274 | One member's share of the pool. Relabelled 2026-12-01 (decision 37; was is_part_of). |
+| LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | The defaulter's contribution first, then the non-defaulting members' mutualised layer. |
 | LD-R0700 | LD-C0275 | passes_a_level_of | LD-C0229 | The level kind decides whether it is a breach. |
 | LD-R0701 | LD-C0275 | is_distinct_from | LD-C0234 | A regulator's or venue's limit versus a firm's own. |
 | LD-R0702 | LD-C0276 | checks | LD-C0017 / LD-C0018 | After execution; it cannot stop the order. |
 | LD-R0703 | LD-C0276 | is_distinct_from | LD-C0119 | After versus before execution. |
+| LD-R0704 | LD-C0136 | part_of | LD-C0022 | In listed give-up workflows; it precedes or coincides with the Give-up Registration (LD-C0139), as the CCP's rules state. |
+| LD-R0705 | LD-C0211 | nets | LD-C0028 | The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states. |
+| LD-R0706 | LD-C0031 | gives_rise_to | LD-C0028 | When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement. |
+| LD-R0707 | LD-C0274 | covers | LD-C0051 | One clearing service or a group of them, as the CCP's rules state. |
 
 Collateral is linked to margin through Collateral Arrangement (LD-R0068), its asset (LD-R0069), its account (LD-R0070) and the requirement it covers (LD-R0071). The obligations an arrangement secures are stated in the arrangement; a standalone general Obligation concept is still not defined, so no relation targets one. Do not invent an unresolved target concept ID.
 
@@ -209,7 +213,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0097 | LD-C0080 | is_often_an | LD-C0081 | — |
 | LD-R0098 | LD-C0081 | is_cleared_within | LD-C0051 | — |
 | LD-R0099 | LD-C0081 | may_be_recorded_in_indirect_client_accounts_of | LD-C0069 | — |
-| LD-R0100 | LD-C0081 | reaches_clearing_through | LD-C0059 | — |
+| LD-R0100 | LD-C0081 | reaches_clearing_through | LD-C0059 | Deprecated 2026-12-01 (decision 37): LD-R0225 (Indirect Clearing Arrangement confers Indirect Client) covers it. |
 | LD-R0101 | LD-C0082 | part_of | LD-C0010 | Level-2 structure (2026-11 domain review). |
 | LD-R0102 | LD-C0082 | is_used_to_route | LD-C0022 | — |
 | LD-R0103 | LD-C0082 | is_issued_by | LD-C0001 | — |
@@ -219,15 +223,15 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0107 | LD-C0084 | is_the_provider_toward | LD-C0004 | — |
 | LD-R0108 | LD-C0084 | is_party_to | LD-C0012 | — |
 | LD-R0109 | LD-C0084 | provides | LD-C0052 | — |
-| LD-R0110 | LD-C0084 | is_the_observing_entity_for | LD-C0039 | — |
-| LD-R0111 | LD-C0085 | is_determined_through | LD-C0083 | — |
+| LD-R0110 | LD-C0084 | can_be_the_observing_entity_for | LD-C0039 | Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37). |
+| LD-R0111 | LD-C0085 | is_determined_through | LD-C0083 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0106, which is kept. |
 | LD-R0112 | LD-C0085 | may_be_recorded_in_house_or_client_accounts_of | LD-C0069 | — |
 | LD-R0113 | LD-C0085 | is_flagged_for_elimination_in | LD-C0039 | — |
 | LD-R0114 | LD-C0086 | is_held_together_with | LD-C0058 | — |
-| LD-R0115 | LD-C0086 | clears_through_a_general | LD-C0007 | — |
-| LD-R0116 | LD-C0086 | is_conferred_by | LD-C0059 | — |
-| LD-R0117 | LD-C0087 | is_sponsored_by | LD-C0157 | — |
-| LD-R0118 | LD-C0087 | is_admitted_under | LD-C0115 | — |
+| LD-R0115 | LD-C0086 | clears_through_a_general | LD-C0007 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0218, which is kept. |
+| LD-R0116 | LD-C0086 | is_conferred_by | LD-C0059 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0219, which is kept. |
+| LD-R0117 | LD-C0087 | is_sponsored_by | LD-C0157 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0370, which is kept. |
+| LD-R0118 | LD-C0087 | is_admitted_under | LD-C0115 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0221, which is kept. |
 | LD-R0119 | LD-C0087 | normally_also_holds_toward_its_sponsor | LD-C0004 | — |
 | LD-R0120 | LD-C0088 | classifies | LD-C0004 | — |
 | LD-R0121 | LD-C0088 | is_assigned_by | LD-C0084 | — |
@@ -235,10 +239,10 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0123 | LD-C0089 | classifies | LD-C0002 | — |
 | LD-R0124 | LD-C0089 | is_defined_under | LD-C0067 | — |
 | LD-R0125 | LD-C0090 | is_held_for | LD-C0004 | — |
-| LD-R0126 | LD-C0090 | is_mapped_to | LD-C0069 | — |
+| LD-R0126 | LD-C0090 | is_mapped_to | LD-C0069 / LD-C0149 | A client account in the firm's books maps to a CCP account or a CCP position account. Widened 2026-12-01 (decision 37). |
 | LD-R0127 | LD-C0090 | is_targeted_by | LD-C0020 | — |
 | LD-R0128 | LD-C0090 | records | LD-C0026 | — |
-| LD-R0129 | LD-C0091 | operates | LD-C0009 | — |
+| LD-R0129 | LD-C0091 | operates | LD-C0009 | The venue is distinct from its operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use). |
 | LD-R0130 | LD-C0091 | issues | LD-C0194 | — |
 | LD-R0131 | LD-C0091 | issues | LD-C0175 | — |
 | LD-R0132 | LD-C0092 | maintains | LD-C0213 | — |
@@ -257,41 +261,41 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0145 | LD-C0095 | results_in_positions_in_its_legs | LD-C0026 | — |
 | LD-R0146 | LD-C0095 | may_be_charged_per_leg_or_per_strategy_by_venue_rule | LD-C0036 | — |
 | LD-R0147 | LD-C0096 | is_created_within_the_limits_of | LD-C0062 | — |
-| LD-R0148 | LD-C0096 | may_have_its_own_eligibility_in | LD-C0051 | — |
+| LD-R0148 | LD-C0096 | may_have_its_own_eligibility_in | LD-C0101 | Corrected 2026-12-01 (decision 37; was Clearing Service). |
 | LD-R0149 | LD-C0096 | may_have_its_own_fees_under | LD-C0032 | — |
 | LD-R0150 | LD-C0097 | part_of | LD-C0062 | Level-2 structure (2026-11 domain review). |
 | LD-R0151 | LD-C0097 | drives_the_classification_of | LD-C0013 | — |
-| LD-R0152 | LD-C0097 | can_itself_be_option_on_a_future | LD-C0014 | — |
+| LD-R0152 | LD-C0097 | may_itself_be | LD-C0014 | For example the future underlying an option on a future. Relabelled 2026-12-01 (decision 37; was can_itself_be_option_on_a_future). |
 | LD-R0153 | LD-C0097 | corporate_events_on_it_can_trigger | LD-C0099 | — |
-| LD-R0154 | LD-C0097 | its_market_s_holidays_can_close_a_contract | LD-C0066 | — |
+| LD-R0154 | LD-C0097 | has_holidays_in | LD-C0066 | The underlying market's holidays can close a contract. Relabelled 2026-12-01 (decision 37; was its_market_s_holidays_can_close_a_contract). |
 | LD-R0155 | LD-C0098 | part_of | LD-C0062 | Level-2 structure (2026-11 domain review). |
 | LD-R0156 | LD-C0098 | is_resolved_against | LD-C0066 | — |
 | LD-R0157 | LD-C0098 | produces_key_dates_of | LD-C0015 | — |
 | LD-R0158 | LD-C0098 | gives_each_series_its_key_dates | LD-C0014 | — |
-| LD-R0159 | LD-C0098 | is_changed_by_and_a_calendar_change_can_move_its_results | LD-C0064 | — |
+| LD-R0159 | LD-C0098 | is_changed_by | LD-C0064 | A calendar change can also move its results. Relabelled 2026-12-01 (decision 37; was is_changed_by_and_a_calendar_change_can_move_its_results). |
 | LD-R0160 | LD-C0099 | changes_or_creates | LD-C0014 | — |
 | LD-R0161 | LD-C0099 | is_triggered_by_an_event_on | LD-C0097 | — |
 | LD-R0162 | LD-C0099 | changes_the_terms_of_positions_in | LD-C0026 | — |
 | LD-R0163 | LD-C0099 | is_announced_by | LD-C0197 | A market notice or clearing advisory announces the adjustment; the adjustment is not itself a rule change. Corrected 2026-11-09 (target was Rule Change). |
 | LD-R0164 | LD-C0100 | part_of | LD-C0051 | Level-2 structure (2026-11 domain review). |
 | LD-R0165 | LD-C0100 | maps_one_or_more_of | LD-C0062 | — |
-| LD-R0166 | LD-C0100 | is_the_contract_in_which_positions_are_held | LD-C0026 | — |
+| LD-R0166 | LD-C0100 | is_the_contract_in_which_positions_are_held | LD-C0151 | Corrected 2026-12-01 (decision 37; was Position). |
 | LD-R0167 | LD-C0100 | is_margined_under | LD-C0070 | — |
 | LD-R0168 | LD-C0100 | is_listed_in | LD-C0101 | — |
 | LD-R0169 | LD-C0101 | part_of | LD-C0051 | Level-2 structure (2026-11 domain review). |
 | LD-R0170 | LD-C0101 | lists_as_eligible | LD-C0062 | — |
 | LD-R0171 | LD-C0101 | lists_as_eligible_with_trade_term_ranges_otc | LD-C0013 | — |
 | LD-R0172 | LD-C0101 | is_changed_by | LD-C0064 | — |
-| LD-R0173 | LD-C0101 | is_relied_on_by_never_equal_to | LD-C0052 | — |
+| LD-R0173 | LD-C0101 | is_relied_on_by | LD-C0052 | Never equal to the offering. Relabelled 2026-12-01 (decision 37; was is_relied_on_by_never_equal_to). |
 | LD-R0174 | LD-C0102 | part_of | LD-C0066 | Level-2 structure (2026-11 domain review). |
 | LD-R0175 | LD-C0102 | assigns_trade_dates_of | LD-C0015 | — |
 | LD-R0176 | LD-C0102 | is_defined_by | LD-C0009 | — |
 | LD-R0177 | LD-C0102 | positions_cut_offs_relative_to | LD-C0065 | — |
-| LD-R0178 | LD-C0102 | is_changed_by_hours_extensions | LD-C0064 | — |
+| LD-R0178 | LD-C0102 | is_changed_by | LD-C0064 | For example an extension of trading hours. Relabelled 2026-12-01 (decision 37; was is_changed_by_hours_extensions). |
 | LD-R0179 | LD-C0103 | state_of | LD-C0014 | Level-2 structure (2026-11 domain review). |
 | LD-R0180 | LD-C0103 | may_be_published_per_series_of | LD-C0100 | — |
 | LD-R0181 | LD-C0103 | values_listed_positions_for | LD-C0045 | — |
-| LD-R0182 | LD-C0103 | is_used_in_its_final_kind_by | LD-C0220 | — |
+| LD-R0182 | LD-C0103 | is_used_in_its_final_kind_by | LD-C0220 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0586, which is kept. |
 | LD-R0183 | LD-C0104 | part_of | LD-C0066 | Level-2 structure (2026-11 domain review). |
 | LD-R0184 | LD-C0104 | frames | LD-C0065 | — |
 | LD-R0185 | LD-C0104 | dates | LD-C0206 | — |
@@ -303,7 +307,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0191 | LD-C0106 | relies_on | LD-C0059 | — |
 | LD-R0192 | LD-C0106 | covers_trading_on | LD-C0009 | — |
 | LD-R0193 | LD-C0106 | covers_clearing_in | LD-C0051 | — |
-| LD-R0194 | LD-C0106 | states_its_product_scope_by | LD-C0062 | — |
+| LD-R0194 | LD-C0106 | states_its_product_scope_by | LD-C0013 / LD-C0062 / LD-C0100 | Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37). |
 | LD-R0195 | LD-C0106 | is_available_through | LD-C0061 | — |
 | LD-R0196 | LD-C0107 | applies_to | LD-C0052 | — |
 | LD-R0197 | LD-C0107 | is_tested_against | LD-C0004 | — |
@@ -311,7 +315,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0199 | LD-C0108 | documents | LD-C0059 | — |
 | LD-R0200 | LD-C0108 | is_distinct_from | LD-C0055 | — |
 | LD-R0201 | LD-C0108 | is_distinct_from | LD-C0056 | — |
-| LD-R0202 | LD-C0109 | step_in | LD-C0059 | Level-2 structure (2026-11 domain review). |
+| LD-R0202 | LD-C0109 | establishes | LD-C0059 | Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0203 | LD-C0109 | must_satisfy | LD-C0110 | — |
 | LD-R0204 | LD-C0109 | sets_up | LD-C0111 | — |
 | LD-R0205 | LD-C0110 | must_be_met_for | LD-C0059 | — |
@@ -320,11 +324,11 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0208 | LD-C0110 | may_require | LD-C0172 | — |
 | LD-R0209 | LD-C0111 | part_of | LD-C0059 | Level-2 structure (2026-11 domain review). |
 | LD-R0210 | LD-C0111 | generates_cost_of_category_connectivity_and_market_data | LD-C0040 | — |
-| LD-R0211 | LD-C0112 | is_granted_by_the_client_s | LD-C0058 | — |
+| LD-R0211 | LD-C0112 | is_granted_by | LD-C0058 | The client's venue member, which provides the direct electronic access. Relabelled 2026-12-01 (decision 37; was is_granted_by_the_client_s). |
 | LD-R0212 | LD-C0112 | is_the_standing_permission_behind_orders_on_the_channels_direct_market_access_and_sponsored_access | LD-C0061 | — |
 | LD-R0213 | LD-C0112 | is_subject_to_controls_set_as | LD-C0110 | — |
-| LD-R0214 | LD-C0113 | is_intermediated_by_the_venue_member_role_of | LD-C0058 | — |
-| LD-R0215 | LD-C0113 | lets_the_firm_act_as_the_client_s_executing_broker_while_another_party_is_the_venue_member_so_it_never_implies | LD-C0006 | — |
+| LD-R0214 | LD-C0113 | is_intermediated_by_the_venue_member_role_of | LD-C0058 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0277, which is kept. |
+| LD-R0215 | LD-C0113 | lets_the_firm_act_as_the_client_s_executing_broker_while_another_party_is_the_venue_member_so_it_never_implies | LD-C0006 | Deprecated 2026-12-01 (decision 37): garbled label; LD-C0113's definition already says the arrangement does not make the venue member the client's executing broker. |
 | LD-R0216 | LD-C0113 | gives_rise_to_brokerage_owed_to_the_intermediary | LD-C0035 | — |
 | LD-R0217 | LD-C0114 | grants_clearing_access_to | LD-C0051 | — |
 | LD-R0218 | LD-C0114 | is_intermediated_by_the_general_clearing_member_role_of | LD-C0007 | — |
@@ -332,27 +336,27 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0220 | LD-C0115 | grants_clearing_access_to | LD-C0051 | — |
 | LD-R0221 | LD-C0115 | confers | LD-C0087 | — |
 | LD-R0222 | LD-C0115 | may_open_in_the_participant_s_name_a | LD-C0069 | — |
-| LD-R0223 | LD-C0115 | is_intermediated_by_the_sponsoring | LD-C0007 | — |
+| LD-R0223 | LD-C0115 | is_intermediated_by_the_sponsoring | LD-C0007 | Deprecated 2026-12-01 (decision 37): LD-R0371 links the Sponsoring Clearing Member to the arrangement. |
 | LD-R0224 | LD-C0116 | grants_clearing_access_to | LD-C0051 | — |
 | LD-R0225 | LD-C0116 | confers | LD-C0081 | — |
 | LD-R0226 | LD-C0116 | is_documented_at_each_link_by_a | LD-C0056 | — |
 | LD-R0227 | LD-C0116 | offers_account_options_governed_by | LD-C0011 | — |
 | LD-R0228 | LD-C0117 | is_given_by | LD-C0004 | — |
 | LD-R0229 | LD-C0117 | is_received_by | LD-C0006 | — |
-| LD-R0230 | LD-C0117 | has_at_each_point_in_time_a | LD-C0061 | — |
-| LD-R0231 | LD-C0117 | is_worked_through | LD-C0118 | — |
-| LD-R0232 | LD-C0117 | is_filled_by | LD-C0121 | — |
+| LD-R0230 | LD-C0117 | has_at_each_point_in_time_a | LD-C0061 | Deprecated 2026-12-01 (decision 37): duplicate of LD-R0046 (Order has handling channel), which covers client orders. |
+| LD-R0231 | LD-C0117 | is_worked_through | LD-C0118 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0233, which is kept. |
+| LD-R0232 | LD-C0117 | is_filled_by | LD-C0121 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0245, which is kept. |
 | LD-R0233 | LD-C0118 | is_derived_from | LD-C0117 | — |
 | LD-R0234 | LD-C0118 | is_entered_on_the_venue_by | LD-C0058 | — |
 | LD-R0235 | LD-C0118 | is_submitted_to | LD-C0009 | — |
-| LD-R0236 | LD-C0118 | is_filled_by | LD-C0120 | — |
+| LD-R0236 | LD-C0118 | is_filled_by | LD-C0120 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0241, which is kept. |
 | LD-R0237 | LD-C0118 | may_be_routed_through | LD-C0130 | — |
-| LD-R0238 | LD-C0119 | step_in | LD-C0016 | Level-2 structure (2026-11 domain review). |
+| LD-R0238 | LD-C0119 | applies_to | LD-C0016 | One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0239 | LD-C0119 | may_apply | LD-C0138 | — |
 | LD-R0240 | LD-C0119 | requires_for_direct_market_access_or_sponsored_access_orders_a_live | LD-C0112 | — |
 | LD-R0241 | LD-C0120 | fills | LD-C0118 | — |
 | LD-R0242 | LD-C0120 | occurs_on | LD-C0009 | — |
-| LD-R0243 | LD-C0120 | gives_rise_to | LD-C0126 | — |
+| LD-R0243 | LD-C0120 | gives_rise_to | LD-C0126 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0263, which is kept. |
 | LD-R0244 | LD-C0120 | can_give_rise_to | LD-C0036 | — |
 | LD-R0245 | LD-C0121 | fills | LD-C0117 | — |
 | LD-R0246 | LD-C0121 | reflects_one_or_more | LD-C0120 | — |
@@ -365,8 +369,8 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0253 | LD-C0122 | can_be_given_up_like_any_other_execution | LD-C0022 | — |
 | LD-R0254 | LD-C0123 | is_registered_on | LD-C0009 | — |
 | LD-R0255 | LD-C0123 | is_governed_by | LD-C0063 | — |
-| LD-R0256 | LD-C0123 | is_linked_to_the_trade_in_the_related_position_which_is_not_a_listed_trade | LD-C0018 | — |
-| LD-R0257 | LD-C0124 | is_produced_with | LD-C0120 | — |
+| LD-R0256 | LD-C0123 | is_linked_to_the_trade_in_the_related_position_which_is_not_a_listed_trade | LD-C0018 | Only where the related position is an OTC derivative trade; a cash or physical related position is not a Trade. |
+| LD-R0257 | LD-C0124 | is_produced_with | LD-C0120 | Deprecated 2026-12-01 (decision 37): Strategy Leg Execution is now a kind of Venue Execution, and LD-R0263 covers how the executed trade is formed. |
 | LD-R0258 | LD-C0124 | is_in_the_leg | LD-C0014 | — |
 | LD-R0259 | LD-C0124 | is_usually_allocated_per_leg_by | LD-C0020 | — |
 | LD-R0260 | LD-C0125 | refers_to_the_original | LD-C0017 | — |
@@ -382,14 +386,14 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0270 | LD-C0060 | drives | LD-C0020 | Deprecated 2026-11-26 (decision 29): duplicate of LD-R0043 once LD-C0128 was merged into LD-C0060. |
 | LD-R0271 | LD-C0129 | part_of | LD-C0020 | Level-2 structure (2026-11 domain review). |
 | LD-R0272 | LD-C0129 | targets | LD-C0010 | — |
-| LD-R0273 | LD-C0129 | gives_rise_to_when_routed_to_another_clearing_member | LD-C0131 | — |
+| LD-R0273 | LD-C0129 | gives_rise_to | LD-C0131 | When the allocation line is routed to another clearing member; exactly one give-up line per allocation line routed. Relabelled 2026-12-01 (decision 37; was gives_rise_to_when_routed_to_another_clearing_member). |
 | LD-R0274 | LD-C0129 | must_be_completed_by | LD-C0065 | — |
 | LD-R0275 | LD-C0130 | acts_for | LD-C0006 | — |
 | LD-R0276 | LD-C0130 | is_admitted_to | LD-C0009 | — |
 | LD-R0277 | LD-C0130 | is_the_intermediary_of | LD-C0113 | — |
 | LD-R0278 | LD-C0130 | is_owed | LD-C0035 | — |
 | LD-R0279 | LD-C0131 | part_of | LD-C0022 | Level-2 structure (2026-11 domain review). |
-| LD-R0280 | LD-C0131 | is_created_from | LD-C0129 | — |
+| LD-R0280 | LD-C0131 | is_created_from | LD-C0129 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0273, which is kept. |
 | LD-R0281 | LD-C0131 | carries_out_part_of | LD-C0060 | — |
 | LD-R0282 | LD-C0131 | concerns_a_quantity_of | LD-C0018 | — |
 | LD-R0283 | LD-C0131 | names | LD-C0135 | — |
@@ -400,7 +404,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0288 | LD-C0133 | is_carried_meanwhile_by | LD-C0134 | — |
 | LD-R0289 | LD-C0133 | must_finish_before | LD-C0140 | — |
 | LD-R0290 | LD-C0133 | ends_with | LD-C0139 | — |
-| LD-R0291 | LD-C0134 | clears_for | LD-C0006 | — |
+| LD-R0291 | LD-C0134 | clears_for | LD-C0058 | The venue member that executed the trade. Corrected 2026-12-01 (decision 37; was Executing Broker). |
 | LD-R0292 | LD-C0134 | gives_up_in | LD-C0022 | — |
 | LD-R0293 | LD-C0134 | holds_the_trade_in_until_registration_to_the_receiving_member | LD-C0069 | Per quantity: the giving member keeps each quantity in its CCP account until the CCP records it in the receiving member's account; a take-up decision alone does not move it. Corrected 2026-11-09 (was until take-up). |
 | LD-R0294 | LD-C0135 | acts_for | LD-C0057 | — |
@@ -444,27 +448,27 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0332 | LD-C0146 | is_held_in_the_name_of | LD-C0007 | — |
 | LD-R0333 | LD-C0146 | applies | LD-C0011 | — |
 | LD-R0334 | LD-C0146 | contains_when_gross | LD-C0149 | — |
-| LD-R0335 | LD-C0146 | is_mapped_from_the_clients_internal_accounts | LD-C0010 | — |
+| LD-R0335 | LD-C0146 | is_mapped_from_the_clients_internal_accounts | LD-C0010 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0126, which now covers CCP accounts and position accounts. |
 | LD-R0336 | LD-C0147 | is_held_in_the_name_of | LD-C0007 | — |
 | LD-R0337 | LD-C0147 | is_opened_following | LD-C0150 | — |
 | LD-R0338 | LD-C0147 | holds_collateral_attributed_to_one_client | LD-C0047 | — |
 | LD-R0339 | LD-C0148 | is_held_in_the_name_of | LD-C0007 | — |
-| LD-R0340 | LD-C0148 | results_from_an_indirect_clearing_access_arrangement | LD-C0059 | — |
+| LD-R0340 | LD-C0148 | results_from | LD-C0116 | Corrected 2026-12-01 (decision 37; was results_from_an_indirect_clearing_access_arrangement Market Access Arrangement). |
 | LD-R0341 | LD-C0149 | part_of | LD-C0069 | Level-2 structure (2026-11 domain review). |
 | LD-R0342 | LD-C0149 | records | LD-C0026 | — |
-| LD-R0343 | LD-C0149 | is_mapped_from_internal_client_accounts | LD-C0010 | — |
+| LD-R0343 | LD-C0149 | is_mapped_from_internal_client_accounts | LD-C0010 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0126, which now covers CCP accounts and position accounts. |
 | LD-R0344 | LD-C0149 | receives_given_up_trades_designated_by_a_give_up_reference | LD-C0022 | — |
 | LD-R0345 | LD-C0150 | part_of | LD-C0056 | Level-2 structure (2026-11 domain review). |
 | LD-R0346 | LD-C0150 | selects_one_option_of | LD-C0011 | — |
-| LD-R0347 | LD-C0150 | determines_the_kind_of | LD-C0069 | — |
+| LD-R0347 | LD-C0150 | constrains_the_kind_of | LD-C0069 | Where the regime gives the client a choice; the CCP's offer and the clearing member's policy also apply. Relabelled 2026-12-01 (decision 37; was determines_the_kind_of). |
 | LD-R0348 | LD-C0150 | is_made_per | LD-C0051 | — |
 | LD-R0349 | LD-C0150 | is_made_by | LD-C0004 | — |
-| LD-R0350 | LD-C0151 | is_held_in | LD-C0014 | — |
+| LD-R0350 | LD-C0151 | is_held_in | LD-C0100 | Corrected 2026-12-01 (decision 37; was Instrument). |
 | LD-R0351 | LD-C0151 | is_recorded_in | LD-C0149 | — |
-| LD-R0352 | LD-C0151 | is_compared_in_position_reconciliation | LD-C0050 | — |
+| LD-R0352 | LD-C0151 | is_compared_in | LD-C0208 | Corrected 2026-12-01 (decision 37; was is_compared_in_position_reconciliation Reconciliation). |
 | LD-R0353 | LD-C0152 | is_made_of | LD-C0143 | — |
 | LD-R0354 | LD-C0152 | is_recorded_in | LD-C0069 | — |
-| LD-R0355 | LD-C0152 | may_be_included_in_a_margin_portfolio | LD-C0027 | — |
+| LD-R0355 | LD-C0152 | may_be_included_in | LD-C0164 | Corrected 2026-12-01 (decision 37; was may_be_included_in_a_margin_portfolio Portfolio). |
 | LD-R0356 | LD-C0153 | moves_positions_from_and_to | LD-C0069 | — |
 | LD-R0357 | LD-C0153 | changes | LD-C0026 | — |
 | LD-R0358 | LD-C0153 | may_give_rise_to_a_transfer_fee | LD-C0031 | — |
@@ -476,7 +480,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0364 | LD-C0155 | moves_the_content_of | LD-C0069 | — |
 | LD-R0365 | LD-C0155 | moves_as_a_separate_leg | LD-C0047 | — |
 | LD-R0366 | LD-C0155 | depends_on_the_segregation_applied_to | LD-C0011 | — |
-| LD-R0367 | LD-C0156 | receives_positions_by | LD-C0155 | — |
+| LD-R0367 | LD-C0156 | receives_positions_by | LD-C0155 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0363, which is kept. |
 | LD-R0368 | LD-C0156 | is_named_by | LD-C0004 | — |
 | LD-R0369 | LD-C0156 | is_held_per | LD-C0051 | — |
 | LD-R0370 | LD-C0157 | sponsors | LD-C0087 | — |
@@ -489,7 +493,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0377 | LD-C0159 | ends | LD-C0144 | — |
 | LD-R0378 | LD-C0159 | may_use | LD-C0047 | — |
 | LD-R0379 | LD-C0160 | part_of | LD-C0070 | Level-2 structure (2026-11 domain review). |
-| LD-R0380 | LD-C0160 | is_changed_by_a_rule_change | LD-C0064 | — |
+| LD-R0380 | LD-C0160 | is_changed_by | LD-C0064 | Relabelled 2026-12-01 (decision 37; was is_changed_by_a_rule_change). |
 | LD-R0381 | LD-C0160 | is_published_for_a_clearing_service | LD-C0051 | — |
 | LD-R0382 | LD-C0160 | is_applied_in_a_margin_run | LD-C0161 | — |
 | LD-R0383 | LD-C0161 | determines | LD-C0043 | A margin run states margin requirements as of its run time. Corrected 2026-11-09 (was step_in: a run is not a step of a measure). |
@@ -507,7 +511,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0395 | LD-C0164 | is_the_scope_of | LD-C0043 | — |
 | LD-R0396 | LD-C0165 | part_of | LD-C0071 | Level-2 structure (2026-11 domain review). |
 | LD-R0397 | LD-C0165 | may_be_set_in | LD-C0056 | — |
-| LD-R0398 | LD-C0165 | names_the_deadline_as | LD-C0065 | — |
+| LD-R0398 | LD-C0165 | names_the_deadline_as | LD-C0214 | Corrected 2026-12-01 (decision 37; was Cut-off). |
 | LD-R0399 | LD-C0165 | governs | LD-C0046 | — |
 | LD-R0400 | LD-C0166 | state_of | LD-C0043 | Level-2 structure (2026-11 domain review). |
 | LD-R0401 | LD-C0166 | compares | LD-C0047 | — |
@@ -516,11 +520,11 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0404 | LD-C0167 | part_of | LD-C0072 | Level-2 structure (2026-11 domain review). |
 | LD-R0405 | LD-C0167 | applies_to | LD-C0048 | — |
 | LD-R0406 | LD-C0167 | gives_the_value_after_haircut_of | LD-C0047 | — |
-| LD-R0407 | LD-C0167 | is_changed_by | LD-C0064 | — |
+| LD-R0407 | LD-C0167 | is_changed_by | LD-C0064 | Deprecated 2026-12-01 (decision 37): covered by LD-R0052: a Rule Change changes the Collateral Eligibility Schedule, which holds the haircuts. |
 | LD-R0408 | LD-C0168 | part_of | LD-C0072 | Level-2 structure (2026-11 domain review). |
 | LD-R0409 | LD-C0168 | applies_to | LD-C0048 | — |
 | LD-R0410 | LD-C0168 | limits_the_value_of | LD-C0047 | — |
-| LD-R0411 | LD-C0169 | step_in | LD-C0049 | Level-2 structure (2026-11 domain review). |
+| LD-R0411 | LD-C0169 | requests | LD-C0049 | Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0412 | LD-C0169 | is_made_under | LD-C0071 | — |
 | LD-R0413 | LD-C0169 | may_respond_to | LD-C0046 | — |
 | LD-R0414 | LD-C0170 | offsets_funding_effect_of | LD-C0045 | Never part of the variation margin amount; owed as a separate obligation even when paid together with it. Corrected 2026-11-09 (was part_of). |
@@ -529,10 +533,10 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0417 | LD-C0171 | part_of | LD-C0071 | Level-2 structure (2026-11 domain review). |
 | LD-R0418 | LD-C0171 | accrues_on | LD-C0047 | — |
 | LD-R0419 | LD-C0171 | gives_rise_to | LD-C0028 | — |
-| LD-R0420 | LD-C0171 | feeds | LD-C0187 | — |
-| LD-R0421 | LD-C0172 | part_of | LD-C0051 | Level-2 structure (2026-11 domain review). |
+| LD-R0420 | LD-C0171 | feeds | LD-C0187 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0475, which is kept. |
+| LD-R0421 | LD-C0172 | part_of | LD-C0051 | Deprecated 2026-12-01 (decision 37): a contribution is part of the Default Fund (LD-R0698), which covers one or more clearing services (LD-R0707). |
 | LD-R0422 | LD-C0172 | is_owed_by_the_holder_of | LD-C0007 | — |
-| LD-R0423 | LD-C0172 | may_be_paid_by | LD-C0157 | — |
+| LD-R0423 | LD-C0172 | may_be_paid_by | LD-C0157 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0372, which is kept. |
 | LD-R0424 | LD-C0172 | may_be_required_by | LD-C0110 | — |
 | LD-R0425 | LD-C0172 | is_covered_by | LD-C0047 | — |
 | LD-R0426 | LD-C0172 | gives_rise_to_a_funding_cost_in | LD-C0040 | — |
@@ -553,11 +557,11 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0441 | LD-C0177 | part_of | LD-C0032 | Level-2 structure (2026-11 domain review). |
 | LD-R0442 | LD-C0177 | determines_the_amount_of | LD-C0031 | — |
 | LD-R0443 | LD-C0177 | may_be_tiered_by | LD-C0186 | — |
-| LD-R0444 | LD-C0177 | may_be_changed_by | LD-C0064 | — |
+| LD-R0444 | LD-C0177 | is_changed_by | LD-C0064 | Only for rates set by a published rule. Relabelled 2026-12-01 (decision 37; was may_be_changed_by). |
 | LD-R0445 | LD-C0178 | part_of | LD-C0032 | Level-2 structure (2026-11 domain review). |
 | LD-R0446 | LD-C0178 | gives_rise_to | LD-C0182 | — |
 | LD-R0447 | LD-C0178 | is_joined_by | LD-C0058 | — |
-| LD-R0448 | LD-C0178 | is_introduced_or_changed_by | LD-C0064 | — |
+| LD-R0448 | LD-C0178 | is_changed_by | LD-C0064 | Including its introduction. Relabelled 2026-12-01 (decision 37; was is_introduced_or_changed_by). |
 | LD-R0449 | LD-C0179 | may_pass_on | LD-C0036 | — |
 | LD-R0450 | LD-C0179 | may_pass_on | LD-C0037 | — |
 | LD-R0451 | LD-C0179 | may_pass_on | LD-C0035 | — |
@@ -568,15 +572,15 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0456 | LD-C0180 | is_split_according_to | LD-C0188 | — |
 | LD-R0457 | LD-C0181 | is_owed_to_including_a_self_regulatory_organisation | LD-C0203 | — |
 | LD-R0458 | LD-C0182 | is_owed_under | LD-C0178 | — |
-| LD-R0459 | LD-C0182 | is_settled_by | LD-C0029 | — |
+| LD-R0459 | LD-C0182 | gives_rise_to | LD-C0028 | When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement). |
 | LD-R0460 | LD-C0182 | is_netted_or_shown_gross_according_to | LD-C0188 | — |
-| LD-R0461 | LD-C0183 | step_in | LD-C0031 | Level-2 structure (2026-11 domain review). |
+| LD-R0461 | LD-C0183 | changes | LD-C0031 | Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0462 | LD-C0183 | may_be_shown_on | LD-C0184 | — |
 | LD-R0463 | LD-C0183 | may_resolve | LD-C0030 | — |
-| LD-R0464 | LD-C0184 | step_in | LD-C0031 | Level-2 structure (2026-11 domain review). |
+| LD-R0464 | LD-C0184 | bills | LD-C0031 | Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0465 | LD-C0184 | may_be_issued_by | LD-C0185 | — |
 | LD-R0466 | LD-C0184 | gives_rise_to | LD-C0028 | — |
-| LD-R0467 | LD-C0184 | is_settled_by | LD-C0029 | — |
+| LD-R0467 | LD-C0184 | is_settled_by | LD-C0029 | Deprecated 2026-12-01 (decision 37): shortcut; a Fee Charge gives rise to a Settlement Obligation (LD-R0706), met by a Cash Movement. |
 | LD-R0468 | LD-C0184 | is_checked_by_a_fee_reconciliation | LD-C0050 | — |
 | LD-R0469 | LD-C0185 | collects_on_behalf_of_the_creditor | LD-C0031 | — |
 | LD-R0470 | LD-C0185 | may_issue | LD-C0184 | — |
@@ -586,12 +590,12 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0474 | LD-C0186 | counts | LD-C0023 | — |
 | LD-R0475 | LD-C0187 | is_built_in_part_from | LD-C0171 | — |
 | LD-R0476 | LD-C0187 | is_defined_by | LD-C0188 | — |
-| LD-R0477 | LD-C0188 | part_of | LD-C0039 | Level-2 structure (2026-11 domain review). |
+| LD-R0477 | LD-C0188 | scopes | LD-C0039 | The basis on which revenue is measured and reported. Relabelled 2026-12-01 (decision 37; was part_of). |
 | LD-R0478 | LD-C0040 | is_measured_under | LD-C0188 | Corrected 2026-11-09 (direction was reversed). |
 | LD-R0479 | LD-C0074 | is_measured_under | LD-C0188 | Corrected 2026-11-09 (direction was reversed). |
 | LD-R0480 | LD-C0188 | rolls_revenue_up_to | LD-C0073 | — |
 | LD-R0481 | LD-C0188 | sets_the_date_role_of | LD-C0015 | — |
-| LD-R0482 | LD-C0189 | part_of | LD-C0074 | Level-2 structure (2026-11 domain review). |
+| LD-R0482 | LD-C0189 | scopes | LD-C0074 | The costs a contribution deducts. Relabelled 2026-12-01 (decision 37; was part_of). |
 | LD-R0483 | LD-C0189 | selects_categories_of | LD-C0040 | — |
 | LD-R0484 | LD-C0189 | is_versioned_with | LD-C0188 | — |
 | LD-R0485 | LD-C0190 | part_of | LD-C0067 | Level-2 structure (2026-11 domain review). |
@@ -644,7 +648,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0532 | LD-C0203 | grants | LD-C0202 | — |
 | LD-R0533 | LD-C0203 | decides | LD-C0199 | — |
 | LD-R0534 | LD-C0204 | is_defined_by | LD-C0190 | — |
-| LD-R0535 | LD-C0204 | is_held_on | LD-C0017 | — |
+| LD-R0535 | LD-C0204 | is_held_on | LD-C0017 / LD-C0018 | On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37). |
 | LD-R0536 | LD-C0204 | is_relied_on_by_delegated_reporting | LD-C0105 | — |
 | LD-R0537 | LD-C0205 | is_compared_in | LD-C0050 | — |
 | LD-R0538 | LD-C0205 | represents_for_example | LD-C0018 | — |
@@ -670,7 +674,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0558 | LD-C0210 | may_raise | LD-C0030 | — |
 | LD-R0559 | LD-C0211 | is_settled_by | LD-C0029 | — |
 | LD-R0560 | LD-C0211 | is_stated_in | LD-C0206 | — |
-| LD-R0561 | LD-C0212 | step_in | LD-C0028 | Level-2 structure (2026-11 domain review). |
+| LD-R0561 | LD-C0212 | is_given_to_settle | LD-C0028 | Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0562 | LD-C0212 | carries_out_for_cash_collateral | LD-C0169 | — |
 | LD-R0563 | LD-C0213 | is_debited_or_credited_by | LD-C0029 | — |
 | LD-R0564 | LD-C0213 | settles_obligations_of | LD-C0069 | — |
@@ -689,14 +693,14 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0577 | LD-C0217 | leads_to | LD-C0219 | — |
 | LD-R0578 | LD-C0217 | is_requested_by | LD-C0218 | — |
 | LD-R0579 | LD-C0217 | creates | LD-C0028 | — |
-| LD-R0580 | LD-C0218 | step_in | LD-C0217 | Level-2 structure (2026-11 domain review). |
+| LD-R0580 | LD-C0218 | step_in | LD-C0217 | Deprecated 2026-12-01 (decision 37): duplicate of LD-R0578 (Exercise is requested by Exercise Instruction). |
 | LD-R0581 | LD-C0218 | must_arrive_before | LD-C0065 | — |
 | LD-R0582 | LD-C0218 | may_be_subject_to | LD-C0215 | — |
 | LD-R0583 | LD-C0219 | follows | LD-C0217 | — |
 | LD-R0584 | LD-C0219 | reduces_the_short | LD-C0026 | — |
 | LD-R0585 | LD-C0219 | creates | LD-C0028 | — |
 | LD-R0586 | LD-C0220 | uses_the_final_kind_of | LD-C0103 | — |
-| LD-R0587 | LD-C0221 | step_in | LD-C0220 | Level-2 structure (2026-11 domain review). |
+| LD-R0587 | LD-C0221 | requests | LD-C0220 | Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0588 | LD-C0221 | must_arrive_before | LD-C0065 | — |
 | LD-R0589 | LD-C0221 | is_governed_by | LD-C0062 | — |
 | LD-R0590 | LD-C0222 | changes_or_ends | LD-C0018 | — |

@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Service Offering](#service-offering) · [Service Component](#service-component) · [Offering Coverage Line](#offering-coverage-line) · [Market Access Arrangement](#market-access-arrangement) · [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) · [Third-Party Execution Arrangement](#third-party-execution-arrangement) · [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) · [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) · [Indirect Clearing Arrangement](#indirect-clearing-arrangement) · [Access Onboarding](#access-onboarding) · [Connectivity Route](#connectivity-route) · [Offering Eligibility Criterion](#offering-eligibility-criterion) · [Access Agreement](#access-agreement) · [Access Requirement](#access-requirement)
+**Contents:** [Service Offering](#service-offering) · [Service Component](#service-component) · [Offering Coverage Line](#offering-coverage-line) · [Market Access Arrangement](#market-access-arrangement) · [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) · [Third-Party Execution Arrangement](#third-party-execution-arrangement) · [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) · [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) · [Indirect Clearing Arrangement](#indirect-clearing-arrangement) · [Connectivity Route](#connectivity-route) · [Offering Eligibility Criterion](#offering-eligibility-criterion) · [Access Agreement](#access-agreement) · [Access Onboarding](#access-onboarding) · [Access Requirement](#access-requirement)
 
 ### Service Offering
 
@@ -18,14 +18,19 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Service Component](#service-component) (part of), [Offering Coverage Line](#offering-coverage-line) (part of)
 
+**Values (draft list):** service kind: execution-only; clearing-only; execute-and-clear; related post-trade service (for example average pricing, handling of trades given in)
+
 **Words people use:** “product” (Any); “service” (Any)
 
 **Connected to:**
 
+- [Revenue](../fees-revenue-and-contribution/concepts.md#revenue) *attributed to* Service Offering — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *charged for* Service Offering — The service concerned; service nature is a mandatory facet.
+- [Party Role](../parties-and-roles/concepts.md#party-role) *within service* Service Offering — Zero or one; for example a Client role assignment within a Service Offering, a Clearing Member role within a Clearing Service.
 - *relies on* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — Through a market access arrangement; instances are internal-overlay facts.
+- [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule) *applies to* Service Offering — Versioned; issuer and effective period required; public tariffs and negotiated client terms are distinguished by issuer and scope.
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *provides* Service Offering
-- [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is relied on by never equal to* Service Offering
+- [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is relied on by* Service Offering — Never equal to the offering. Relabelled 2026-12-01 (decision 37; was is_relied_on_by_never_equal_to).
 - [Offering Eligibility Criterion](#offering-eligibility-criterion) *applies to* Service Offering
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *is agreed for* Service Offering
 - [Bundled Execution and Clearing Fee](../fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee) *is charged for with service kind execute and clear* Service Offering
@@ -73,7 +78,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Service Offering](#service-offering)
 
-**Words people use:** “coverage” (ambiguous: membership, access route or offering); “market coverage” (Any)
+**Words people use:** “coverage” (Service offering); “market coverage” (Any)
 
 **Before using it, know:** Offering, venue or clearing service, product scope, as-of date (default: clearing date of the relevant CCP) and the status of the arrangement it relies on.
 
@@ -82,12 +87,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *relies on* [Market Access Arrangement](#market-access-arrangement)
 - *covers trading on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *covers clearing in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
-- *states its product scope by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
+- *states its product scope by* [Product Family](../instruments-venues-and-calendars/concepts.md#product-family), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) — Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37).
 - *is available through* [Order Handling Channel](../execution/concepts.md#order-handling-channel)
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Market Access Arrangement
 
@@ -101,19 +106,21 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Agreement](../clearing-services-and-accounts/concepts.md#agreement)
 
-**Breaks down into:** [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) (kind of), [Third-Party Execution Arrangement](#third-party-execution-arrangement) (kind of), [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) (kind of), [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) (kind of), [Indirect Clearing Arrangement](#indirect-clearing-arrangement) (kind of), [Access Onboarding](#access-onboarding) (step in), [Connectivity Route](#connectivity-route) (part of)
+**Breaks down into:** [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) (kind of), [Third-Party Execution Arrangement](#third-party-execution-arrangement) (kind of), [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) (kind of), [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) (kind of), [Indirect Clearing Arrangement](#indirect-clearing-arrangement) (kind of), [Connectivity Route](#connectivity-route) (part of)
+
+**Values (draft list):** access model for execution: own venue membership by category; through a third-party executing member; direct electronic access (direct market access; sponsored access) · access model for clearing: own clearing membership by category; non-clearing member through a general clearing member; client clearing; indirect clearing; sponsored clearing or direct-client model · status: live; not live (only a live arrangement can be relied on)
+
+**Words people use:** “coverage” (Service offering)
 
 **Connected to:**
 
 - *grants access to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Execution access to a venue or clearing access to a clearing service. Coverage is never inferred from memberships alone.
 - *confers* [Party Role](../parties-and-roles/concepts.md#party-role) — For example a Trading Venue Member, Clearing Member or Client role assignment; the arrangement and the resulting role are distinct.
 - *intermediated by* [Party Role](../parties-and-roles/concepts.md#party-role) — The intermediary's role assignment (venue member, clearing member or clearing broker); zero or one.
-- [Indirect Client](../parties-and-roles/concepts.md#indirect-client) *reaches clearing through* Market Access Arrangement
-- [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *is conferred by* Market Access Arrangement
 - [Offering Coverage Line](#offering-coverage-line) *relies on* Market Access Arrangement
 - [Access Agreement](#access-agreement) *documents* Market Access Arrangement
+- [Access Onboarding](#access-onboarding) *establishes* Market Access Arrangement — Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in).
 - [Access Requirement](#access-requirement) *must be met for* Market Access Arrangement
-- [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from an indirect clearing access arrangement* Market Access Arrangement
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -133,13 +140,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid); “sponsored” (ambiguous: execution or clearing)
+**Words people use:** “DEA” (EU); “DMA” (Execution); “sponsored access” (Any); “naked access” (informal, avoid); “sponsored” (Any)
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 
 **Connected to:**
 
-- *is granted by the client s* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
+- *is granted by* [Trading Venue Member](../execution/concepts.md#trading-venue-member) — The client's venue member, which provides the direct electronic access. Relabelled 2026-12-01 (decision 37; was is_granted_by_the_client_s).
 - *is the standing permission behind orders on the channels direct market access and sponsored access* [Order Handling Channel](../execution/concepts.md#order-handling-channel)
 - *is subject to controls set as* [Access Requirement](#access-requirement)
 - [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check) *requires for direct market access or sponsored access orders a live* Direct Electronic Access Arrangement
@@ -164,8 +171,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is intermediated by the venue member role of* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
-- *lets the firm act as the client s executing broker while another party is the venue member so it never implies* [Executing Broker](../execution/concepts.md#executing-broker)
 - *gives rise to brokerage owed to the intermediary* [Executing Broker Brokerage Charge](../fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)
 - [Third-party Executing Member](../execution/concepts.md#third-party-executing-member) *is the intermediary of* Third-Party Execution Arrangement
 
@@ -185,7 +190,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Market Access Arrangement](#market-access-arrangement)
 
-**Words people use:** “NCM” (listed markets); “NCM-GCM relationship” (listed markets)
+**Words people use:** “NCM-GCM relationship” (listed markets)
 
 **Before using it, know:** CCP and clearing service, venue, intermediary, status and effective period.
 
@@ -211,7 +216,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** intermediary form: sponsoring clearing member; clearing agent (where the rulebook provides, to verify)
 
-**Words people use:** “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (ambiguous: execution or clearing)
+**Words people use:** “sponsored access” (Any); “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (Any)
 
 **Before using it, know:** CCP and clearing service, sponsor, participant, status, effective period; which CCP model applies.
 
@@ -220,7 +225,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *grants clearing access to* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *confers* [Sponsored Clearing Participant](../parties-and-roles/concepts.md#sponsored-clearing-participant)
 - *may open in the participant s name a* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
-- *is intermediated by the sponsoring* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
 - [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) *acts under* Sponsored Clearing Arrangement
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0115 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
@@ -247,33 +251,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *confers* [Indirect Client](../parties-and-roles/concepts.md#indirect-client)
 - *is documented at each link by a* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 - *offers account options governed by* [Segregation Model](../clearing-services-and-accounts/concepts.md#segregation-model)
+- [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from* Indirect Clearing Arrangement — Corrected 2026-12-01 (decision 37; was results_from_an_indirect_clearing_access_arrangement Market Access Arrangement).
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0116 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
-
-### Access Onboarding
-
-*The steps the firm, or a client, goes through to get a new route into a venue or clearing house.*
-
-**Definition.** Process by which a party obtains a market access arrangement: choice of access model and category, application, the venue's, CCP's or intermediary's due diligence, legal documentation, meeting access requirements, connectivity set-up and conformance testing, static data and account set-up, and go-live; it ends when the arrangement is live or the application is withdrawn. Its steps are reported as events with dates.
-
-**Example.** To clear for clients at CCP Z, Broker B applies as a general clearing member, signs the admission documents, completes testing and goes live.
-
-**Not to be confused with.** Client onboarding: answered from the Client role a client holds toward the contracting entity for an offering, with its status, agreements and mapped accounts; access onboarding sets up a route into a venue or CCP.
-
-**Step in:** [Market Access Arrangement](#market-access-arrangement)
-
-**Values (draft list):** application; due diligence; legal documentation; requirements met; connectivity and conformance testing; static and account set-up; go-live; withdrawn
-
-**Words people use:** “membership application” (Any); “market onboarding” (market-onboarding usage)
-
-**Before using it, know:** Holder, target venue or clearing service, access model and category.
-
-**Connected to:**
-
-- *must satisfy* [Access Requirement](#access-requirement)
-- *sets up* [Connectivity Route](#connectivity-route)
-
-<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Connectivity Route
 
@@ -328,7 +308,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A signed document that sets up or governs a route into a venue or clearing house.*
 
-**Definition.** Agreement that documents a market access arrangement and is not already a give-up agreement or a client clearing agreement: admission to a venue or clearing service under its rules, a direct electronic access agreement between a venue member and its client, an order-routing agreement with a third-party venue member, a non-clearing member clearing agreement, or a sponsorship or clearing agent agreement under a CCP sponsored model. One agreement may document several arrangements, and one arrangement may need several agreements.
+**Definition.** Agreement that documents a market access arrangement and is not already a give-up agreement or a client clearing agreement: admission to a venue or clearing service under its rules, a direct electronic access agreement between a venue member and its client, an order-routing agreement with a third-party venue member, or a sponsorship or clearing agent agreement under a CCP sponsored model. One agreement may document several arrangements, and one arrangement may need several agreements.
 
 **Example.** Client A signs a direct electronic access agreement with Broker B before sending orders to Venue V under Broker B's membership.
 
@@ -338,7 +318,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** venue admission or membership agreement; CCP clearing membership agreement; direct electronic access agreement; third-party execution agreement; sponsored clearing or clearing agent agreement
 
-**Words people use:** “membership agreement” (Any); “DEA agreement” (EU); “NCM agreement” (listed markets)
+**Words people use:** “membership agreement” (Any); “DEA agreement” (EU)
 
 **Before using it, know:** Parties, governing rules or law, version and effective period; which arrangements it documents.
 
@@ -349,6 +329,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0108 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+
+### Access Onboarding
+
+*The steps the firm, or a client, goes through to get a new route into a venue or clearing house.*
+
+**Definition.** Process by which a party obtains a market access arrangement: choice of access model and category, application, the venue's, CCP's or intermediary's due diligence, legal documentation, meeting access requirements, connectivity set-up and conformance testing, static data and account set-up, and go-live; it ends when the arrangement is live or the application is withdrawn. Its steps are reported as events with dates.
+
+**Example.** To clear for clients at CCP Z, Broker B applies as a general clearing member, signs the admission documents, completes testing and goes live.
+
+**Not to be confused with.** [Client Relationship Lifecycle](../parties-and-roles/concepts.md#client-relationship-lifecycle): client onboarding, answered from the Client role a client holds toward the contracting entity for an offering, with its status, agreements and mapped accounts; access onboarding sets up a route into a venue or CCP.
+
+**Values (draft list):** application; due diligence; legal documentation; requirements met; connectivity and conformance testing; static and account set-up; go-live; withdrawn
+
+**Words people use:** “membership application” (Any); “market onboarding” (market-onboarding usage)
+
+**Before using it, know:** Holder, target venue or clearing service, access model and category.
+
+**Connected to:**
+
+- *establishes* [Market Access Arrangement](#market-access-arrangement) — Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in).
+- *must satisfy* [Access Requirement](#access-requirement)
+- *sets up* [Connectivity Route](#connectivity-route)
+
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Requirement
 

@@ -49,7 +49,7 @@ Define each relationship once in the relationship register. Include source/targe
 
 ## Labels and monetary semantics
 
-Aliases must be marked exact, contextual or ambiguous, with their scope; an ambiguous alias returns candidates, never a single concept. Concepts whose meaning is deferred carry the resolution flag `blocked-pending-decision`. Until concept fiches exist, aliases, flags, specialisations, required context and French labels are kept in [concept annotations](../ontology/concept-annotations.md). Commission, brokerage, fees and revenue are not global synonyms.
+Aliases must be marked exact, contextual or ambiguous, with their scope; an ambiguous alias returns candidates, never a single concept. A concept whose name is a word covering several concepts carries the resolution flag `blocked-pending-decision` (the token is kept for tooling); agents return its candidates and ask. Until concept fiches exist, aliases, flags, specialisations, required context and French labels are kept in [concept annotations](../ontology/concept-annotations.md). Commission, brokerage, fees and revenue are not global synonyms.
 
 Record debtor, creditor and service for a charge. Record payer/payee for a cash movement. A collecting party need not be the economic beneficiary. A source's positive/negative sign is not a business definition. Reversals must reference the original economic event and their own effect.
 

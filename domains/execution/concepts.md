@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Pre-trade Control Check](#pre-trade-control-check) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Client Execution](#client-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation) · [Execution Quality Assessment](#execution-quality-assessment) · [Market Conduct Alert](#market-conduct-alert) · [Post-trade Control Check](#post-trade-control-check)
+**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Client Execution](#client-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Pre-trade Control Check](#pre-trade-control-check) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation) · [Execution Quality Assessment](#execution-quality-assessment) · [Market Conduct Alert](#market-conduct-alert) · [Post-trade Control Check](#post-trade-control-check)
 
 ### Order
 
@@ -16,9 +16,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Execution: the order is the request; the execution is the fill that answers it, and one order can have many fills or none.
 
-**Breaks down into:** [Client Order](#client-order) (kind of), [Child Order](#child-order) (kind of), [Pre-trade Control Check](#pre-trade-control-check) (step in)
+**Breaks down into:** [Client Order](#client-order) (kind of), [Child Order](#child-order) (kind of)
 
 **Values (draft list):** order state: received; rejected; working; partly filled; filled; cancelled; expired (a cancel request is not a cancellation until the venue confirms it; when our record and the venue's differ, the venue's record prevails, see Source Record LD-C0205); trading capacity: agency; principal; riskless principal (vocabulary in the modelling guidelines)
+
+**Words people use:** “market order” (Execution)
 
 **Note.** Distinguish client-facing and venue-facing orders; care or algorithmic handling turns one client order into several venue orders. Alignment to verify: FIX order messages and status vocabulary. [01]
 
@@ -29,7 +31,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *has handling channel* [Order Handling Channel](#order-handling-channel) — Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed.
 - [Risk Limit](../risk/concepts.md#risk-limit) *applies to* Order — Kind pre-trade limit: before the order reaches the venue, or on entry at the venue. Moved 2026-11 from Pre-trade Limit.
 - Kill Switch Activation (retired) *cancels* Order — Kept for ID stability: Kill Switch Activation is deprecated (decision 28); kill switch practice is described in the risk-expert skill.
+- [Market Conduct Alert](#market-conduct-alert) *concerns* Order — The orders and executions the surveillance review flagged.
 - [Authorised Representative](../parties-and-roles/concepts.md#authorised-representative) *sends* Order
+- [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -55,9 +59,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is given by* [Client](../parties-and-roles/concepts.md#client)
 - *is received by* [Executing Broker](#executing-broker)
-- *has at each point in time a* [Order Handling Channel](#order-handling-channel)
-- *is worked through* [Child Order](#child-order)
-- *is filled by* [Client Execution](#client-execution)
+- [Child Order](#child-order) *is derived from* Client Order
+- [Client Execution](#client-execution) *fills* Client Order
 
 <sub>Instruction · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0117 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -73,7 +76,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Order](#order)
 
-**Words people use:** “slice” (algorithm usage); “venue order, market order” (when sent to a venue; 'market order' is ambiguous with the order type); “street-side order” (US usage)
+**Words people use:** “slice” (algorithm usage); “venue order” (when sent to a venue); “market order” (Execution); “street-side order” (US usage)
 
 **Before using it, know:** The parent order and the handling party; whether it went to a venue or to another broker; channel changes over time.
 
@@ -82,40 +85,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is derived from* [Client Order](#client-order)
 - *is entered on the venue by* [Trading Venue Member](#trading-venue-member)
 - *is submitted to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
-- *is filled by* [Venue Execution](#venue-execution)
 - *may be routed through* [Third-party Executing Member](#third-party-executing-member)
+- [Venue Execution](#venue-execution) *fills* Child Order
 
 <sub>Instruction · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0118 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
-
-### Pre-trade Control Check
-
-*An automatic check that stops an order going to the market if it breaks a limit.*
-
-**Definition.** Check applied to an order before it reaches the venue, by the executing broker's or venue member's order systems, or by the venue on entry, against one or more pre-trade limits (including a clearing limit applied before execution) and against the venue's own published order controls, with the outcome pass, reject or hold. It records the party that applied it and, for each limit or control, the party that set it. A rejected check stops one order; it is not a Limit Breach.
-
-**Example.** Client A's sponsored-access order for 5,000 lots is rejected because it exceeds the maximum order size set by Member W.
-
-**Not to be confused with.** Clearing Limit: the same limit set by a clearing member can be applied here before execution and again at take-up or submission acceptance after it; the check is the act of applying a limit to one order.
-
-**Step in:** [Order](#order)
-
-**Values (draft list):** outcome: pass; reject; hold for manual review · control checked: pre-trade limit; venue rule provision
-
-**Words people use:** “clearing member pre-execution credit control” (contextual); “pre-trade risk check, pre-trade risk limit” (Execution)
-
-**Before using it, know:** Who applied the check and, for each limit or control, who set it (executing broker, venue member, clearing member, venue), the limit kind and the regime that requires it.
-
-**Connected to:**
-
-- [Risk Limit](../risk/concepts.md#risk-limit) *is applied in* Pre-trade Control Check — Kind pre-trade limit. Moved 2026-11 from Pre-trade Limit.
-- *may apply* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision) — A venue's order controls published for all participants (for example a price band or a maximum order quantity).
-- [Post-trade Control Check](#post-trade-control-check) *is distinct from* Pre-trade Control Check — After versus before execution.
-- *may apply* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
-- *requires for direct market access or sponsored access orders a live* [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement)
-
-**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0119 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Order Handling Channel
 
@@ -127,14 +100,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Market Access Arrangement: that says what the client is allowed to do (for example use direct electronic access); the channel says how this particular order was actually handled.
 
-**Words people use:** “DMA” (ambiguous: also any low-touch electronic flow)
+**Words people use:** “DMA” (Execution)
 
 **Connected to:**
 
 - [Order](#order) *has handling channel* Order Handling Channel — Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed.
 - [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *is available through* Order Handling Channel
 - [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) *is the standing permission behind orders on the channels direct market access and sponsored access* Order Handling Channel
-- [Client Order](#client-order) *has at each point in time a* Order Handling Channel
 
 <sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0061 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -142,7 +114,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.*
 
-**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue or by the venue's registration of a privately negotiated trade under its rules (such as a block trade or an exchange for related position). An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
+**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue, by the venue's registration of a privately negotiated trade under its rules (such as a block trade or an exchange for related position) or, for an OTC trade, by bilateral agreement off venue. An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
 
 **Example.** Executing Broker X's child order for 50 lots is filled in two pieces of 20 and 30 lots on Venue V: two executions.
 
@@ -150,7 +122,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
 
-**Breaks down into:** [Venue Execution](#venue-execution) (kind of), [Client Execution](#client-execution) (kind of), [Block Trade](#block-trade) (kind of), [Exchange for Related Position](#exchange-for-related-position) (kind of), [Strategy Leg Execution](#strategy-leg-execution) (kind of)
+**Breaks down into:** [Venue Execution](#venue-execution) (kind of), [Client Execution](#client-execution) (kind of)
 
 **Values (draft list):** execution method: matching on a venue (order book or request for quote); registration on a venue of a privately negotiated trade (block trade, exchange for related position, other venue-defined types); bilateral off-venue; trading capacity: agency; principal; riskless principal
 
@@ -163,12 +135,18 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Order](#order) *fulfilled by* Execution — An order can have zero or multiple fills, directly or through derived child orders; cancellations and partial execution matter.
 - *contributes to* [Trade](#trade) — Do not assume a universal one-to-one fill/trade representation.
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — When applicable; qualify by execution method: for privately negotiated trades (block, exchange for related position) the venue registers rather than matches; distinguish execution from reporting.
+- [Allocation](#allocation) *allocates* Execution — State allocated quantity, source object and process scope.
+- [Average Price Group](#average-price-group) *groups* Execution — Eligibility, weighting, rounding and resulting records depend on context.
+- [Allocation Instruction](#allocation-instruction) *references* Execution — The executions or average-price group whose quantity is split.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Execution — The chargeable event; periodic charges arise from a period rather than an event.
 - Execution Error (retired) *concerns* Execution — Kept for ID stability: Execution Error is deprecated (decision 28); a “refers to the original” link links Execution Correction to the original execution.
 - [Execution Quality Assessment](#execution-quality-assessment) *reviews* Execution — Over a period, against the execution policy.
+- [Market Conduct Alert](#market-conduct-alert) *concerns* Execution — The orders and executions the surveillance review flagged.
+- [Post-trade Control Check](#post-trade-control-check) *checks* Execution — After execution; it cannot stop the order.
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *is executed as one execution per leg* Execution
 - [Execution Correction](#execution-correction) *refers to the original* Execution
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -186,7 +164,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Execution](#execution)
 
-**Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (ambiguous)
+**Breaks down into:** [Block Trade](#block-trade) (kind of), [Exchange for Related Position](#exchange-for-related-position) (kind of), [Strategy Leg Execution](#strategy-leg-execution) (kind of)
+
+**Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (Any); “execution report” (Messages, not the event)
 
 **Before using it, know:** Venue, entering member, venue identifiers (unique only per venue and session), execution timestamp and the trade date assigned by the venue calendar.
 
@@ -194,57 +174,27 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *fills* [Child Order](#child-order)
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
-- *gives rise to* [Executed Trade](#executed-trade)
 - *can give rise to* [Exchange Fee Charge](../fees-revenue-and-contribution/concepts.md#exchange-fee-charge)
 - [Client Execution](#client-execution) *reflects one or more* Venue Execution
-- [Strategy Leg Execution](#strategy-leg-execution) *is produced with* Venue Execution
+- [Executed Trade](#executed-trade) *is formed by* Venue Execution
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0120 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
-### Client Execution
-
-*A fill as the broker reports it to the client.*
-
-**Definition.** Execution reported by the executing broker to the client against the client order, for a quantity and price that reflect one or more venue executions, at their own prices or at an average price; it is the execution on which client execution fees and client confirmations are based.
-
-**Example.** Executing Broker X reports to Client A one fill of 300 lots at the average price of seven venue fills.
-
-**Not to be confused with.** Venue Execution: the client execution faces the client and can combine several venue fills; Allocation Line: the client execution is not yet split across accounts.
-
-**Kind of:** [Execution](#execution)
-
-**Words people use:** “fill, client fill” (client-facing usage); “execution report” (message, not the event)
-
-**Before using it, know:** Client order; underlying venue executions; the order handling channel of the client order at the time of each underlying venue execution; the broker's trading capacity.
-
-**Connected to:**
-
-- *fills* [Client Order](#client-order)
-- *reflects one or more* [Venue Execution](#venue-execution)
-- *may be priced through* [Average Price Group](#average-price-group)
-- *is the basis of* [Client Execution Fee](../fees-revenue-and-contribution/concepts.md#client-execution-fee)
-- *is split by* [Allocation](#allocation)
-- [Trade Confirmation](#trade-confirmation) *confirms* Client Execution — One execution, or the allocations made from it.
-
-**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0121 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
-
 ### Block Trade
 
 *A large trade agreed privately between two parties and then registered on the venue under special rules.*
 
-**Definition.** Execution of a privately negotiated trade at or above a venue's minimum size for the contract, agreed away from the order book and registered on the venue under its block trade rules (price conditions, reporting window, eligible participants); it is then cleared like any other listed trade.
+**Definition.** Venue Execution of a privately negotiated trade at or above a venue's minimum size for the contract, agreed away from the order book and registered on the venue under its block trade rules (price conditions, reporting window, eligible participants); it is then cleared like any other listed trade.
 
 **Example.** Executing Broker X arranges a 1,000-lot block in an index future between Client A and Client B and registers it on Venue V within the reporting window.
 
 **Not to be confused with.** Large-in-scale treatment, which is a transparency waiver or deferral under trading regulation, and a bunched order, which is an order placed for several accounts for later allocation.
 
-**Kind of:** [Execution](#execution)
+**Kind of:** [Venue Execution](#venue-execution)
 
-**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage, ambiguous)
+**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage)
 
 **Before using it, know:** Venue, contract and the venue's block rules in force at the trade date; trading capacity of the arranging broker.
 
@@ -263,17 +213,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.*
 
-**Definition.** Execution of a privately negotiated exchange of a listed futures or options position for an opposite related position in another instrument (cash, OTC or physical), registered on the venue under its rules; the related position is a separate trade or holding outside the venue that must exist and be documented. Eligibility, minimum size and reporting window are set by the venue's rules for the contract.
+**Definition.** Venue Execution of a privately negotiated exchange of a listed futures or options position for an opposite related position in another instrument (cash, OTC or physical), registered on the venue under its rules; the related position is a separate trade or holding outside the venue that must exist and be documented. Eligibility, minimum size and reporting window are set by the venue's rules for the contract.
 
 **Example.** Client A sells 200 lots of a bond future to Executing Broker X and at the same time buys the matching bonds from X; the futures leg is registered on Venue V as an exchange for physical.
 
 **Not to be confused with.** Block Trade: a block has no related position and needs a minimum size; an exchange for related position needs a genuine related position, usually without a minimum size.
 
-**Kind of:** [Execution](#execution)
+**Kind of:** [Venue Execution](#venue-execution)
 
 **Values (draft list):** exchange for physical; exchange for swap; exchange of options for options; other venue-defined related-position types
 
-**Words people use:** “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (desk usage, ambiguous)
+**Words people use:** “off-book trade” (EU venue usage); “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (Desk usage)
 
 **Before using it, know:** Venue, contract, related-position type and the venue's rules in force at the trade date; who holds the related leg.
 
@@ -281,7 +231,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is registered on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
-- *is linked to the trade in the related position which is not a listed trade* [Trade](#trade)
+- *is linked to the trade in the related position which is not a listed trade* [Trade](#trade) — Only where the related position is an OTC derivative trade; a cash or physical related position is not a Trade.
 
 **Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -291,13 +241,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The fill in one leg contract that results when a spread or option combination is filled.*
 
-**Definition.** Execution of one leg of a listed strategy, produced by the venue when a strategy order is filled, in the leg's own instrument with a leg price assigned under the venue's rules; allocation, give-up and clearing usually operate on leg executions, not on the strategy.
+**Definition.** Venue Execution of one leg of a listed strategy, produced by the venue when a strategy order is filled, in the leg's own instrument with a leg price assigned under the venue's rules; allocation, give-up and clearing usually operate on leg executions, not on the strategy.
 
 **Example.** Client A's calendar spread fills for 100 lots on Venue V; the venue produces a buy of 100 March futures and a sale of 100 June futures, each with its own price.
 
 **Not to be confused with.** Venue Execution of a single instrument: a leg execution exists only because a strategy was filled, and its price is assigned by venue rules rather than matched alone.
 
-**Kind of:** [Execution](#execution)
+**Kind of:** [Venue Execution](#venue-execution)
 
 **Words people use:** “leg fill” (desk usage)
 
@@ -305,13 +255,41 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is produced with* [Venue Execution](#venue-execution)
 - *is in the leg* [Instrument](../instruments-venues-and-calendars/concepts.md#instrument)
 - *is usually allocated per leg by* [Allocation](#allocation)
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0124 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+
+### Client Execution
+
+*A fill as the broker reports it to the client.*
+
+**Definition.** Execution reported by the executing broker to the client against the client order, for a quantity and price that reflect one or more venue executions, at their own prices or at an average price; it is the execution on which client execution fees and client confirmations are based.
+
+**Example.** Executing Broker X reports to Client A one fill of 300 lots at the average price of seven venue fills.
+
+**Not to be confused with.** Venue Execution: the client execution faces the client and can combine several venue fills; Allocation Line: the client execution is not yet split across accounts.
+
+**Kind of:** [Execution](#execution)
+
+**Words people use:** “fill, client fill” (client-facing usage); “execution report” (Messages, not the event)
+
+**Before using it, know:** Client order; underlying venue executions; the order handling channel of the client order at the time of each underlying venue execution; the broker's trading capacity.
+
+**Connected to:**
+
+- *fills* [Client Order](#client-order)
+- *reflects one or more* [Venue Execution](#venue-execution)
+- *may be priced through* [Average Price Group](#average-price-group)
+- *is the basis of* [Client Execution Fee](../fees-revenue-and-contribution/concepts.md#client-execution-fee)
+- *is split by* [Allocation](#allocation)
+- [Trade Confirmation](#trade-confirmation) *confirms* Client Execution — One execution, or the allocations made from it.
+
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0121 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Trade
 
@@ -325,7 +303,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Executed Trade](#executed-trade) (kind of), [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade) (kind of), [Client Back-to-Back Trade](../clearing-services-and-accounts/concepts.md#client-back-to-back-trade) (kind of)
 
-**Words people use:** “alpha trade” (OTC clearing)
+**Words people use:** “contract, OTC contract” (Any)
 
 **Note.** One pair of counterparties per trade; clearing, compression and porting create successor trades linked by a “succeeds” link, never mutating the predecessor. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06]
 
@@ -334,17 +312,23 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Execution](#execution) *contributes to* Trade — Do not assume a universal one-to-one fill/trade representation.
+- [Allocation](#allocation) *allocates* Trade — State allocated quantity, source object and process scope.
+- [Average Price Group](#average-price-group) *groups* Trade — Eligibility, weighting, rounding and resulting records depend on context.
 - [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *concerns* Trade — Carry quantity, counterparties and lifecycle history.
 - [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) *concerns* Trade — Specify service, acceptance criteria and time.
 - [Novation](../clearing-give-up-and-acceptance/concepts.md#novation) *transforms* Trade — Preserve predecessor and successor obligations/trades with directional lineage.
 - [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) *concerns* Trade — Or an allocated quantity of it; designation of a member is not its acceptance.
 - [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) *concerns* Trade — Interposition creates the CCP-facing trades; under novation the predecessor is extinguished.
 - *succeeds* [Trade](#trade) — Generic directional lineage qualified by the deriving event (interposition, allocation, compression, transfer, porting, bilateral novation); a “transforms” link remains the novation-specific case. No cardinality asserted.
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Trade — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Trade — The chargeable event; periodic charges arise from a period rather than an event.
 - [Cashflow Schedule](../post-trade-operations/concepts.md#cashflow-schedule) *is derived from* Trade — Its economic terms and the conventions they reference; OTC trades only.
-- [Exchange for Related Position](#exchange-for-related-position) *is linked to the trade in the related position which is not a listed trade* Trade
+- [Post-trade Control Check](#post-trade-control-check) *checks* Trade — After execution; it cannot stop the order.
+- [Exchange for Related Position](#exchange-for-related-position) *is linked to the trade in the related position which is not a listed trade* Trade — Only where the related position is an OTC derivative trade; a cash or physical related position is not a Trade.
 - [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) *concerns a quantity of* Trade
 - [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) *concerns* Trade
 - [Clearing Obligation](../regulation-and-rule-changes/concepts.md#clearing-obligation) *applies to* Trade
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Trade
 - [Trade Amendment](../post-trade-operations/concepts.md#trade-amendment) *changes or ends* Trade
 - [Option Premium](../post-trade-operations/concepts.md#option-premium) *is owed on* Trade — The option trade.
@@ -357,7 +341,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The trade as it exists right after execution, before the CCP steps in.*
 
-**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two parties on the venue or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Where the clearing service's rules provide for open offer, it exists only as the record of what was matched, and the CCP-facing trades arise at matching. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
+**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two executing parties, on a venue or, for an OTC trade submitted for clearing, bilaterally, or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Where the clearing service's rules provide for open offer, it exists only as the record of what was matched, and the CCP-facing trades arise at matching. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
 
 **Example.** Client A's buy order is matched on Venue V against Member Q; at a CCP that novates at registration, the executed trade between Executing Broker X and Member Q exists until CCP Z registers it.
 
@@ -365,7 +349,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](#trade)
 
-**Words people use:** “pre-clearing trade” (any); “alpha trade” (OTC clearing usage); “matched trade” (venue usage)
+**Words people use:** “exchange trade” (Any); “off-book trade” (EU venue usage); “pre-clearing trade” (any); “alpha trade” (OTC clearing usage); “matched trade” (venue usage)
 
 **Before using it, know:** Counterparty view (member side or client side) and the trading capacity of the broker; on listed markets the pre-clearing tier is often very short-lived.
 
@@ -392,11 +376,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Average Price Residual](#average-price-residual) (part of)
 
-**Note.** Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals: proposed as separately identifiable amounts, pending Finance and Operations (open question). [01]
+**Note.** Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals are Average Price Residuals; their treatment is open question 4. [01]
 
 **Connected to:**
 
 - *groups* [Execution](#execution), [Trade](#trade) — Eligibility, weighting, rounding and resulting records depend on context.
+- [Allocation Instruction](#allocation-instruction) *references* Average Price Group — The executions or average-price group whose quantity is split.
 - [Client Execution](#client-execution) *may be priced through* Average Price Group
 
 <sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0021 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
@@ -435,7 +420,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** form: standing (agreed in advance for a defined scope of activity and effective period, applied to every matching execution unless replaced); with the order before execution (clearing designation); after execution
 
-**Words people use:** “standing instruction, SSI-style allocation” (desk usage, ambiguous with settlement instructions); “default allocation” (any)
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “default allocation” (any)
 
 **Before using it, know:** Its form (standing, with the order, after execution); for a standing instruction, its scope, effective period and who may override it; the version in force at the execution time.
 
@@ -465,6 +450,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Allocation Line](#allocation-line) (part of)
 
+**Words people use:** “allocation” (Any)
+
 **Note.** Allocation to an account carried by another clearing member initiates a give-up; otherwise it is internal. Averaging groups and allocation distributes; they are chained but distinct. [01]
 
 **Connected to:**
@@ -473,6 +460,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *targets* [Account](../parties-and-roles/concepts.md#account) — Target account does not by itself establish legal ownership.
 - [Allocation Instruction](#allocation-instruction) *instructs* Allocation — Versions are kept; the deadline is a Cut-off.
 - *may initiate* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) — Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Allocation — A step of the process or obligation concerned; versioned by supersession.
 - [Client Account](../parties-and-roles/concepts.md#client-account) *is targeted by* Allocation
 - [Client Execution](#client-execution) *is split by* Allocation
 - [Strategy Leg Execution](#strategy-leg-execution) *is usually allocated per leg by* Allocation
@@ -495,14 +483,14 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** route: internal; give-up; allocation status: pending; booked; amended; cancelled
 
-**Words people use:** “allocation, alloc” (desk usage); “booking line” (middle office usage)
+**Words people use:** “alloc” (desk usage); “booking line” (middle office usage); “allocation” (Any)
 
 **Before using it, know:** Source execution or average price group, target account and its clearing member, route and status, and the version of the instruction applied.
 
 **Connected to:**
 
 - *targets* [Account](../parties-and-roles/concepts.md#account)
-- *gives rise to when routed to another clearing member* [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line)
+- *gives rise to* [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) — When the allocation line is routed to another clearing member; exactly one give-up line per allocation line routed. Relabelled 2026-12-01 (decision 37; was gives_rise_to_when_routed_to_another_clearing_member).
 - *must be completed by* [Cut-off](../post-trade-operations/concepts.md#cut-off)
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -529,10 +517,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Error Position](../risk/concepts.md#error-position) *is held by* Executing Broker — Or by the third-party executing member responsible; not a client account.
 - [Unaccepted Give-up Exposure](../risk/concepts.md#unaccepted-give-up-exposure) *observed by* Executing Broker — Where it is not the giving clearing member.
-- [Third-Party Execution Arrangement](../service-offering-and-market-access/concepts.md#third-party-execution-arrangement) *lets the firm act as the client s executing broker while another party is the venue member so it never implies* Executing Broker
+- [Introducing Broker](../parties-and-roles/concepts.md#introducing-broker) *transmits orders to* Executing Broker — Without executing or clearing them itself.
 - [Client Order](#client-order) *is received by* Executing Broker
 - [Third-party Executing Member](#third-party-executing-member) *acts for* Executing Broker
-- [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) *clears for* Executing Broker
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -558,9 +545,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *admitted to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — Qualify by membership category and effective period; venue membership does not imply clearing membership.
 - [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *is held together with* Trading Venue Member
-- [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) *is granted by the client s* Trading Venue Member
-- [Third-Party Execution Arrangement](../service-offering-and-market-access/concepts.md#third-party-execution-arrangement) *is intermediated by the venue member role of* Trading Venue Member
+- [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) *is granted by* Trading Venue Member — The client's venue member, which provides the direct electronic access. Relabelled 2026-12-01 (decision 37; was is_granted_by_the_client_s).
 - [Child Order](#child-order) *is entered on the venue by* Trading Venue Member
+- [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) *clears for* Trading Venue Member — The venue member that executed the trade. Corrected 2026-12-01 (decision 37; was Executing Broker).
 - [Fee Incentive Programme](../fees-revenue-and-contribution/concepts.md#fee-incentive-programme) *is joined by* Trading Venue Member
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -579,7 +566,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trading Venue Member](#trading-venue-member)
 
-**Words people use:** “third-party broker, executing agent” (desk usage); “sub-broker” (any, ambiguous)
+**Words people use:** “third-party broker, executing agent” (desk usage); “sub-broker” (Any)
 
 **Before using it, know:** Venue, membership category and effective period; never inferred from execution activity.
 
@@ -595,6 +582,35 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0130 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
+### Pre-trade Control Check
+
+*An automatic check that stops an order going to the market if it breaks a limit.*
+
+**Definition.** Check applied to an order before it reaches the venue, by the executing broker's or venue member's order systems, or by the venue on entry, against one or more pre-trade limits (including a clearing limit applied before execution) and against the venue's own published order controls, with the outcome pass, reject or hold. It records the party that applied it and, for each limit or control, the party that set it. A rejected check stops one order; it is not a Limit Breach.
+
+**Example.** Client A's sponsored-access order for 5,000 lots is rejected because it exceeds the maximum order size set by Member W.
+
+**Not to be confused with.** Clearing Limit: the same limit set by a clearing member can be applied here before execution and again at take-up or submission acceptance after it; the check is the act of applying a limit to one order.
+
+**Values (draft list):** outcome: pass; reject; hold for manual review · control checked: pre-trade limit; venue rule provision
+
+**Words people use:** “clearing member pre-execution credit control” (contextual); “pre-trade risk check, pre-trade risk limit” (Execution)
+
+**Before using it, know:** Who applied the check and, for each limit or control, who set it (executing broker, venue member, clearing member, venue), the limit kind and the regime that requires it.
+
+**Connected to:**
+
+- [Risk Limit](../risk/concepts.md#risk-limit) *is applied in* Pre-trade Control Check — Kind pre-trade limit. Moved 2026-11 from Pre-trade Limit.
+- *may apply* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision) — A venue's order controls published for all participants (for example a price band or a maximum order quantity).
+- [Post-trade Control Check](#post-trade-control-check) *is distinct from* Pre-trade Control Check — After versus before execution.
+- *applies to* [Order](#order) — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
+- *may apply* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
+- *requires for direct market access or sponsored access orders a live* [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement)
+
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0119 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+
 ### Execution Correction
 
 *A later fix or cancellation of a fill, recorded as a new event that points back to the original.*
@@ -609,7 +625,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** cancellation (bust); price adjustment; quantity correction; correction of non-economic details · cause: execution error, with responsible party (executing broker; third-party executing member; client on direct electronic access; venue)
 
-**Words people use:** “trade bust, busted trade” (venue usage); “error trade” (Execution); “cancel and correct” (desk usage); “fat finger” (Execution)
+**Words people use:** “trade bust, busted trade” (venue usage); “error trade” (Execution); “cancel and correct” (desk usage); “trade correction” (Any); “fat finger” (Execution)
 
 **Before using it, know:** Who initiated it (venue, member, broker), on which side (venue-facing or client-facing), and its effect on allocations and give-ups already made.
 
@@ -625,9 +641,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The message that confirms to a client what was executed for it, at what price and cost.*
 
-**Definition.** Notice sent by an executing broker, or by a clearing broker for trades it clears, to a client confirming the details of one client execution, or of the allocations made from it: contract, side, quantity, price or average price, trade date, account, venue where required, and the fees and commissions charged, within the time and with the content that the applicable rules and the client agreement require (to verify per regime). It confirms what has been executed; it does not register the trade for clearing. Confirmation between the parties of a cleared OTC trade is outside this concept.
+**Definition.** Notice sent by an executing broker, or by a clearing broker for trades it clears, to a client confirming the details of one client execution, or of the allocations made from it: contract, side, quantity, price or average price, trade date, account, venue where required, and the fee charges, within the time and with the content that the applicable rules and the client agreement require (to verify per regime). It confirms what has been executed; it does not register the trade for clearing. Confirmation between the parties of a cleared OTC trade is outside this concept.
 
-**Example.** After Client A's order is filled on Exchange X, Broker B sends it a confirmation with quantity, average price and commission.
+**Example.** After Client A's order is filled on Venue V, Executing Broker X sends it a confirmation with quantity, average price and the client execution fee.
 
 **Not to be confused with.** Client Statement: the confirmation covers one execution or allocation; the statement covers the account for a day or a month.
 
@@ -664,7 +680,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *reviews* [Execution](#execution) — Over a period, against the execution policy.
 
-<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0258 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0258 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Market Conduct Alert
 
@@ -687,7 +703,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Order](#order), [Execution](#execution) — The orders and executions the surveillance review flagged.
 - *may lead to* [Regulatory Report](../regulation-and-rule-changes/concepts.md#regulatory-report) — A suspicious order report to the authority, where the outcome is to report.
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0259 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0259 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Post-trade Control Check
 
@@ -708,4 +724,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *checks* [Execution](#execution), [Trade](#trade) — After execution; it cannot stop the order.
 - *is distinct from* [Pre-trade Control Check](#pre-trade-control-check) — After versus before execution.
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0276 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0276 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>

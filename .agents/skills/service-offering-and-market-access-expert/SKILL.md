@@ -13,7 +13,7 @@ In scope (the product development lead approves these):
 - **Service Offering**: a defined service a provider makes available to clients: its service kind, product scope, the venues or clearing services it relies on, handling channels and client segments.
 - **Market Access Arrangement**: the access relationship by which one party can execute on one trading venue or clear in one clearing service, with its access model, any intermediary, a status and an effective period.
 - The level-2 layer below them: service kind, service component, offering coverage line, offering eligibility criterion; access agreement, access status, access onboarding, access requirement, connectivity route; and the access kinds with their own rules (direct electronic access, third-party execution, non-clearing member, sponsored clearing, indirect clearing).
-- Knowledge layers: load layer 0 and 1 concepts for any service offering or market access question; open layer 2 cards (for example service component, offering coverage line, access agreement, access onboarding, direct electronic access arrangement, third-party execution arrangement) only when the question names them; look up layer 3 (offering eligibility criterion, access requirement, connectivity route) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any service offering or market access question; open layer 2 cards (for example service component, access agreement, access onboarding, direct electronic access arrangement, third-party execution arrangement) only when the question names them; look up layer 3 (offering eligibility criterion, access requirement, connectivity route) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Shown here for comment, approved elsewhere:
 - **Parties and roles**: Client, Commercial Group, membership category, non-clearing member, sponsored clearing participant, indirect client, contracting entity. An arrangement *confers* a role; the role is approved there.
@@ -97,7 +97,7 @@ Every standard alignment stays "to verify" until checked against the published t
 
 ## 7. How to propose a change in this repository
 
-- Every definition is Draft. Say whether a change is a clarification (same meaning, better words) or a meaning change (scope, type, identity or rule). Meaning changes go to the sponsor and are flagged, never hidden.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Say whether a change is a clarification (same meaning, better words) or a meaning change (scope, type, identity or rule). Meaning changes go to the sponsor and are flagged, never hidden.
 - Respect the phase gates: Phase 2 concept development only. No metric formulas, no physical or source mappings, no worked question-to-answer demonstrations. Enumerations are values of a concept, not new concepts.
 - Never invent concept, relationship or ambiguity IDs. Refer to existing concepts by their ID in machine fields and by name in human text. Give new concepts a temporary key; the Ontology Lead assigns IDs.
 - Reuse before creating. If another domain is the natural owner, send a suggestion to that domain.
@@ -105,17 +105,17 @@ Every standard alignment stays "to verify" until checked against the published t
 - How the firm actually works goes into company questions, never into definitions. Questions must not presume answers.
 - Record every change in the change log through the Ontology Lead.
 
-## 8. Level-2 map of this domain (Draft proposals, names only)
+## 8. Level-2 map of this domain
 
 Under Service Offering:
-- **Service Kind**: execution-only, clearing-only, execute-and-clear, or a related post-trade service on its own. One per offering.
+- **Service kind** (a value of Service Offering, not a concept): execution-only, clearing-only, execute-and-clear, or a related post-trade service on its own. One per offering.
 - **Service Component**: a building block that can be documented, priced or withdrawn on its own (average pricing, take-up of trades given in, delegated reporting).
 - **Offering Coverage Line**: one "what, where, through which route" entry of an offering, with its own status. This is where "covered" is answered.
 - **Offering Eligibility Criterion**: the firm's own rule for which clients may receive an offering (a kind of rule provision of the firm).
 
 Under Market Access Arrangement:
 - **Access Agreement**: a document behind a route (admission, direct electronic access agreement, order-routing agreement, non-clearing member agreement, sponsorship or clearing agent agreement). Give-up and client clearing agreements keep their own concepts.
-- **Access Status**: planned, applied, approved not yet live, live, restricted, suspended, termination notified, terminated, unknown.
+- **Access status** (an attribute of Market Access Arrangement, not a concept): planned, applied, approved not yet live, live, restricted, suspended, termination notified, terminated, unknown.
 - **Access Onboarding**: the steps from choosing a route to go-live.
 - **Access Requirement**: what a venue, CCP, regulator or intermediary demands before granting or keeping a route (a kind of rule provision).
 - **Connectivity Route**: the technical line used to reach the venue or CCP.

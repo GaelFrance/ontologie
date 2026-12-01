@@ -31,6 +31,8 @@ Boundaries with neighbouring domains:
 - **Instruments, venues and calendars** owns contract specifications (premium-style or futures-style option settlement drives variation margin) and business calendars (call deadlines are expressed against them).
 - Margin under the uncleared bilateral margin rules is **out of scope** and must never resolve to a concept here.
 
+Also primary here: the client statement measures Account Equity, Open Trade Equity, Account Cash Balance and Position Valuation.
+
 ## 2. Distinctions an expert never blurs
 
 1. **Requirement, call, collateral, movement.** The requirement is an amount owed in principle; the call is the demand for the uncovered part; collateral is what is held; the movement is the observed transfer. Four objects, four identities, four timestamps.
@@ -131,7 +133,7 @@ Tier (provider and taker), account and account type, clearing service, component
 
 ## 10. How to propose a change in this repository
 
-- Definitions stay **Draft**. Say whether a change is a clarification (same meaning) or a meaning change (scope, type or rule changes); meaning changes go to the sponsor, never hidden.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Say whether a change is a clarification (same meaning) or a meaning change (scope, type or rule changes); meaning changes go to the sponsor, never hidden.
 - Respect the **phase gates**: no metric formulas, calculations, physical or source mappings, or worked question-and-answer demonstrations. Classification values are values of a concept, not new concepts, until Phase 3.
 - **Never invent IDs.** Refer to existing concepts by their ID in machine fields only; give new concepts a temporary key; the Ontology Lead assigns IDs.
 - **Confidentiality.** No employer name, internal systems, team jargon, clients, thresholds, rates or internal facts. Use Client A, Clearing Broker Y, CCP Z. Firm practice belongs in the company questions, answered outside the repository.

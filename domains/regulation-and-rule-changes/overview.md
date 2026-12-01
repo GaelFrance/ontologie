@@ -34,4 +34,4 @@ Separately, regimes give statuses: a CCP is recognised, a venue is a regulated m
 
 ## What is deliberately elsewhere
 
-Contract specifications, calendars, cut-offs, margin models, eligibility lists, fee schedules, segregation models and account types are defined in their own domains; this domain only records that a rule change touches them. Which rules apply to the firm and its clients, its own procedures and its impact assessments are internal and never written in the shared ontology. Regulatory reporting is not yet developed.
+Contract specifications, calendars, cut-offs, margin models, eligibility lists, fee schedules, segregation models and account types are defined in their own domains; this domain only records that a rule change touches them. Which rules apply to the firm and its clients, its own procedures and its impact assessments are internal and never written in the shared ontology. Regulatory reporting is covered only at the level of who must report (Regulatory Reporting Role) and the report sent (Regulatory Report); report content and fields are out of scope.

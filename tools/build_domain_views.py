@@ -28,9 +28,14 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "domains"
 ID = r"LD-[CRA]\d{4}"
 CID = r"LD-C\d{4}"
-MEANING_CHANGED = {"LD-C0003", "LD-C0013", "LD-C0014", "LD-C0022", "LD-C0023", "LD-C0047",
-                   "LD-C0001", "LD-C0005", "LD-C0009", "LD-C0020", "LD-C0026", "LD-C0031", "LD-C0038",
-                   "LD-C0045", "LD-C0059", "LD-C0060", "LD-C0064", "LD-C0065", "LD-C0068", "LD-C0069"}
+# Concepts whose meaning changed in 2026-11, with the decision that accepted the change.
+MEANING_CHANGED = {**{i: 6 for i in ("LD-C0003", "LD-C0013", "LD-C0014", "LD-C0022", "LD-C0023", "LD-C0047")},
+                   **{i: 16 for i in ("LD-C0001", "LD-C0005", "LD-C0009", "LD-C0020", "LD-C0026", "LD-C0038",
+                                      "LD-C0045", "LD-C0059", "LD-C0060", "LD-C0064", "LD-C0065", "LD-C0068",
+                                      "LD-C0069")},
+                   "LD-C0031": 20}
+# Concepts added by decision 31 (backlog promotion, 2026-12-01) rather than in a review round.
+ADDED_BY_DECISION_31 = {f"LD-C{n:04d}" for n in range(255, 277)}
 CANONICAL_IN_DOMAIN = {"overview.md", "company-questions.md"}
 GENERATED_IN_DOMAIN = {"README.md", "concepts.md", "review.md"}
 EMPTY = (None, "", "—", "-")
@@ -287,7 +292,7 @@ def concept_card(ctx, i, page):
     short = ctx.summary(i, "In short")
     if short:
         out += [f"*{ctx.human(short)}*", ""]
-    flag = " — *meaning changed in 2026-11, accepted by decision 16*" if i in MEANING_CHANGED else ""
+    flag = f" — *meaning changed in 2026-11, accepted by decision {MEANING_CHANGED[i]}*" if i in MEANING_CHANGED else ""
     out += [f"**Definition.** {ctx.human(c['Working business definition'], page, links=True)}{flag}", ""]
     for field, label in (("Example", "Example"), ("Not to be confused with", "Not to be confused with")):
         v = ctx.summary(i, field)
@@ -314,20 +319,24 @@ def concept_card(ctx, i, page):
         out += [f"**Before using it, know:** {ctx.human(ctx.d['context'][i])}", ""]
     if i in ctx.d["flags"]:
         out += [f"**Caution.** {ctx.human(ctx.d['flags'][i].get('Behaviour expected from agents', ''))}", ""]
-    rl = [r for r in ctx.d["rels"] if r.get("Source concept") == i or r.get("Target concept") == i]
+    def ends(text):
+        return re.findall(CID, text or "")
+    # A relationship with several endpoints ("A / B") is shown on each endpoint's card.
+    rl = [r for r in ctx.d["rels"] if i in ends(r.get("Source concept")) or i in ends(r.get("Target concept"))]
     rl = [r for r in rl if r.get("Relation") not in {"is_a"} | STRUCTURE]
     rl = [r for r in rl if not r.get("Meaning and conditions", "").startswith("Deprecated")]
     if rl:
         out += ["**Connected to:**", ""]
-        outgoing = {o for r in rl if r.get("Source concept") == i for o in re.findall(CID, r.get("Target concept", ""))}
+        outgoing = {o for r in rl if i in ends(r.get("Source concept")) for o in ends(r.get("Target concept"))}
         for r in rl:
             rel = r["Relation"].replace("_", " ")
             src, tgt = r.get("Source concept"), r.get("Target concept")
-            other_ids = re.findall(CID, tgt if src == i else src)
-            if src != i and set(other_ids) <= outgoing:
+            is_src = i in ends(src)
+            other_ids = [o for o in ends(tgt if is_src else src) if o != i] or ends(tgt if is_src else src)
+            if not is_src and set(other_ids) <= outgoing:
                 continue
-            others = ", ".join(ctx.link(o, page) for o in other_ids) or ctx.human(tgt if src == i else src)
-            phrase = f"*{rel}* {others}" if src == i else f"{others} *{rel}* {name}"
+            others = ", ".join(ctx.link(o, page) for o in other_ids) or ctx.human(tgt if is_src else src)
+            phrase = f"*{rel}* {others}" if is_src else f"{others} *{rel}* {name}"
             cond = ctx.human(r.get("Meaning and conditions", ""))
             out.append(f"- {phrase}" + (f" — {cond}" if cond not in EMPTY else ""))
         out.append("")
@@ -341,7 +350,8 @@ def concept_card(ctx, i, page):
     layer = f" · layer {layer} ({LAYERS.get(layer, '?')})" if layer else ""
     st = status(ctx, i)
     note = "may confirm or reopen" if st != "Draft" else "not yet approved"
-    out += [f"<sub>{c['Proposed type']}{layer} · added in review round {level} · {st} · reference {i}"
+    added = "added on 2026-12-01 (decision 31)" if i in ADDED_BY_DECISION_31 else f"added in review round {level}"
+    out += [f"<sub>{c['Proposed type']}{layer} · {added} · {st} · reference {i}"
             + (f" · accountable owner: the {owner['Owner role']} ({note})" if owner else "") + "</sub>", ""]
     return out
 
@@ -458,7 +468,8 @@ def render_review(ctx, dom):
     for i in primary:
         c = ctx.c[i]
         flag = " ⚠️ *meaning changed 2026-11*" if i in MEANING_CHANGED else ""
-        tags = (["added in round 2"] if c.get("Level", "1") == "2" else []) + \
+        tags = (["added by decision 31"] if i in ADDED_BY_DECISION_31 else
+                ["added in round 2"] if c.get("Level", "1") == "2" else []) + \
             ([f"layer {ctx.d['layers'][i]}"] if i in ctx.d["layers"] else [])
         lvl = f" *({' · '.join(tags)})*" if tags else ""
         out.append(f"| **{ctx.link(i, page).replace('](#', '](concepts.md#')}**{lvl} | {ctx.human(c['Working business definition'])}{flag} | |")
