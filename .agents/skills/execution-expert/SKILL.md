@@ -100,7 +100,7 @@ For each definition, check and write *OK*, *Clarify* or *Meaning change*:
 3. Child orders derived and sent to one or more venues, directly or through a third-party executing member.
 4. Venue executions, by matching, or a block trade or exchange for related position agreed privately and then registered on the venue (agreement and registration times kept distinct).
 5. Strategy fills split into leg executions by the venue.
-6. Executed trade at the pre-clearing tier; the venue sends it for registration to the executing clearing member, or to a clearing member designated on the order.
+6. Registration for clearing: the venue sends the execution for registration to the executing clearing member, or to a clearing member designated on the order. An executed trade exists at the pre-clearing tier only where the legal model creates one; under open offer the initial CCP-facing trades arise directly from the execution.
 7. Client executions reported to the client, at venue prices or at an average price (average price group, average pricing method, possible residual).
 8. Allocation instruction (standing, with the order, or after execution) applied before the cut-off.
 9. Allocation into allocation lines: internal, or give-up to the clearing member named in the clearing designation.

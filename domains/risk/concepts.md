@@ -388,7 +388,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) *is used in* Default Waterfall — One member's share, used through the Default Fund. Corrected 2026-11 (was part_of).
 - [Default Fund Assessment](#default-fund-assessment) *is used in* Default Waterfall — After the prefunded default fund, where the clearing service's rules place it. Corrected 2026-11 (was part_of).
-- [CCP Loss Allocation](#ccp-loss-allocation) *follows* Default Waterfall — For losses from a member default, per tool as the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up follow its prefunded resources; non-default losses are allocated under the rules directly.
+- [CCP Loss Allocation](#ccp-loss-allocation) *is staged relative to* Default Waterfall — For losses from a member default, each tool at the stage the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up usually come after its prefunded resources; never read as every allocation following the whole waterfall. Non-default losses are allocated under the rules directly. Label changed from follows on 2026-12-01 (decision 41).
 - *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules.
 - [Default Fund](#default-fund) *is used in* Default Waterfall — The defaulter's contribution first, then the non-defaulting members' mutualised layer.
 
@@ -443,7 +443,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *uses* [Default Fund Assessment](#default-fund-assessment) — Assessment is one loss allocation tool, where the clearing service's rules place it.
-- *follows* [Default Waterfall](#default-waterfall) — For losses from a member default, per tool as the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up follow its prefunded resources; non-default losses are allocated under the rules directly.
+- *is staged relative to* [Default Waterfall](#default-waterfall) — For losses from a member default, each tool at the stage the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up usually come after its prefunded resources; never read as every allocation following the whole waterfall. Non-default losses are allocated under the rules directly. Label changed from follows on 2026-12-01 (decision 41).
 - [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *includes* CCP Loss Allocation — Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match CCP Recovery and Resolution.
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -579,7 +579,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Default Fund Contribution: one member's share of the pool.
 
-**Breaks down into:** [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of)
+**Breaks down into:** [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of; One member's share of the pool. Relabelled 2026-12-01 (decision 37; was is_part_of).)
 
 **Values (draft list):** area: CCPs
 

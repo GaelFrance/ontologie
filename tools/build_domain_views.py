@@ -341,7 +341,10 @@ def concept_card(ctx, i, page):
         out += [" · ".join(f"**{k.capitalize()}:** {', '.join(v)}" for k, v in groups.items()), ""]
     kids = ctx.children.get(i, [])
     if kids:
-        out += ["**Breaks down into:** " + ", ".join(f"{ctx.link(k, page)} ({link})" for k, link in kids), ""]
+        # The inverse display keeps the same condition as the child's "Part of" line.
+        out += ["**Breaks down into:** " + ", ".join(
+            f"{ctx.link(k, page)} ({link}" + (f"; {ctx.human(ctx.d['parent_cond'][(k, i)])}" if (k, i) in ctx.d["parent_cond"] else "") + ")"
+            for k, link in kids), ""]
     if i in ctx.d["values"]:
         out += [f"**Values (draft list):** {ctx.d['values'][i]}", ""]
     al = [a for a in ctx.d["aliases"] if i in alias_targets(a.get("Resolves to", ""))]
@@ -396,7 +399,7 @@ def concept_card(ctx, i, page):
     return out
 
 
-def tree_lines(ctx, ids, page, depth=0, seen=None):
+def tree_lines(ctx, ids, page, depth=0, seen=None, parent=None):
     seen = seen if seen is not None else set()
     out = []
     for i in ids:
@@ -404,9 +407,11 @@ def tree_lines(ctx, ids, page, depth=0, seen=None):
             continue
         seen.add(i)
         short = ctx.summary(i, "In short")
-        out.append("  " * depth + f"- **{ctx.link(i, page)}**" + (f" — {ctx.human(short)}" if short else ""))
+        cond = ctx.d["parent_cond"].get((i, parent)) if parent else None
+        out.append("  " * depth + f"- **{ctx.link(i, page)}**" + (f" *({ctx.human(cond)})*" if cond else "")
+                   + (f" — {ctx.human(short)}" if short else ""))
         kids = [k for k, _ in ctx.children.get(i, []) if ctx.owner.get(k) is ctx.owner.get(i)]
-        out += tree_lines(ctx, kids, page, depth + 1, seen)
+        out += tree_lines(ctx, kids, page, depth + 1, seen, parent=i)
     return out
 
 

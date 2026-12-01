@@ -76,7 +76,7 @@ Never cite an article, section or URL you are not sure of. Write "to verify" nex
 
 ## 5. Common pitfalls and misreadings
 
-- Treating "margin held" or "margin posted" as a requirement. It is collateral.
+- Treating "margin held" or "margin posted" as a requirement. It is collateral (LD-C0047) or, on a US statement, account equity (LD-C0225); check the context.
 - Summing CCP house and client account requirements, or CCP-tier and client-tier figures, as if they were one number.
 - Calling the US maintenance level a separate maintenance margin requirement.
 - Mapping "initial margin" in a bilateral uncleared context to the cleared concept.
@@ -120,7 +120,7 @@ Never cite an article, section or URL you are not sure of. Write "to verify" nex
 ## 8. Words people use and how to resolve them
 
 - "Margin" alone: ask whether requirement or collateral, and which tier.
-- "Margin held", "margin posted", "collateral balance": collateral.
+- "Margin held", "margin posted": collateral, or account equity on a US statement (ask). "Collateral balance": collateral.
 - "Margin rates", "margin levels", "risk parameters": the parameter set, not the methodology.
 - "VM call": a variation margin call under collateralised-to-market, or the daily settlement under settled-to-market; check the treatment.
 - "PAI", "PAA": price alignment amounts.

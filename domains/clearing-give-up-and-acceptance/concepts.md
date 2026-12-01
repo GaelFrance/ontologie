@@ -42,7 +42,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Position Transfer: a transfer moves open positions between accounts later, under transfer rules; a give-up attributes a newly executed trade.
 
-**Breaks down into:** [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
+**Breaks down into:** [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of; In listed give-up workflows; it precedes or coincides with the Give-up Registration, as the CCP's rules state.), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
 
 **Words people use:** “give-in” (Listed give-up, receiving side's view)
 

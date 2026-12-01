@@ -65,7 +65,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0057 | LD-C0065 | applies_to | LD-C0020 / LD-C0022 / LD-C0023 / LD-C0046 / LD-C0028 | A step of the process or obligation concerned; versioned by supersession. |
 | LD-R0058 | LD-C0065 | relative_to | LD-C0066 | Deadline in local time against the named calendar's business date. |
 | LD-R0059 | LD-C0015 | resolved_against | LD-C0066 | Together with a date-role value and time zone; both mandatory in operational queries. |
-| LD-R0060 | LD-C0068 | classifies | LD-C0002 / LD-C0003 / LD-C0010 / LD-C0009 / LD-C0008 / LD-C0051 / LD-C0014 / LD-C0062 / LD-C0013 / LD-C0018 | Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09. |
+| LD-R0060 | LD-C0068 | classifies | LD-C0002 / LD-C0077 / LD-C0003 / LD-C0010 / LD-C0009 / LD-C0008 / LD-C0051 / LD-C0014 / LD-C0062 / LD-C0013 / LD-C0018 | Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09. Investment Fund (LD-C0077) only where the regime treats the fund as the counterparty (decision 38). |
 | LD-R0061 | LD-C0068 | under | LD-C0067 | Record regime, asset class where relevant, basis, effective period and evidence; valid time and record time both kept. |
 | LD-R0062 | LD-C0069 | held_in_name_of | LD-C0007 | The clearing member in whose name the CCP opens the account; under a sponsored or direct-client model, the account may be in the sponsored participant's name (LD-C0087). |
 | LD-R0063 | LD-C0069 | within | LD-C0051 | Account types and their margining basis are defined per clearing service. |
@@ -135,7 +135,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0654 | LD-C0251 | follows | LD-C0154 | The CCP's default management of the defaulter's house and client accounts not ported. Corrected 2026-11 (was step_in). Kept for ID stability: LD-C0251 is deprecated (decision 28); the auction is now a step value of LD-C0154. |
 | LD-R0655 | LD-C0251 | is_distinct_from | LD-C0155 | Kept for ID stability: LD-C0251 is deprecated (decision 28); auction and porting are now separate step values of LD-C0154. |
 | LD-R0656 | LD-C0252 | uses | LD-C0250 | Assessment is one loss allocation tool, where the clearing service's rules place it. |
-| LD-R0657 | LD-C0252 | follows | LD-C0248 | For losses from a member default, per tool as the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up follow its prefunded resources; non-default losses are allocated under the rules directly. |
+| LD-R0657 | LD-C0252 | is_staged_relative_to | LD-C0248 | For losses from a member default, each tool at the stage the CCP's rules or resolution regime set: assessments are part of the waterfall, while gains haircutting and tear-up usually come after its prefunded resources; never read as every allocation following the whole waterfall. Non-default losses are allocated under the rules directly. Label changed from follows on 2026-12-01 (decision 41). |
 | LD-R0658 | LD-C0245 | observed_by | LD-C0006 | Where it is not the giving clearing member. |
 | LD-R0659 | LD-C0245 | arises_in | LD-C0133 | Or where a give-up designated in advance is not accepted. |
 | LD-R0660 | LD-C0248 | is_changed_by | LD-C0064 | A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules. |
@@ -648,7 +648,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0532 | LD-C0203 | grants | LD-C0202 | — |
 | LD-R0533 | LD-C0203 | decides | LD-C0199 | — |
 | LD-R0534 | LD-C0204 | is_defined_by | LD-C0190 | — |
-| LD-R0535 | LD-C0204 | is_held_on | LD-C0016 / LD-C0017 / LD-C0018 / LD-C0026 / LD-C0002 | On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38). |
+| LD-R0535 | LD-C0204 | is_held_on | LD-C0016 / LD-C0017 / LD-C0018 / LD-C0026 / LD-C0001 | On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38). |
 | LD-R0536 | LD-C0204 | is_relied_on_by_delegated_reporting | LD-C0105 | — |
 | LD-R0537 | LD-C0205 | is_compared_in | LD-C0050 | — |
 | LD-R0538 | LD-C0205 | represents_for_example | LD-C0018 | — |
