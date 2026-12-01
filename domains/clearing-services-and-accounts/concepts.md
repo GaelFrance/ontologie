@@ -433,7 +433,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *What is open in an account on a given day: how many contracts are held long and short, or which cleared swaps are still running.*
 
-**Definition.** Open quantity of a listed contract series, or set of open cleared OTC trades, recorded for an identified account (CCP account, CCP position account or internal account) within a clearing service, on a stated basis (long and short kept apart, or net) as of a stated business date and processing cycle, as asserted by an identified source. Exposure, notional totals and valuations are measures derived from a position, not the position itself. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Open quantity of a listed contract series, or set of open cleared OTC trades, recorded for an identified account (CCP account, CCP position account or internal account) within a clearing service, on a stated basis (long and short kept apart, or net) as of a stated business date and processing window, as asserted by an identified source. Exposure, notional totals and valuations are measures derived from a position, not the position itself. — *meaning changed in 2026-11, accepted by decision 16*
 
 **Example.** On clearing date D, Client A's account at Clearing Broker Y holds 40 long and 15 short contracts in the June series of Contract K at CCP Z.
 

@@ -246,7 +246,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The latest time a payment or delivery must reach the other side.*
 
-**Definition.** Cut-off by which a settlement obligation must be settled, set by the creditor's rules (CCP rulebook, payment system rules) or by a term of an agreement (for example a client clearing agreement); a margin call deadline is one. Its place under Cut-off depends on the sponsor's decision on the Cut-off meaning change.
+**Definition.** Cut-off by which a settlement obligation must be settled, set by the creditor's rules (CCP rulebook, payment system rules) or by a term of an agreement (for example a client clearing agreement); a margin call deadline is one.
 
 **Example.** CCP Z requires its morning cash call in euro to be settled by a stated local time on the clearing date.
 
@@ -273,7 +273,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An earlier deadline the firm gives clients or its own teams so that the market deadline can be met.*
 
-**Definition.** Cut-off set by the observing firm, in its own procedure or in a client agreement, for a client or an internal team ahead of the market cut-off it protects (for example an allocation, give-up, take-up, exercise-instruction, delivery or payment deadline), so that the firm can complete its own step in time. Its place under Cut-off depends on the sponsor's decision on the Cut-off meaning change.
+**Definition.** Cut-off set by the observing firm, in its own procedure or in a client agreement, for a client or an internal team ahead of the market cut-off it protects (for example an allocation, give-up, take-up, exercise-instruction, delivery or payment deadline), so that the firm can complete its own step in time.
 
 **Example.** Clearing Broker Y asks clients to send contrary exercise instructions well before CCP Z's exercise deadline on expiry day.
 
@@ -435,12 +435,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Reconciliation Break: a break says two records differ; it becomes an exception only if someone must act on it.
 
-**Note.** Type State kept. Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
+**Note.** Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
 
 **Connected to:**
 
 - [Reconciliation](#reconciliation) *identifies* Operational Exception — A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure.
-- Execution Error (retired) *may raise* Operational Exception — Kept for ID stability: Execution Error is deprecated (decision 28); a “may raise” link links Execution Correction to Operational Exception.
 - [Execution Correction](../execution/concepts.md#execution-correction) *may raise* Operational Exception
 - [Fee Adjustment](../fees-revenue-and-contribution/concepts.md#fee-adjustment) *may resolve* Operational Exception
 - [Reconciliation Break](#reconciliation-break) *may raise* Operational Exception
@@ -532,7 +531,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *One source's version of a trade, position or amount, with its own references and status.*
 
-**Definition.** A record of a business object (trade, give-up line, position, margin requirement, margin call, settlement obligation, cash movement, access arrangement status) as held or reported by one identified source (a function of the observing firm's own books, a CCP, a venue, an executing or clearing broker, a settlement bank or a client), with that source's identifiers, native status and record time. Every harmonised status in the ontology is asserted in a source record, with the native status kept beside it; other pages refer to this rule instead of restating it. New level-1 concept promoting the backlog item.
+**Definition.** A record of a business object (trade, give-up line, position, margin requirement, margin call, settlement obligation, cash movement, access arrangement status) as held or reported by one identified source (a function of the observing firm's own books, a CCP, a venue, an executing or clearing broker, a settlement bank or a client), with that source's identifiers, native status and record time. Every harmonised status in the ontology is asserted in a source record, with the native status kept beside it; other pages refer to this rule instead of restating it.
 
 **Example.** Client A's 100-lot trade appears in the firm's clearing books and in CCP Z's trade register: two source records of one trade.
 

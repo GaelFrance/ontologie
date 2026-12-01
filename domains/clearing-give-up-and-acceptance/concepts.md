@@ -46,7 +46,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “give-in” (Listed give-up, receiving side's view); “give-up (OTC or FX)” (OTC and FX prime brokerage)
 
-**Note.** Listed derivatives. Qualifier "attribution timing": at registration (member designated at trade time) or after registration to the executing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by clearing submission (backlog). [01, 02, 03]
+**Note.** Listed derivatives. Two kinds by attribution timing: [Give-up Designated in Advance](#give-up-designated-in-advance) and [Give-up after First Registration](#give-up-after-first-registration), the latter registered first to the executing side's clearing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by [Clearing Submission](#clearing-submission). [01, 02, 03]
 
 **Connected to:**
 
@@ -159,7 +159,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Client A's order on Venue V names Clearing Broker Y; Y has pre-approved Client A within a limit, so CCP Z registers the fill directly in Y's account.
 
-**Not to be confused with.** Give-up after Registration: there the executing side's clearing member holds the trade first and hands it over later.
+**Not to be confused with.** Give-up after First Registration: there the executing side's clearing member holds the trade first and hands it over later.
 
 **Kind of:** [Give-up / Take-up Process](#give-up--take-up-process)
 
@@ -451,7 +451,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The request sent to a CCP, usually for an OTC trade, asking it to clear the trade through named clearing brokers.*
 
-**Definition.** Instruction, sent by an executing party, a trading venue or an affirmation or middleware platform, requesting that an identified OTC trade, or the allocated parts of a block, be cleared in a named clearing service for named clearing members and accounts; it is answered by each clearing member's Submission Acceptance and then by the CCP's Clearing Acceptance. New level-1 concept promoting the backlog item for the OTC phase.
+**Definition.** Instruction, sent by an executing party, a trading venue or an affirmation or middleware platform, requesting that an identified OTC trade, or the allocated parts of a block, be cleared in a named clearing service for named clearing members and accounts; it is answered by each clearing member's Submission Acceptance and then by the CCP's Clearing Acceptance.
 
 **Example.** A swap between Client A and Dealer D is affirmed on a platform and submitted to CCP Z naming Clearing Broker Y for Client A.
 

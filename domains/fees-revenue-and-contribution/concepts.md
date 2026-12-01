@@ -452,13 +452,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A loose commercial word for what a broker charges per contract; it must be resolved to a specific fee before use.*
 
-**Definition.** Commercial label for the remuneration a broker charges a client per contract or per trade, quoted per side or per round turn, for execution, clearing or both; not an economic category of its own, so every use must be resolved to the client execution fee, the client clearing fee or a bundled execution and clearing fee. Deferred by the sponsor; resolution stays blocked. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Commercial label for the remuneration a broker charges a client per contract or per trade, quoted per side or per round turn, for execution, clearing or both; not an economic category of its own, so every use must be resolved to the client execution fee, the client clearing fee or a bundled execution and clearing fee. The word stays blocked (the ambiguity “Commission”). — *meaning changed in 2026-11, accepted by decision 16*
 
 **Example.** A client asks for 'our commission on Venue V futures': the answer depends on whether execution, clearing or a bundled fee is meant.
 
 **Not to be confused with.** Client Execution Fee: one possible meaning of commission among several.
 
-**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee, Client Clearing Fee and a bundled execute-and-clear charge, and ask.
+**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee, Client Clearing Fee and Bundled Execution and Clearing Fee, and ask.
 
 **Connected to:**
 

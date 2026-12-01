@@ -399,7 +399,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A numbering system, such as ISIN for instruments or MIC for venues, that says who issues the numbers, what they look like and where they are unique.*
 
-**Definition.** Governed system for assigning identifiers to one type of business object (instrument, product, venue, party, account, order, execution, trade or give-up line), defining its issuing authority, format, uniqueness scope (global, per venue, per venue and session, per CCP, per issuer) and validity. The meanings of a Legal Entity Identifier code and of an Account Identifier stay on the parties page; this concept owns the general idea of a scheme and its uniqueness scope. New level-1 concept promoting the backlog item.
+**Definition.** Governed system for assigning identifiers to one type of business object (instrument, product, venue, party, account, order, execution, trade or give-up line), defining its issuing authority, format, uniqueness scope (global, per venue, per venue and session, per CCP, per issuer) and validity. The meanings of a Legal Entity Identifier code and of an Account Identifier stay on the parties page; this concept owns the general idea of a scheme and its uniqueness scope.
 
 **Example.** Series June of Contract K carries an ISIN, Venue V's own instrument code and CCP Z's product code; three schemes, one instrument.
 

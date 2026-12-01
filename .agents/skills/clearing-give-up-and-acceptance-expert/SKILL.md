@@ -16,7 +16,7 @@ In scope (the ETD Clearing product owner approves these):
 - **Clearing Acceptance**: the CCP's acceptance or registration of a trade into a clearing service.
 - **CCP Interposition**: the legal moment the CCP becomes counterparty, by novation, open offer or another mechanism.
 - **Novation**: the generic legal replacement of a contract by new ones.
-- The level-2 layer proposed in 2026-11: give-up line, give-up status, give-up at registration, give-up after registration, giving and receiving clearing member, take-up, submission acceptance, clearing limit, give-up registration, give-up rejection reason, take-up deadline, clearing submission, CCP-facing trade, member-client trade, clearing novation, execution agreement for cleared trades.
+- Also in scope: give-up line (with its statuses and rejection reasons as values), give-up designated in advance, give-up after first registration, giving and receiving clearing member, take-up, submission acceptance, clearing limit (a kind of Risk Limit), give-up registration, take-up deadline, clearing submission, execution agreement for cleared trades. CCP-facing trade and client back-to-back trade are on the clearing services page.
 - Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question; open layer 2 cards (for example CCP interposition, novation, give-up designated in advance, give-up after first registration, clearing limit, execution agreement for cleared trades) only when the question names them; look up layer 3 (take-up deadline) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
@@ -122,7 +122,7 @@ For each concept, check that the definition:
 
 ## 9. How to propose a change in this repository
 
-- Every definition stays **Draft**. Reviews are evidence, not approval.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Reviews are evidence, not approval.
 - Respect the phase gates: no metric formulas, no physical or source mappings, no worked question-and-answer demonstrations. Classification values (statuses, reasons, mechanisms) are listed as values of a concept, not as concepts; detailed taxonomies are Phase 3.
 - Do not invent concept, relationship or ambiguity IDs. Refer to existing concepts by ID in machine-readable fields and by name in human text. New concepts carry a temporary key such as `clearing-give-up-and-acceptance:give-up-line`; the Ontology Lead assigns IDs.
 - Reuse before you create. If another domain is the natural owner, write a suggestion for that domain instead.

@@ -20,7 +20,7 @@ Standard alignments are "map, do not import" proposals: none has been checked ag
 | LD-C0058 Trading Venue Member | LD-C0003 Party Role | 2026-11 review [01] |
 | LD-C0006 Executing Broker | LD-C0005 Broker | Phase 1 proposal |
 | LD-C0057 Clearing Broker | LD-C0005 Broker | 2026-11 review [02, 05, 08] |
-| LD-C0033 to LD-C0037 fee types | LD-C0031 Fee Charge | Phase 1 proposal; not mutually exclusive, not additive |
+| LD-C0033 to LD-C0037 | LD-C0031 Fee Charge | Phase 1 proposal; fee types, not mutually exclusive, not additive |
 | LD-C0041 Execution Revenue, LD-C0042 Clearing Revenue | LD-C0039 Revenue | Phase 1 proposal |
 | LD-C0044 Initial Margin Requirement, LD-C0045 Variation Margin Requirement | LD-C0043 Margin Requirement | Phase 1 proposal |
 | LD-C0055, LD-C0056, LD-C0059, LD-C0071 | LD-C0012 Agreement | 2026-11 review [01, 02, 03, 04, 05] |
@@ -126,14 +126,14 @@ Standard alignments are "map, do not import" proposals: none has been checked ag
 | LD-C0261 Portfolio Compression | LD-C0025 Lifecycle Event | 2026-12-01 backlog promotion (decision 31) |
 | LD-C0273 Unaccepted Clearing Submission Exposure | LD-C0231 Risk Exposure | 2026-12-01 backlog promotion (decision 31) |
 
-Not asserted: a common "Service" parent for LD-C0051 and LD-C0052 (see LD-A0020); a parent for LD-C0038 Commission (deferred by the sponsor).
+Not asserted: a common "Service" parent for LD-C0051 and LD-C0052 (see LD-A0020); a parent for LD-C0038 Commission (a commercial label with no fee parent, decision 36).
 
 ## Resolution flags
 
 | Concept | Flag | Behaviour expected from agents |
 |---|---|---|
-| LD-C0019 Transaction | blocked-pending-decision | Never resolve "transaction" to this ID alone; return candidates LD-C0017, LD-C0018, LD-C0025, LD-C0029 and the MiFIR reporting "transaction", and ask. |
-| LD-C0038 Commission | blocked-pending-decision | Never resolve "commission" to this ID alone; return candidates LD-C0033, LD-C0034 and a bundled execute-and-clear charge, and ask. |
+| LD-C0019 Transaction | blocked-pending-decision | Never resolve "transaction" to this ID alone; return candidates LD-C0017, LD-C0018, LD-C0025, LD-C0029 and a Regulatory Report (LD-C0260), and ask. |
+| LD-C0038 Commission | blocked-pending-decision | Never resolve "commission" to this ID alone; return candidates LD-C0033, LD-C0034 and LD-C0180, and ask. |
 
 Transaction (LD-C0019) is deprecated (decision 29). Commission (LD-C0038) is approved as a commercial label (decision 36), which ends the 2026-09-20 deferral; the flag stays because the word still covers several charges (LD-A0004). The flag does not define either concept.
 
@@ -793,7 +793,7 @@ Notes clarify use; they do not change the meanings in the catalogue. Review numb
 |---|---|
 | LD-C0002 Legal Entity | Identified by LEI (ISO 17442); certain international branches can also hold an LEI (to verify). An LEI never identifies an account, desk or commercial group, and public parent data describe accounting consolidation, not a commercial group. Holder of entity-level regulatory classifications. [06, 07] |
 | LD-C0003 Party Role | Read as the role assignment (party-in-role); there is no separate role-assignment concept. Regulatory relationship statuses attach here. Alignment to verify: FIBO party-in-role pattern, CDM party role. [08, 06] |
-| LD-C0004 Client | Sponsor definition unchanged. Linked to a Service Offering through LD-R0081. Client segment is a Participants taxonomy axis. [05, 06] |
+| LD-C0004 Client | Linked to a Service Offering or Clearing Service through LD-R0081. Client segment is the provider's commercial classification of a client, not a party type; its values are a question for the firm. [05, 06] |
 | LD-C0006 Executing Broker | The client-facing service role; not necessarily the Trading Venue Member, the regulatory executing entity or the giving clearing member. Third-party execution through another venue member is in scope (sponsor decision 2026-11-01); memberships are never inferred. [01] |
 | LD-C0007 Clearing Member | Membership is per clearing service. A non-clearing member is a venue member without this role. FCM is a US registration, not this role. [02, 03] |
 | LD-C0008 Central Counterparty | Exercised through one or more clearing services (LD-R0025). Authorisation (EMIR Art. 14, extension per service Art. 15), recognition of third-country CCPs (Art. 25) and QCCP status (CRR Art. 4(1)(88)) are time-bounded Regulatory Classifications, to verify. [02, 06] |
@@ -807,13 +807,13 @@ Notes clarify use; they do not change the meanings in the catalogue. Review numb
 | LD-C0017 Execution | Formed by matching on a venue or by registration of a privately negotiated trade under venue rules (execution method, a taxonomy axis). A broker's venue-facing and client-facing executions are separate and need not be one-to-one. Busts and corrections are lifecycle events referencing the original. [01] |
 | LD-C0018 Trade | One pair of counterparties per trade; clearing, compression and porting create successor trades linked by LD-R0034, never mutating the predecessor. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06] |
 | LD-C0020 Allocation | Allocation to an account carried by another clearing member initiates a give-up (LD-R0045); otherwise it is internal. Averaging groups and allocation distributes; they are chained but distinct. [01] |
-| LD-C0021 Average Price Group | Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals: proposed as separately identifiable amounts, pending Finance and Operations (open question). [01] |
-| LD-C0022 Give-up / Take-up Process | Listed derivatives. Qualifier "attribution timing": at registration (member designated at trade time) or after registration to the executing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by clearing submission (backlog). [01, 02, 03] |
+| LD-C0021 Average Price Group | Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals are Average Price Residuals (LD-C0127); their treatment is open question 4. [01] |
+| LD-C0022 Give-up / Take-up Process | Listed derivatives. Two kinds by attribution timing: Give-up Designated in Advance (LD-C0132) and Give-up after First Registration (LD-C0133), the latter registered first to the executing side's clearing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by Clearing Submission (LD-C0141). [01, 02, 03] |
 | LD-C0023 Clearing Acceptance | Contextual alias "registration". Rejection is an outcome value, not a separate concept. [02, 08] |
 | LD-C0024 Novation | Generic legal concept: one possible mechanism of CCP interposition, and also used for bilateral step-in and step-out outside clearing. Never infer novation from "cleared" or "ported". [02, 03, 06] |
 | LD-C0025 Lifecycle Event | Carries occurrence time, effective time and recording time, plus business dates by role. Corrections and cancellations reference the original; nothing is deleted. Event kinds are a taxonomy facet. [07, 03] |
 | LD-C0028 Settlement Obligation | Purpose facet includes price alignment (never part of VM) and cash or physical settlement. [04, 02] |
-| LD-C0030 Operational Exception | Type State kept. Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (LD-A0034). [07] |
+| LD-C0030 Operational Exception | Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (LD-A0034). [07] |
 | LD-C0031 Fee Charge | Facets: amount certainty (estimated, final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off). Proposed definitional cardinality: exactly one debtor and one creditor. [05, 08] |
 | LD-C0032 Fee Schedule | Generic parent of public venue or CCP tariffs and negotiated client terms, distinguished by issuer and scope; versioned; a Rule Change can change it. [05] |
 | LD-C0033 Client Execution Fee | State the charge basis (per contract side, round turn, allocation, ticket, notional) and grain. An all-in rate must be decomposed before comparison with LD-C0036 or LD-C0037. [01] |
@@ -1072,7 +1072,7 @@ English names are the only labels (French labels removed by sponsor decision, 20
 
 ## Plain-language summaries
 
-One sentence for a newcomer, a synthetic example and the nearest concept people confuse it with. Written by the 2026-11 domain experts; Draft.
+One sentence for a newcomer, a synthetic example and the nearest concept people confuse it with. Written by the 2026-11 domain experts; approved with their concepts (decision 32).
 
 | Concept | In short | Example | Not to be confused with |
 |---|---|---|---|
@@ -1094,7 +1094,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0016 Order | A request to buy or sell a quantity of a listed contract, under conditions such as a price limit or how long it stays valid. | Client A asks Executing Broker X to buy 300 lots of an index future on Venue V at no more than a stated price, valid for the day. | Execution: the order is the request; the execution is the fill that answers it, and one order can have many fills or none. |
 | LD-C0017 Execution | The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade. | Executing Broker X's child order for 50 lots is filled in two pieces of 20 and 30 lots on Venue V: two executions. | Trade: the execution is an event on one order; the trade is the resulting agreement between two counterparties, and the two need not match one to one. |
 | LD-C0018 Trade | The agreed deal between two counterparties on a derivative contract, with its terms; later steps such as clearing create new linked trades rather than changing it. | After Client A's fills, the executed trade between Executing Broker X and the selling member exists; at CCP Z it is replaced by trades facing the CCP. | Execution: a trade is the agreement, an execution is the fill event; and a trade record in a system is only a representation of the trade. |
-| LD-C0019 Transaction | An ambiguous word that is not used as a concept for now: ask whether the speaker means an execution, a trade, a lifecycle event, a cash movement or a regulatory transaction report. | "How many transactions did Client A do yesterday?" must be answered by asking: fills, trades, allocations or reported transactions? | Trade: a trade is a defined concept; 'transaction' is only a word that may point to it or to several others. |
+| LD-C0019 Transaction | An ambiguous word that is no longer used as a concept (deprecated, decision 29): ask whether the speaker means an execution, a trade, a lifecycle event, a cash movement or a regulatory transaction report. | "How many transactions did Client A do yesterday?" must be answered by asking: fills, trades, allocations or reported transactions? | Trade: a trade is a defined concept; 'transaction' is only a word that may point to it or to several others. |
 | LD-C0020 Allocation | The actual split of executed quantity across the target accounts, one line per account. | Executing Broker X books 100 lots to Fund F1's account cleared in-house and 200 lots to Fund F2's account at Clearing Broker Y, which starts a give-up. | Give-up / Take-up Process: only an allocation to an account at another clearing member starts a give-up; an allocation within the same clearing member is internal. |
 | LD-C0021 Average Price Group | A set of fills combined so that the client gets one average price, calculated either by a venue or CCP facility or by the broker. | Client A's 300 lots were filled at seven different prices; Client A asked for an average price, so the seven fills form one average price group. | Allocation: averaging sets one price for many fills; allocation splits the quantity across accounts. |
 | LD-C0022 Give-up / Take-up Process | The hand-over of an executed listed trade, in whole or in part, from the clearing member that holds it to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver. | Executing Broker X fills 100 futures for Client A on Venue V; X's clearing member gives them up to Clearing Broker Y, which takes them up before the deadline. | Position Transfer: a transfer moves open positions between accounts later, under transfer rules; a give-up attributes a newly executed trade. |
@@ -1206,7 +1206,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0129 Allocation Line | One row of a split: so many lots, at this price, to this account. | Executing Broker X's allocation of Client A's 300 lots has two lines: 100 lots to Fund F1 internally and 200 lots to Fund F2 at Clearing Broker Y. | Fill: an allocation line splits quantity already filled; it is never a fill. |
 | LD-C0130 Third-party Executing Member | A venue member that another broker uses to reach a venue where it is not a member. | Executing Broker X is not a member of Venue T, so it routes Client A's child orders to Member W, which enters them on Venue T. | Executing Broker: the executing broker serves the client; the third-party executing member serves the executing broker on the venue. |
 | LD-C0131 Give-up Line | One request to hand a stated quantity of a trade to one other clearing member's account; give-up progress is tracked line by line. | Client A's 100 lots are allocated 60 to Clearing Broker Y and 40 to Clearing Broker W: the giving member sends two give-up lines. | Allocation Line: the allocation line is the client's split of the quantity; a give-up line exists only for the part routed to another clearing member. |
-| LD-C0132 Give-up Designated in Advance | A give-up where the clearing broker is named up front and the CCP books the trade straight to it. | Client A's order on Venue V names Clearing Broker Y; Y has pre-approved Client A within a limit, so CCP Z registers the fill directly in Y's account. | Give-up after Registration: there the executing side's clearing member holds the trade first and hands it over later. |
+| LD-C0132 Give-up Designated in Advance | A give-up where the clearing broker is named up front and the CCP books the trade straight to it. | Client A's order on Venue V names Clearing Broker Y; Y has pre-approved Client A within a limit, so CCP Z registers the fill directly in Y's account. | Give-up after First Registration: there the executing side's clearing member holds the trade first and hands it over later. |
 | LD-C0133 Give-up after First Registration | A give-up where the trade first lands with the executing side's clearing member and is handed over afterwards. | CCP Z registers Client A's fill in the account of Executing Broker X's clearing member at matching; Clearing Broker Y takes it up two hours later. | Position Transfer: a transfer moves open positions after the give-up window, under different rules and often for a fee. |
 | LD-C0134 Giving Clearing Member | The clearing member that gives up this line. | Executing Broker X enters Client A's order through Member M, a third-party executing member on Venue V; Member M's clearing member is the giving clearing member for the line given up to Clearing Broker Y. | Executing Broker: the executing broker serves the client; the giving clearing member may be a different firm. |
 | LD-C0135 Receiving Clearing Member | The clearing member named to receive this line. | Clearing Broker Y is named on Client A's give-up line and takes it up into Client A's omnibus account at CCP Z. | Clearing Broker: the clearing broker is the client's service provider; it may clear through a different receiving clearing member. |
@@ -1235,9 +1235,9 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0158 Position Adjustment | A permitted correction or close-out of a position at the CCP that does not involve a new trade. | Clearing Broker Y instructs CCP Z to close out 30 long against 30 short lots held gross for Client A in the same series. | Position Transfer: moves positions between accounts; and Contract Adjustment: the venue changes the terms of a series after an event on the underlying, whereas a position adjustment changes the member's position, not the contract. |
 | LD-C0159 Client Default | When a clearing broker declares its own client in default and takes action on that client's positions. | Client A misses several margin calls; Clearing Broker Y declares an event of default under their agreement and closes out Client A's futures. | Clearing Member Default: declared by the CCP against a member, not by a broker against its client. |
 | LD-C0160 Margin Parameter Set | The current numbers a margin model runs on, updated more often than the model itself. | CCP Z publishes new margin rates for its equity index futures, effective next business day, without changing its model. | Margin Methodology: a methodology change alters the model; a parameter change only updates its inputs. |
-| LD-C0161 Margin Run | One calculation of margin at a point in time, which produces the requirement figures. | CCP Z's midday run recalculates Clearing Broker Y's requirement on current prices; no call follows because the increase is below the threshold. | Intraday Margin Call: an intraday run is a calculation; a call is a demand that only some runs trigger. |
+| LD-C0161 Margin Run | One calculation of margin at a point in time, which produces the requirement figures. | CCP Z's midday run recalculates Clearing Broker Y's requirement on current prices; no call follows because the increase is below the threshold. | Margin Call: an intraday run is a calculation; an intraday call is a demand that only some runs trigger. |
 | LD-C0162 Margin Requirement Component | One of the pieces a margin requirement is broken into on a CCP or client statement. | CCP Z's statement to Clearing Broker Y shows base initial margin, a concentration add-on and premium margin as separate lines. | Initial Margin Requirement: initial margin is a kind of requirement; a component is a line inside one. |
-| LD-C0163 Client Margin Uplift | The extra margin a clearing broker asks from a client on top of what the CCP requires. | Clearing Broker Y requires 1.2 times CCP Z's initial margin from Client A on its energy futures. | Margin Add-on: set by the CCP on the clearing member; the uplift is set by the broker on the client. |
+| LD-C0163 Client Margin Uplift | The extra margin a clearing broker asks from a client on top of what the CCP requires. | Clearing Broker Y requires 1.2 times CCP Z's initial margin from Client A on its energy futures. | Margin Requirement Component (add-on): set by the CCP on the clearing member; the uplift is set by the broker on the client. |
 | LD-C0164 Margin Portfolio | The group of positions whose risks are offset against each other when margin is calculated. | CCP Z margins Client A's index futures and index options in one portfolio, so the hedge reduces the requirement. | CCP Account: the account records positions and collateral; the portfolio is the scope over which offsets are allowed. |
 | LD-C0165 Margin Call Terms | The rules on when a margin call is made, how big it must be and how fast it must be paid. | Client A's agreement with Clearing Broker Y sets one daily call, a minimum transfer amount and a deadline of noon local time. | Cut-off: a cut-off is a deadline in general; call terms say which deadline applies to margin calls and with which other rules. |
 | LD-C0166 Margin Excess or Shortfall | How much more, or less, collateral is held than is required. | After the overnight run Client A has an excess at Clearing Broker Y, which Client A asks to be returned. | Margin Call: a shortfall becomes a call only after thresholds and minimum transfer amount; an excess is not a negative call. |
@@ -1354,7 +1354,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 
 ## Values
 
-Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work). Values are not concepts and carry no IDs.
+Value lists carried by a concept, approved with it (decision 32); detailed taxonomies remain Phase 3 work. Values are not concepts and carry no IDs.
 
 | Concept | Values (draft) |
 |---|---|
@@ -1466,7 +1466,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 | LD-C0228 Trade Confirmation | per execution; per allocation; end-of-day summary |
 | LD-C0229 Position Limit | level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined |
 | LD-C0230 Position Valuation | settlement price; CCP net present value; other stated valuation |
-| LD-C0231 Risk Exposure | area: shared · risk area: client clearing; execution; CCP · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation |
+| LD-C0231 Risk Exposure | area: shared · risk area: clients we clear; execution; CCPs · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation |
 | LD-C0232 Risk Limit | area: shared · kind: clearing limit; pre-trade limit; client credit limit; CCP exposure limit · monitoring time: intraday; end of day · action: warn; refer; reject; block; reduce · access: direct electronic access; sponsored access |
 | LD-C0233 Limit Utilisation | area: shared |
 | LD-C0234 Limit Breach | area: shared · action: referral; temporary increase; margin call through an ad hoc run or raised uplift; block of new orders or trades; reduction |
@@ -1590,7 +1590,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0080 Economic Beneficiary | 2 | Only for beneficial ownership questions. |
 | LD-C0081 Indirect Client | 2 | Only for indirect clearing. |
 | LD-C0082 Account Identifier | 3 | Looked up to match records. |
-| LD-C0083 Parent Entity | 2 | Only for group exposure or group pricing. |
+| LD-C0083 Parent Entity | 2 | Only for ownership-group, legal-parent or intra-group questions. |
 | LD-C0084 Contracting Entity | 1 | Says which of the provider's entities is bound. |
 | LD-C0085 Intra-group Client | 2 | Only for clients within the same group. |
 | LD-C0086 Non-Clearing Member | 2 | Only for venue members clearing through another member. |
@@ -1619,7 +1619,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0103 Settlement Price | 1 | Values every listed position each day. |
 | LD-C0104 Processing Window | 3 | Looked up for processing times. |
 | LD-C0052 Service Offering | 1 | Execution only, clearing only or both: the base of revenue by service. |
-| LD-C0059 Market Access Arrangement | 1 | How a client reaches a venue or a CCP. |
+| LD-C0059 Market Access Arrangement | 1 | How a party (the firm or a client) reaches a venue or a CCP. |
 | LD-C0105 Service Component | 2 | Only when an offering is split into parts. |
 | LD-C0106 Offering Coverage Line | 2 | Only for what an offering covers by venue and product. |
 | LD-C0107 Offering Eligibility Criterion | 3 | Looked up when eligibility for an offering is asked. |
@@ -1635,7 +1635,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0055 Give-up Agreement | 1 | Sets who may give up to whom. |
 | LD-C0022 Give-up / Take-up Process | 0 | Decides which clearer holds the trade; core of the offer. |
 | LD-C0053 Clearing Member Acceptance | 1 | The clearing member's yes or no. |
-| LD-C0023 Clearing Acceptance | 1 | The CCP's acceptance; clearing starts here. |
+| LD-C0023 Clearing Acceptance | 1 | The CCP's acceptance or registration; evidence that the trade is cleared. |
 | LD-C0054 CCP Interposition | 2 | Only when the legal moment of clearing matters. |
 | LD-C0024 Novation | 2 | Only when the legal moment of clearing matters. |
 | LD-C0131 Give-up Line | 1 | The unit counted and tracked in a give-up. |
@@ -1713,7 +1713,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0035 Executing Broker Brokerage Charge | 2 | Only when another broker charges for execution. |
 | LD-C0036 Exchange Fee Charge | 1 | Main cost passed through or absorbed. |
 | LD-C0037 CCP Fee Charge | 1 | Main cost passed through or absorbed. |
-| LD-C0038 Commission | 3 | Ambiguous word; always resolved to a fee concept. |
+| LD-C0038 Commission | 3 | Ambiguous word; never resolved alone: list the fee candidates and ask. |
 | LD-C0039 Revenue | 1 | Core of every revenue question. |
 | LD-C0040 Cost | 1 | Needed for contribution. |
 | LD-C0041 Execution Revenue | 1 | Revenue by service. |

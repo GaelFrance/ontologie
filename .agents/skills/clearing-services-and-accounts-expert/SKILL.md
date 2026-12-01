@@ -15,11 +15,11 @@ In scope (the ETD Clearing product owner approves these; the OTC Clearing produc
 - **Clearing Member**: admission to one clearing service under a membership category.
 - **Clearing Broker**: the service role toward a client; may or may not be a member of the service.
 - **CCP Account** and its kinds: house, client omnibus (net or gross), individually segregated client, indirect client; and the position accounts inside them.
-- **Segregation Model**, the client's **Segregation Election**, the **Client Clearing Agreement** and its **Client Clearing Legal Model** (principal-to-principal or agency).
+- **Segregation Model**, the client's **Segregation Election**, the **Client Clearing Agreement** and the legal model it sets (principal-to-principal or agency; a qualifier, not a concept).
 - **Agreement** (the generic parent).
 - **Position**, with its listed and cleared OTC kinds, position adjustments and **Position Transfer**.
 - **Clearing Member Default**, **Porting** and the **Back-up Clearing Member**; the **Sponsoring Clearing Member**.
-- **Clearing Tier** and the trades that clearing creates: the **CCP-Facing Trade** and the **Client Back-to-Back Trade**.
+- The clearing tier (a qualifier stated for every answer) and the trades that clearing creates: the **CCP-Facing Trade** and the **Client Back-to-Back Trade**.
 - Knowledge layers: load layer 0 and 1 concepts for any clearing services and accounts question; open layer 2 cards (for example CCP-facing trade, client back-to-back trade, indirect client account, CCP position account, segregation election, position transfer) only when the question names them. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
@@ -29,8 +29,10 @@ Neighbouring domains (comment, do not approve):
 - **Instruments, venues and calendars** owns Contract Specification, Instrument, Clearing Contract and Clearing Eligibility Schedule.
 - **Margin and collateral** owns margin requirements, calls, collateral, the margin methodology, default fund contributions and margining basis. This domain says which account a requirement or collateral belongs to; it never defines the amount.
 - **Regulation** owns regimes and classifications: FCM, DCO, authorised or recognised CCP, qualifying CCP, clearing obligation.
-- **Post-trade operations** owns reconciliation, breaks, lifecycle events in general, expiry, exercise and assignment, compression and cut-offs.
+- **Post-trade operations** owns reconciliation, breaks, lifecycle events in general, expiry, exercise and assignment, and cut-offs (Portfolio Compression is primary here).
 - **Fees** owns position transfer, porting and account fees; this domain names the events they charge.
+
+Also primary here: Client Default, Client Funds Requirement and Portability Assessment (decision 31), with Portfolio Compression.
 
 ## 2. Distinctions an expert never blurs
 
@@ -119,7 +121,7 @@ Treat these as ambiguous: list the candidates and ask, never pick one silently.
 
 ## 9. How to propose a change in this repository
 
-- Work in Draft. Separate a clarification (same meaning, better words) from a meaning change (scope, type or rule changes); meaning changes go to the sponsor and to the owners of every domain that shows the concept.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Separate a clarification (same meaning, better words) from a meaning change (scope, type or rule changes); meaning changes go to the sponsor and to the owners of every domain that shows the concept.
 - Respect the phase gates: Phase 2 concept development only. No metric formulas, calculations, physical or source mappings, and no worked question-and-answer demonstrations. Detailed value lists are Phase 3; give values, not concepts.
 - Never invent IDs. Refer to existing concepts by their catalogue ID only in machine fields; give new concepts a temporary key; the Ontology Lead assigns IDs.
 - Confidentiality: no employer name, internal system, team jargon, client or internal fact. Use synthetic names (Client A, Clearing Broker Y, CCP Z). Firm-specific answers go to the internal layer, never the repository.

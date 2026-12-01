@@ -61,11 +61,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The extra margin a clearing broker asks from a client on top of what the CCP requires.*
 
-**Definition.** Rule in a member-to-client margin methodology by which a clearing broker requires from a client more margin than the CCP-derived figure, set per client, per group of clients defined by the clearing broker for risk purposes (not necessarily the commercial group), per product or per clearing service. Its basis is either a mandated minimum set by a regime or CCP rule (for example customer initial margin above the clearing house level for non-hedge accounts in the US, to verify) or a discretionary choice under broker policy or client terms. Part of the member-to-client methodology, as the expert-review arbitration intended, not a separate policy object.
+**Definition.** Rule in a member-to-client margin methodology by which a clearing broker requires from a client more margin than the CCP-derived figure, set per client, per group of clients defined by the clearing broker for risk purposes (not necessarily the commercial group), per product or per clearing service. Its basis is either a mandated minimum set by a regime or CCP rule (for example customer initial margin above the clearing house level for non-hedge accounts in the US, to verify) or a discretionary choice under broker policy or client terms. Part of the member-to-client margin methodology, not a separate policy object.
 
 **Example.** Clearing Broker Y requires 1.2 times CCP Z's initial margin from Client A on its energy futures.
 
-**Not to be confused with.** Margin Add-on: set by the CCP on the clearing member; the uplift is set by the broker on the client.
+**Not to be confused with.** Margin Requirement Component (add-on): set by the CCP on the clearing member; the uplift is set by the broker on the client.
 
 **Part of:** [Margin Methodology](#margin-methodology)
 
@@ -446,7 +446,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *Interest paid or charged on cash given as margin.*
 
-**Definition.** Interest, positive or negative, owed for a period on cash held as collateral, at the rate and terms set by the collateral arrangement or the CCP's rules, by the collateral taker to the provider or, under a negative rate, the reverse; stated at each tier (CCP to clearing member, clearing member to client). When it falls due it gives rise to a Settlement Obligation with purpose 'interest'. Distinct from price alignment amounts. Promotion of the backlog item is conditional on open question 9 (collateral income) or a sponsor waiver.
+**Definition.** Interest, positive or negative, owed for a period on cash held as collateral, at the rate and terms set by the collateral arrangement or the CCP's rules, by the collateral taker to the provider or, under a negative rate, the reverse; stated at each tier (CCP to clearing member, clearing member to client). When it falls due it gives rise to a Settlement Obligation with purpose 'interest'. Distinct from price alignment amounts.
 
 **Example.** CCP Z pays Clearing Broker Y interest on euro cash posted as initial margin; Clearing Broker Y pays Client A interest on its cash under their agreement.
 
@@ -571,7 +571,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** CCP Z's midday run recalculates Clearing Broker Y's requirement on current prices; no call follows because the increase is below the threshold.
 
-**Not to be confused with.** Intraday Margin Call: an intraday run is a calculation; a call is a demand that only some runs trigger.
+**Not to be confused with.** Margin Call: an intraday run is a calculation; an intraday call is a demand that only some runs trigger.
 
 **Values (draft list):** scheduled end-of-day; scheduled intraday; ad hoc
 

@@ -392,7 +392,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Average Price Residual](#average-price-residual) (part of)
 
-**Note.** Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals: proposed as separately identifiable amounts, pending Finance and Operations (open question). [01]
+**Note.** Qualifier "averaging performed by": venue or CCP facility, or broker; both are in scope (sponsor decision 2026-11-01). Rounding residuals are Average Price Residuals; their treatment is open question 4. [01]
 
 **Connected to:**
 

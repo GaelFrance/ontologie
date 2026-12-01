@@ -174,7 +174,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “EMIR client” (EMIR Art. 2(15)); “MiFID client” (MiFID II Art. 4(1)(9)); “CFTC customer” (US)
 
-**Note.** Sponsor definition unchanged. Linked to a Service Offering through a “within service” link. Client segment is a Participants taxonomy axis. [05, 06]
+**Note.** Linked to a Service Offering or Clearing Service through a “within service” link. Client segment is the provider's commercial classification of a client, not a party type; its values are a question for the firm. [05, 06]
 
 **Connected to:**
 

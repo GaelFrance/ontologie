@@ -25,11 +25,13 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 | Fees, revenue and contribution | Fee schedule (published tariffs change by notice), regulatory transaction fees. |
 | Clearing services and accounts | Clearing service, CCP account, segregation model, client clearing legal model. Regulation requires segregation offers; the account and model meanings are theirs. |
 | Clearing give-up and acceptance | CCP interposition, novation, member acceptance timing rules. |
-| Parties and roles | Legal entity, party role, client regulatory category, counterparty regulatory status (kinds of Regulatory Classification proposed there), branch, group. |
-| Service offering and market access | Access requirement (a kind of rule provision proposed there), market access arrangement. |
+| Parties and roles | Legal entity, party role, client regulatory category, counterparty regulatory status (kinds of Regulatory Classification), branch, group. |
+| Service offering and market access | Access requirement (a kind of rule provision), market access arrangement. |
 | Execution | Execution method, order handling channel, trading capacity; the regulatory executing entity of a transaction report. |
 
 **Not in the ontology at all:** which rules apply to the firm, the firm's own procedures as instances, legal conclusions on a named party, and any internal tracking data. Those live in the internal layer.
+
+Also primary here: Regulatory Reporting Role, Position Limit, Regulatory Report and Position Limit Exceedance (decision 31). A position limit is not a firm risk limit (LD-A0037).
 
 ## 2. Distinctions you must never blur
 
@@ -99,13 +101,13 @@ Never invent an article number, paragraph, date, threshold or URL. If unsure, na
 | Clearing Obligation | The duty for in-scope pairs to clear a declared class | kind of obligation |
 | Regulated Product Class | A legally defined group of derivatives a rule refers to | part of a regime |
 | Phase-in Step | One dated stage at which a rule starts to apply to one group | part of an obligation |
-| Rulebook | The full versioned rules of one CCP, venue or the firm | kind of rule provision |
+| Rulebook | The full versioned rules of one CCP or trading venue | kind of rule provision |
 | Regulatory Relief | Exemption, no-action relief, transition or forbearance | kind of rule provision |
 | Equivalence Decision | One regime's finding about another regime's rules | kind of rule provision |
 | Change Notice | The circular or publication that announces changes | evidence of rule changes |
 | Consultation | The public comment stage of a proposed change | step in a rule change |
 | Rule Change Approval | The supervisor's approval, or self-certification, of an infrastructure's change | step in a rule change |
-| Change Impact Assessment | The firm's view of what a change touches and what it will do | step in handling a change |
+| Change Impact Assessment | The firm's view of what a change touches and what it will do | step in a rule change |
 | Regulatory Interpretation | A documented reading of a rule, by an authority, association, counsel or the firm | part of an assessment |
 | Regulatory Authorisation | A licence, registration or recognition of an entity | kind of classification |
 | Regulatory Authority | A public body that makes, supervises or relieves rules | kind of party role |
@@ -137,7 +139,7 @@ Never invent an article number, paragraph, date, threshold or URL. If unsure, na
 ## 9. How to propose a change in this repository
 
 - Read the ontology README, the review-domains file, the domain page, the catalogue, the annotations, the relationship register, the ambiguity register, the decision log and the arbitration records first.
-- Every definition stays **Draft**. Say whether a change is a *clarification* (same meaning, better words) or a *meaning change* (scope, type or rule). Meaning changes go to the sponsor; concepts shown on several pages need their owners' comments.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Say whether a change is a *clarification* (same meaning, better words) or a *meaning change* (scope, type or rule). Meaning changes go to the sponsor; concepts shown on several pages need their owners' comments.
 - **Do not invent IDs.** Refer to existing concepts by their ID in machine fields and by name in human text. New concepts get a temporary key `<page>:<name>`; the Ontology Lead assigns IDs. Never reuse a retired ID.
 - **Respect phase gates.** Phase 2 (concept development) only: no metric formulas, no physical or source mappings, no worked question-to-answer demonstrations. Detailed taxonomies are Phase 3: list values on a concept, do not create a concept per value.
 - **Confidentiality.** No employer name, internal system, team jargon, client, or internal fact. Use synthetic examples (Client A, Executing Broker X, Clearing Broker Y, CCP Z, Venue V, Regulator R).

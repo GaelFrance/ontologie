@@ -29,6 +29,8 @@ Neighbouring domains (comment, do not approve):
 - **Regulation** owns cost-and-charges disclosure duties, fair and transparent commercial terms and fee-structure rules; fee schedule changes are rule changes reviewed there.
 - **Post-trade operations** owns Cash Movement, fee reconciliations, breaks and exceptions.
 
+Also primary here (decision 31): Attributed Capital Cost.
+
 ## 2. Distinctions an expert never blurs
 
 1. **Charge, revenue, cash.** A fee charge is what a debtor owes a creditor. Revenue is a management measure built under a stated basis. A cash movement is money that actually moved. A charge can be accrued, invoiced, disputed, waived, settled or written off; revenue may be shown before cash arrives.
@@ -48,7 +50,7 @@ Patterns to verify against the current public fee schedule or rulebook; never st
 - **Who bills whom.** At some venue groups the exchange fee and the clearing fee are billed together per lot by the CCP; elsewhere they are separate bills from separate legal entities. Record creditor and collector separately (ICE Futures Europe with ICE Clear Europe, CME Group exchanges with CME Clearing, Eurex with Eurex Clearing, Euronext with Euronext Clearing).
 - **Fee drivers.** Listed fees are usually per contract side, varying by product, account type (house or client), membership status, execution method (order book versus negotiated block or off-book registration) and incentive programme. OTC clearing fees at services such as LCH SwapClear are typically per ticket at registration plus periodic maintenance on open trades or notional, sometimes with alternative tariff packages for clients. Verify each structure.
 - **Incentive programmes.** Venues run liquidity provider and market-making programmes with rebates or reduced rates; EU and UK venues must keep fee structures transparent and non-discriminatory. Programme terms are public parts of a fee schedule; the firm's participation is internal.
-- **Regulatory transaction fees.** In the US some transactions carry fees whose creditor is a self-regulatory organisation or regulator (for example the NFA assessment fee on futures, and SEC transaction fees on security futures; to verify). They are neither venue nor CCP fees.
+- **Regulatory transaction fees.** In the US some trades carry fees whose creditor is a self-regulatory organisation or regulator (for example the NFA assessment fee on futures, and SEC transaction fees on security futures; to verify). They are neither venue nor CCP fees.
 - **Disclosure.** EU and UK: MiFID II costs-and-charges disclosure to clients (ex ante and ex post); EMIR requires CCPs and clearing members to disclose prices and fees per service, including discounts and rebates; EMIR 3 and the delegated regulation on fair, reasonable, non-discriminatory and transparent clearing terms (Commission Delegated Regulation (EU) 2021/1456) shape client clearing pricing. US: CFTC and NFA rules on FCM disclosures apply. Asia-Pacific is priority 2.
 - **Dates.** The default operational date is the CCP clearing date (sponsor decision). A finance period may follow another date role; ask which one before stating "last month".
 
@@ -122,7 +124,7 @@ Use this sequence to place a question, never as a worked answer.
 
 ## 10. How to propose a change in this repository
 
-- Every definition stays **Draft**. Separate clarification (same meaning, better words) from meaning change (scope, type or rule) and flag meaning changes to the sponsor. Concepts shown on several pages need comments from those owners.
+- Active concepts are Approved (interim) (decision 32); a concept you add, or whose meaning you change, is Draft until a person approves it. Separate clarification (same meaning, better words) from meaning change (scope, type or rule) and flag meaning changes to the sponsor. Concepts shown on several pages need comments from those owners.
 - **Phase gates**: Phase 2 concept work is authorised. No metric formulas, calculations, physical or source mappings, or worked question-and-answer demonstrations. Detailed taxonomies are Phase 3: list values on a concept, do not make each value a concept.
 - **IDs**: never invent concept, relationship or ambiguity IDs. Refer to existing concepts by ID only in machine fields; give new ones a temporary key `fees-revenue-and-contribution:<name>`. The Ontology Lead assigns IDs. Never reuse a retired ID.
 - **Confidentiality**: no employer name, internal system, team jargon, client, rate or internal fact. Use synthetic actors (Client A, Executing Broker X, Clearing Broker Y, CCP Z, Venue V). How the firm prices and reports goes in company questions, never in definitions.

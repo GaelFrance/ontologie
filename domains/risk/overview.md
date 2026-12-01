@@ -38,4 +38,4 @@ The domain describes these risks in words: who could lose, toward whom, what lim
 
 ## What is deliberately elsewhere
 
-The clearing limit itself is on the give-up page, and the pre-trade control check on the execution page; both are shown here. Client default, clearing member default and porting are on the clearing services page. Margin, client margin uplifts and default fund contributions are on the margin page. Regulatory position limits are on the regulation page. Risk models, scenarios, limit values, risk appetite and capital requirements are not described at this phase.
+The clearing limit itself is on the give-up page, and the pre-trade control check on the execution page; both are shown here. Client default, clearing member default and porting are on the clearing services page. Margin, client margin uplifts and default fund contributions are on the margin page. Regulatory position limits are on the regulation page. Risk models, scenarios, limit values, appetite figures and how capital is calculated are not described at this phase.

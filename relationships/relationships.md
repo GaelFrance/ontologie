@@ -116,7 +116,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0635 | LD-C0242 | cancels | LD-C0016 | Kept for ID stability: LD-C0242 is deprecated (decision 28); kill switch practice is described in the risk-expert skill. |
 | LD-R0636 | LD-C0243 | concerns | LD-C0017 | Kept for ID stability: LD-C0243 is deprecated (decision 28); LD-R0260 links Execution Correction to the original execution. |
 | LD-R0637 | LD-C0243 | may_give_rise_to | LD-C0244 | Kept for ID stability: LD-C0243 is deprecated (decision 28); the cause is now a value on LD-C0244. |
-| LD-R0638 | LD-C0243 | may_raise | LD-C0030 | Kept for ID stability: LD-C0243 is deprecated (decision 28); LD-R0262 links Execution Correction to Operational Exception. |
+| LD-R0638 | LD-C0243 | may_raise | LD-C0030 | Deprecated 2026-11-26 (decision 28): LD-C0243 is retired; LD-R0262 links Execution Correction to Operational Exception. |
 | LD-R0639 | LD-C0244 | is_held_by | LD-C0006 | Or by the third-party executing member responsible; not a client account. |
 | LD-R0640 | LD-C0245 | observed_by | LD-C0134 | The giving clearing member, which carries the quantities at the CCP; where the executing broker is not that member, it bears them under the give-up agreement (see the observed_by Executing Broker row). |
 | LD-R0641 | LD-C0245 | ends_with | LD-C0139 | For each quantity registered to the receiving member's CCP account, per the CCP record (decision 5). Corrected 2026-11 (was LD-C0053). |

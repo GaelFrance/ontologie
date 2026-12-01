@@ -14,7 +14,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 ### 2. Please give one inventory of the earlier deadlines your firm sets for clients and internal teams ahead of each market cut-off (allocation, give-up, take-up, exercise and abandonment instructions, closing or rolling physically delivered positions before notice or delivery, payment): for each, the market cut-off it protects, where it is stated (client agreement, client service guide, internal procedure), what happens when it is missed, who sets and changes it, and how changes are announced to operations and clients.
 
-- **Why it matters:** Defines the Firm Cut-off instances and whether they come from agreements or procedures, which supports the Cut-off meaning change.
+- **Why it matters:** Defines the Firm Cut-off instances and whether they come from agreements or procedures, which supports the Cut-off definition (decision 17).
 - **How to answer:** Table: process step, market cut-off it protects, firm cut-off, who it binds, where stated, consequence for the client.
 - **Concepts affected:** Firm Cut-off, Cut-off
 - **Who answers:** ETD post-trade operations lead with Client service
