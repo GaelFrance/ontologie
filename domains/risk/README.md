@@ -7,7 +7,7 @@ A broker that executes and clears derivatives for clients can lose money in thre
 | Read | What you will find |
 |---|---|
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
-| [Concepts](concepts.md) | 24 concepts, each with a definition, an example and what not to confuse it with |
+| [Concepts](concepts.md) | 22 concepts, each with a definition, an example and what not to confuse it with |
 | [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
 | [Questions for our firm](company-questions.md) | 33 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
@@ -42,8 +42,6 @@ Three areas, read separately. Risk we take on the clients we clear: [Client Cred
 - **[CCP Loss Allocation](concepts.md#ccp-loss-allocation)** — How a CCP passes on losses once its prefunded resources are used.
 - **[Funding Requirement](concepts.md#funding-requirement)** — Cash we must find to pay a CCP or other creditor before our clients pay us.
 - **[Risk Appetite Statement](concepts.md#risk-appetite-statement)** — The board-approved statement of how much risk the firm accepts.
-- **[Intraday Risk Monitoring](concepts.md#intraday-risk-monitoring)** — Watching risk during the day rather than only overnight.
-- **[Wrong-way Risk](concepts.md#wrong-way-risk)** — When what a client owes grows just as the client gets weaker.
 - **[Prudential Capital Requirement](concepts.md#prudential-capital-requirement)** — The capital a bank must keep for a risk it takes, under banking rules.
 - **[CCP Recovery and Resolution](concepts.md#ccp-recovery-and-resolution)** — What happens when a CCP itself is failing.
 - **[Market Risk Measure](concepts.md#market-risk-measure)** — How much the firm could lose on its own positions if prices move.
@@ -61,3 +59,5 @@ Retired concepts (kept for their reference, no longer used):
 - **Execution Error** — Deprecated 2026-11-26 (decision 28), replaced by Execution Correction and Error Position: an execution error is now the cause value "execution error, with responsible party" on both.
 - **CCP Dedicated Own Resources** — Deprecated 2026-11-26 (decision 28), replaced by Default Waterfall: a CCP's dedicated own resources (skin in the game) are now the layer value "CCP dedicated own resources: junior layer; second layer, as the rules or regime place it" of the waterfall.
 - **Default Management Auction** — Deprecated 2026-11-26 (decision 28), replaced by Clearing Member Default: the auction is now the step value "auction (with any juniorisation of poor bidders)" of the CCP's handling of a clearing member default; rulebook details (mandatory bidding, client bidding) are in the risk-expert skill.
+- **Intraday Risk Monitoring** — Deprecated 2026-12-01 (decision 37), replaced by values: "intraday" is a value of the monitoring time of Risk Limit, of the horizon of Funding Requirement and of the as-of time of Risk Exposure. Former definition: process by which a risk function measures and reviews risk exposures, limit utilisation and funding needs during the business day, at a stated frequency or on trigger events (a large price move, a large intraday margin call, unregistered give-ups), and decides actions before end of day. It works from intraday positions and prices that may be incomplete, so the as-of time of each figure is stated.
+- **Wrong-way Risk** — Deprecated 2026-12-01 (decision 37), replaced by the value "wrong-way risk" of Risk Exposure. Former definition: condition in which an exposure to a counterparty tends to rise as that counterparty's ability to pay falls, because the two are linked: general (both depend on the same market factors) or specific (the positions or collateral are issued by, or closely linked to, the counterparty itself, for example a client posting its own bonds). It qualifies a Risk Exposure; it is not a separate amount.

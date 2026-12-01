@@ -153,7 +153,7 @@ Each answer tells an AI agent which concepts a word can mean and what to ask. An
 
 **Distinction:** Reconciliation break versus operational exception versus rejected or lapsed give-up versus settlement fail versus technology incident.
 
-**Answer:** Ask what the word refers to. A break is a Reconciliation Break: records disagree, not which is wrong. An exception is an Operational Exception, handled in an Exception Case; a break may raise one. A reject or lapse of a give-up is a status of a Give-up Line after a Take-up Deadline; an order reject is an order state or a Pre-trade Control Check outcome. A fail is a Settlement Fail. A breach of a firm limit is a Limit Breach; of a regulator's or venue's limit, a Position Limit Exceedance. A technology incident is a Service Incident. An unmet margin call is none of these. **Decided 2026-12-01 (decision 34).**
+**Answer:** Ask what the word refers to. A break is a Reconciliation Break: records disagree, not which is wrong. An exception is an Operational Exception, handled in an Exception Case; a break may raise one. A reject or lapse of a give-up is a status of a Give-up Line after a Take-up Deadline; an order reject is an order state or a Pre-trade Control Check outcome. A fail is a Settlement Fail. A breach of a firm limit is a Limit Breach; of a regulator's or venue's limit, a Position Limit Exceedance. A technology incident is a Service Incident. An unmet margin call is not itself a default or an exception: for a call met in cash, the unpaid resulting obligation is a Settlement Fail; for a call met in securities, the undelivered securities are a securities settlement fail. **Decided 2026-12-01 (decision 34; wording made precise by decision 37).**
 
 <sub>reference LD-A0034</sub>
 

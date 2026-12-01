@@ -23,7 +23,7 @@ Risk Exposure, Risk Limit, Limit Utilisation, Limit Breach and Funding Requireme
 
 Shown here, owned elsewhere (comment, do not edit): Clearing Limit, Clearing Member Acceptance and Give-up Registration (give-up), Execution Correction (execution), Settlement Obligation (post-trade), Client Back-to-Back Trade (clearing services), Pre-trade Control Check (execution), Client Default, Clearing Member Default, Porting and Client Clearing Agreement (clearing services), Default Fund Contribution, Client Margin Uplift, Margin Excess or Shortfall, Margin Requirement, Margin Methodology and Concentration Limit (margin), Position Limit and Position Limit Exceedance (regulation), Client Relationship Lifecycle (parties), Portability Assessment (clearing services), Attributed Capital Cost (fees), Post-trade Control Check (execution).
 
-Concepts added on 2026-12-01 (decision 31): Risk Appetite Statement, Intraday Risk Monitoring, Wrong-way Risk, Prudential Capital Requirement, CCP Recovery and Resolution, Market Risk Measure, Unaccepted Clearing Submission Exposure and Default Fund. Out of scope at this phase: risk models, stress scenarios, limit values, appetite figures, how capital, market risk or a funding requirement is calculated, measured or funded.
+Concepts added on 2026-12-01 (decision 31): Risk Appetite Statement, Prudential Capital Requirement, CCP Recovery and Resolution, Market Risk Measure, Unaccepted Clearing Submission Exposure and Default Fund. Out of scope at this phase: risk models, stress scenarios, limit values, appetite figures, how capital, market risk or a funding requirement is calculated, measured or funded.
 
 ## 2. Distinctions an expert never blurs
 

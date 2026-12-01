@@ -179,7 +179,7 @@
 - **[Initial Margin Requirement](domains/margin-and-collateral/concepts.md#initial-margin-requirement)** — Margin held to cover the loss of closing out a defaulter's positions over a few days. *(Margin and collateral)*
 - **[Instrument](domains/instruments-venues-and-calendars/concepts.md#instrument)** — One specific thing you can buy or sell that is the same for everybody: for listed derivatives, a series such as the March future or the June 100 call. *(Instruments, venues and calendars)*
 - **[Intra-group Client](domains/parties-and-roles/concepts.md#intra-group-client)** — A client that belongs to the same ownership group as the provider. *(Parties, roles, clients and accounts)*
-- **[Intraday Risk Monitoring](domains/risk/concepts.md#intraday-risk-monitoring)** — Watching risk during the day rather than only overnight. *(Risk: client clearing, execution and CCP risk)*
+- **Intraday Risk Monitoring** (retired) — Deprecated 2026-12-01 (decision 37), replaced by values: "intraday" is a value of the monitoring time of Risk Limit, of the horizon of Funding Requirement and of the as-of time of Risk Exposure. Former definition: process by which a risk function measures and reviews risk exposures, limit utilisation and funding needs during the business day, at a stated frequency or on trigger events (a large price move, a large intraday margin call, unregistered give-ups), and decides actions before end of day. It works from intraday positions and prices that may be incomplete, so the as-of time of each figure is stated.
 - **[Introducing Broker](domains/parties-and-roles/concepts.md#introducing-broker)** — A firm that brings clients' orders to a broker without executing or clearing them itself. *(Parties, roles, clients and accounts)*
 - **[Investment Fund](domains/parties-and-roles/concepts.md#investment-fund)** — A pool of investors' money run by a manager, which trades and clears derivatives in its own name. *(Parties, roles, clients and accounts)*
 - **[Investment Manager](domains/parties-and-roles/concepts.md#investment-manager)** — The firm that runs funds' money and trades for them. *(Parties, roles, clients and accounts)*
@@ -340,7 +340,7 @@
 
 ## W
 
-- **[Wrong-way Risk](domains/risk/concepts.md#wrong-way-risk)** — When what a client owes grows just as the client gets weaker. *(Risk: client clearing, execution and CCP risk)*
+- **Wrong-way Risk** (retired) — Deprecated 2026-12-01 (decision 37), replaced by the value "wrong-way risk" of Risk Exposure. Former definition: condition in which an exposure to a counterparty tends to rise as that counterparty's ability to pay falls, because the two are linked: general (both depend on the same market factors) or specific (the positions or collateral are issued by, or closely linked to, the counterparty itself, for example a client posting its own bonds). It qualifies a Risk Exposure; it is not a separate amount.
 
 ## Words people use
 
@@ -762,4 +762,4 @@ Informal words and abbreviations, and the concept they point to.
 - “volume rebate” (any) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
 - “waiver” (contextual) → [Fee Adjustment](domains/fees-revenue-and-contribution/concepts.md#fee-adjustment)
 - “waterfall, default waterfall” (CCP default resources) → [Default Waterfall](domains/risk/concepts.md#default-waterfall)
-- “WWR” (Risk) → [Wrong-way Risk](domains/risk/concepts.md#wrong-way-risk)
+- “WWR, wrong-way risk” (Risk) → [Risk Exposure](domains/risk/concepts.md#risk-exposure)

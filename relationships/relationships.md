@@ -29,7 +29,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0021 | LD-C0031 | has_debtor | LD-C0001 | Debtor may differ from actual payer. |
 | LD-R0022 | LD-C0031 | has_creditor | LD-C0001 | Creditor may differ from collector or ultimate beneficiary. |
 | LD-R0023 | LD-C0031 | calculated_under | LD-C0032 | Use the applicable tariff version and conditions; calculation is not recognition. |
-| LD-R0024 | LD-C0050 | identifies | LD-C0030 | A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure. |
+| LD-R0024 | LD-C0050 | identifies | LD-C0030 | Deprecated 2026-12-01 (decision 37): the path is a Reconciliation Break, part of the reconciliation (LD-R0545), which may raise an Operational Exception (LD-R0547). |
 | LD-R0025 | LD-C0051 | operated_by | LD-C0008 | Exactly one CCP per clearing service (definitional); a CCP operates one or more services. |
 | LD-R0026 | LD-C0007 | admitted_to | LD-C0051 | Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members). |
 | LD-R0027 | LD-C0053 | decided_by | LD-C0007 | Record outcome (accepted, partially accepted, rejected), quantity and time. |
@@ -129,7 +129,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0648 | LD-C0248 | is_defined_by | LD-C0194 | The clearing service's rulebook; a change is a Rule Change (LD-C0064). |
 | LD-R0649 | LD-C0248 | applies_to | LD-C0051 | — |
 | LD-R0650 | LD-C0249 | is_used_in | LD-C0248 | A stated layer. Corrected 2026-11 (was part_of). Kept for ID stability: LD-C0249 is deprecated (decision 28); the layer is now a value of LD-C0248. |
-| LD-R0651 | LD-C0172 | is_used_in | LD-C0248 | The defaulter's own contribution, then the non-defaulters' mutualised layer. Corrected 2026-11 (was part_of). |
+| LD-R0651 | LD-C0172 | is_used_in | LD-C0248 | One member's share, used through the Default Fund (LD-C0274). Corrected 2026-11 (was part_of). |
 | LD-R0652 | LD-C0250 | is_used_in | LD-C0248 | After the prefunded default fund, where the clearing service's rules place it. Corrected 2026-11 (was part_of). |
 | LD-R0653 | LD-C0250 | is_owed_by_the_holder_of | LD-C0007 | A non-defaulting clearing member of the clearing service. Corrected 2026-11 (was is_owed_by), aligned with LD-R0422. |
 | LD-R0654 | LD-C0251 | follows | LD-C0154 | The CCP's default management of the defaulter's house and client accounts not ported. Corrected 2026-11 (was step_in). Kept for ID stability: LD-C0251 is deprecated (decision 28); the auction is now a step value of LD-C0154. |
@@ -166,23 +166,25 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0685 | LD-C0264 | is_the_cost_of | LD-C0270 | Over a period, at a stated cost of capital. |
 | LD-R0686 | LD-C0265 | is_derived_from | LD-C0018 | Its economic terms and the conventions they reference; OTC trades only. |
 | LD-R0687 | LD-C0265 | gives_rise_to | LD-C0028 | Once a cashflow is fixed. |
-| LD-R0688 | LD-C0266 | causes | LD-C0209 | Exception cases are linked to the incident. |
+| LD-R0688 | LD-C0266 | may_raise | LD-C0030 | The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case). |
 | LD-R0689 | LD-C0232 | is_derived_from | LD-C0267 | Limits are set within the appetite. |
-| LD-R0690 | LD-C0268 | measures | LD-C0231 / LD-C0233 | During the business day, with the as-of time stated. |
-| LD-R0691 | LD-C0269 | qualifies | LD-C0231 | Not a separate amount. |
+| LD-R0690 | LD-C0268 | measures | LD-C0231 / LD-C0233 | Kept for ID stability: LD-C0268 is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time. |
+| LD-R0691 | LD-C0269 | qualifies | LD-C0231 | Kept for ID stability: LD-C0269 is deprecated (decision 37); wrong-way risk is now a value of Risk Exposure. |
 | LD-R0692 | LD-C0270 | is_held_for | LD-C0246 / LD-C0231 | Under the prudential regime of the entity. |
-| LD-R0693 | LD-C0271 | follows | LD-C0252 | When loss allocation is used up or cannot work. |
+| LD-R0693 | LD-C0271 | follows | LD-C0252 | Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. |
 | LD-R0694 | LD-C0271 | may_be_led_by | LD-C0203 | As resolution authority. |
 | LD-R0695 | LD-C0272 | is_measured_on | LD-C0026 | The firm's own positions only. |
 | LD-R0696 | LD-C0273 | arises_from | LD-C0141 | Until acceptance, resubmission or termination. |
 | LD-R0697 | LD-C0273 | is_distinct_from | LD-C0245 | OTC submission versus listed give-up. |
 | LD-R0698 | LD-C0172 | is_part_of | LD-C0274 | One member's share of the pool. |
-| LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | As the non-defaulting members' layer. |
+| LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | The defaulter's contribution first, then the non-defaulting members' mutualised layer. |
 | LD-R0700 | LD-C0275 | passes_a_level_of | LD-C0229 | The level kind decides whether it is a breach. |
 | LD-R0701 | LD-C0275 | is_distinct_from | LD-C0234 | A regulator's or venue's limit versus a firm's own. |
 | LD-R0702 | LD-C0276 | checks | LD-C0017 / LD-C0018 | After execution; it cannot stop the order. |
 | LD-R0703 | LD-C0276 | is_distinct_from | LD-C0119 | After versus before execution. |
 | LD-R0704 | LD-C0136 | part_of | LD-C0022 | In listed give-up workflows; it precedes or coincides with the Give-up Registration (LD-C0139), as the CCP's rules state. |
+| LD-R0705 | LD-C0211 | nets | LD-C0028 | The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states. |
+| LD-R0706 | LD-C0031 | gives_rise_to | LD-C0028 | When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement. |
 
 Collateral is linked to margin through Collateral Arrangement (LD-R0068), its asset (LD-R0069), its account (LD-R0070) and the requirement it covers (LD-R0071). The obligations an arrangement secures are stated in the arrangement; a standalone general Obligation concept is still not defined, so no relation targets one. Do not invent an unresolved target concept ID.
 
@@ -569,7 +571,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0456 | LD-C0180 | is_split_according_to | LD-C0188 | — |
 | LD-R0457 | LD-C0181 | is_owed_to_including_a_self_regulatory_organisation | LD-C0203 | — |
 | LD-R0458 | LD-C0182 | is_owed_under | LD-C0178 | — |
-| LD-R0459 | LD-C0182 | is_settled_by | LD-C0029 | — |
+| LD-R0459 | LD-C0182 | gives_rise_to | LD-C0028 | When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement). |
 | LD-R0460 | LD-C0182 | is_netted_or_shown_gross_according_to | LD-C0188 | — |
 | LD-R0461 | LD-C0183 | step_in | LD-C0031 | Level-2 structure (2026-11 domain review). |
 | LD-R0462 | LD-C0183 | may_be_shown_on | LD-C0184 | — |
@@ -577,7 +579,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0464 | LD-C0184 | step_in | LD-C0031 | Level-2 structure (2026-11 domain review). |
 | LD-R0465 | LD-C0184 | may_be_issued_by | LD-C0185 | — |
 | LD-R0466 | LD-C0184 | gives_rise_to | LD-C0028 | — |
-| LD-R0467 | LD-C0184 | is_settled_by | LD-C0029 | — |
+| LD-R0467 | LD-C0184 | is_settled_by | LD-C0029 | Deprecated 2026-12-01 (decision 37): shortcut; a Fee Charge gives rise to a Settlement Obligation (LD-R0706), met by a Cash Movement. |
 | LD-R0468 | LD-C0184 | is_checked_by_a_fee_reconciliation | LD-C0050 | — |
 | LD-R0469 | LD-C0185 | collects_on_behalf_of_the_creditor | LD-C0031 | — |
 | LD-R0470 | LD-C0185 | may_issue | LD-C0184 | — |

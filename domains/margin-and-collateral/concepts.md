@@ -626,7 +626,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A clearing member's share of the CCP's shared pool for covering another member's default.*
 
-**Definition.** Contribution that the holder of a Clearing Member role must make, under the rules of a clearing service, to the mutualised default fund that covers losses beyond the defaulter's own collateral and contribution and any CCP dedicated own resources ranked before it; sized and recalibrated by the CCP and covered by eligible collateral. It may be paid by a sponsoring clearing member for a sponsored participant. Distinct from margin, from CCP fees and from a Default Fund Assessment, the further contribution a CCP may call after its prefunded default fund is used.
+**Definition.** Contribution that the holder of a Clearing Member role must make, under the rules of a clearing service, to the Default Fund of the clearing service or services it covers, a mutualised pool for losses beyond the defaulter's own collateral and contribution and any CCP dedicated own resources ranked before it; sized and recalibrated by the CCP and covered by eligible collateral. It may be paid by a sponsoring clearing member for a sponsored participant. Distinct from margin, from CCP fees and from a Default Fund Assessment, the further contribution a CCP may call after its prefunded default fund is used.
 
 **Example.** CCP Z recalibrates Clearing Broker Y's contribution to its listed derivatives default fund each month.
 
@@ -643,7 +643,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *includes* Default Fund Contribution — In all cases, since it can be used for another member's default.
-- *is used in* [Default Waterfall](../risk/concepts.md#default-waterfall) — The defaulter's own contribution, then the non-defaulters' mutualised layer. Corrected 2026-11 (was part_of).
+- *is used in* [Default Waterfall](../risk/concepts.md#default-waterfall) — One member's share, used through the Default Fund. Corrected 2026-11 (was part_of).
 - *is part of* [Default Fund](../risk/concepts.md#default-fund) — One member's share of the pool.
 - [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) *may use* Default Fund Contribution
 - *is owed by the holder of* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)

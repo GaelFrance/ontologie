@@ -191,7 +191,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Clearing Broker Y corrects the client reference on a registered trade at CCP Z; a cleared swap of Client A is partially terminated, reducing its notional.
 
-**Not to be confused with.** Execution Correction: corrects a venue execution before clearing; a trade amendment acts on the registered trade.
+**Not to be confused with.** Execution Correction: the venue's or broker's correction of an execution, which can happen at any time; a trade amendment acts on the registered trade.
 
 **Kind of:** [Lifecycle Event](#lifecycle-event)
 
@@ -312,9 +312,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 - [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
 - [Cashflow Schedule](#cashflow-schedule) *gives rise to* Settlement Obligation — Once a cashflow is fixed.
+- [Netted Settlement Obligation](#netted-settlement-obligation) *nets* Settlement Obligation — The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *gives rise to* Settlement Obligation — When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement.
 - [Average Price Residual](../execution/concepts.md#average-price-residual) *may give rise to a settlement obligation settled by a cash movement* Settlement Obligation
 - [Price Alignment Amount](../margin-and-collateral/concepts.md#price-alignment-amount) *gives rise to* Settlement Obligation
 - [Cash Collateral Interest](../margin-and-collateral/concepts.md#cash-collateral-interest) *gives rise to* Settlement Obligation
+- [Fee Rebate](../fees-revenue-and-contribution/concepts.md#fee-rebate) *gives rise to* Settlement Obligation — When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement).
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *gives rise to* Settlement Obligation
 - [Settlement Deadline](#settlement-deadline) *applies to* Settlement Obligation
 - [Exercise](#exercise) *creates* Settlement Obligation
@@ -343,6 +346,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- *nets* [Settlement Obligation](#settlement-obligation) — The settlement obligations of one account, currency and settlement date, as the CCP or the agreement states.
 - *is settled by* [Cash Movement](#cash-movement)
 - *is stated in* [CCP Report](#ccp-report)
 
@@ -414,8 +418,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *settles* [Settlement Obligation](#settlement-obligation) — May be partial; net payment may cover several obligations.
 - [Settlement or Custody Agent](../parties-and-roles/concepts.md#settlement-or-custody-agent) *evidences* Cash Movement
-- [Fee Rebate](../fees-revenue-and-contribution/concepts.md#fee-rebate) *is settled by* Cash Movement
-- [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is settled by* Cash Movement
 - [Netted Settlement Obligation](#netted-settlement-obligation) *is settled by* Cash Movement
 - [Settlement Account](#settlement-account) *is debited or credited by* Cash Movement
 
@@ -437,7 +439,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Reconciliation](#reconciliation) *identifies* Operational Exception — A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure.
+- [Service Incident](#service-incident) *may raise* Operational Exception — The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case).
 - [Execution Correction](../execution/concepts.md#execution-correction) *may raise* Operational Exception
 - [Fee Adjustment](../fees-revenue-and-contribution/concepts.md#fee-adjustment) *may resolve* Operational Exception
 - [Reconciliation Break](#reconciliation-break) *may raise* Operational Exception
@@ -463,7 +465,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *identifies* [Operational Exception](#operational-exception) — A reconciliation identifies discrepancies (breaks); only some are handled as operational exceptions, and a break does not prove underlying trade failure.
 - [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is compared in position reconciliation* Reconciliation
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is checked by a fee reconciliation* Reconciliation
 - [Source Record](#source-record) *is compared in* Reconciliation
@@ -629,7 +630,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Service Incident](#service-incident) *causes* Exception Case — Exception cases are linked to the incident.
 - *handles* [Operational Exception](#operational-exception) — One case can handle several exceptions. Corrected 2026-11-09 (was part_of).
 - *may concern* [Reconciliation Break](#reconciliation-break)
 - *may concern* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
@@ -715,11 +715,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An outage or failure that causes many problems at once.*
 
-**Definition.** Event in which a service or process of the firm, a venue, a CCP or another provider is unavailable, degraded or wrong for a period (for example a feed outage, a late CCP report, a failed batch), affecting several business objects at once; it is recorded with its provider, start and end, scope and the exception cases it caused, which are linked to it rather than handled one by one. Distinct from an Exception Case, which is one situation someone must act on.
+**Definition.** Event in which a service or process of the firm, a venue, a CCP or another provider is unavailable, degraded or wrong for a period (for example a feed outage, a late CCP report, a failed batch), affecting several business objects at once; it is recorded with its provider, start and end, scope and the operational exceptions it raised, whose exception cases are linked to it rather than handled one by one. Distinct from an Operational Exception, which it may raise but is not, and from an Exception Case, which is one situation someone must act on.
 
 **Example.** CCP Z's end-of-day report arrives three hours late, so every give-up and position check of that night is held under one incident.
 
-**Not to be confused with.** Exception Case: one item to act on; an incident groups many.
+**Not to be confused with.** Operational Exception: one break or failure to act on; an incident may raise many but is not one.
 
 **Values (draft list):** kind: unavailable; degraded; wrong output · provider: firm; venue; CCP; other
 
@@ -729,7 +729,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *causes* [Exception Case](#exception-case) — Exception cases are linked to the incident.
+- *may raise* [Operational Exception](#operational-exception) — The incident may raise operational exceptions, whose exception cases are linked to it; it is not itself one. Corrected 2026-12-01 (decision 37; was causes Exception Case).
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 

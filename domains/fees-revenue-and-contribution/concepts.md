@@ -28,6 +28,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *arises from* [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance), [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event) — The chargeable event; periodic charges arise from a period rather than an event.
 - *charged for* [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — The service concerned; service nature is a mandatory facet.
 - *recharges* [Fee Charge](#fee-charge) — A charge passed on to another debtor, for example executing brokerage paid by the clearing broker and recharged to the client; zero or more.
+- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement.
 - [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) *may give rise to a transfer fee* Fee Charge
 - [Fee Rate](#fee-rate) *determines the amount of* Fee Charge
 - [Fee Collector](#fee-collector) *collects on behalf of the creditor* Fee Charge
@@ -184,7 +185,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is owed under* [Fee Incentive Programme](#fee-incentive-programme)
-- *is settled by* [Cash Movement](../post-trade-operations/concepts.md#cash-movement)
+- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement).
 - *is netted or shown gross according to* [Management Reporting Basis](#management-reporting-basis)
 
 **Open questions on its meaning:** “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -241,7 +242,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Fee Adjustment](#fee-adjustment) *may be shown on* Fee Invoice
 - *may be issued by* [Fee Collector](#fee-collector)
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation)
-- *is settled by* [Cash Movement](../post-trade-operations/concepts.md#cash-movement)
 - *is checked by a fee reconciliation* [Reconciliation](../post-trade-operations/concepts.md#reconciliation)
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
