@@ -17,7 +17,7 @@ In scope (the ETD Clearing product owner approves these):
 - **CCP Interposition**: the legal moment the CCP becomes counterparty, by novation, open offer or another mechanism.
 - **Novation**: the generic legal replacement of a contract by new ones.
 - Also in scope: give-up line (with its statuses and rejection reasons as values), give-up designated in advance, give-up after first registration, giving and receiving clearing member, take-up, submission acceptance, clearing limit (a kind of Risk Limit), give-up registration, take-up deadline, clearing submission, execution agreement for cleared trades. CCP-facing trade and client back-to-back trade are on the clearing services page.
-- Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question; open layer 2 cards (for example CCP interposition, novation, give-up designated in advance, give-up after first registration, clearing limit, execution agreement for cleared trades) only when the question names them; look up layer 3 (take-up deadline) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** ends at the allocation instruction and the allocation line; it reviews the giving side of a give-up and the clearing designation on an order. This page starts where a quantity is handed to another clearing member.
@@ -50,7 +50,7 @@ Listed give-up, registered first to the giving member:
 4. The giving member submits the give-up line to the CCP or facility, naming Clearing Broker Y's account (through a give-up reference).
 5. Y checks the give-up agreement, the account and its clearing limit, then takes up all, part or none of the quantity before the take-up deadline.
 6. The CCP records the accepted quantity in Y's CCP account (give-up registration). Complete when the full quantity is there per the CCP record.
-7. If rejected or lapsed: the quantity stays with the giving member, an operational exception is raised, and the resolution (late give-up, transfer, close-out, cost recovery) follows the CCP's rules and the give-up agreement.
+7. If rejected or lapsed: the quantity stays with the giving member, which carries each quantity until its give-up registration to the receiving member is effective under the CCP rules; an operational exception is raised, and the resolution (late give-up, transfer, close-out, cost recovery) follows the CCP's rules and the give-up agreement.
 
 Listed give-up at registration: the receiving member is designated on the order or by a standing arrangement, accepts (often automatically within a limit), and the CCP registers the trade directly to it. The giving member never carries the trade.
 

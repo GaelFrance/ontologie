@@ -43,7 +43,7 @@ Once a derivative trade is executed, a central counterparty (CCP) steps in betwe
   - **[Listed Position](concepts.md#listed-position)** — How many contracts of a listed future or option series are open, long and short, in one account on one day.
   - **[Cleared OTC Position](concepts.md#cleared-otc-position)** — The cleared swaps still running in one account on one day.
 - **[CCP-facing Trade](concepts.md#ccp-facing-trade)** — The cleared trade that a member holds with the CCP after clearing, in its house account or in a client account.
-- **[Client Back-to-Back Trade](concepts.md#client-back-to-back-trade)** — The matching trade between the clearing broker and its client that exists when the broker clears as principal.
+- **[Client Back-to-Back Trade](concepts.md#client-back-to-back-trade)** — The matching member-client trade created where the applicable client clearing legal model provides for one.
 - **[Position Transfer](concepts.md#position-transfer)** — Moving open positions from one CCP account to another on request, for example when a client changes clearing broker.
 - **[Clearing Member Default](concepts.md#clearing-member-default)** — The CCP formally declares that a member has failed, which starts the default procedures.
 - **[Porting](concepts.md#porting)** — Moving clients' positions and collateral from a failed clearing member to a back-up member, or closing them out if that fails.

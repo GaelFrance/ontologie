@@ -35,7 +35,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Child Order](#child-order) *is derived from* Order — From its parent order: a client order, or a child order that is itself worked in pieces; never from itself or its own descendants. Corrected 2026-12-01 to match Child Order (was Client Order only).
 - [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
 - [Venue Execution](#venue-execution) *fills* Order — The order entered on the venue: a child order or, under direct market access, the client order itself (Client Order required context). Corrected 2026-12-01 (was Child Order only).
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Order — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Order — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -146,7 +146,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Execution Correction](#execution-correction) *refers to the original* Execution
 - [Executed Trade](#executed-trade) *is formed by* Execution — A venue execution or, for an OTC trade, a bilateral execution; only where an executed trade exists. Corrected 2026-12-01 (decision 38; was Venue Execution).
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -327,7 +327,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) *concerns a quantity of* Trade
 - [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) *concerns* Trade
 - [Clearing Obligation](../regulation-and-rule-changes/concepts.md#clearing-obligation) *applies to* Trade
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Trade
 - [Trade Amendment](../post-trade-operations/concepts.md#trade-amendment) *changes or ends* Trade
 - [Option Premium](../post-trade-operations/concepts.md#option-premium) *is owed on* Trade — The option trade.
@@ -458,7 +458,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *allocates* [Execution](#execution), [Trade](#trade) — State allocated quantity, source object and process scope.
 - *targets* [Account](../parties-and-roles/concepts.md#account) — Target account does not by itself establish legal ownership.
 - [Allocation Instruction](#allocation-instruction) *instructs* Allocation — Versions are kept; the deadline is a Cut-off.
-- *may initiate* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) — Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal.
+- *may initiate* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) — Only when the target account is carried by a clearing member other than the one to which the execution is registered or would otherwise be registered; otherwise the allocation is internal.
 - [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Allocation — A step of the process or obligation concerned; versioned by supersession.
 - [Client Account](../parties-and-roles/concepts.md#client-account) *is targeted by* Allocation
 - [Client Execution](#client-execution) *is split by* Allocation

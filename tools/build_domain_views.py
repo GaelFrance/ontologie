@@ -162,7 +162,7 @@ def first_id(text):
 
 def load():
     d = {"concepts": {}, "rels": [], "amb": [], "answers": {}, "notes": {}, "context": {}, "aliases": [],
-         "decisions": [], "domains": [], "content": {}, "questions": {}, "parents": {}, "summary": {},
+         "decisions": [], "domains": [], "content": {}, "questions": {}, "parents": {}, "parent_cond": {}, "summary": {},
          "values": {}, "flags": {}, "layers": {}, "status": {}}
     for head, rows in tables(read("ontology/foundation.md")):
         if "Working business definition" in head:
@@ -215,6 +215,9 @@ def load():
             src, tgt = first_id(r.get("Source concept")), first_id(r.get("Target concept"))
             if src and tgt:
                 d["parents"].setdefault(src, []).append((tgt, r["Relation"].replace("_", " ")))
+                cond = r.get("Meaning and conditions", "")
+                if cond not in EMPTY and not cond.startswith("Level-2 structure"):
+                    d["parent_cond"][(src, tgt)] = cond
     for head, rows in tables(read("governance/decision-log.md")):
         if "Affected IDs" in head:
             d["decisions"] += rows
@@ -332,7 +335,9 @@ def concept_card(ctx, i, page):
     if ps:
         groups = {}
         for p, link in ps:
-            groups.setdefault(link, []).append(ctx.link(p, page))
+            cond = ctx.d["parent_cond"].get((i, p))
+            # A conditional structural link keeps its condition, so it never reads as unconditional.
+            groups.setdefault(link, []).append(ctx.link(p, page) + (f" ({ctx.human(cond)})" if cond else ""))
         out += [" · ".join(f"**{k.capitalize()}:** {', '.join(v)}" for k, v in groups.items()), ""]
     kids = ctx.children.get(i, [])
     if kids:

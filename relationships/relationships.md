@@ -18,12 +18,12 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0010 | LD-C0022 | concerns | LD-C0018 | Carry quantity, counterparties and lifecycle history. |
 | LD-R0011 | LD-C0022 | has_receiving_member | LD-C0007 | An intended recipient is not proof of acceptance (see LD-C0053). Label changed from receiving_member on 2026-11-01; meaning unchanged. |
 | LD-R0012 | LD-C0023 | concerns | LD-C0018 | Specify service, acceptance criteria and time. |
-| LD-R0013 | LD-C0023 | accepted_by | LD-C0008 | Within an identified clearing service (LD-C0051) and for an identified member account; acceptance is evidence of, not identical to, CCP interposition (LD-C0054). |
+| LD-R0013 | LD-C0023 | accepted_by | LD-C0008 | Within an identified clearing service (LD-C0051) and for an identified account of a clearing member or of a participant admitted in its own name; acceptance is evidence of, not identical to, CCP interposition (LD-C0054). |
 | LD-R0014 | LD-C0024 | transforms | LD-C0018 | Preserve predecessor and successor obligations/trades with directional lineage. |
 | LD-R0015 | LD-C0026 | recorded_in | LD-C0010 | Recording does not assert beneficial ownership. |
 | LD-R0016 | LD-C0026 | included_in | LD-C0027 | Membership is purpose-specific and time-bound. |
 | LD-R0017 | LD-C0043 | assessed_for | LD-C0164 / LD-C0010 | Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account (LD-C0069). Corrected 2026-12-01 (decision 37; was Portfolio / Account). |
-| LD-R0018 | LD-C0046 | requests_satisfaction_of | LD-C0043 | Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding. |
+| LD-R0018 | LD-C0046 | requests_satisfaction_of | LD-C0043 | Requirement, demand and remaining shortfall are different objects; a call demands additional recognised cover or a margin-related cash settlement under the applicable rules, and permitted offsets and call terms (minimum transfer amount, rounding) determine the amount due. Reworded 2026-12-01 (decision 40). |
 | LD-R0019 | LD-C0049 | changes | LD-C0047 | A movement transfers asset quantities (LD-R0074) and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because LD-C0047 is now a State. |
 | LD-R0020 | LD-C0029 | settles | LD-C0028 | May be partial; net payment may cover several obligations. |
 | LD-R0021 | LD-C0031 | has_debtor | LD-C0001 | Debtor may differ from actual payer. |
@@ -40,7 +40,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0032 | LD-C0054 | effected_through | LD-C0024 | Only when the mechanism is novation; open offer replaces no prior bilateral contract. |
 | LD-R0033 | LD-C0054 | within | LD-C0051 | Mechanism and legal moment are rulebook facts per clearing service and date. |
 | LD-R0034 | LD-C0018 | succeeds | LD-C0018 | Generic directional lineage qualified by the deriving event (interposition, allocation, compression, transfer, porting, bilateral novation); LD-R0014 remains the novation-specific case. No cardinality asserted. |
-| LD-R0035 | LD-C0022 | has_giving_member | LD-C0007 | The clearing member holding the trade before give-up, normally the executing side's clearing member. |
+| LD-R0035 | LD-C0022 | has_giving_member | LD-C0007 | The executing side's clearing member to which the trade is registered or would otherwise be registered; it actually carries the trade first only in a give-up after first registration. Reworded 2026-12-01 (decision 5, LD-C0132). |
 | LD-R0036 | LD-C0022 | governed_by | LD-C0055 | Where one exists; a missing or inapplicable agreement is a common rejection cause. |
 | LD-R0037 | LD-C0056 | elects | LD-C0011 | Per clearing service and time-bounded; legal protection is a Legal conclusion, never inferred from the model name. |
 | LD-R0038 | LD-C0057 | clears_through | LD-C0007 | When the clearing broker is not itself a member of the clearing service; one or more, each with its effective period. |
@@ -50,7 +50,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0042 | LD-C0058 | admitted_to | LD-C0009 | Qualify by membership category and effective period; venue membership does not imply clearing membership. |
 | LD-R0043 | LD-C0060 | instructs | LD-C0020 | Versions are kept; the deadline is a Cut-off (LD-C0065). |
 | LD-R0044 | LD-C0060 | references | LD-C0017 / LD-C0021 | The executions or average-price group whose quantity is split. |
-| LD-R0045 | LD-C0020 | may_initiate | LD-C0022 | Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal. |
+| LD-R0045 | LD-C0020 | may_initiate | LD-C0022 | Only when the target account is carried by a clearing member other than the one to which the execution is registered or would otherwise be registered; otherwise the allocation is internal. |
 | LD-R0046 | LD-C0016 | has_handling_channel | LD-C0061 | Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed. |
 | LD-R0047 | LD-C0014 | listed_under | LD-C0062 | Listed instruments only; one specification version effective at listing. |
 | LD-R0048 | LD-C0062 | classified_as | LD-C0013 | A classification code such as CFI is a classification value, not an identity. |
@@ -236,7 +236,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0120 | LD-C0088 | classifies | LD-C0004 | — |
 | LD-R0121 | LD-C0088 | is_assigned_by | LD-C0084 | — |
 | LD-R0122 | LD-C0088 | is_defined_under | LD-C0067 | — |
-| LD-R0123 | LD-C0089 | classifies | LD-C0002 | — |
+| LD-R0123 | LD-C0089 | classifies | LD-C0002 / LD-C0077 | The legal entity or, where the regime treats the fund as the counterparty, the Investment Fund (decision 38). |
 | LD-R0124 | LD-C0089 | is_defined_under | LD-C0067 | — |
 | LD-R0125 | LD-C0090 | is_held_for | LD-C0004 | — |
 | LD-R0126 | LD-C0090 | is_mapped_to | LD-C0069 / LD-C0149 | A client account in the firm's books maps to a CCP account or a CCP position account. Widened 2026-12-01 (decision 37). |
@@ -433,7 +433,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0317 | LD-C0142 | governs | LD-C0141 | — |
 | LD-R0318 | LD-C0142 | is_the_otc_counterpart_of | LD-C0055 | — |
 | LD-R0319 | LD-C0142 | works_alongside | LD-C0056 | — |
-| LD-R0320 | LD-C0143 | is_created_by | LD-C0054 | — |
+| LD-R0320 | LD-C0143 | is_created_by | LD-C0054 | Initial formation only; a successor CCP-facing trade (give-up registration, position transfer, porting) is created by that lifecycle event (LD-R0034). |
 | LD-R0321 | LD-C0143 | is_recorded_in | LD-C0069 | — |
 | LD-R0322 | LD-C0143 | is_governed_by_the_rules_of | LD-C0051 | — |
 | LD-R0323 | LD-C0143 | is_mirrored_under_the_principal_model_by | LD-C0144 | — |
@@ -530,7 +530,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0414 | LD-C0170 | offsets_funding_effect_of | LD-C0045 | Never part of the variation margin amount; owed as a separate obligation even when paid together with it. Corrected 2026-11-09 (was part_of). |
 | LD-R0415 | LD-C0170 | gives_rise_to | LD-C0028 | — |
 | LD-R0416 | LD-C0170 | counts_in_only_if_the_management_reporting_basis_says_so | LD-C0187 | — |
-| LD-R0417 | LD-C0171 | part_of | LD-C0071 | Level-2 structure (2026-11 domain review). |
+| LD-R0417 | LD-C0171 | is_governed_by | LD-C0071 | The interest terms belong to the arrangement; the accrued amount owed is governed by it. Relabelled 2026-12-01 (was part_of). |
 | LD-R0418 | LD-C0171 | accrues_on | LD-C0047 | — |
 | LD-R0419 | LD-C0171 | gives_rise_to | LD-C0028 | — |
 | LD-R0420 | LD-C0171 | feeds | LD-C0187 | Deprecated 2026-12-01 (decision 37): inverse of LD-R0475, which is kept. |
@@ -648,7 +648,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0532 | LD-C0203 | grants | LD-C0202 | — |
 | LD-R0533 | LD-C0203 | decides | LD-C0199 | — |
 | LD-R0534 | LD-C0204 | is_defined_by | LD-C0190 | — |
-| LD-R0535 | LD-C0204 | is_held_on | LD-C0016 / LD-C0017 / LD-C0018 / LD-C0026 | On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38). |
+| LD-R0535 | LD-C0204 | is_held_on | LD-C0016 / LD-C0017 / LD-C0018 / LD-C0026 / LD-C0002 | On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38). |
 | LD-R0536 | LD-C0204 | is_relied_on_by_delegated_reporting | LD-C0105 | — |
 | LD-R0537 | LD-C0205 | is_compared_in | LD-C0050 | — |
 | LD-R0538 | LD-C0205 | represents_for_example | LD-C0018 | — |

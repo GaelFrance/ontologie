@@ -26,7 +26,7 @@ ETD, give-up after first registration: [Executed Trade](../execution/concepts.md
 ## Concepts at a glance
 
 - **[Give-up Agreement](concepts.md#give-up-agreement)** — The signed agreement that lets a client trade with one broker and clear with another, and says who pays and who is responsible if the clearing broker does not take the trade.
-- **[Give-up / Take-up Process](concepts.md#give-up--take-up-process)** — The hand-over of an executed listed trade, in whole or in part, from the clearing member that holds it to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver.
+- **[Give-up / Take-up Process](concepts.md#give-up--take-up-process)** — The attribution of an executed listed trade, in whole or in part, from the executing side's clearing member (which holds it first only in a give-up after first registration) to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver.
   - **[Give-up Designated in Advance](concepts.md#give-up-designated-in-advance)** — A give-up where the clearing broker is named up front and the CCP books the trade straight to it.
   - **[Give-up after First Registration](concepts.md#give-up-after-first-registration)** — A give-up where the trade first lands with the executing side's clearing member and is handed over afterwards.
   - **[Take-up](concepts.md#take-up)** — The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).

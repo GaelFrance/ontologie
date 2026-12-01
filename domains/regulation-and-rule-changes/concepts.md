@@ -41,7 +41,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Rule Change: the move from one version of the rule to the next; and Change Notice: the document that announces it.
 
-**Part of:** [Regulatory Regime](#regulatory-regime)
+**Part of:** [Regulatory Regime](#regulatory-regime) (For regulatory provisions; rulebook provisions belong to their issuing CCP or venue, not to a regime.)
 
 **Breaks down into:** [Offering Eligibility Criterion](../service-offering-and-market-access/concepts.md#offering-eligibility-criterion) (kind of), [Access Requirement](../service-offering-and-market-access/concepts.md#access-requirement) (kind of), [Rulebook](#rulebook) (kind of), [Regulatory Relief](#regulatory-relief) (kind of), [Equivalence Decision](#equivalence-decision) (kind of)
 
@@ -409,7 +409,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A status that a regime gives to someone or something for a period, such as 'financial counterparty above the clearing threshold' or 'recognised third-country CCP'.*
 
-**Definition.** Time-bounded status that a named regulatory regime gives to a legal entity (or a branch where the regime says so), a role assignment, an account, a trading venue or venue segment, a CCP or clearing service, an instrument, contract specification or product family, a trade, or a pair of legal entities where the regime gives the status to the pair (for example an intragroup exemption), with its basis (authority decision or registration, notification, calculation, self-assessment, representation by the counterparty), the source that asserts it and the evidence; valid time and record time are both kept, and 'unknown' is a value, never a default. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Time-bounded status that a named regulatory regime gives to a legal entity (or a branch, or a fund the regime treats as the counterparty, where the regime says so), a role assignment, an account, a trading venue or venue segment, a CCP or clearing service, an instrument, contract specification or product family, a trade, or a pair of legal entities where the regime gives the status to the pair (for example an intragroup exemption), with its basis (authority decision or registration, notification, calculation, self-assessment, representation by the counterparty), the source that asserts it and the evidence; valid time and record time are both kept, and 'unknown' is a value, never a default. — *meaning changed in 2026-11, accepted by decision 16*
 
 **Example.** Client A represents that it is a financial counterparty above the clearing threshold under EU EMIR from a stated date, so the clearing obligation applies to it in every class subject to it.
 
@@ -524,7 +524,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Regulatory Reporting Role
 
-*The party a regulation names as responsible for a given report on a trade.*
+*The party a regulation names as responsible for a given report on its stated subject (order, execution, trade, position or party).*
 
 **Definition.** Role that a regime assigns to a party for one report type on the object that report covers (order, execution, trade, position or party): for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
 
@@ -542,7 +542,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Regulatory Report](#regulatory-report) *is produced by the holder of* Regulatory Reporting Role — Or by its delegate.
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
-- *is held on* [Order](../execution/concepts.md#order), [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade), [Position](../clearing-services-and-accounts/concepts.md#position) — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
+- *is held on* [Order](../execution/concepts.md#order), [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade), [Position](../clearing-services-and-accounts/concepts.md#position), [Legal Entity](../parties-and-roles/concepts.md#legal-entity) — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -583,7 +583,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A report a regulator requires, from submission to acceptance or correction.*
 
-**Definition.** Report that a regime requires on an identified execution, trade, position or party (for example a transaction report, a derivatives trade report, a position report, a large-trader report, a suspicious order report), produced by or for the party holding the Regulatory Reporting Role for that report type and submitted to an authority or a trade repository; it is followed through submission, feedback (accepted or rejected), correction and cancellation, and each version refers to the one it corrects. Where reporting is delegated, the delegating party stays responsible unless the regime says otherwise.
+**Definition.** Report that a regime requires on an identified order, execution, trade, position or party (for example a transaction report, a derivatives trade report, a position report, a large-trader report, a suspicious order report), produced by or for the party holding the Regulatory Reporting Role for that report type and submitted to an authority or a trade repository; it is followed through submission, feedback (accepted or rejected), correction and cancellation, and each version refers to the one it corrects. Where reporting is delegated, the delegating party stays responsible unless the regime says otherwise.
 
 **Example.** Clearing Broker Y reports Client A's cleared future to a trade repository for Client A under delegated reporting; the repository rejects one field and Y resubmits a corrected version.
 
@@ -593,7 +593,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “STOR, suspicious transaction and order report” (EU and UK): contextual, Regulatory Report (report type suspicious order report)
 
-**Before using it, know:** Regime, report type, reporting party and any delegate, subject (execution, trade, position or party), version, submission date.
+**Before using it, know:** Regime, report type, reporting party and any delegate, subject (order, execution, trade, position or party), version, submission date.
 
 **Connected to:**
 

@@ -50,9 +50,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Legal Entity — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - [Parent Entity](#parent-entity) *is held by and points to another* Legal Entity
-- [Counterparty Regulatory Status](#counterparty-regulatory-status) *classifies* Legal Entity
+- [Counterparty Regulatory Status](#counterparty-regulatory-status) *classifies* Legal Entity — The legal entity or, where the regime treats the fund as the counterparty, the Investment Fund (decision 38).
 - [Identifier Scheme](../instruments-venues-and-calendars/concepts.md#identifier-scheme) *identifies through lei* Legal Entity
 - [Regulatory Authorisation](../regulation-and-rule-changes/concepts.md#regulatory-authorisation) *is held by* Legal Entity
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Legal Entity — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 
 **Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -125,6 +126,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is managed by* [Investment Manager](#investment-manager)
 - *usually holds the role of* [Client](#client)
+- [Counterparty Regulatory Status](#counterparty-regulatory-status) *classifies* Investment Fund — The legal entity or, where the regime treats the fund as the counterparty, the Investment Fund (decision 38).
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0077 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -678,7 +680,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Counterparty Regulatory Status
 
-*The regulatory status a company has in its own right, which decides rules such as whether it must clear.*
+*The regulatory status a counterparty (a company, or a fund where the regime treats it as the counterparty) has in its own right, which decides rules such as whether it must clear.*
 
 **Definition.** Regulatory classification of a legal entity under a named regime that determines its own obligations as a counterparty (for example whether it is subject to a clearing obligation or margin rules), possibly per asset class, with basis (self-declaration, calculation, not calculated (treated as above the threshold where the regime says so), authority decision), evidence and period; it attaches to the legal entity, or to the fund where the regime treats the fund as the counterparty; never to a client role or a commercial group.
 
@@ -696,7 +698,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *classifies* [Legal Entity](#legal-entity)
+- *classifies* [Legal Entity](#legal-entity), [Investment Fund](#investment-fund) — The legal entity or, where the regime treats the fund as the counterparty, the Investment Fund (decision 38).
 - *is defined under* [Regulatory Regime](../regulation-and-rule-changes/concepts.md#regulatory-regime)
 
 **Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).

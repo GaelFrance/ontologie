@@ -78,7 +78,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *has receiving member* Clearing Member — An intended recipient is not proof of acceptance (Clearing Member Acceptance). Label changed from receiving_member on 2026-11-01; meaning unchanged.
 - *admitted to* [Clearing Service](#clearing-service) — Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members).
 - [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) *decided by* Clearing Member — Record outcome (accepted, partially accepted, rejected), quantity and time.
-- [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *has giving member* Clearing Member — The clearing member holding the trade before give-up, normally the executing side's clearing member.
+- [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *has giving member* Clearing Member — The executing side's clearing member to which the trade is registered or would otherwise be registered; it actually carries the trade first only in a give-up after first registration. Reworded 2026-12-01 (decision 5, Give-up Designated in Advance).
 - [Clearing Broker](#clearing-broker) *clears through* Clearing Member — When the clearing broker is not itself a member of the clearing service; one or more, each with its effective period.
 - [CCP Account](#ccp-account) *held in name of* Clearing Member — The clearing member in whose name the CCP opens the account; under a sponsored or direct-client model, the account may be in the sponsored participant's name (Sponsored Clearing Participant).
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *observed by* Clearing Member — Per clearing service.
@@ -139,7 +139,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) *accepted by* Central Counterparty — Within an identified Clearing Service and for an identified member account; acceptance is evidence of, not identical to, CCP Interposition.
+- [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) *accepted by* Central Counterparty — Within an identified Clearing Service and for an identified account of a clearing member or of a participant admitted in its own name; acceptance is evidence of, not identical to, CCP Interposition.
 - [Clearing Service](#clearing-service) *operated by* Central Counterparty — Exactly one CCP per clearing service (definitional); a CCP operates one or more services.
 - [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Central Counterparty — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *concerns* Central Counterparty
@@ -467,7 +467,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Position Transfer](#position-transfer) *changes* Position
 - [Position Adjustment](#position-adjustment) *changes* Position
 - [Margin Portfolio](../margin-and-collateral/concepts.md#margin-portfolio) *contains* Position
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Position — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Position — On the object the report type covers (a party for a party report), as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Position
 - [Position Reconciliation](../post-trade-operations/concepts.md#position-reconciliation) *compares* Position
 - [Expiry](../post-trade-operations/concepts.md#expiry) *closes* Position
@@ -539,7 +539,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The cleared trade that a member holds with the CCP after clearing, in its house account or in a client account.*
 
-**Definition.** Kind of Trade between a central counterparty and the clearing member, or the participant admitted in its own name under a sponsored or direct-client model, that holds the CCP account in which it is registered (house or client). It is created by CCP Interposition under a clearing service's rules and succeeds the executed trade on that side where one exists. A change of holding member or account (give-up registration, position transfer, porting) ends or reduces it and creates a linked successor trade. An economic change, compression or termination is recorded as an event referring to it; whether the trade is replaced, reduced or kept follows the clearing service's rules. A full termination or close-out has no successor. A non-economic correction (for example a client reference) is recorded as a Trade Amendment against the same trade.
+**Definition.** Kind of Trade between a central counterparty and the clearing member, or the participant admitted in its own name under a sponsored or direct-client model, that holds the CCP account in which it is registered (house or client). It is created at CCP Interposition under a clearing service's rules, succeeding the executed trade on that side where one exists, or as a successor through a lifecycle event under those rules. A change of holding member or account (give-up registration, position transfer, porting) ends or reduces it and creates a linked successor trade. An economic change, compression or termination is recorded as an event referring to it; whether the trade is replaced, reduced or kept follows the clearing service's rules. A full termination or close-out has no successor. A non-economic correction (for example a client reference) is recorded as a Trade Amendment against the same trade.
 
 **Example.** Executing Broker X's trade with Executing Broker Q is cleared at CCP Z; Clearing Broker Y now holds a trade with CCP Z in its client account for Client A.
 
@@ -555,7 +555,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Portfolio Compression](#portfolio-compression) *terminates or replaces* CCP-facing Trade — Each terminated and new CCP-facing trade is linked to the run.
 - [Executed Trade](../execution/concepts.md#executed-trade) *is succeeded by* CCP-facing Trade
-- *is created by* [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition)
+- *is created by* [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) — Initial formation only; a successor CCP-facing trade (give-up registration, position transfer, porting) is created by that lifecycle event.
 - *is recorded in* [CCP Account](#ccp-account)
 - *is governed by the rules of* [Clearing Service](#clearing-service)
 - *is mirrored under the principal model by* [Client Back-to-Back Trade](#client-back-to-back-trade)
@@ -568,11 +568,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Client Back-to-Back Trade
 
-*The matching trade between the clearing broker and its client that exists when the broker clears as principal.*
+*The matching member-client trade created where the applicable client clearing legal model provides for one.*
 
 **Definition.** Under the principal-to-principal client clearing model, the trade between a clearing broker and its client that mirrors, on opposite sides, the CCP-facing trade held in the client's account; it arises from the client clearing agreement, not from the CCP's rules. The same pattern repeats between a client and its indirect client. Under the agency model no such trade exists: the clearing broker carries the CCP-facing trade for the client and guarantees its performance.
 
-**Example.** Clearing Broker Y holds a swap with CCP Z in its client account for Client A and, on opposite terms, the same swap with Client A.
+**Example.** Under the principal-to-principal model, Clearing Broker Y holds a swap with CCP Z in its client account for Client A and, on opposite terms, the same swap with Client A.
 
 **Not to be confused with.** CCP-Facing Trade: the trade the member holds with the CCP; the back-to-back trade is the one it holds with the client.
 

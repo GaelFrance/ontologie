@@ -20,7 +20,7 @@ In scope (the ETD Clearing product owner approves these; the OTC Clearing produc
 - **Position**, with its listed and cleared OTC kinds, position adjustments and **Position Transfer**.
 - **Clearing Member Default**, **Porting** and the **Back-up Clearing Member**; the **Sponsoring Clearing Member**.
 - The clearing tier (a qualifier stated for every answer) and the trades that clearing creates: the **CCP-Facing Trade** and the **Client Back-to-Back Trade**.
-- Knowledge layers: load layer 0 and 1 concepts for any clearing services and accounts question; open layer 2 cards (for example client back-to-back trade, indirect client account, CCP position account, segregation election, position transfer) only when the question names them. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any clearing services and accounts question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Parties and roles** owns Party, Client, Account, the internal Client Account, Account Identifier (give-up reference), Membership Category, Indirect Client, Non-Clearing Member and Sponsored Clearing Participant.
@@ -46,7 +46,7 @@ Also primary here: Client Default, Client Funds Requirement and Portability Asse
 8. **One position, several records.** The CCP statement and the internal books are two records of one position; a difference is a break, not a second position. State the source.
 9. **Position versus exposure.** A position is a quantity (listed) or a set of open trades (OTC) in an account. Risk sensitivities, notional sums and valuations are derived measures.
 10. **Give-up versus position transfer versus porting.** A give-up attributes a new trade to a receiving member. A position transfer moves open positions between CCP accounts on request. Porting moves a defaulting member's client positions and collateral to a back-up member, or they are closed out. Positions and collateral port as separate legs.
-11. **Executed trade versus CCP-facing trade versus client back-to-back trade.** Clearing creates successor trades; under the principal model the member also faces the client in a back-to-back trade; under the agency model it does not. Record lineage, not counts.
+11. **Executed trade versus CCP-facing trade versus client back-to-back trade.** Clearing creates successor trades; the member also faces the client in a back-to-back trade only where the client clearing legal model provides for one (the principal-to-principal model does; agency and models such as LCH SwapClear trust client clearing do not). Record lineage, not counts.
 12. **Clearing tier.** Pre-clearing, CCP to member (house or client account), member to client, client to indirect client. State the tier for any trade, account, position or margin answer.
 
 ## 3. How reference CCPs and regimes differ where it matters

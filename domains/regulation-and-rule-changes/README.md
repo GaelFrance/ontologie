@@ -43,7 +43,7 @@ Derivatives execution and clearing run on rules written by others: regulators wr
   - **[Regulatory Authorisation](concepts.md#regulatory-authorisation)** — An official licence or registration that lets a firm, CCP or venue do a stated activity in a jurisdiction.
 - **[Change Notice](concepts.md#change-notice)** — The circular, notice or publication through which a change is announced.
 - **[Regulatory Authority](concepts.md#regulatory-authority)** — A public body that makes or enforces financial rules, such as a market supervisor or a central bank.
-- **[Regulatory Reporting Role](concepts.md#regulatory-reporting-role)** — The party a regulation names as responsible for a given report on a trade.
+- **[Regulatory Reporting Role](concepts.md#regulatory-reporting-role)** — The party a regulation names as responsible for a given report on its stated subject (order, execution, trade, position or party).
 - **[Position Limit](concepts.md#position-limit)** — A cap, set by a regulator or a venue, on how many contracts one holder may hold, or a level above which it is watched or reported.
 - **[Regulatory Report](concepts.md#regulatory-report)** — A report a regulator requires, from submission to acceptance or correction.
 - **[Position Limit Exceedance](concepts.md#position-limit-exceedance)** — A holder's positions pass a regulator's or venue's position level.
