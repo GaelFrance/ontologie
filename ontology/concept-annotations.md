@@ -551,6 +551,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | credit support annex, CSA | contextual | bilateral analogue | LD-C0071; never Third-party Credit Support |
 | credit support arrangement | exact | former name, until 2026-11-26 | LD-C0239 |
 | group of clients defined for risk purposes, risk group, connected clients | contextual | Provider's risk function | LD-C0253 |
+| funding need, liquidity need, intraday funding | contextual | Liquidity of a clearing member or broker | LD-C0254 |
 
 ## Required context
 
@@ -720,7 +721,7 @@ Agents must obtain or state these before answering; a missing item leads to a cl
 | LD-C0228 Trade Confirmation | Issuer, client, execution or allocation confirmed, regime. |
 | LD-C0229 Position Limit | Regime or venue, contract, limit kind (limit, accountability or reportable level), period, aggregation basis, exemptions. |
 | LD-C0230 Position Valuation | Account, as-of time, currency, valuation party, price source and method. |
-| LD-C0231 Risk Exposure | Observing entity, counterparty or scope, risk area, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted. |
+| LD-C0231 Risk Exposure | Observing entity, risk bearer where different, counterparty or scope, risk area, risk type where relevant, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted. |
 | LD-C0232 Risk Limit | Party that set it, kind, scope, basis, version in force, warning level and action. |
 | LD-C0233 Limit Utilisation | Limit and version, as-of time, whether pending orders and unaccepted trades are counted. |
 | LD-C0234 Limit Breach | Limit and version, time, excess, action taken. |
@@ -743,6 +744,7 @@ Agents must obtain or state these before answering; a missing item leads to a cl
 | LD-C0251 Default Management Auction | CCP, clearing service, defaulting member, portfolio, auction date. |
 | LD-C0252 CCP Loss Allocation | CCP, clearing service, tool, triggering event, date. |
 | LD-C0253 Client Risk Group | Risk function that set it, member clients, reason the credit is connected, validity period. |
+| LD-C0254 Funding Requirement | Legal entity, currency, date and deadline or horizon, gross or after expected receipts, as-of time. |
 
 ## Usage notes on existing concepts
 
@@ -864,7 +866,7 @@ English names are the only labels (French labels removed by sponsor decision, 20
 | LD-C0067 Regulatory Regime | P1 | 06, 05, 08 | ISO 3166 for jurisdictions |
 | LD-C0068 Regulatory Classification | P1 | 06 | EMIR Art. 2(8) and (9), 10, 25; CRR Art. 4(1)(88) |
 | LD-C0069 CCP Account | P1 | 02, 07, 04 | EMIR Art. 39; CFTC customer account classes |
-| LD-C0070 Margin Methodology | P1 | 04, 05 | PFMI Principle 6; EMIR Art. 41; Delegated Regulation (EU) 153/2013; CFTC 39.13 |
+| LD-C0070 Margin Methodology | P1 | 04, 05 | PFMI Principle 6; EMIR Art. 41; Delegated Regulation (EU) 153/2013; CFTC 39.13; EMIR 3, Regulation (EU) 2024/2987 (transparency of margin models toward clients, to verify) |
 | LD-C0071 Collateral Arrangement | P1 | 04, 08 | Directive 2002/47/EC; MiFID II Art. 16(10); ISDA credit support documentation as bilateral analogue; CDM collateral |
 | LD-C0072 Collateral Eligibility Schedule | P1 | 04 | EMIR Art. 46; Delegated Regulation (EU) 153/2013 annexes; CDM eligible collateral |
 | LD-C0073 Commercial Group | P1 | 05, 06 | Contrast with public legal-entity relationship data |
@@ -1005,6 +1007,7 @@ English names are the only labels (French labels removed by sponsor decision, 20
 | LD-C0251 Default Management Auction | — | 2026-11 risk domain draft | CPMI-IOSCO PFMI principle 13; FIA and CCP12 default management auction papers; to verify. |
 | LD-C0252 CCP Loss Allocation | — | 2026-11 risk domain draft | Regulation (EU) 2021/23 (CCP recovery and resolution); UK CCP resolution regime; CFTC 17 CFR 39.39; CPMI-IOSCO recovery of financial market infrastructures; to verify. |
 | LD-C0253 Client Risk Group | — | 2026-11-26 risk domain peer review (decision 28) | — |
+| LD-C0254 Funding Requirement | — | 2026-12 external review follow-up | CFTC Rule 1.11 (FCM risk management, liquidity risk); BCBS monitoring tools for intraday liquidity management (2013); CPMI-IOSCO PFMI principle 7 (for FMIs); to verify. |
 
 ## Plain-language summaries
 
@@ -1264,6 +1267,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0251 Default Management Auction | Deprecated (decision 28): now the auction step of a Clearing Member Default. | CCP Z auctions a defaulted member's hedged swap portfolio to its members. | Porting: client positions moved to another member, not sold. |
 | LD-C0252 CCP Loss Allocation | How a CCP passes on losses once its prefunded resources are used. | CCP Z haircuts variation margin gains owed to members for a period. | Default Waterfall: the ordered resources, not the allocation event. |
 | LD-C0253 Client Risk Group | The clients our risk function treats as one for risk, because their credit is connected. | Clearing Broker Y's risk function treats Client A and Client B, two funds run by the same fund manager, as one group under one limit. | Commercial Group: the provider's grouping for sales, pricing and revenue, which need not match. |
+| LD-C0254 Funding Requirement | Cash we must find to pay a CCP or other creditor before our clients pay us. | Clearing Broker Y pays CCP Z's intraday call at 9:00 and receives Client A's payment at 13:00: for four hours it must fund the call itself. | Client Clearing Exposure: a funding need is not a loss; it becomes exposure only if the client may not pay. |
 
 ## Values
 
@@ -1379,7 +1383,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 | LD-C0228 Trade Confirmation | per execution; per allocation; end-of-day summary |
 | LD-C0229 Position Limit | level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined |
 | LD-C0230 Position Valuation | settlement price; CCP net present value; other stated valuation |
-| LD-C0231 Risk Exposure | area: shared · risk area: client clearing; execution; CCP · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation |
+| LD-C0231 Risk Exposure | area: shared · risk area: client clearing; execution; CCP · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation |
 | LD-C0232 Risk Limit | area: shared · kind: clearing limit; pre-trade limit; client credit limit; CCP exposure limit · monitoring time: intraday; end of day · action: warn; refer; reject; block; reduce · access: direct electronic access; sponsored access |
 | LD-C0233 Limit Utilisation | area: shared |
 | LD-C0234 Limit Breach | area: shared · action: referral; temporary increase; margin call through an ad hoc run or raised uplift; block of new orders or trades; reduction |
@@ -1399,10 +1403,11 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 | LD-C0250 Default Fund Assessment | area: CCPs |
 | LD-C0252 CCP Loss Allocation | area: CCPs · tool: assessment or cash call; variation margin gains haircutting; partial tear-up; full tear-up; resolution tool · trigger: member default; non-default loss |
 | LD-C0253 Client Risk Group | area: clients we clear |
+| LD-C0254 Funding Requirement | area: shared · horizon: intraday; end of day; longer · basis: gross; after expected receipts |
 
 ## Knowledge layers
 
-Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first; concepts without a row have no layer yet.
+Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1429,3 +1434,19 @@ Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers 
 | LD-C0127 Average Price Residual | 2 | Treatment still unknown (decision 4). |
 | LD-C0130 Third-party Executing Member | 2 | Only for third-party execution. |
 | LD-C0228 Trade Confirmation | 2 | Client communication detail. |
+| LD-C0231 Risk Exposure | 1 | Every risk question starts from who could lose toward whom. |
+| LD-C0232 Risk Limit | 1 | Decides acceptance, blocks and breaches. |
+| LD-C0233 Limit Utilisation | 1 | How far a limit is used. |
+| LD-C0234 Limit Breach | 1 | Triggers the actions on a client or order. |
+| LD-C0236 Client Clearing Exposure | 1 | Core measure of the clients we clear. |
+| LD-C0237 Client Credit Assessment | 2 | Only for onboarding and rating questions. |
+| LD-C0239 Third-party Credit Support | 2 | Only when a guarantee is involved. |
+| LD-C0244 Error Position | 2 | Only for execution errors. |
+| LD-C0245 Unaccepted Give-up Exposure | 2 | Only for give-ups not yet registered. |
+| LD-C0246 CCP Exposure | 1 | Core measure of CCP risk. |
+| LD-C0247 CCP Risk Assessment | 2 | Only for CCP onboarding and review. |
+| LD-C0248 Default Waterfall | 2 | Only for member default questions. |
+| LD-C0250 Default Fund Assessment | 2 | Only for member default questions. |
+| LD-C0252 CCP Loss Allocation | 3 | Rare; read from each CCP's rules. |
+| LD-C0253 Client Risk Group | 2 | Only when clients are grouped for risk. |
+| LD-C0254 Funding Requirement | 2 | Only for liquidity and payment deadline questions. |

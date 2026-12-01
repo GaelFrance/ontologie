@@ -1,6 +1,6 @@
 # Risk: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session. Each question names its area: the clients we clear, execution, or CCPs.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session. Each question names its area: the clients we clear, execution, CCPs, or all areas.
 
 ## Priority 1: needed for the pilot agents
 
@@ -214,9 +214,41 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Legal, once from the rulebooks
 <sub>question q28</sub>
 
+### 27. (The clients we clear) Do we measure and limit exposure to the same client, or to the same client risk group, across all the group's legal entities that clear or execute for it, or only per legal entity? If both, which view does a limit apply to and who sees the aggregate?
+
+- **Why it matters:** Tells an agent whether a Client Clearing Exposure or a Risk Limit is stated per legal entity or for the group, so that it never adds or compares exposures across entities by mistake.
+- **How to answer:** Per area: level of measurement (legal entity, group or both); level of limit; who follows the aggregate.
+- **Concepts affected:** Client Clearing Exposure, Client Risk Group, Risk Limit
+- **Who answers:** Risk
+<sub>question q30</sub>
+
+### 28. (CCPs) For which reference CCPs and currencies must we pay margin calls or other CCP payments before our clients pay us, by which deadlines, and how is the gap funded during the day? Is the Funding Requirement followed per legal entity, currency and deadline, and by whom?
+
+- **Why it matters:** Gives the horizons, currencies and deadlines of a Funding Requirement and who follows it, and keeps it apart from Client Clearing Exposure.
+- **How to answer:** Table: CCP, currency, payment deadline, usual client payment time, horizon followed (intraday, end of day, longer), basis (gross or after expected receipts), following team.
+- **Concepts affected:** Funding Requirement, Margin Call, Client Clearing Exposure
+- **Who answers:** Treasury with Risk and ETD Clearing operations
+<sub>question q31</sub>
+
+### 29. (All areas) When a price, position or collateral value used to measure an exposure or check a limit is late or stale, how is the exposure stated, is the limit check still applied, and who is told?
+
+- **Why it matters:** Tells an agent when a Risk Exposure or Limit Utilisation may rest on old data and how to say so, instead of presenting it as current.
+- **How to answer:** Per area: data concerned, how staleness is flagged, whether checks continue, block or fall back, who is told.
+- **Concepts affected:** Risk Exposure, Limit Utilisation, Pre-trade Control Check
+- **Who answers:** Risk with Execution and ETD Clearing operations
+<sub>question q32</sub>
+
+### 30. (All areas) Outside the risk function's working hours (overnight sessions, other time zones, holidays), who can raise or lower a limit, act on a limit breach, block a client or cancel all of a participant's orders, and which controls run without a person?
+
+- **Why it matters:** Tells an agent who can act on a Limit Breach at a given time, and which controls apply when nobody is on duty.
+- **How to answer:** Per area and time window: roles that can act, actions allowed, automatic controls, escalation contact.
+- **Concepts affected:** Risk Limit, Limit Breach, Pre-trade Control Check
+- **Who answers:** Risk with Execution
+<sub>question q33</sub>
+
 ## Priority 3: later
 
-### 27. (CCPs) How do our client clearing agreements pass on to clients the assessments, variation margin gains haircutting and tear-up of the reference CCPs, and how are clients told about them?
+### 31. (CCPs) How do our client clearing agreements pass on to clients the assessments, variation margin gains haircutting and tear-up of the reference CCPs, and how are clients told about them?
 
 - **Why it matters:** Confirms whether CCP Loss Allocation must be traced to client accounts. Which tools a CCP can apply to client accounts is asked separately, once, from the rulebooks.
 - **How to answer:** Per CCP and client clearing legal model: tool, passed on to clients yes or no, contractual basis, how clients are told.
@@ -224,7 +256,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Legal with Risk
 <sub>question q12</sub>
 
-### 28. (CCPs) Do you treat a replenishment of our default fund contribution after a default as an assessment, for exposure and for funding cost?
+### 32. (CCPs) Do you treat a replenishment of our default fund contribution after a default as an assessment, for exposure and for funding cost?
 
 - **Why it matters:** Keeps Default Fund Assessment apart from the replenishment of a Default Fund Contribution in the firm's figures.
 - **How to answer:** Yes or no for exposure; yes or no for funding cost.
@@ -232,7 +264,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Risk with the Collateral Manager
 <sub>question q27</sub>
 
-### 29. (CCPs) From each reference CCP's rulebook, with its version: which loss allocation tools can the CCP apply to client accounts (for example variation margin gains haircutting or tear-up)?
+### 33. (CCPs) From each reference CCP's rulebook, with its version: which loss allocation tools can the CCP apply to client accounts (for example variation margin gains haircutting or tear-up)?
 
 - **Why it matters:** Public part of question q12: which CCP Loss Allocation tools can reach client accounts, answered once.
 - **How to answer:** Per CCP and clearing service: tools that can reach client accounts, rulebook version.

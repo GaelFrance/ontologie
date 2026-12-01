@@ -312,6 +312,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Cash Movement](#cash-movement) *settles* Settlement Obligation — May be partial; net payment may cover several obligations.
 - [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the open question “Variation margin”).
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
+- [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
 - [Average Price Residual](../execution/concepts.md#average-price-residual) *may give rise to a settlement obligation settled by a cash movement* Settlement Obligation
 - [Price Alignment Amount](../margin-and-collateral/concepts.md#price-alignment-amount) *gives rise to* Settlement Obligation
 - [Cash Collateral Interest](../margin-and-collateral/concepts.md#cash-collateral-interest) *gives rise to* Settlement Obligation

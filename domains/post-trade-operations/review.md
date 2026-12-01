@@ -157,6 +157,7 @@ Also touching this domain, answered elsewhere:
 | **24. Other missing concepts** — Option Premium and Client Statement (post-trade), Trade Confirmation (execution) and Position Limit (regulation) are added. "Maintenance margin" stays a call trigger level in Margin Call Terms, as proposed for the open question “Margin and initial margin”; a client funds requirement stays in the backlog. | Concepts added as Draft; alias rows for maintenance margin and monthly statement; backlog item and firm question on client funds. |
 | **28. M7 Default Fund Assessment** — Option A: a commitment; only its call gives rise to a Settlement Obligation. | Definition replaced; specialisation to Settlement Obligation removed; new row gives rise to Settlement Obligation. |
 | **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the open question “Default” extended. |
+| **30. Funding requirement** — New concept Funding Requirement: the cash or acceptable assets a legal entity must have by a deadline to meet its settlement obligations ahead of matching receipts, a liquidity need and not a loss. | New level-2 concept, primary in risk and shown on margin; relationships a “arises from” link (arises from Settlement Obligation) and a “is distinct from” link (distinct from Client Clearing Exposure). The funding item leaves the margin backlog and the liquidity item leaves the risk backlog and the risk-expert out-of-scope list. |
 
 ## 5. Not yet in the catalogue
 

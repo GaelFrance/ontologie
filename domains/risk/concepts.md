@@ -4,13 +4,13 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Risk Exposure](#risk-exposure) · [Client Clearing Exposure](#client-clearing-exposure) · [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) · [CCP Exposure](#ccp-exposure) · [Risk Limit](#risk-limit) · [Limit Utilisation](#limit-utilisation) · [Limit Breach](#limit-breach) · [Client Risk Group](#client-risk-group) · [Client Credit Assessment](#client-credit-assessment) · [Third-party Credit Support](#third-party-credit-support) · [Error Position](#error-position) · [CCP Risk Assessment](#ccp-risk-assessment) · [Default Waterfall](#default-waterfall) · [Default Fund Assessment](#default-fund-assessment) · [CCP Loss Allocation](#ccp-loss-allocation)
+**Contents:** [Risk Exposure](#risk-exposure) · [Client Clearing Exposure](#client-clearing-exposure) · [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) · [CCP Exposure](#ccp-exposure) · [Risk Limit](#risk-limit) · [Limit Utilisation](#limit-utilisation) · [Limit Breach](#limit-breach) · [Client Risk Group](#client-risk-group) · [Client Credit Assessment](#client-credit-assessment) · [Third-party Credit Support](#third-party-credit-support) · [Error Position](#error-position) · [CCP Risk Assessment](#ccp-risk-assessment) · [Default Waterfall](#default-waterfall) · [Default Fund Assessment](#default-fund-assessment) · [CCP Loss Allocation](#ccp-loss-allocation) · [Funding Requirement](#funding-requirement)
 
 ### Risk Exposure
 
 *What we could lose toward someone if they fail, measured at a point in time.*
 
-**Definition.** Amount that an observing entity stands to lose toward an identified counterparty, account or scope (a client, a group of clients defined for risk purposes, an executing broker, a central counterparty or a clearing service) if that counterparty fails to perform, or if positions the observing entity carries for it must be closed out, at an as-of time and in a currency basis. It states its risk area (client clearing, execution or CCP), its measure basis (current exposure, potential future exposure, stress loss under a named scenario, or contingent obligation), whether it is stated before or after collateral and credit support held and, if after, at which collateral valuation. How it is calculated is set by the observing entity's risk methodology and is not part of this definition. Distinct from Margin Requirement, which is an amount a margin provider must provide, and from Position, which is an open quantity.
+**Definition.** Amount that an observing entity stands to lose toward an identified counterparty, account or scope (a client, a group of clients defined for risk purposes, an executing broker, a central counterparty or a clearing service) if that counterparty fails to perform, or if positions the observing entity carries for it must be closed out, at an as-of time and in a currency basis. It states its risk area (client clearing, execution or CCP), its risk type where relevant (credit, market, liquidity, operational or legal), the risk bearer where it differs from the observing entity (for example an executing broker bearing what its giving clearing member carries), its measure basis (current exposure, potential future exposure, stress loss under a named scenario, or contingent obligation), whether it is stated before or after collateral and credit support held and, if after, at which collateral valuation. How it is calculated is set by the observing entity's risk methodology and is not part of this definition. Distinct from Margin Requirement, which is an amount a margin provider must provide, and from Position, which is an open quantity.
 
 **Example.** Clearing Broker Y measures how much it could lose on Client A tonight, after the collateral it holds.
 
@@ -18,11 +18,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Clearing Exposure](#client-clearing-exposure) (kind of), [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) (kind of), [CCP Exposure](#ccp-exposure) (kind of), Stress Loss (retired) (kind of)
 
-**Values (draft list):** area: shared · risk area: client clearing; execution; CCP · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation
+**Values (draft list):** area: shared · risk area: client clearing; execution; CCP · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation
 
 **Words people use:** “stress test result, stress exposure” (Any)
 
-**Before using it, know:** Observing entity, counterparty or scope, risk area, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted.
+**Before using it, know:** Observing entity, risk bearer where different, counterparty or scope, risk area, risk type where relevant, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted.
 
 **Connected to:**
 
@@ -34,13 +34,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Risk” (open, answer proposed); “Exposure” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Draft · reference LD-C0231 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Draft · reference LD-C0231 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Client Clearing Exposure
 
 *What we could lose on a client we clear if it stopped paying.*
 
-**Definition.** Kind of risk exposure of a clearing broker toward a client it clears, or toward a group of clients defined for risk purposes, at the member-to-client tier, whatever the client clearing legal model: what the broker could lose if the client failed to meet a margin call or another obligation and the broker had to close out, hedge or transfer its positions, stated before or after the collateral and credit support held from the client, as declared, at an as-of time. Where the client clears for Indirect Clients, it includes what the client owes for them. It is stated per client even where positions sit in an omnibus CCP account. It includes amounts the broker has paid or committed to the CCP for the client before receiving them. For a give-in it starts for each quantity at its registration to the broker's account. Distinct from the CCP's exposure to the clearing member, from CCP Exposure (the member's exposure to the CCP) and from the margin requirement on the client's account.
+**Definition.** Kind of risk exposure of a clearing broker toward a client it clears, or toward a group of clients defined for risk purposes, at the member-to-client tier, whatever the client clearing legal model: what the broker could lose if the client failed to meet a margin call or another obligation and the broker had to close out, hedge or transfer its positions, stated before or after the collateral and credit support held from the client, as declared, at an as-of time. Where the client clears for Indirect Clients, it includes what the client owes for them. It is stated per client even where positions sit in an omnibus CCP account. Amounts the broker has paid or committed to the CCP for the client before receiving them count here only as amounts the client owes; the need to fund them meanwhile is a Funding Requirement. For a give-in it starts for each quantity at its registration to the broker's account. Distinct from the CCP's exposure to the clearing member, from CCP Exposure (the member's exposure to the CCP) and from the margin requirement on the client's account.
 
 **Example.** Client A misses a margin call; Clearing Broker Y has already paid the CCP and holds the loss risk.
 
@@ -60,10 +60,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Client](../parties-and-roles/concepts.md#client) — Or a group of clients defined for risk purposes, which need not be the Commercial Group.
 - *is reduced by* [Third-party Credit Support](#third-party-credit-support) — Where the arrangement covers the client's clearing obligations and the risk methodology counts it; a guarantee accepted as collateral counts as collateral instead.
 - *is distinct from* [CCP Exposure](#ccp-exposure)
+- [Funding Requirement](#funding-requirement) *is distinct from* Client Clearing Exposure — A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid.
 
 **Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 2 · Draft · reference LD-C0236 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 2 · Draft · reference LD-C0236 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Unaccepted Give-up Exposure
 
@@ -92,7 +93,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 2 · Draft · reference LD-C0245 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Measure · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0245 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### CCP Exposure
 
@@ -123,7 +124,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 2 · Draft · reference LD-C0246 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 2 · Draft · reference LD-C0246 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Risk Limit
 
@@ -157,7 +158,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Risk” (open, answer proposed); “Limit” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Draft · reference LD-C0232 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Draft · reference LD-C0232 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Limit Utilisation
 
@@ -179,7 +180,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *measures use of* [Risk Limit](#risk-limit) — On the limit's own basis and version.
 
-<sub>Measure · added in review round 2 · Draft · reference LD-C0233 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 2 · Draft · reference LD-C0233 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Limit Breach
 
@@ -202,7 +203,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Risk Limit](#risk-limit) — The version in force at the time of the breach.
 - *may lead to* [Margin Call](../margin-and-collateral/concepts.md#margin-call) — Through an ad hoc margin run or a raised client margin uplift whose resulting shortfall is called.
 
-<sub>Event · added in review round 2 · Draft · reference LD-C0234 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Event · layer 1 (domain core) · added in review round 2 · Draft · reference LD-C0234 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Client Risk Group
 
@@ -225,7 +226,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *groups* [Client](../parties-and-roles/concepts.md#client) — The clients the risk function treats as one, over a stated period.
 - *is distinct from* [Commercial Group](../parties-and-roles/concepts.md#commercial-group) — A risk grouping set by the risk function versus a commercial grouping.
 
-<sub>Entity · added in review round 2 · Draft · reference LD-C0253 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0253 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Client Credit Assessment
 
@@ -250,7 +251,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may set* [Client Margin Uplift](../margin-and-collateral/concepts.md#client-margin-uplift) — The client margin uplift.
 - *is distinct from* [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) — The client risk rating it records is an internal grade, not a regulatory status. Moved 2026-11 from Client Risk Rating.
 
-<sub>Process · added in review round 2 · Draft · reference LD-C0237 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0237 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Third-party Credit Support
 
@@ -274,7 +275,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *supports* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement) — Or the agreement under which the client owes the broker.
 - *is distinct from* [Collateral Arrangement](../margin-and-collateral/concepts.md#collateral-arrangement)
 
-<sub>Agreement · added in review round 2 · Draft · reference LD-C0239 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0239 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Error Position
 
@@ -301,7 +302,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - Execution Error (retired) *may give rise to* Error Position — Kept for ID stability: Execution Error is deprecated (decision 28); the cause is now a value on Error Position.
 - *is held by* [Executing Broker](../execution/concepts.md#executing-broker) — Or by the third-party executing member responsible; not a client account.
 
-<sub>State · added in review round 2 · Draft · reference LD-C0244 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>State · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0244 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### CCP Risk Assessment
 
@@ -324,7 +325,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Each clearing service the member uses or plans to use.
 - *sets* [Risk Limit](#risk-limit) — The CCP exposure limit and conditions.
 
-<sub>Process · added in review round 2 · Draft · reference LD-C0247 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0247 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Default Waterfall
 
@@ -352,7 +353,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Loss Allocation](#ccp-loss-allocation) *follows* Default Waterfall — For losses from a member default only; non-default losses are allocated under the rules directly.
 - *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules.
 
-<sub>Reference Concept · added in review round 2 · Draft · reference LD-C0248 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0248 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### Default Fund Assessment
 
@@ -378,7 +379,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Loss Allocation](#ccp-loss-allocation) *uses* Default Fund Assessment — Assessment is one loss allocation tool, where the clearing service's rules place it.
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 
-<sub>Obligation · added in review round 2 · Draft · reference LD-C0250 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0250 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
 
 ### CCP Loss Allocation
 
@@ -403,4 +404,27 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Draft · reference LD-C0252 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+<sub>Event · layer 3 (reference) · added in review round 2 · Draft · reference LD-C0252 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
+
+### Funding Requirement
+
+*Cash we must find to pay a CCP or other creditor before our clients pay us.*
+
+**Definition.** Amount of cash, or of assets acceptable to the creditor, that an identified legal entity must have available in a stated currency by a stated time, or over a stated intraday, end-of-day or longer horizon, to meet its settlement obligations (for example CCP margin calls, default fund payments, premium and fee payments) ahead of, or in the absence of, the matching receipts from its clients or other counterparties, at an as-of time. It is stated per legal entity, currency, date and settlement deadline, gross or after expected receipts, as declared. It is a liquidity need, not a loss: what a client has not yet paid is an amount it owes, and becomes part of Client Clearing Exposure only if it may not be paid. How it is measured and funded is not part of this definition.
+
+**Example.** Clearing Broker Y pays CCP Z's intraday call at 9:00 and receives Client A's payment at 13:00: for four hours it must fund the call itself.
+
+**Not to be confused with.** Client Clearing Exposure: a funding need is not a loss; it becomes exposure only if the client may not pay.
+
+**Values (draft list):** area: shared · horizon: intraday; end of day; longer · basis: gross; after expected receipts
+
+**Words people use:** “funding need, liquidity need, intraday funding” (Liquidity of a clearing member or broker)
+
+**Before using it, know:** Legal entity, currency, date and deadline or horizon, gross or after expected receipts, as-of time.
+
+**Connected to:**
+
+- *arises from* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — For example a CCP margin call settled before the matching client receipt.
+- *is distinct from* [Client Clearing Exposure](#client-clearing-exposure) — A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid.
+
+<sub>Measure · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0254 · accountable owner: the Head of clearing risk (risk function) or delegate (not yet approved)</sub>
