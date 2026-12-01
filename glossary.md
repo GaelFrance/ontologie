@@ -68,7 +68,7 @@
 - **[Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)** — The request sent to a CCP, usually for an OTC trade, asking it to clear the trade through named clearing brokers. *(Clearing: give-up and acceptance)*
 - **[Client](domains/parties-and-roles/concepts.md#client)** — The party that has signed up to receive a service from a provider. *(Parties, roles, clients and accounts)*
 - **[Client Account](domains/parties-and-roles/concepts.md#client-account)** — The account a broker keeps in its own books for one client. *(Parties, roles, clients and accounts)*
-- **[Client Back-to-Back Trade](domains/clearing-services-and-accounts/concepts.md#client-back-to-back-trade)** — The matching trade between the clearing broker and its client that exists when the broker clears as principal. *(Clearing: services, accounts and client clearing)*
+- **[Client Back-to-Back Trade](domains/clearing-services-and-accounts/concepts.md#client-back-to-back-trade)** — The matching member-client trade created where the applicable client clearing legal model provides for one. *(Clearing: services, accounts and client clearing)*
 - **[Client Clearing Agreement](domains/clearing-services-and-accounts/concepts.md#client-clearing-agreement)** — The contract between a client and its clearing broker that sets how the client is cleared: legal model, segregation, margin, collateral, limits, fees and what happens on default. *(Clearing: services, accounts and client clearing)*
 - **[Client Clearing Exposure](domains/risk/concepts.md#client-clearing-exposure)** — What we could lose on a client we clear if it stopped paying. *(Risk: client clearing, execution and CCP risk)*
 - **[Client Clearing Fee](domains/fees-revenue-and-contribution/concepts.md#client-clearing-fee)** — What a client pays its clearing broker for clearing its trades, listed or OTC. *(Fees, revenue and contribution)*
@@ -106,7 +106,7 @@
 - **[Contribution](domains/fees-revenue-and-contribution/concepts.md#contribution)** — What a client, service or venue brings in after deducting the costs an approved list includes. *(Fees, revenue and contribution)*
 - **[Cost](domains/fees-revenue-and-contribution/concepts.md#cost)** — What the business spends to deliver its services, measured under stated management rules. *(Fees, revenue and contribution)*
 - **[Cost Perimeter](domains/fees-revenue-and-contribution/concepts.md#cost-perimeter)** — The agreed list of costs that are deducted to get contribution. *(Fees, revenue and contribution)*
-- **[Counterparty Regulatory Status](domains/parties-and-roles/concepts.md#counterparty-regulatory-status)** — The regulatory status a company has in its own right, which decides rules such as whether it must clear. *(Parties, roles, clients and accounts)*
+- **[Counterparty Regulatory Status](domains/parties-and-roles/concepts.md#counterparty-regulatory-status)** — The regulatory status a counterparty (a company, or a fund where the regime treats it as the counterparty) has in its own right, which decides rules such as whether it must clear. *(Parties, roles, clients and accounts)*
 - **[Cut-off](domains/post-trade-operations/concepts.md#cut-off)** — The latest time a step can be done, with the calendar it is read against, what happens if it is missed, and who set it. *(Post-trade operations)*
 
 ## D
@@ -157,7 +157,7 @@
 
 ## G
 
-- **[Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)** — The hand-over of an executed listed trade, in whole or in part, from the clearing member that holds it to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver. *(Clearing: give-up and acceptance)*
+- **[Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)** — The attribution of an executed listed trade, in whole or in part, from the executing side's clearing member (which holds it first only in a give-up after first registration) to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver. *(Clearing: give-up and acceptance)*
 - **[Give-up after First Registration](domains/clearing-give-up-and-acceptance/concepts.md#give-up-after-first-registration)** — A give-up where the trade first lands with the executing side's clearing member and is handed over afterwards. *(Clearing: give-up and acceptance)*
 - **[Give-up Agreement](domains/clearing-give-up-and-acceptance/concepts.md#give-up-agreement)** — The signed agreement that lets a client trade with one broker and clear with another, and says who pays and who is responsible if the clearing broker does not take the trade. *(Clearing: give-up and acceptance)*
 - **[Give-up Designated in Advance](domains/clearing-give-up-and-acceptance/concepts.md#give-up-designated-in-advance)** — A give-up where the clearing broker is named up front and the CCP books the trade straight to it. *(Clearing: give-up and acceptance)*
@@ -278,7 +278,7 @@
 - **[Regulatory Regime](domains/regulation-and-rule-changes/concepts.md#regulatory-regime)** — A body of law and regulation of one jurisdiction, such as EU EMIR or the US Commodity Exchange Act with the CFTC's rules. *(Regulation and rule changes)*
 - **[Regulatory Relief](domains/regulation-and-rule-changes/concepts.md#regulatory-relief)** — An official statement that a rule will not be enforced, or does not apply, for some firms or products, usually for a time and on conditions. *(Regulation and rule changes)*
 - **[Regulatory Report](domains/regulation-and-rule-changes/concepts.md#regulatory-report)** — A report a regulator requires, from submission to acceptance or correction. *(Regulation and rule changes)*
-- **[Regulatory Reporting Role](domains/regulation-and-rule-changes/concepts.md#regulatory-reporting-role)** — The party a regulation names as responsible for a given report on a trade. *(Regulation and rule changes)*
+- **[Regulatory Reporting Role](domains/regulation-and-rule-changes/concepts.md#regulatory-reporting-role)** — The party a regulation names as responsible for a given report on its stated subject (order, execution, trade, position or party). *(Regulation and rule changes)*
 - **[Regulatory Transaction Fee](domains/fees-revenue-and-contribution/concepts.md#regulatory-transaction-fee)** — A per-trade fee levied by a regulator or industry body, not by the venue or the CCP. *(Fees, revenue and contribution)*
 - **[Revenue](domains/fees-revenue-and-contribution/concepts.md#revenue)** — What the business earns over a period, measured under stated management rules. *(Fees, revenue and contribution)*
 - **[Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)** — The board-approved statement of how much risk the firm accepts. *(Risk: client clearing, execution and CCP risk)*

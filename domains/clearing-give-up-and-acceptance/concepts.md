@@ -34,7 +34,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Give-up / Take-up Process
 
-*The hand-over of an executed listed trade, in whole or in part, from the clearing member that holds it to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver.*
+*The attribution of an executed listed trade, in whole or in part, from the executing side's clearing member (which holds it first only in a give-up after first registration) to the clearing member that will clear it for the client; give-in is the same hand-over seen by the receiver.*
 
 **Definition.** Process by which all or part of an executed listed-derivative trade, including a trade registered on a venue after private negotiation and leg executions of a listed strategy, is attributed for clearing from the clearing member to which it was first registered or would be registered (the giving clearing member) to a receiving clearing member, through one give-up line per allocation line routed to another clearing member, and that member's acceptance or rejection. Depending on the clearing service it is designated in advance, so that the CCP registers the trade straight to the receiving member, or happens after first registration to the giving member. Each give-up line records the receiving member's decision apart from its registration in the CCP record (values on Give-up Line), and can be cancelled or reversed; a give-up is complete when the full quantity is registered to the receiving member's CCP account per the CCP record, and a decision to accept does not by itself complete it. Give-in is the same process seen by the receiving side. Instructions, acceptance decisions, registrations and legal effects remain distinct. — *meaning changed in 2026-11, accepted by decision 6*
 
@@ -52,9 +52,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *concerns* [Trade](../execution/concepts.md#trade) — Carry quantity, counterparties and lifecycle history.
 - *has receiving member* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — An intended recipient is not proof of acceptance (Clearing Member Acceptance). Label changed from receiving_member on 2026-11-01; meaning unchanged.
-- *has giving member* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — The clearing member holding the trade before give-up, normally the executing side's clearing member.
+- *has giving member* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — The executing side's clearing member to which the trade is registered or would otherwise be registered; it actually carries the trade first only in a give-up after first registration. Reworded 2026-12-01 (decision 5, Give-up Designated in Advance).
 - *governed by* [Give-up Agreement](#give-up-agreement) — Where one exists; a missing or inapplicable agreement is a common rejection cause.
-- [Allocation](../execution/concepts.md#allocation) *may initiate* Give-up / Take-up Process — Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal.
+- [Allocation](../execution/concepts.md#allocation) *may initiate* Give-up / Take-up Process — Only when the target account is carried by a clearing member other than the one to which the execution is registered or would otherwise be registered; otherwise the allocation is internal.
 - [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Give-up / Take-up Process — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Give-up / Take-up Process — A step of the process or obligation concerned; versioned by supersession.
 - [Account Identifier](../parties-and-roles/concepts.md#account-identifier) *is used to route* Give-up / Take-up Process
@@ -128,7 +128,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart.
 
-**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
+**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process) (In listed give-up workflows; it precedes or coincides with the Give-up Registration, as the CCP's rules state.)
 
 **Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
 
@@ -263,7 +263,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The CCP accepting a trade into one of its clearing services and registering it in a clearing member's account.*
 
-**Definition.** Acceptance or registration of a trade by a central counterparty into a specified clearing service, in an identified clearing member's CCP account, under the service's acceptance criteria; rejection is an outcome value. It is evidence of, not identical to, CCP Interposition. The later recording of a given-up quantity in the receiving member's account is a Give-up Registration, and a clearing member's take-up or consent is a Clearing Member Acceptance. — *meaning changed in 2026-11, accepted by decision 6*
+**Definition.** Acceptance or registration of a trade by a central counterparty into a specified clearing service, in an identified clearing member's CCP account, or that of a participant admitted in its own name under the applicable clearing model, under the service's acceptance criteria; rejection is an outcome value. It is evidence of, not identical to, CCP Interposition. The later recording of a given-up quantity in the receiving member's account is a Give-up Registration, and a clearing member's take-up or consent is a Clearing Member Acceptance. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** CCP Z registers the trade matched on Venue V in the house account of Executing Broker X's clearing member.
 
@@ -278,7 +278,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *concerns* [Trade](../execution/concepts.md#trade) — Specify service, acceptance criteria and time.
-- *accepted by* [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty) — Within an identified Clearing Service and for an identified member account; acceptance is evidence of, not identical to, CCP Interposition.
+- *accepted by* [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty) — Within an identified Clearing Service and for an identified account of a clearing member or of a participant admitted in its own name; acceptance is evidence of, not identical to, CCP Interposition.
 - [CCP Interposition](#ccp-interposition) *evidenced by* Clearing Acceptance — Order and timing are set per clearing service; under open offer interposition can precede the acceptance message.
 - [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Clearing Acceptance — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Clearing Acceptance — A step of the process or obligation concerned; versioned by supersession.
@@ -312,7 +312,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *evidenced by* [Clearing Acceptance](#clearing-acceptance) — Order and timing are set per clearing service; under open offer interposition can precede the acceptance message.
 - *effected through* [Novation](#novation) — Only when the mechanism is novation; open offer replaces no prior bilateral contract.
 - *within* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Mechanism and legal moment are rulebook facts per clearing service and date.
-- [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade) *is created by* CCP Interposition
+- [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade) *is created by* CCP Interposition — Initial formation only; a successor CCP-facing trade (give-up registration, position transfer, porting) is created by that lifecycle event.
 
 **Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 

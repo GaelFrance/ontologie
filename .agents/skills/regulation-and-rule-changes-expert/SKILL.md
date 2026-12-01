@@ -13,7 +13,7 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 
 **In this domain (approved by Regulatory Affairs):** Regulatory Regime, Rule Provision, Rule Change, Regulatory Classification, and the level-2 concepts under them (Regulatory Obligation and Clearing Obligation, Regulated Product Class, Phase-in Step, Rulebook, Regulatory Relief, Equivalence Decision, Change Notice, Consultation, Rule Change Approval, Change Impact Assessment, Regulatory Interpretation, Regulatory Authorisation, Regulatory Authority).
 
-**Knowledge layers:** load layer 0 and 1 concepts for any regulation or rule change question; open layer 2 cards (for example clearing obligation, regulated product class, rulebook, regulatory relief, equivalence decision, consultation) only when the question names them; look up layer 3 (phase-in step) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+**Knowledge layers:** load layer 0 and 1 concepts for any regulation or rule change question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 **Shown here, approved elsewhere** - comment, do not redefine:
 

@@ -46,7 +46,7 @@ Every question the business asks starts with "who": who is the client, who execu
   - **[Client Account](concepts.md#client-account)** — The account a broker keeps in its own books for one client.
   - **[Account Identifier](concepts.md#account-identifier)** — A code that points to an account, unique only in the books of whoever issued it.
 - **[Client Regulatory Category](concepts.md#client-regulatory-category)** — How a provider has categorised a client under conduct rules, for example professional client or eligible counterparty.
-- **[Counterparty Regulatory Status](concepts.md#counterparty-regulatory-status)** — The regulatory status a company has in its own right, which decides rules such as whether it must clear.
+- **[Counterparty Regulatory Status](concepts.md#counterparty-regulatory-status)** — The regulatory status a counterparty (a company, or a fund where the regime treats it as the counterparty) has in its own right, which decides rules such as whether it must clear.
 - **[Membership Category](concepts.md#membership-category)** — The kind of membership a venue or CCP grants, which says what business the member may do.
 - **[Client Relationship Lifecycle](concepts.md#client-relationship-lifecycle)** — How a client relationship is opened, reviewed, restricted and closed.
 

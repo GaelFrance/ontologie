@@ -13,12 +13,12 @@ In scope (the Collateral Manager approves these, with Risk and Legal as reviewer
 
 - **Margin Methodology** and its versioned **parameter set** (the model, and the numbers it runs on).
 - **Margin Requirement** and its kinds: **Initial Margin Requirement** and **Variation Margin Requirement**; its **components** (base initial margin, add-ons, premium or net liquidation value margin, delivery margin).
-- The **margin run** that produces a requirement, the **Margin Call** that demands the uncovered part (including **intraday calls**), and the call's **status**.
-- **Margin excess or shortfall**: the gap between collateral held after haircuts and the requirement.
+- The **margin run** that produces a requirement, the **Margin Call** that demands additional recognised cover or a margin-related cash settlement (for example variation margin settled to market) (including **intraday calls**), and the call's **status**.
+- **Margin excess or shortfall**: the gap between the cover recognised for a requirement (collateral after haircuts, or account equity where the agreement margins on it) and the requirement.
 - **Collateral** (what is actually held), **Collateral Asset** (what could be held), the **Collateral Eligibility Schedule** with its **haircuts** and **concentration limits**, the **Collateral Arrangement** (legal terms), **collateral instructions** and **Collateral Movements**.
 - **Price alignment** amounts, **interest on cash collateral**, and **default fund contributions** (default resources, not margin, but owned here).
 - **Portfolio**, in its margin sense: the set of positions margined together.
-- Knowledge layers: load layer 0 and 1 concepts for any margin or collateral question; open layer 2 cards (for example margin methodology, collateral arrangement, portfolio, margin run, margin requirement component, client margin uplift) only when the question names them; look up layer 3 (collateral eligibility schedule, margin parameter set, margin call terms, collateral haircut, concentration limit) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any margin or collateral question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Two tiers always exist, and often three: CCP to clearing member (house account or client account), clearing member or clearing broker to client, and client to indirect client.
 
@@ -35,7 +35,7 @@ Also primary here: the client statement measures Account Equity, Open Trade Equi
 
 ## 2. Distinctions an expert never blurs
 
-1. **Requirement, call, collateral, movement.** The requirement is an amount owed in principle; the call is the demand for the uncovered part; collateral is what is held; the movement is the observed transfer. Four objects, four identities, four timestamps.
+1. **Requirement, call, collateral, movement.** The requirement is an amount owed in principle; the call is the demand for more recognised cover or for a margin-related cash settlement; collateral is what is held; the movement is the observed transfer. Four objects, four identities, four timestamps.
 2. **Tier.** "Margin for this client" is meaningless until the tier is fixed: what the CCP requires on the client account, or what the clearing broker requires from the client. In a net omnibus account a client-level figure exists only in the broker's own calculation.
 3. **Initial versus variation margin.** Initial margin covers potential future loss on close-out after a default; variation margin reflects the current mark-to-market. Different purpose, different collateral rules (variation margin is usually cash only), different legal character.
 4. **Settled-to-market versus collateralised-to-market.** Under settled-to-market, variation margin is a final payment that settles exposure; under collateralised-to-market, it is collateral to be returned. The treatment is a versioned fact per clearing service and account type.
@@ -110,7 +110,7 @@ Never cite an article, section or URL you are not sure of. Write "to verify" nex
 1. Positions in an account are grouped into a margin portfolio.
 2. A margin run applies the methodology and its current parameter set at an as-of time: end of day, scheduled intraday or ad hoc.
 3. The run yields requirements by component and currency, per tier and account.
-4. Collateral held is valued after haircuts and concentration limits; the gap gives excess or shortfall.
+4. Recognised cover is valued (collateral after haircuts and concentration limits, or account equity where the agreement margins on it); the gap gives excess or shortfall. Cover committed to another requirement counts only where the rules allow its use or set-off.
 5. Where the shortfall exceeds the thresholds and minimum transfer amount, a margin call is issued with a deadline.
 6. The provider meets it with cash or eligible assets (collateral instructions, then collateral movements); variation margin under settled-to-market is paid and settled.
 7. Price alignment and interest on cash accrue and are paid on their own schedules.
