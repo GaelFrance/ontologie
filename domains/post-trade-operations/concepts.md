@@ -22,7 +22,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 1 · Approved (interim) · reference LD-C0025 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0025 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Expiry
 
@@ -49,7 +49,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *leads to* [Final Settlement](#final-settlement)
 - *may lead to* [Exercise](#exercise)
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0216 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0216 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Exercise
 
@@ -79,7 +79,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is requested by* [Exercise Instruction](#exercise-instruction)
 - *creates* [Settlement Obligation](#settlement-obligation)
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0217 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0217 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Exercise Instruction
 
@@ -105,7 +105,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *must arrive before* [Cut-off](#cut-off)
 - *may be subject to* [Firm Cut-off](#firm-cut-off)
 
-<sub>Instruction · added in review round 2 · Approved (interim) · reference LD-C0218 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0218 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Assignment
 
@@ -131,7 +131,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *reduces the short* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *creates* [Settlement Obligation](#settlement-obligation)
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0219 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0219 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Final Settlement
 
@@ -158,7 +158,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Expiry](#expiry) *leads to* Final Settlement
 - *uses the final kind of* [Settlement Price](../instruments-venues-and-calendars/concepts.md#settlement-price)
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0220 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0220 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Delivery Notice
 
@@ -183,7 +183,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *must arrive before* [Cut-off](#cut-off)
 - *is governed by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
 
-<sub>Instruction · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Trade Amendment
 
@@ -209,7 +209,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may change* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *may raise* [Operational Exception](#operational-exception)
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0222 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0222 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Cut-off
 
@@ -240,7 +240,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0065 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0065 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Deadline
 
@@ -267,7 +267,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is set for the obligation created by* [Margin Call](../margin-and-collateral/concepts.md#margin-call)
 - *is read against* [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0214 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0214 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Firm Cut-off
 
@@ -291,7 +291,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may apply to* [Allocation Instruction](../execution/concepts.md#allocation-instruction)
 - *may apply to* [Exercise Instruction](#exercise-instruction)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0215 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0215 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Obligation
 
@@ -325,7 +325,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0028 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0028 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Netted Settlement Obligation
 
@@ -348,7 +348,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is settled by* [Cash Movement](#cash-movement)
 - *is stated in* [CCP Report](#ccp-report)
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0211 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0211 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Fail
 
@@ -375,7 +375,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0210 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0210 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Payment Instruction
 
@@ -400,7 +400,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *carries out for cash collateral* [Collateral Instruction](../margin-and-collateral/concepts.md#collateral-instruction)
 - [Settlement Account](#settlement-account) *is named in* Payment Instruction
 
-<sub>Instruction · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Cash Movement
 
@@ -423,7 +423,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 1 · Approved (interim) · reference LD-C0029 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0029 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Operational Exception
 
@@ -450,7 +450,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 1 · Approved (interim) · reference LD-C0030 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>State · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0030 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Reconciliation
 
@@ -472,7 +472,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Source Record](#source-record) *is compared in* Reconciliation
 - [CCP Report](#ccp-report) *is the counterpart record in* Reconciliation
 
-<sub>Process · added in review round 1 · Approved (interim) · reference LD-C0050 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Process · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0050 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Position Reconciliation
 
@@ -497,7 +497,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is keyed by* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *produces* [Reconciliation Break](#reconciliation-break)
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0208 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0208 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Reconciliation Break
 
@@ -526,7 +526,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0207 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>State · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0207 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Source Record
 
@@ -556,7 +556,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Reconciliation Break](#reconciliation-break) *concerns two or more* Source Record
 - *has as a kind* [Client Statement](#client-statement)
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0205 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0205 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### CCP Report
 
@@ -586,7 +586,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is compared in* [Position Reconciliation](#position-reconciliation)
 - [Netted Settlement Obligation](#netted-settlement-obligation) *is stated in* CCP Report
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0206 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0206 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Client Statement
 
@@ -612,7 +612,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is issued by* [Broker](../parties-and-roles/concepts.md#broker) — Clearing or executing broker, to its client.
 - *states* [Account Equity](../margin-and-collateral/concepts.md#account-equity) — Also states the cash balance, open trade equity, margin requirement and excess or shortfall.
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0227 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0227 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Exception Case
 
@@ -639,7 +639,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0209 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0209 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Account
 
@@ -668,7 +668,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Option Premium
 
@@ -691,7 +691,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *gives rise to* [Settlement Obligation](#settlement-obligation) — Premium-style options; futures-style options carry no upfront premium.
 - *is owed on* [Trade](../execution/concepts.md#trade) — The option trade.
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0226 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0226 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Cashflow Schedule
 

@@ -29,7 +29,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0013 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0013 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Contract Specification
 
@@ -61,7 +61,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0062 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0062 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Underlying
 
@@ -88,7 +88,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *corporate events on it can trigger* [Contract Adjustment](#contract-adjustment)
 - *its market s holidays can close a contract* [Business Calendar](#business-calendar)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0097 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0097 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Key-Date Rule
 
@@ -115,7 +115,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *gives each series its key dates* [Instrument](#instrument)
 - *is changed by and a calendar change can move its results* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0098 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0098 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Instrument
 
@@ -146,7 +146,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0014 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Entity · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0014 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Listed Strategy
 
@@ -173,7 +173,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *results in positions in its legs* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *may be charged per leg or per strategy by venue rule* [Exchange Fee Charge](../fees-revenue-and-contribution/concepts.md#exchange-fee-charge)
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0095 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0095 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Flexible Series
 
@@ -197,7 +197,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may have its own eligibility in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *may have its own fees under* [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule)
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0096 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0096 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Settlement Price
 
@@ -224,7 +224,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is used in its final kind by* [Final Settlement](../post-trade-operations/concepts.md#final-settlement)
 - [Position Valuation](../margin-and-collateral/concepts.md#position-valuation) *uses* Settlement Price — Listed positions; cleared OTC positions are valued by the CCP's own valuation, not by a settlement price.
 
-<sub>Measure · added in review round 2 · Approved (interim) · reference LD-C0103 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0103 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Trading Venue
 
@@ -262,7 +262,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0009 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Entity · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0009 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Trading Venue Segment
 
@@ -287,7 +287,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *can carry its own regulatory classification* [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 - *can have its own calendar or sessions* [Business Calendar](#business-calendar)
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0094 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0094 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Business Date
 
@@ -311,7 +311,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)); “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0015 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0015 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Business Calendar
 
@@ -337,7 +337,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0066 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 1 · Approved (interim) · reference LD-C0066 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Trading Session
 
@@ -366,7 +366,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0102 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0102 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Processing Window
 
@@ -393,7 +393,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0104 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0104 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Identifier Scheme
 
@@ -417,7 +417,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *identifies through lei* [Legal Entity](../parties-and-roles/concepts.md#legal-entity)
 - *provides matching keys for* [Source Record](../post-trade-operations/concepts.md#source-record)
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0093 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 1 · Approved (interim) · reference LD-C0093 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Contract Adjustment
 
@@ -444,7 +444,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *changes the terms of positions in* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *is announced by* [Change Notice](../regulation-and-rule-changes/concepts.md#change-notice) — A market notice or clearing advisory announces the adjustment; the adjustment is not itself a rule change. Corrected 2026-11-09 (target was Rule Change).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0099 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0099 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Clearing Contract
 
@@ -472,7 +472,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0100 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0100 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Clearing Eligibility Schedule
 
@@ -500,4 +500,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0101 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0101 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>

@@ -32,7 +32,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Service” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0052 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0052 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Service Component
 
@@ -59,7 +59,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Service” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0105 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0105 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Offering Coverage Line
 
@@ -87,7 +87,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Market Access Arrangement
 
@@ -117,7 +117,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0059 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0059 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Direct Electronic Access Arrangement
 
@@ -144,7 +144,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is subject to controls set as* [Access Requirement](#access-requirement)
 - [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check) *requires for direct market access or sponsored access orders a live* Direct Electronic Access Arrangement
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0112 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0112 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Third-Party Execution Arrangement
 
@@ -171,7 +171,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0113 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0113 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Non-Clearing Member Arrangement
 
@@ -195,7 +195,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is intermediated by the general clearing member role of* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
 - *confers* [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member)
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0114 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0114 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Sponsored Clearing Arrangement
 
@@ -223,7 +223,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is intermediated by the sponsoring* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
 - [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) *acts under* Sponsored Clearing Arrangement
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0115 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0115 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Indirect Clearing Arrangement
 
@@ -248,7 +248,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is documented at each link by a* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 - *offers account options governed by* [Segregation Model](../clearing-services-and-accounts/concepts.md#segregation-model)
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0116 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0116 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Onboarding
 
@@ -273,7 +273,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *must satisfy* [Access Requirement](#access-requirement)
 - *sets up* [Connectivity Route](#connectivity-route)
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Connectivity Route
 
@@ -298,7 +298,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Access Onboarding](#access-onboarding) *sets up* Connectivity Route
 - *generates cost of category connectivity and market data* [Cost](../fees-revenue-and-contribution/concepts.md#cost)
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0111 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0111 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Offering Eligibility Criterion
 
@@ -322,7 +322,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is tested against* [Client](../parties-and-roles/concepts.md#client)
 - *may require a stated value of* [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0107 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0107 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Agreement
 
@@ -348,7 +348,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [Give-up Agreement](../clearing-give-up-and-acceptance/concepts.md#give-up-agreement)
 - *is distinct from* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0108 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0108 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Requirement
 
@@ -377,4 +377,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may require* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution)
 - [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) *is subject to controls set as* Access Requirement
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0110 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0110 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>

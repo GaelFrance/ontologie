@@ -34,7 +34,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0031 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0031 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Client Execution Fee
 
@@ -58,7 +58,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0033 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0033 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### CCP Fee Charge
 
@@ -80,7 +80,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0037 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0037 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Pass-through Charge
 
@@ -110,7 +110,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0179 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0179 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Bundled Execution and Clearing Fee
 
@@ -136,7 +136,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0180 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0180 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Regulatory Transaction Fee
 
@@ -161,7 +161,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0181 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0181 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Rebate
 
@@ -189,7 +189,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0182 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0182 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Adjustment
 
@@ -216,7 +216,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0183 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0183 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Invoice
 
@@ -246,7 +246,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Instruction · added in review round 2 · Approved (interim) · reference LD-C0184 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0184 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Schedule
 
@@ -271,7 +271,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0032 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0032 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Published Fee Schedule
 
@@ -302,7 +302,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0175 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0175 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Client Pricing Terms
 
@@ -330,7 +330,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may be agreed at the level of* [Commercial Group](../parties-and-roles/concepts.md#commercial-group)
 - *may set brokerage terms together with* [Give-up Agreement](../clearing-give-up-and-acceptance/concepts.md#give-up-agreement)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0176 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0176 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Rate
 
@@ -357,7 +357,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may be tiered by* [Activity Volume](#activity-volume)
 - *may be changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0177 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0177 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Incentive Programme
 
@@ -384,7 +384,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is introduced or changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 - [Activity Volume](#activity-volume) *may decide eligibility under* Fee Incentive Programme
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0178 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0178 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Client Clearing Fee
 
@@ -398,7 +398,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0034 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0034 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Executing Broker Brokerage Charge
 
@@ -422,7 +422,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0035 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 2 (specialist) · added in review round 1 · Approved (interim) · reference LD-C0035 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Exchange Fee Charge
 
@@ -446,7 +446,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0036 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0036 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Commission
 
@@ -466,7 +466,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0038 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 1 · Approved (interim) · reference LD-C0038 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Revenue
 
@@ -490,7 +490,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0039 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0039 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Execution Revenue
 
@@ -508,7 +508,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0041 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0041 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Clearing Revenue
 
@@ -528,7 +528,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0042 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0042 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Collateral Revenue
 
@@ -556,7 +556,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 2 · Approved (interim) · reference LD-C0187 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0187 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Management Reporting Basis
 
@@ -590,7 +590,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Cost
 
@@ -611,7 +611,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is measured under* [Management Reporting Basis](#management-reporting-basis) — Corrected 2026-11-09 (direction was reversed).
 - [Cost Perimeter](#cost-perimeter) *selects categories of* Cost
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0040 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0040 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Contribution
 
@@ -634,7 +634,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0074 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0074 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Cost Perimeter
 
@@ -662,7 +662,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0189 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0189 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Collector
 
@@ -687,7 +687,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Role · added in review round 2 · Approved (interim) · reference LD-C0185 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0185 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Activity Volume
 
@@ -714,7 +714,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0186 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0186 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Attributed Capital Cost
 

@@ -29,7 +29,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulatory Authorisation](#regulatory-authorisation) *is granted under* Regulatory Regime
 - [Regulatory Authority](#regulatory-authority) *adopts or supervises* Regulatory Regime
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0067 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0067 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Rule Provision
 
@@ -64,7 +64,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0063 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0063 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Rulebook
 
@@ -96,7 +96,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0194 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0194 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Relief
 
@@ -122,7 +122,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is issued by* [Regulatory Authority](#regulatory-authority)
 - *can depend on* [Regulatory Classification](#regulatory-classification)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0195 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0195 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Equivalence Decision
 
@@ -148,7 +148,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is a condition of* [Regulatory Authorisation](#regulatory-authorisation)
 - *can change the treatment of trades on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0196 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0196 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Obligation
 
@@ -182,7 +182,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *can be relieved by* [Regulatory Relief](#regulatory-relief)
 - [Regulatory Reporting Role](#regulatory-reporting-role) *is defined by* Regulatory Obligation
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0190 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0190 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Clearing Obligation
 
@@ -210,7 +210,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0191 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0191 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Phase-in Step
 
@@ -236,7 +236,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0193 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0193 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulated Product Class
 
@@ -266,7 +266,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Product” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0192 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0192 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Rule Change
 
@@ -300,7 +300,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Process · added in review round 1 · Approved (interim) · reference LD-C0064 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Process · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0064 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Consultation
 
@@ -325,7 +325,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is opened by* [Change Notice](#change-notice)
 - *closes on a* [Business Date](../instruments-venues-and-calendars/concepts.md#business-date)
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0198 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0198 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Rule Change Approval
 
@@ -352,7 +352,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0199 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0199 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Change Impact Assessment
 
@@ -378,7 +378,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *uses* [Regulatory Interpretation](#regulatory-interpretation)
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0200 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Process · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0200 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Interpretation
 
@@ -403,7 +403,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Change Impact Assessment](#change-impact-assessment) *uses* Regulatory Interpretation
 - *is a reading of* [Rule Provision](#rule-provision)
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0201 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0201 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Classification
 
@@ -435,7 +435,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 1 · Approved (interim) · reference LD-C0068 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>State · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0068 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Authorisation
 
@@ -466,7 +466,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)); “Service” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0202 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0202 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Change Notice
 
@@ -492,7 +492,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0197 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0197 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Authority
 
@@ -522,7 +522,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *grants* [Regulatory Authorisation](#regulatory-authorisation)
 - *decides* [Rule Change Approval](#rule-change-approval)
 
-<sub>Role · added in review round 2 · Approved (interim) · reference LD-C0203 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Role · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0203 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Reporting Role
 
@@ -549,7 +549,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Role · added in review round 2 · Approved (interim) · reference LD-C0204 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0204 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Position Limit
 
@@ -577,7 +577,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0229 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0229 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Regulatory Report
 

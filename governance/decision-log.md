@@ -233,3 +233,13 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("ok appr
 | 34. Corrections made by the review | Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. | LD-A0005, LD-A0009, LD-A0016, LD-A0017, LD-A0019, LD-A0029, LD-A0030, LD-A0034, LD-A0037 |
 
 This decision approves no definition and changes none.
+
+## Ontology Lead decision — 2026-12-01 (knowledge layers for all concepts)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("approve"), on the proposal in pull request #22 that gives a knowledge layer to the 205 active concepts that had none, under the principles of minimum viable ontology, progressive disclosure and selective loading.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 35. Knowledge layers for all concepts | Every active concept has a knowledge layer. Layer 0 holds 14 concepts: the five set for execution (Order, Execution, Trade, Allocation, Executing Broker) and Client, Clearing Member, Clearing Broker, Central Counterparty, Instrument, Trading Venue, Business Date, Position and Give-up / Take-up Process. In all, 14 concepts are in layer 0, 93 in layer 1, 130 in layer 2 and 29 in layer 3. | 205 rows added to the Knowledge layers section of the concept annotations; the generated pages of all eleven domains show each concept's layer. The layers stay open to each domain owner's confirmation. | LD-C0001 to LD-C0005, LD-C0007 to LD-C0015, LD-C0022 to LD-C0057, LD-C0059, LD-C0062 to LD-C0116, LD-C0131 to LD-C0227, LD-C0229 to LD-C0230 |
+
+This decision approves no definition and changes none.
