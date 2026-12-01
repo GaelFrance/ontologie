@@ -194,7 +194,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [CCP Account](#ccp-account)
 
-**Words people use:** “proprietary account” (any); “house origin” (US); “own account” (EU)
+**Words people use:** “proprietary account” (any); “house origin” (US); “own account” (EU); “house margin” (Any; avoid)
 
 **Before using it, know:** Clearing service; whether affiliates are cleared here or as clients.
 
@@ -222,7 +222,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** net omnibus (EU, UK); gross omnibus (EU, UK); US futures customer account (Section 4d segregation, to verify); US foreign futures customer account (Part 30 secured amount, to verify); US cleared swaps customer account (Part 22, LSOC, to verify)
 
-**Words people use:** “omnibus” (ambiguous; see the open question on omnibus, house and client); “customer segregated origin” (US); “OSA, omnibus segregated account” (EU usage)
+**Words people use:** “customer account” (US usage); “customer segregated origin” (US); “OSA, omnibus segregated account” (EU usage)
 
 **Before using it, know:** Clearing service, regime, net or gross basis, and the internal accounts mapped to it as of the clearing date.
 
@@ -302,7 +302,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [CCP Account](#ccp-account)
 
-**Words people use:** “sub-account” (CCP usage, ambiguous); “position-keeping account” (any)
+**Words people use:** “sub-account” (Any); “position-keeping account” (any)
 
 **Before using it, know:** Clearing service and the CCP's account structure as of the clearing date.
 
@@ -379,6 +379,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Kind of:** [Agreement](#agreement)
 
 **Breaks down into:** [Segregation Election](#segregation-election) (part of)
+
+**Words people use:** “NCM agreement” (listed markets)
 
 **Connected to:**
 
@@ -486,7 +488,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** long; short; net; position effect on gross accounts: open, close
 
-**Words people use:** “open position” (listed); “lots” (UK usage, quantity unit)
+**Words people use:** “open position” (listed)
 
 **Before using it, know:** Account and its level, clearing contract series (not only the venue instrument), gross or net basis, clearing date and cycle, source.
 
@@ -512,7 +514,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Position](#position)
 
-**Words people use:** “cleared portfolio” (OTC, ambiguous with Portfolio); “book of cleared swaps” (any)
+**Words people use:** “cleared portfolio” (OTC); “book of cleared swaps” (any)
 
 **Before using it, know:** Account, clearing service, tier, clearing date, source, and which measure is asked for (count, notional, sensitivity).
 
@@ -538,7 +540,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](../execution/concepts.md#trade)
 
-**Words people use:** “cleared trade” (ambiguous with the client back-to-back trade); “CCP trade” (contextual); “beta and gamma trades” (OTC clearing, one per side)
+**Words people use:** “cleared trade” (Any); “CCP trade” (contextual); “beta and gamma trades” (OTC clearing, one per side)
 
 **Before using it, know:** Clearing service, CCP account and tier; the legal model of the client relationship for a client account.
 
@@ -569,7 +571,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](../execution/concepts.md#trade)
 
-**Words people use:** “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
+**Words people use:** “cleared trade” (Any); “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
 
 **Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client).
 
@@ -600,7 +602,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** trigger: client changes clearing broker; trigger: account correction; trigger: clearing member exit or restructuring; scope: within one member, between members
 
-**Words people use:** “transfer” (listed, ambiguous with give-up); “position move” (any)
+**Words people use:** “transfer” (Any); “position move” (any)
 
 **Before using it, know:** Clearing service, source and target accounts and members, trigger, effective clearing date; collateral moves separately if at all.
 
@@ -629,7 +631,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** step: hedge; port; close out; auction (with any juniorisation of poor bidders); apply waterfall; return balance
 
-**Words people use:** “default event” (any, ambiguous); “declaration of default” (CCP rules); “default auction, hedged auction” (CCP default management); “default” (Any)
+**Words people use:** “default event” (Any); “declaration of default” (CCP rules); “close-out” (Any); “default auction, hedged auction” (CCP default management); “default” (Any)
 
 **Before using it, know:** Clearing service, declaring CCP, date and time of declaration under its rules.
 
@@ -655,7 +657,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: ported, closed out, partly ported; leg: positions, collateral
 
-**Words people use:** “transfer of client positions on default” (EMIR)
+**Words people use:** “transfer” (Any); “transfer of client positions on default” (EMIR); “close-out” (Any)
 
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, legal form of collateral; whether it actually succeeds is a Legal and CCP fact, never inferred from the account kind.
 
@@ -714,7 +716,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “sponsor”; “clearing agent” (where the rulebook uses the term, to verify)
+**Words people use:** “sponsor” (CCP sponsored clearing model; for sponsored access to a venue, the sponsoring venue member of LD-C0112); “clearing agent” (where the rulebook uses the term, to verify)
 
 **Before using it, know:** Clearing service and the obligations its rules assign to the sponsor.
 
@@ -740,7 +742,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** long-short close-out; open-close correction; other rule-defined adjustment
 
-**Words people use:** “position maintenance”; “position change”; “close-out” (contextual)
+**Words people use:** “position maintenance”; “position change”; “close-out” (Any)
 
 **Before using it, know:** CCP account and its gross or net basis, series, clearing date, applicable cut-off.
 
@@ -768,7 +770,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: close-out; transfer; hedge · steps: stop new business; hedge; close out; terminate; transfer by Position Transfer; apply collateral and credit support; set off; return excess; claim shortfall
 
-**Words people use:** “close-out of a client, client liquidation” (Clearing broker after a client default); “default” (Any)
+**Words people use:** “default event” (Any); “close-out” (Any); “close-out of a client, client liquidation” (Clearing broker after a client default); “default” (Any)
 
 **Before using it, know:** Client clearing agreement and legal model, regime, date of declaration.
 
@@ -819,7 +821,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency
 
-**Words people use:** “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
+**Words people use:** “excess” (margin statements and calls); “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
 
 **Before using it, know:** Regime, account class, legal entity, as-of time, currency.
 

@@ -67,8 +67,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** exercise at expiry (automatic or instructed); early exercise (American style)
 
-**Words people use:** “exercise notice” (the instruction, contextual)
-
 **Before using it, know:** Series, style (American, European), CCP rule on automatic exercise and threshold, tier.
 
 **Connected to:**
@@ -199,7 +197,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** non-economic correction; economic change; partial termination; full termination (unwind)
 
-**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (contextual)
+**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (Any)
 
 **Before using it, know:** Clearing tier of the trade, whether a successor trade is created, which source records the change.
 
@@ -339,7 +337,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Settlement Obligation](#settlement-obligation)
 
-**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP, contextual); “cash call” (Any)
+**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP); “cash call” (Any)
 
 **Before using it, know:** Parties and tier, currency, cycle, settlement route, list of underlying obligations.
 
@@ -391,7 +389,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** created; released; rejected; cancelled; executed
 
-**Words people use:** “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
 
 **Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
 

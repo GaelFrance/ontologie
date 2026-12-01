@@ -82,8 +82,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Take-up](#take-up) (kind of), [Submission Acceptance](#submission-acceptance) (kind of)
 
-**Words people use:** “take-up, claim” (Listed give-up, receiving member)
-
 **Connected to:**
 
 - *decided by* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — Record outcome (accepted, partially accepted, rejected), quantity and time.
@@ -109,7 +107,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
 
-**Words people use:** “claim” (listed, contextual); “accept give-in” (contextual)
+**Words people use:** “take-up, claim” (Listed give-up, receiving member); “claim” (listed, contextual); “accept give-in” (contextual)
 
 **Before using it, know:** Clearing service, deadline, whether the facility is the CCP's own or a third party's, partial take-up allowed or not.
 
@@ -213,7 +211,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (no record, which is not pending) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break
 
-**Words people use:** “give-up instruction” (listed, giving side); “allocation” (CCP or give-up facility screens, contextual); “alleged give-in” (receiving side, contextual)
+**Words people use:** “give-up instruction” (listed, giving side); “allocation” (Any); “alleged give-in” (receiving side, contextual)
 
 **Before using it, know:** Clearing service and clearing date; which side the firm is on (giving or receiving); for each status, whether it comes from the CCP record or an internal record; line, registered and remaining quantities at the as-of time.
 
@@ -243,7 +241,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Step in:** [Give-up / Take-up Process](#give-up--take-up-process)
 
-**Words people use:** “transfer” (CCP reports, contextual); “claim processed” (contextual)
+**Words people use:** “transfer” (Any); “claim processed” (contextual)
 
 **Before using it, know:** Clearing service; clearing date; CCP record as the authoritative source.
 

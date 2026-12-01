@@ -44,13 +44,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Branch](#branch) (part of)
 
-**Words people use:** “market operator” (MiFID II)
-
 **Note.** Identified by LEI (ISO 17442); certain international branches can also hold an LEI (to verify). An LEI never identifies an account, desk or commercial group, and public parent data describe accounting consolidation, not a commercial group. Holder of entity-level regulatory classifications. [06, 07]
 
 **Connected to:**
 
-- [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) *operated by* Legal Entity — The venue is distinct from its legal operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use).
 - [Parent Entity](#parent-entity) *is held by and points to another* Legal Entity
 - [Counterparty Regulatory Status](#counterparty-regulatory-status) *classifies* Legal Entity
 - [Identifier Scheme](../instruments-venues-and-calendars/concepts.md#identifier-scheme) *identifies through lei* Legal Entity
@@ -172,7 +169,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Indirect Client](#indirect-client) (kind of), [Intra-group Client](#intra-group-client) (kind of), [Non-Clearing Member](#non-clearing-member) (kind of)
 
-**Words people use:** “EMIR client” (EMIR Art. 2(15)); “MiFID client” (MiFID II Art. 4(1)(9)); “CFTC customer” (US)
+**Words people use:** “EMIR client” (EMIR Art. 2(15)); “MiFID client” (MiFID II Art. 4(1)(9)); “CFTC customer” (US); “order originator” (Execution)
 
 **Note.** Linked to a Service Offering or Clearing Service through a “within service” link. Client segment is the provider's commercial classification of a client, not a party type; its values are a question for the firm. [05, 06]
 
@@ -241,7 +238,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Client](#client)
 
-**Words people use:** “affiliate client” (any); “internal client” (ambiguous: may mean another desk of the same entity)
+**Words people use:** “affiliate” (CCP rulebooks and group usage); “affiliate client” (any); “internal client” (Any)
 
 **Before using it, know:** Ownership basis and period; observing contracting entity; regime and CCP rules on affiliates.
 
@@ -319,7 +316,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** investment manager; authorised trader; other agent under power of attorney
 
-**Words people use:** “authorised person” (any); “instructing party” (any); “order originator” (execution usage, ambiguous)
+**Words people use:** “authorised person” (any); “instructing party” (any); “order originator” (Execution)
 
 **Before using it, know:** Which client, which provider, which kinds of instruction and which period the authority covers.
 
@@ -371,7 +368,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](#party-role)
 
-**Words people use:** “beneficial owner” (ambiguous: also the know-your-customer meaning); “underlying client” (omnibus usage)
+**Words people use:** “beneficial owner” (Any); “underlying client” (omnibus usage)
 
 **Before using it, know:** Account concerned, source of the assertion, period; whether the holder discloses beneficiaries at all.
 
@@ -398,7 +395,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct parent; ultimate parent
 
-**Words people use:** “ownership group” (any, for the set of entities under one ultimate parent); “corporate family” (sales usage); “affiliate” (CCP rulebook usage, ambiguous)
+**Words people use:** “ownership group” (any, for the set of entities under one ultimate parent); “corporate family” (sales usage); “affiliate” (CCP rulebooks and group usage)
 
 **Before using it, know:** Consolidation basis, direct or ultimate, source (public LEI relationship data or internal), effective period.
 
@@ -424,7 +421,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](#party-role)
 
-**Words people use:** “booking entity” (ambiguous: may mean the entity that records the trade); “provider entity” (any)
+**Words people use:** “booking entity” (Any); “provider entity” (any)
 
 **Before using it, know:** Which service and which period; a client may contract with several of the firm's entities for different services.
 
@@ -476,13 +473,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](#party-role)
 
-**Words people use:** “exchange” (Any)
+**Words people use:** “market operator” (MiFID II); “exchange” (Any)
 
 **Before using it, know:** Venue or venues operated, period.
 
 **Connected to:**
 
-- *operates* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
+- *operates* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — The venue is distinct from its operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use).
 - *issues* [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook)
 - *issues* [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule)
 
@@ -528,7 +525,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** remuneration: fee share; fixed fee; none
 
-**Words people use:** “introducing broker, IB, introducer” (Listed derivatives)
+**Words people use:** “sub-broker” (Any); “introducing broker, IB, introducer” (Listed derivatives)
 
 **Before using it, know:** Party, broker it introduces to, clients introduced, regime where registered, remuneration basis.
 
@@ -607,7 +604,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** clearing client account; execution client account (records executions and charges, no positions); sub-account (subdivision for allocation or reporting)
 
-**Words people use:** “internal client account” (clearing usage); “customer account” (US usage, ambiguous with the US account class)
+**Words people use:** “internal client account” (clearing usage); “customer account” (US usage); “sub-account” (Any)
 
 **Before using it, know:** Maintaining party, holder, function, status and period; for clearing, the mapped CCP account per clearing service.
 
@@ -717,7 +714,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** clearing scope: own account; affiliates; clients; non-clearing members · kind: trading; clearing; sponsored
 
-**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
+**Words people use:** “coverage” (Service offering); “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
 
 **Before using it, know:** Venue or clearing service, rule version, effective date.
 

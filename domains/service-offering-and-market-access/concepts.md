@@ -73,7 +73,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Service Offering](#service-offering)
 
-**Words people use:** “coverage” (ambiguous: membership, access route or offering); “market coverage” (Any)
+**Words people use:** “coverage” (Service offering); “market coverage” (Any)
 
 **Before using it, know:** Offering, venue or clearing service, product scope, as-of date (default: clearing date of the relevant CCP) and the status of the arrangement it relies on.
 
@@ -102,6 +102,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Kind of:** [Agreement](../clearing-services-and-accounts/concepts.md#agreement)
 
 **Breaks down into:** [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) (kind of), [Third-Party Execution Arrangement](#third-party-execution-arrangement) (kind of), [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) (kind of), [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) (kind of), [Indirect Clearing Arrangement](#indirect-clearing-arrangement) (kind of), [Access Onboarding](#access-onboarding) (step in), [Connectivity Route](#connectivity-route) (part of)
+
+**Words people use:** “coverage” (Service offering)
 
 **Connected to:**
 
@@ -133,7 +135,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid); “sponsored” (ambiguous: execution or clearing)
+**Words people use:** “DEA” (EU); “DMA” (Execution); “sponsored access” (Any); “naked access” (informal, avoid); “sponsored” (Any)
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 
@@ -185,7 +187,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Market Access Arrangement](#market-access-arrangement)
 
-**Words people use:** “NCM” (listed markets); “NCM-GCM relationship” (listed markets)
+**Words people use:** “NCM-GCM relationship” (listed markets)
 
 **Before using it, know:** CCP and clearing service, venue, intermediary, status and effective period.
 
@@ -211,7 +213,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** intermediary form: sponsoring clearing member; clearing agent (where the rulebook provides, to verify)
 
-**Words people use:** “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (ambiguous: execution or clearing)
+**Words people use:** “sponsored access” (Any); “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (Any)
 
 **Before using it, know:** CCP and clearing service, sponsor, participant, status, effective period; which CCP model applies.
 
@@ -338,7 +340,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** venue admission or membership agreement; CCP clearing membership agreement; direct electronic access agreement; third-party execution agreement; sponsored clearing or clearing agent agreement
 
-**Words people use:** “membership agreement” (Any); “DEA agreement” (EU); “NCM agreement” (listed markets)
+**Words people use:** “membership agreement” (Any); “DEA agreement” (EU)
 
 **Before using it, know:** Parties, governing rules or law, version and effective period; which arrangements it documents.
 

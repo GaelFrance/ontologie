@@ -142,6 +142,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: clients we clear · status: pending; rejected; resubmitted
 
+**Words people use:** “exposure” (Any)
+
 **Before using it, know:** Observing party, trade, clearing service, submission time, status.
 
 **Connected to:**
@@ -224,7 +226,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · action: referral; temporary increase; margin call through an ad hoc run or raised uplift; block of new orders or trades; reduction
 
-**Words people use:** “limit excess, limit breach” (Firm risk limits)
+**Words people use:** “excess” (margin statements and calls); “limit excess, limit breach” (Firm risk limits)
 
 **Before using it, know:** Limit and version, time, excess, action taken.
 
@@ -572,6 +574,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs · stage: recovery; resolution
 
+**Words people use:** “default event” (Any); “cash call” (Any); “default” (Any)
+
 **Before using it, know:** CCP, clearing service, regime, authority, stage, date.
 
 **Connected to:**
@@ -619,7 +623,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs
 
-**Words people use:** “default fund, guarantee fund, clearing fund” (CCP)
+**Words people use:** “default fund, guarantee fund, guaranty fund, clearing fund” (CCP)
 
 **Before using it, know:** CCP, clearing service, as-of date.
 

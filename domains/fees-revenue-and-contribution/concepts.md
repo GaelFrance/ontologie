@@ -48,7 +48,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any)
+**Words people use:** “execution fee” (Any); “all-in commission” (Fees)
 
 **Note.** State the charge basis (per contract side, round turn, allocation, ticket, notional) and grain. An all-in rate must be decomposed before comparison with [Exchange Fee Charge](#exchange-fee-charge) or [CCP Fee Charge](#ccp-fee-charge). [01]
 
@@ -124,7 +124,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “all-in commission” (contextual); “commission” (ambiguous, blocked); “round-turn rate” (listed usage, contextual)
+**Words people use:** “execution fee” (Any); “all-in commission” (Fees); “round-turn rate” (listed usage, contextual)
 
 **Before using it, know:** The service offering, the split rule, the charge basis.
 
@@ -150,7 +150,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “regulatory fee” (any); “assessment fee” (US usage, to verify)
+**Words people use:** “execution fee” (Any); “regulatory fee” (any); “assessment fee” (US usage, to verify)
 
 **Before using it, know:** Regime, levying body, rule and version, collector.
 
@@ -701,7 +701,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** unit: contract sides; round turns; tickets or trades; notional; counting basis: single; double; stage: executed; cleared (open quantities are a Position, not activity); executed side: venue-facing; client-facing; strategy counting: per strategy; per leg; execution method scope: on-book only; including negotiated trades; source: published by a venue or CCP; the observing firm's records
 
-**Words people use:** “volume” (ambiguous); “lots” (listed usage, contextual); “tickets” (OTC usage, contextual)
+**Words people use:** “lots” (listed usage, contextual); “tickets” (OTC usage, contextual)
 
 **Before using it, know:** Unit, counting basis, stage, source, scope, period.
 

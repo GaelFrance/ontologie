@@ -56,7 +56,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0048 | LD-C0062 | classified_as | LD-C0013 | A classification code such as CFI is a classification value, not an identity. |
 | LD-R0049 | LD-C0062 | defined_by | LD-C0009 | The venue that lists the contract; time-bounded. |
 | LD-R0050 | LD-C0062 / LD-C0013 | eligible_in | LD-C0051 | Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (LD-A0029). |
-| LD-R0051 | LD-C0009 | operated_by | LD-C0002 | The venue is distinct from its legal operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use). |
+| LD-R0051 | LD-C0009 | operated_by | LD-C0002 | Deprecated 2026-12-01 (decision 37): duplicate of LD-R0129 (Market Operator operates Trading Venue); the MIC note moved there. |
 | LD-R0052 | LD-C0064 | changes | LD-C0063 / LD-C0032 / LD-C0062 / LD-C0066 / LD-C0070 / LD-C0072 | Change type new, amend, withdraw or propose; dates qualified by date role (LD-A0022). |
 | LD-R0053 | LD-C0064 | affects | LD-C0051 / LD-C0009 / LD-C0069 / LD-C0011 / LD-C0022 / LD-C0023 / LD-C0043 / LD-C0047 | Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation. |
 | LD-R0054 | LD-C0063 | supersedes | LD-C0063 | Temporal succession of versions; answers what changed and from which effective date. |
@@ -238,7 +238,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0126 | LD-C0090 | is_mapped_to | LD-C0069 | — |
 | LD-R0127 | LD-C0090 | is_targeted_by | LD-C0020 | — |
 | LD-R0128 | LD-C0090 | records | LD-C0026 | — |
-| LD-R0129 | LD-C0091 | operates | LD-C0009 | — |
+| LD-R0129 | LD-C0091 | operates | LD-C0009 | The venue is distinct from its operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use). |
 | LD-R0130 | LD-C0091 | issues | LD-C0194 | — |
 | LD-R0131 | LD-C0091 | issues | LD-C0175 | — |
 | LD-R0132 | LD-C0092 | maintains | LD-C0213 | — |

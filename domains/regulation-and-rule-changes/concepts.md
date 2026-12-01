@@ -280,8 +280,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Consultation](#consultation) (step in), [Rule Change Approval](#rule-change-approval) (step in), [Change Impact Assessment](#change-impact-assessment) (step in)
 
-**Words people use:** “circular, market notice” (Change impact)
-
 **Connected to:**
 
 - *changes* [Rule Provision](#rule-provision), [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Collateral Eligibility Schedule](../margin-and-collateral/concepts.md#collateral-eligibility-schedule) — Change type new, amend, withdraw or propose; dates qualified by date role (the ambiguity “Dates of a rule change”).
@@ -417,8 +415,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Regulatory Category](../parties-and-roles/concepts.md#client-regulatory-category) (kind of), [Counterparty Regulatory Status](../parties-and-roles/concepts.md#counterparty-regulatory-status) (kind of), [Regulatory Authorisation](#regulatory-authorisation) (kind of)
 
-**Words people use:** “DCO” (US)
-
 **Before using it, know:** Regime, asset class where relevant, basis, effective period, evidence, as-of and record time
 
 **Connected to:**
@@ -451,7 +447,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** CCP authorisation; third-country CCP recognition (with tier where applicable); derivatives clearing organisation registration or exemption; futures commission merchant registration; swap dealer registration; designated contract market or swap execution facility designation; regulated market, MTF or OTF authorisation; investment firm or bank authorisation
 
-**Words people use:** “FCM” (US, contextual); “DCO” (US, contextual); “licence”; “registration”; “recognition”
+**Words people use:** “DCO” (US); “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
 
 **Before using it, know:** Regime, granting authority, holder entity, scope (activity, clearing services, asset classes), period, standing, public register consulted and its as-of date.
 

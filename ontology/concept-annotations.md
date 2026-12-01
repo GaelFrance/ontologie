@@ -139,39 +139,39 @@ Transaction (LD-C0019) is deprecated (decision 29). Commission (LD-C0038) is app
 
 ## Aliases
 
-Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meaning only within the stated scope), **ambiguous** (several candidates; the agent must list them and ask). Internal firm jargon is not recorded here.
+Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meaning only within the stated scope), **ambiguous** (several candidates; the agent must list them and ask). Scope never carries the kind; an alias with several candidates is ambiguous. Internal firm jargon is not recorded here.
 
 | Alias | Kind | Scope | Resolves to |
 |---|---|---|---|
 | fill | contextual | Order perspective | LD-C0017 (see LD-A0024) |
 | registration | contextual | CCP side of clearing | LD-C0023 |
-| take-up, claim | contextual | Listed give-up, receiving member | LD-C0053 |
+| take-up, claim | contextual | Listed give-up, receiving member | LD-C0136 |
 | give-in | contextual | Listed give-up, receiving side's view | LD-C0022 |
 | give-up (OTC or FX) | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
 | cleared | derived status | Any clearing service | State resulting from LD-C0054 |
 | open offer | mechanism value | Clearing | Value of the mechanism of LD-C0054, not a concept |
-| alpha trade | contextual | OTC clearing | LD-C0018 at the pre-clearing tier |
 | clearing broker | exact | Client clearing | LD-C0057 |
-| DCO | contextual | US | LD-C0008 plus a LD-C0068 registration |
+| DCO | contextual | US | LD-C0008 holding a LD-C0202 registration as a derivatives clearing organization |
 | non-clearing member | contextual | Listed markets | LD-C0086 |
 | executing firm | ambiguous | Execution | LD-C0006, LD-C0058 (LD-A0035) |
-| market operator | contextual | MiFID II | LD-C0002 related by LD-R0051 |
+| market operator | exact | MiFID II | LD-C0091 |
 | exchange | ambiguous | Any | LD-C0009, its Market Operator LD-C0091, or the exchange group |
 | product | ambiguous | Any | LD-C0013, LD-C0062, LD-C0014, LD-C0052 (LD-A0021) |
 | exchange product code, listed contract | contextual | Listed markets | LD-C0062 |
+| contract, OTC contract | ambiguous | Any | LD-C0062, LD-C0014, LD-C0100 or LD-C0018; ask (LD-A0016) |
+| series | contextual | Listed markets | LD-C0014 (LD-C0100 for the clearing series) |
 | service | ambiguous | Any | LD-C0051, LD-C0052 (LD-A0020) |
 | EMIR client | contextual | EMIR Art. 2(15) | LD-C0004 in a clearing relationship |
 | MiFID client | contextual | MiFID II Art. 4(1)(9) | LD-C0004 for an investment service |
 | CFTC customer | contextual | US | LD-C0004 toward an FCM |
 | commission | ambiguous, blocked | Any | See resolution flags |
 | transaction, MiFIR transaction | ambiguous, blocked | Any; MiFIR Art. 26 reporting | See resolution flags |
-| execution fee | ambiguous | Any | LD-C0033, LD-C0035, LD-C0036 (LD-A0001) |
+| execution fee | ambiguous | Any | LD-C0033, LD-C0035, LD-C0036, LD-C0180, LD-C0181 (LD-A0001) |
 | brokerage | ambiguous | UK/EU usage | LD-C0035 or client remuneration (LD-A0004) |
-| margin held, margin posted | ambiguous | Any | LD-C0047 versus LD-C0043 (LD-A0027) |
+| margin held, margin posted | ambiguous | Any | LD-C0047, or LD-C0225 on a US statement; never LD-C0043 (LD-A0027) |
 | collateral balance | contextual | Any | Aggregation of LD-C0047, not a separate concept |
 | omnibus | ambiguous | Any | See LD-A0028 |
 | deadline | contextual | Process steps | LD-C0065 |
-| circular, market notice | contextual | Change impact | Source document of LD-C0064, not a concept |
 | client clearing model | ambiguous | Any | Decompose (LD-A0030) |
 | volume | ambiguous | Any | See LD-A0033 |
 | individual | contextual | any | LD-C0075 |
@@ -183,11 +183,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | compartment | contextual | EU fund usage | LD-C0077 |
 | authorised person | contextual | any | LD-C0078 |
 | instructing party | contextual | any | LD-C0078 |
-| order originator | contextual | execution usage, ambiguous | LD-C0078 |
+| order originator | ambiguous | Execution | LD-C0078 (the person or system that instructs) or LD-C0004 (the client for whom the order is placed); ask |
 | asset manager | contextual | any | LD-C0079 |
 | fund manager | contextual | any | LD-C0079 |
 | account manager | contextual | US allocation usage | LD-C0079 |
-| beneficial owner | contextual | ambiguous: also the know-your-customer meaning | LD-C0080 |
+| beneficial owner | ambiguous | Any | LD-C0080, or the know-your-customer meaning (a person who owns or controls a client, not a concept); ask |
 | underlying client | contextual | omnibus usage | LD-C0080 |
 | indirect client | contextual | EMIR usage | LD-C0081 |
 | give-up reference | contextual | listed give-up usage | LD-C0082 |
@@ -195,11 +195,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | mnemonic | contextual | listed markets usage | LD-C0082 |
 | ownership group | contextual | any, for the set of entities under one ultimate parent | LD-C0083 |
 | corporate family | contextual | sales usage | LD-C0083 |
-| affiliate | contextual | CCP rulebook usage, ambiguous | LD-C0083 |
-| booking entity | contextual | ambiguous: may mean the entity that records the trade | LD-C0084 |
+| affiliate | ambiguous | CCP rulebooks and group usage | LD-C0083 (the ownership group) or LD-C0085 (a client in the same group); ask |
+| booking entity | ambiguous | Any | LD-C0084, or the entity that records the trade in its books; ask |
 | provider entity | contextual | any | LD-C0084 |
 | affiliate client | contextual | any | LD-C0085 |
-| internal client | contextual | ambiguous: may mean another desk of the same entity | LD-C0085 |
+| internal client | ambiguous | Any | LD-C0085, or another desk of the same entity (not a client); ask |
 | NCM | contextual | listed markets | LD-C0086 |
 | trading member without clearing rights | contextual | venue usage | LD-C0086 |
 | sponsored member | contextual | CCP usage | LD-C0087 |
@@ -209,13 +209,13 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | EMIR classification | contextual | EU, UK | LD-C0089 |
 | counterparty classification | contextual | any | LD-C0089 |
 | internal client account | contextual | clearing usage | LD-C0090 |
-| customer account | contextual | US usage, ambiguous with the US account class | LD-C0090 |
+| customer account | ambiguous | US usage | LD-C0090 or the US customer segregated account class (LD-C0146); ask |
 | identifier type | contextual | any | LD-C0093 |
 | symbology | contextual | market data | LD-C0093 |
 | security ID source | contextual | FIX | LD-C0093 |
 | segment MIC | contextual | ISO 10383 | LD-C0094 |
 | market segment | contextual | — | LD-C0094 |
-| trading platform | contextual | venue usage | LD-C0094 |
+| trading platform | ambiguous | Venue usage | LD-C0094 or LD-C0009; ask |
 | spread, combo, complex instrument | contextual | venue usage | LD-C0095 |
 | multi-leg instrument | contextual | FIX | LD-C0095 |
 | flex, flexible contract, custom series | contextual | venue usage | LD-C0096 |
@@ -224,9 +224,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | reference entity | contextual | credit | LD-C0097 |
 | expiry rule | contextual | — | LD-C0098 |
 | last trading day rule | contextual | — | LD-C0098 |
-| roll convention | contextual | OTC usage | LD-C0098 |
 | corporate action adjustment | contextual | — | LD-C0099 |
-| contract adjustment | contextual | venue usage | LD-C0099 |
 | clearing series | contextual | for one series of the clearing contract | LD-C0100 |
 | CCP contract | contextual | contextual | LD-C0100 |
 | clearing eligibility list | contextual | contextual | LD-C0101 |
@@ -236,13 +234,13 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | EDSP | contextual | exchange delivery settlement price, final kind | LD-C0103 |
 | ancillary service | contextual | Any | LD-C0105 |
 | service feature | contextual | product usage | LD-C0105 |
-| coverage | contextual | ambiguous: membership, access route or offering | LD-C0106 |
+| coverage | ambiguous | Service offering | LD-C0106 (offering), LD-C0255 (membership) or LD-C0059 (access route); ask |
 | market coverage | contextual | Any | LD-C0106 |
 | client eligibility | contextual | Any | LD-C0107 |
 | onboarding criteria | contextual | Any | LD-C0107 |
 | membership agreement | contextual | Any | LD-C0108 |
 | DEA agreement | contextual | EU | LD-C0108 |
-| NCM agreement | contextual | listed markets | LD-C0108 |
+| NCM agreement | contextual | listed markets | LD-C0056 |
 | membership application | contextual | Any | LD-C0109 |
 | market onboarding | contextual | market-onboarding usage | LD-C0109 |
 | admission criteria | contextual | CCP and venue usage | LD-C0110 |
@@ -251,34 +249,34 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | connectivity | contextual | Any | LD-C0111 |
 | session, gateway | contextual | venue usage, contextual | LD-C0111 |
 | DEA | contextual | EU | LD-C0112 |
-| DMA | contextual | ambiguous: also any low-touch electronic flow | LD-C0112, or the direct market access value of LD-C0061 |
-| sponsored access | contextual | execution | LD-C0112 |
+| DMA | ambiguous | Execution | LD-C0112, or the direct market access value of LD-C0061; ask |
+| sponsored access | ambiguous | Any | LD-C0112 (sponsored access to a venue) or LD-C0115 (if sponsored clearing is meant); ask |
 | naked access | contextual | informal, avoid | LD-C0112 |
 | third-party execution | contextual | sponsor usage | LD-C0113 |
 | order routing to another broker | contextual | Any | LD-C0113 |
 | executing broker of the executing broker | contextual | informal | LD-C0113 |
-| NCM | contextual | listed markets | LD-C0114 |
 | NCM-GCM relationship | contextual | listed markets | LD-C0114 |
 | sponsored clearing | contextual | CCP usage | LD-C0115 |
 | direct-client model | contextual | CCP usage | LD-C0115 |
-| sponsored | contextual | ambiguous: execution or clearing | LD-C0112 (sponsored access) or LD-C0115 (sponsored clearing) |
+| sponsored | ambiguous | Any | LD-C0112 (sponsored access) or LD-C0115 (sponsored clearing); ask |
 | indirect clearing | contextual | any | LD-C0116 |
 | parent order | contextual | desk and algorithm usage | LD-C0117 |
 | client-facing order | contextual | execution | LD-C0117 |
 | slice | contextual | algorithm usage | LD-C0118 |
-| venue order, market order | contextual | when sent to a venue; 'market order' is ambiguous with the order type | LD-C0118 |
+| venue order | contextual | when sent to a venue | LD-C0118 |
+| market order | ambiguous | Execution | LD-C0118 (an order sent to the venue) or the market order type (a value of LD-C0016); ask |
 | street-side order | contextual | US usage | LD-C0118 |
 | clearing member pre-execution credit control | contextual | contextual | LD-C0119 |
 | fill, market fill, street fill | contextual | venue-facing usage | LD-C0120 |
-| exchange trade | contextual | ambiguous | LD-C0120 |
+| exchange trade | ambiguous | Any | LD-C0120 or LD-C0126; ask |
 | fill, client fill | contextual | client-facing usage | LD-C0121 |
-| execution report | contextual | message, not the event | LD-C0121 |
+| execution report | ambiguous | Messages, not the event | the report of LD-C0120 (from a venue) or of LD-C0121 (to a client); ask which side |
 | block | contextual | venue usage | LD-C0122 |
 | negotiated large trade | contextual | any | LD-C0122 |
-| off-book trade | contextual | EU venue usage, ambiguous | LD-C0122 |
+| off-book trade | ambiguous | EU venue usage | LD-C0122, LD-C0123 or an OTC trade agreed bilaterally (LD-C0126); ask |
 | EFRP | contextual | any | LD-C0123 |
 | EFP, EFS, EOO | contextual | by related-position type | LD-C0123 |
-| basis trade | contextual | desk usage, ambiguous | LD-C0123 |
+| basis trade | ambiguous | Desk usage | LD-C0123, or a trading strategy (not a concept); ask |
 | leg fill | contextual | desk usage | LD-C0124 |
 | trade bust, busted trade | contextual | venue usage | LD-C0125 |
 | error trade | ambiguous | Execution | LD-C0125 (the venue's or broker's cancellation or adjustment) or LD-C0244 (the position kept); ask |
@@ -288,14 +286,14 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | matched trade | contextual | venue usage | LD-C0126 |
 | rounding residual | contextual | any | LD-C0127 |
 | average price cash adjustment | contextual | some venues, to verify | LD-C0127 |
-| standing instruction, SSI-style allocation | contextual | desk usage, ambiguous with settlement instructions | LD-C0060 (form: standing) |
+| standing instruction, SSI-style allocation | ambiguous | Desk usage | LD-C0060 (form: standing) or the standing settlement details of LD-C0212; ask |
 | default allocation | contextual | any | LD-C0060 (form: standing) |
-| allocation, alloc | contextual | desk usage | LD-C0129 |
+| alloc | contextual | desk usage | LD-C0129 |
 | booking line | contextual | middle office usage | LD-C0129 |
 | third-party broker, executing agent | contextual | desk usage | LD-C0130 |
-| sub-broker | contextual | any, ambiguous | LD-C0130 |
+| sub-broker | ambiguous | Any | LD-C0130 or LD-C0257; ask |
 | give-up instruction | contextual | listed, giving side | LD-C0131 |
-| allocation | contextual | CCP or give-up facility screens, contextual | LD-C0131 |
+| allocation | ambiguous | Any | LD-C0020, LD-C0129 or LD-C0131; ask (LD-A0024) |
 | alleged give-in | contextual | receiving side, contextual | LD-C0131 |
 | give-up at registration | contextual | former working name | LD-C0132 |
 | CMTA | contextual | US listed options usage, to verify | LD-C0132 |
@@ -310,14 +308,14 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | limit check or credit check | contextual | OTC, contextual | LD-C0137 |
 | clearing broker approval | contextual | contextual | LD-C0137 |
 | clearing member credit limit | contextual | contextual | LD-C0138 |
-| transfer | contextual | CCP reports, contextual | LD-C0139 |
+| transfer | ambiguous | Any | LD-C0139, LD-C0153, LD-C0155 or LD-C0049; ask (LD-A0026) |
 | claim processed | contextual | contextual | LD-C0139 |
 | give-up deadline | contextual | contextual | LD-C0140 |
 | claim deadline | contextual | contextual | LD-C0140 |
 | request for clearing | contextual | OTC, contextual | LD-C0141 |
 | submission | contextual | contextual | LD-C0141 |
 | cleared derivatives execution agreement | contextual | contextual | LD-C0142 |
-| cleared trade | contextual | ambiguous with the client back-to-back trade | LD-C0143 |
+| cleared trade | ambiguous | Any | LD-C0143 or LD-C0144; ask |
 | CCP trade | contextual | contextual | LD-C0143 |
 | beta and gamma trades | contextual | OTC clearing, one per side | LD-C0143 |
 | member-client trade | contextual | ambiguity register term | LD-C0144 |
@@ -326,33 +324,30 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | proprietary account | contextual | any | LD-C0145 |
 | house origin | contextual | US | LD-C0145 |
 | own account | contextual | EU | LD-C0145 |
-| omnibus | contextual | ambiguous; see the open question on omnibus, house and client | LD-C0146 |
 | customer segregated origin | contextual | US | LD-C0146 |
 | OSA, omnibus segregated account | contextual | EU usage | LD-C0146 |
 | ISA | contextual | EU usage | LD-C0147 |
 | individual client segregation | contextual | EMIR | LD-C0147 |
 | indirect clearing account | contextual | EU | LD-C0148 |
-| sub-account | contextual | CCP usage, ambiguous | LD-C0149 |
+| sub-account | ambiguous | Any | LD-C0149 (at the CCP) or LD-C0090 (in the firm's books); ask |
 | position-keeping account | contextual | any | LD-C0149 |
 | segregation choice | contextual | EU | LD-C0150 |
 | account type election | contextual | any | LD-C0150 |
 | open position | contextual | listed | LD-C0151 |
-| lots | contextual | UK usage, quantity unit | LD-C0151 |
-| cleared portfolio | contextual | OTC, ambiguous with Portfolio | LD-C0152 |
+| cleared portfolio | ambiguous | OTC | LD-C0152 or LD-C0027; ask |
 | book of cleared swaps | contextual | any | LD-C0152 |
-| transfer | contextual | listed, ambiguous with give-up | LD-C0153 |
 | position move | contextual | any | LD-C0153 |
-| default event | contextual | any, ambiguous | LD-C0154 |
+| default event | ambiguous | Any | LD-C0154, LD-C0159 or LD-C0271; ask (LD-A0039) |
 | declaration of default | contextual | CCP rules | LD-C0154 |
 | portability | contextual | regulatory, the property of being portable | LD-C0263 |
 | transfer of client positions on default | contextual | EMIR | LD-C0155 |
 | back-up clearing broker | contextual | any | LD-C0156 |
 | transferee clearing member | contextual | CCP rules | LD-C0156 |
-| sponsor | contextual | — | LD-C0157 |
+| sponsor | contextual | CCP sponsored clearing model; for sponsored access to a venue, the sponsoring venue member of LD-C0112 | LD-C0157 |
 | clearing agent | contextual | where the rulebook uses the term, to verify | LD-C0157 |
 | position maintenance | contextual | — | LD-C0158 |
 | position change | contextual | — | LD-C0158 |
-| close-out | contextual | contextual | LD-C0158 |
+| close-out | ambiguous | Any | LD-C0158, LD-C0159, LD-C0154 or LD-C0155; ask |
 | margin rates | contextual | contextual, listed derivatives | LD-C0160 |
 | margin levels | contextual | contextual, circulars | LD-C0160 |
 | risk parameters | contextual | contextual, CCP | LD-C0160 |
@@ -361,11 +356,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | margin component | contextual | any | LD-C0162 |
 | margin breakdown | contextual | contextual, statements | LD-C0162 |
 | client margin multiplier | contextual | contextual | LD-C0163 |
-| house margin | contextual | ambiguous with margin on the house account; avoid | LD-C0163 |
+| house margin | ambiguous | Any; avoid | LD-C0163, or margin on LD-C0145; ask |
 | margin unit | contextual | contextual | LD-C0164 |
 | call parameters | contextual | contextual | LD-C0165 |
 | margin terms | contextual | contextual, client agreements | LD-C0165 |
-| excess | contextual | contextual | LD-C0166 |
+| excess | contextual | margin statements and calls | LD-C0166 (client funds: LD-C0262; a limit excess: LD-C0234) |
 | deficit | contextual | contextual, US futures | LD-C0166 |
 | margin surplus | contextual | contextual | LD-C0166 |
 | haircut | contextual | any | LD-C0167 |
@@ -396,8 +391,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | recharge | contextual | any | LD-C0179 |
 | exchange and clearing fees | contextual | client statement usage, contextual | LD-C0179 |
 | give-up payment | contextual | contextual, executing brokerage paid on the client's behalf | LD-C0179 |
-| all-in commission | contextual | contextual | LD-C0180 |
-| commission | contextual | ambiguous, blocked | LD-C0180 |
+| all-in commission | ambiguous | Fees | LD-C0180, or LD-C0033 quoted in an all-in form; ask (LD-A0004) |
 | round-turn rate | contextual | listed usage, contextual | LD-C0180 |
 | regulatory fee | contextual | any | LD-C0181 |
 | assessment fee | contextual | US usage, to verify | LD-C0181 |
@@ -411,7 +405,6 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | monthly statement | ambiguous | client usage | LD-C0227 (account statement) or LD-C0184 (fee invoice) |
 | billing agent | contextual | any | LD-C0185 |
 | collecting organisation | contextual | repository usage | LD-C0185 |
-| volume | contextual | ambiguous | LD-C0186 |
 | lots | contextual | listed usage, contextual | LD-C0186 |
 | tickets | contextual | OTC usage, contextual | LD-C0186 |
 | collateral income | contextual | any | LD-C0187 |
@@ -454,9 +447,8 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | legal view | contextual | contextual | LD-C0201 |
 | industry guidance | contextual | when issued by an association | LD-C0201 |
 | FCM | contextual | US, contextual | LD-C0202 |
-| DCO | contextual | US, contextual | LD-C0202 |
 | licence | contextual | — | LD-C0202 |
-| registration | contextual | — | LD-C0202 |
+| registration | contextual | regulatory usage | LD-C0202 |
 | recognition | contextual | — | LD-C0202 |
 | regulator | contextual | — | LD-C0203 |
 | competent authority | contextual | EU usage, contextual | LD-C0203 |
@@ -482,7 +474,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | late payment | contextual | contextual | LD-C0210 |
 | net cash call | contextual | — | LD-C0211 |
 | net settlement amount | contextual | — | LD-C0211 |
-| daily settlement | contextual | CCP, contextual | LD-C0211 |
+| daily settlement | ambiguous | CCP | LD-C0045, LD-C0211 or LD-C0103; ask |
 | payment order | contextual | — | LD-C0212 |
 | SSI | contextual | standing settlement instructions, contextual: the standing details, not the instruction | LD-C0212 |
 | direct debit | contextual | CCP | LD-C0212 |
@@ -495,7 +487,6 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | internal deadline | contextual | — | LD-C0215 |
 | expiration | contextual | — | LD-C0216 |
 | maturity | contextual | OTC, contextual | LD-C0216 |
-| exercise notice | contextual | the instruction, contextual | LD-C0217 |
 | exercise notice | contextual | — | LD-C0218 |
 | abandonment instruction | contextual | — | LD-C0218 |
 | contrary instruction | contextual | — | LD-C0218 |
@@ -506,7 +497,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | amendment | contextual | — | LD-C0222 |
 | unwind | contextual | OTC | LD-C0222 |
 | termination | contextual | OTC | LD-C0222 |
-| trade correction | contextual | contextual | LD-C0222 |
+| trade correction | ambiguous | Any | LD-C0125 or LD-C0222; ask |
 | MED, margin excess or deficit | contextual | US futures statements | LD-C0166 |
 | OTE | exact | — | LD-C0223 |
 | unrealised P&L | ambiguous | Any | LD-C0223 or LD-C0230; ask whether futures on a statement or a valuation |
@@ -520,7 +511,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | maintenance margin, maintenance level | contextual | US futures | Call trigger level in LD-C0165, not a requirement type (LD-A0027) |
 | mark-to-market, MTM | ambiguous | Any | LD-C0230 (the value) or LD-C0045 (the margin it drives) |
 | NPV | contextual | cleared OTC | LD-C0230 |
-| exposure | ambiguous | Any | LD-C0236, LD-C0245 or LD-C0246; ask which risk area and observing party (see LD-A0038) |
+| exposure | ambiguous | Any | LD-C0236, LD-C0245, LD-C0246 or LD-C0273; ask which risk area and observing party (see LD-A0038) |
 | credit exposure, counterparty exposure | contextual | clearing broker toward a client | LD-C0236 |
 | limit | ambiguous | Any | LD-C0232 (including its pre-trade limit kind), LD-C0138, LD-C0063 (a venue's order control published for all participants), LD-C0229 or LD-C0168; ask who set it and on what (see LD-A0037) |
 | credit limit, client credit limit | contextual | clearing broker toward a client | LD-C0232 (kind client credit limit); LD-C0138 where it governs acceptance for clearing |
@@ -531,7 +522,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | internal rating, client rating | contextual | Provider's risk function | LD-C0237 (the client risk rating it records); never an external credit rating |
 | parent guarantee, letter of credit | contextual | Client credit support, not accepted as collateral | LD-C0239 |
 | close-out of a client, client liquidation | contextual | Clearing broker after a client default | LD-C0159 (its steps) |
-| pre-trade risk check, pre-trade risk limit | contextual | Execution | LD-C0232 (kind pre-trade limit) or LD-C0119 (the check) |
+| pre-trade risk check, pre-trade risk limit | ambiguous | Execution | LD-C0232 (kind pre-trade limit) or LD-C0119 (the check); ask |
 | fat finger | ambiguous | Execution | an execution error: the cause value on LD-C0125 (if the execution is corrected) or LD-C0244 (if the quantity is kept); ask |
 | kill switch, panic button | contextual | Execution | no concept: an emergency mass cancel of a participant's open orders; not a Pre-trade Control Check, not a trading halt; see the risk-expert skill |
 | error account | contextual | Execution | LD-C0244 |
@@ -542,11 +533,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | waterfall, default waterfall | exact | CCP default resources | LD-C0248 |
 | skin in the game, SITG | contextual | CCP default resources | LD-C0248 (layer CCP dedicated own resources) |
 | assessment | contextual | after a clearing member default | LD-C0250 |
-| cash call | ambiguous | Any | LD-C0046, LD-C0211, LD-C0250 or LD-C0252; ask whether it follows a margin run or a default |
+| cash call | ambiguous | Any | LD-C0046, LD-C0211, LD-C0250, LD-C0252 or LD-C0271; ask whether it follows a margin run or a default |
 | assessment | ambiguous | Any | LD-C0250, LD-C0247, LD-C0237 or LD-C0200; ask who assesses what |
 | default auction, hedged auction | contextual | CCP default management | LD-C0154 (step auction) |
 | VMGH, variation margin gains haircutting, tear-up | contextual | CCP recovery | LD-C0252 |
-| default | ambiguous | Any | LD-C0159, LD-C0154, LD-C0252, LD-C0210 or LD-C0046; ask who defaults toward whom (see LD-A0039) |
+| default | ambiguous | Any | LD-C0159, LD-C0154, LD-C0252, LD-C0271, LD-C0210 or LD-C0046; ask who defaults toward whom (see LD-A0039) |
 | risk | ambiguous | Any | Ask which risk area (client clearing, execution, CCP) and which measure (see LD-A0036) |
 | position limit breach, position limit excess | contextual | regulator or venue limits | LD-C0275 (a level of LD-C0229 passed); never a Limit Breach |
 | concentration limit | contextual | collateral | LD-C0168; a firm cap on position concentration is LD-C0232; a CCP concentration add-on is LD-C0162 |
@@ -562,7 +553,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | STOR, suspicious transaction and order report | contextual | EU and UK | LD-C0260 (report type suspicious order report) |
 | trade compression, compression run | contextual | OTC clearing | LD-C0261 |
 | segregated funds requirement, secured amount, client money requirement, residual interest | contextual | US, UK | LD-C0262 |
-| default fund, guarantee fund, clearing fund | contextual | CCP | LD-C0274; one member's share is LD-C0172 |
+| default fund, guarantee fund, guaranty fund, clearing fund | contextual | CCP | LD-C0274; one member's share is LD-C0172 |
 | risk appetite | contextual | Firm governance | LD-C0267 |
 | WWR | exact | Risk | LD-C0269 |
 | capital charge, own funds requirement | contextual | Prudential | LD-C0270 |
@@ -892,7 +883,7 @@ English names are the only labels (French labels removed by sponsor decision, 20
 | LD-C0054 CCP Interposition | P1 | 02, 03, 06, 08 | PFMI Principle 1; CDM and FpML clearing events |
 | LD-C0055 Give-up Agreement | P1 | 01, 02, 08 | FIA International Uniform Brokerage Execution Services ("Give-Up") Agreement; a revised FIA standard was in public comment in 2026, version to verify |
 | LD-C0056 Client Clearing Agreement | P1 | 03, 02, 06, 08 | ISDA/FIA client cleared OTC derivatives addendum; FCM customer agreements (titles to verify) |
-| LD-C0057 Clearing Broker | P1 | 02, 05, 01, 08 | — (FCM is a contextual US alias) |
+| LD-C0057 Clearing Broker | P1 | 02, 05, 01, 08 | — (FCM is a US Regulatory Authorisation, LD-C0202, held by a clearing broker's legal entity; LD-A0019) |
 | LD-C0058 Trading Venue Member | P1 | 01 | MiFID II "member or participant" (Art. 53 for regulated markets); FIX party roles |
 | LD-C0059 Market Access Arrangement | P1 | 05, 02, 03, 06, 01 | EMIR Art. 4(3); MiFIR Art. 30; Delegated Regulations (EU) 2017/2154 and 2017/2155; MiFID II Art. 4(1)(41); PFMI Principle 19 |
 | LD-C0060 Allocation Instruction | P1 | 01, 02 | FIX allocation instruction and allocation report messages; CFTC 1.35 bunched orders |

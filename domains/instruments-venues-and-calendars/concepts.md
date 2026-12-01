@@ -43,7 +43,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Underlying](#underlying) (part of), [Key-Date Rule](#key-date-rule) (part of)
 
-**Words people use:** “product” (Any); “exchange product code, listed contract” (Listed markets)
+**Words people use:** “product” (Any); “exchange product code, listed contract” (Listed markets); “contract, OTC contract” (Any)
 
 **Connected to:**
 
@@ -104,7 +104,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** key dates: first trading day; last trading day; expiry day; last exercise day; first notice day; last notice day; first delivery day; last delivery day (delivery period); due date; final settlement day; settlement date; the time and consequence of an exercise or notice deadline belong to the Cut-off read against that day
 
-**Words people use:** “expiry rule”; “last trading day rule”; “roll convention” (OTC usage)
+**Words people use:** “expiry rule”; “last trading day rule”
 
 **Before using it, know:** Which calendar version the rule uses; a calendar change can move key dates without changing the rule.
 
@@ -129,7 +129,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Listed Strategy](#listed-strategy) (kind of), [Flexible Series](#flexible-series) (kind of), [Settlement Price](#settlement-price) (state of)
 
-**Words people use:** “product” (Any)
+**Words people use:** “product” (Any); “contract, OTC contract” (Any); “series” (Listed markets)
 
 **Note.** An OTC derivative has an Instrument only where a standard instrument identifier is assigned; trades with the same identifier can still differ in rate and notional, so the Trade carries the full terms. Listed strategies are instruments with legs. [01, 03, 07]
 
@@ -213,7 +213,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** daily settlement price; final settlement price; provisional; corrected
 
-**Words people use:** “EDSP” (exchange delivery settlement price, final kind)
+**Words people use:** “EDSP” (exchange delivery settlement price, final kind); “daily settlement” (CCP)
 
 **Before using it, know:** Publisher (venue or CCP), kind (daily or final), business date and whether it is provisional or corrected.
 
@@ -238,7 +238,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Trading Venue Segment](#trading-venue-segment) (part of)
 
-**Words people use:** “exchange” (Any)
+**Words people use:** “exchange” (Any); “trading platform” (Venue usage)
 
 **Note.** Identify by ISO 10383 MIC; operating MIC for the venue, segment MIC for a segment (to verify per use). Venue type (regulated market, MTF, OTF; US DCM, SEF) is a Regulatory Classification. [01, 05, 06]
 
@@ -247,8 +247,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Execution](../execution/concepts.md#execution) *occurs on* Trading Venue — When applicable; qualify by execution method: for privately negotiated trades (block, exchange for related position) the venue registers rather than matches; distinguish execution from reporting.
 - [Trading Venue Member](../execution/concepts.md#trading-venue-member) *admitted to* Trading Venue — Qualify by membership category and effective period; venue membership does not imply clearing membership.
 - [Contract Specification](#contract-specification) *defined by* Trading Venue — The venue that lists the contract; time-bounded.
-- *operated by* [Legal Entity](../parties-and-roles/concepts.md#legal-entity) — The venue is distinct from its legal operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use).
-- [Market Operator](../parties-and-roles/concepts.md#market-operator) *operates* Trading Venue
+- [Market Operator](../parties-and-roles/concepts.md#market-operator) *operates* Trading Venue — The venue is distinct from its operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use).
 - [Trading Session](#trading-session) *is defined by* Trading Venue
 - [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *covers trading on* Trading Venue
 - [Child Order](../execution/concepts.md#child-order) *is submitted to* Trading Venue
@@ -276,7 +275,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Trading Venue](#trading-venue)
 
-**Words people use:** “segment MIC” (ISO 10383); “market segment”; “trading platform” (venue usage)
+**Words people use:** “segment MIC” (ISO 10383); “market segment”; “trading platform” (Venue usage)
 
 **Before using it, know:** Whether a record or rule refers to the whole venue (operating level) or to one segment.
 
@@ -433,7 +432,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** strike and multiplier adjustment; deliverable change; underlying replacement; early settlement or termination
 
-**Words people use:** “corporate action adjustment”; “contract adjustment” (venue usage)
+**Words people use:** “corporate action adjustment”
 
 **Before using it, know:** Effective business date, the series affected and the adjusted terms; old and new series identifiers.
 
@@ -458,7 +457,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 
-**Words people use:** “clearing series” (for one series of the clearing contract); “CCP contract” (contextual)
+**Words people use:** “contract, OTC contract” (Any); “series” (Listed markets); “clearing series” (for one series of the clearing contract); “CCP contract” (contextual)
 
 **Before using it, know:** The clearing service and date; whether the venue-to-CCP mapping is one-to-one.
 

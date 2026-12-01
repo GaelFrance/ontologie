@@ -71,7 +71,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** basis: mandated minimum (regime or CCP rule); discretionary (broker policy or client terms); form: multiplier; fixed add-on; own model; none (pure replication, only where no mandated minimum applies)
 
-**Words people use:** “client margin multiplier” (contextual); “house margin” (ambiguous with margin on the house account; avoid)
+**Words people use:** “client margin multiplier” (contextual); “house margin” (Any; avoid)
 
 **Before using it, know:** Client, product scope, clearing service, effective date and the CCP figure it is applied to.
 
@@ -151,7 +151,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Margin Requirement](#margin-requirement)
 
-**Words people use:** “mark-to-market, MTM” (Any)
+**Words people use:** “daily settlement” (CCP); “mark-to-market, MTM” (Any)
 
 **Note.** Price alignment is a separate flow. Premium-style options carry no VM; futures-style options do. [04, 03]
 
@@ -206,7 +206,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** excess; shortfall; fully covered
 
-**Words people use:** “excess” (contextual); “deficit” (contextual, US futures); “margin surplus” (contextual); “MED, margin excess or deficit” (US futures statements)
+**Words people use:** “excess” (margin statements and calls); “deficit” (contextual, US futures); “margin surplus” (contextual); “MED, margin excess or deficit” (US futures statements)
 
 **Note.** On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is [Account Equity](#account-equity).
 
@@ -480,6 +480,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Collateral Instruction](#collateral-instruction) (step in)
 
+**Words people use:** “transfer” (Any)
+
 **Connected to:**
 
 - *changes* [Collateral](#collateral) — A movement transfers asset quantities and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because Collateral is now a State.
@@ -527,6 +529,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Not to be confused with.** Account: an account records ownership and booking; a portfolio groups items for a purpose such as margining.
 
 **Breaks down into:** [Margin Portfolio](#margin-portfolio) (kind of)
+
+**Words people use:** “cleared portfolio” (OTC)
 
 **Connected to:**
 
@@ -632,7 +636,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** required contribution; contribution held; replenishment after use
 
-**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US); “default fund, guarantee fund, clearing fund” (CCP)
+**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US); “default fund, guarantee fund, guaranty fund, clearing fund” (CCP)
 
 **Before using it, know:** Clearing service, clearing member, recalibration date, currency.
 
@@ -719,7 +723,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** total equity; net liquidating value; with or without securities collateral
 
-**Words people use:** “total equity” (US futures statements); “net liquidating value, NLV, net liq” (statements with options)
+**Words people use:** “margin held, margin posted” (Any); “total equity” (US futures statements); “net liquidating value, NLV, net liq” (statements with options)
 
 **Before using it, know:** Account and maintaining party, as-of time, currency basis, which measure (total equity or net liquidating value), whether securities collateral is counted.
 
