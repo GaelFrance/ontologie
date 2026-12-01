@@ -100,6 +100,36 @@ def expand(spec):
     return ids
 
 
+def ids_in(text):
+    """Every concept ID in free text, with ranges ('LD-C0033 to LD-C0037') expanded."""
+    def rng(m):
+        return ", ".join(f"LD-C{n:04d}" for n in range(int(m.group(1)), int(m.group(2)) + 1))
+    return re.findall(CID, re.sub(r"LD-C(\d{4}) to LD-C(\d{4})", rng, text or ""))
+
+
+def alias_targets(text):
+    """IDs an alias points to. IDs excluded in the text ('never LD-C0043',
+    'Not LD-C0022 by default') are not targets."""
+    text = re.sub(r"\b(?:never|not)\s+(?:LD-C\d{4}(?:\s*(?:,|or|and)\s*)?)+", " ", text or "", flags=re.I)
+    return re.findall(CID, text)
+
+
+def alias_needs_text(a):
+    """An ambiguous alias, or one whose target carries a caveat, is shown with its
+    full resolution text rather than as a plain synonym."""
+    rest = re.sub(r"\(?(?:see )?LD-[ACR]\d{4}\)?|[\s,;.]|\b(?:or|and)\b", "", a.get("Resolves to", ""))
+    return a.get("Kind") == "ambiguous" or bool(rest)
+
+
+def live(r, concepts):
+    """A relationship is live unless it is deprecated or one of its ends is a retired concept.
+    Deprecated rows stay in the register for the record."""
+    if r.get("Meaning and conditions", "").startswith("Deprecated"):
+        return False
+    ends = re.findall(CID, (r.get("Source concept") or "") + " " + (r.get("Target concept") or ""))
+    return not any(retired(concepts.get(e, {})) for e in ends)
+
+
 ROOT_MARK = "@@ROOT@@/"
 
 
@@ -161,8 +191,8 @@ def load():
         elif head[:2] == ["Child", "Parent"]:
             for r in rows:
                 link = r.get("Link", "kind of") or "kind of"
-                for child in re.findall(CID, r["Child"]):
-                    for p in re.findall(CID, r["Parent"]):
+                for child in ids_in(r["Child"]):
+                    for p in ids_in(r["Parent"]):
                         d["parents"].setdefault(child, []).append((p, link))
         elif "In short" in head:
             for r in rows:
@@ -181,7 +211,7 @@ def load():
             for r in rows:
                 d["flags"][first_id(r["Concept"])] = r
     for r in d["rels"]:
-        if r.get("Relation") in STRUCTURE:
+        if r.get("Relation") in STRUCTURE and live(r, d["concepts"]):
             src, tgt = first_id(r.get("Source concept")), first_id(r.get("Target concept"))
             if src and tgt:
                 d["parents"].setdefault(src, []).append((tgt, r["Relation"].replace("_", " ")))
@@ -309,9 +339,14 @@ def concept_card(ctx, i, page):
         out += ["**Breaks down into:** " + ", ".join(f"{ctx.link(k, page)} ({link})" for k, link in kids), ""]
     if i in ctx.d["values"]:
         out += [f"**Values (draft list):** {ctx.d['values'][i]}", ""]
-    al = [a for a in ctx.d["aliases"] if i in re.findall(CID, a.get("Resolves to", ""))]
+    al = [a for a in ctx.d["aliases"] if i in alias_targets(a.get("Resolves to", ""))]
     if al:
-        words = [f"“{a['Alias']}” ({a['Scope']})" if a.get("Scope") not in EMPTY else f"“{a['Alias']}”" for a in al]
+        words = []
+        for a in al:
+            w = f"“{a['Alias']}” ({a['Scope']})" if a.get("Scope") not in EMPTY else f"“{a['Alias']}”"
+            if alias_needs_text(a):
+                w += f": {a.get('Kind')}, {ctx.human(a['Resolves to'])}"
+            words.append(w)
         out += ["**Words people use:** " + "; ".join(words), ""]
     if i in ctx.d["notes"]:
         out += [f"**Note.** {ctx.human(ctx.d['notes'][i], page, links=True)}", ""]
@@ -324,7 +359,7 @@ def concept_card(ctx, i, page):
     # A relationship with several endpoints ("A / B") is shown on each endpoint's card.
     rl = [r for r in ctx.d["rels"] if i in ends(r.get("Source concept")) or i in ends(r.get("Target concept"))]
     rl = [r for r in rl if r.get("Relation") not in {"is_a"} | STRUCTURE]
-    rl = [r for r in rl if not r.get("Meaning and conditions", "").startswith("Deprecated")]
+    rl = [r for r in rl if live(r, ctx.c)]
     if rl:
         out += ["**Connected to:**", ""]
         outgoing = {o for r in rl if i in ends(r.get("Source concept")) for o in ends(r.get("Target concept"))}
@@ -537,7 +572,9 @@ def render_glossary(ctx):
     if al:
         out += ["", "## Words people use", "", "Informal words and abbreviations, and the concept they point to.", ""]
         for a in al:
-            targets = ", ".join(ctx.link(i) for i in re.findall(CID, a.get("Resolves to", ""))) or ctx.human(a.get("Resolves to", ""))
+            targets = ", ".join(ctx.link(i) for i in alias_targets(a.get("Resolves to", "")))
+            if alias_needs_text(a) or not targets:
+                targets = f"{a.get('Kind')}: {ctx.human(a.get('Resolves to', ''), links=True)}"
             scope = f" ({a['Scope']})" if a.get("Scope") not in EMPTY else ""
             out.append(f"- “{a['Alias']}”{scope} → {targets}")
     out.append("")

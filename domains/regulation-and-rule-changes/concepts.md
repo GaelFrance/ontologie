@@ -45,7 +45,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Offering Eligibility Criterion](../service-offering-and-market-access/concepts.md#offering-eligibility-criterion) (kind of), [Access Requirement](../service-offering-and-market-access/concepts.md#access-requirement) (kind of), [Rulebook](#rulebook) (kind of), [Regulatory Relief](#regulatory-relief) (kind of), [Equivalence Decision](#equivalence-decision) (kind of)
 
-**Words people use:** “limit” (Any)
+**Words people use:** “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”)
 
 **Connected to:**
 
@@ -370,7 +370,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** impact type: scope, timing, data, legal effect, cost, process, documentation, client communication; decision: act, plan, monitor, ignore; status: draft, under review, signed off, closed; confidence: high, medium, low
 
-**Words people use:** “impact analysis”; “regulatory change assessment”; “assessment” (Any)
+**Words people use:** “impact analysis”; “regulatory change assessment”; “assessment” (Any): ambiguous, Default Fund Assessment, CCP Risk Assessment, Client Credit Assessment or Change Impact Assessment; ask who assesses what
 
 **Before using it, know:** The rule change and its status, as-of date, assessing and signing-off roles, the 'public-layer reading, not legal advice' label for agent drafts.
 
@@ -449,7 +449,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** CCP authorisation; third-country CCP recognition (with tier where applicable); derivatives clearing organisation registration or exemption; futures commission merchant registration; swap dealer registration; designated contract market or swap execution facility designation; regulated market, MTF or OTF authorisation; investment firm or bank authorisation
 
-**Words people use:** “DCO” (US); “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
+**Words people use:** “DCO” (US): contextual, Central Counterparty holding a Regulatory Authorisation registration as a derivatives clearing organization; “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
 
 **Before using it, know:** Regime, granting authority, holder entity, scope (activity, clearing services, asset classes), period, standing, public register consulted and its as-of date.
 
@@ -561,7 +561,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined
 
-**Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any); “position limit breach, position limit excess” (regulator or venue limits)
+**Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”); “position limit breach, position limit excess” (regulator or venue limits): contextual, Position Limit Exceedance (a level of Position Limit passed); never a Limit Breach
 
 **Note.** Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition.
 
@@ -591,7 +591,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** status: submitted; accepted; rejected; corrected; cancelled · delegation: none; delegated to a broker; delegated to a third party
 
-**Words people use:** “STOR, suspicious transaction and order report” (EU and UK)
+**Words people use:** “STOR, suspicious transaction and order report” (EU and UK): contextual, Regulatory Report (report type suspicious order report)
 
 **Before using it, know:** Regime, report type, reporting party and any delegate, subject (execution, trade, position or party), version, submission date.
 
@@ -617,7 +617,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** level kind: limit; accountability level; reportable level · response: reduce position; provide information; report
 
-**Words people use:** “position limit breach, position limit excess” (regulator or venue limits)
+**Words people use:** “position limit breach, position limit excess” (regulator or venue limits): contextual, Position Limit Exceedance (a level of Position Limit passed); never a Limit Breach
 
 **Before using it, know:** Position Limit and level kind, holder or group, contract, date and time, response.
 

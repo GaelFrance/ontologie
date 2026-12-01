@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** order state: received; rejected; working; partly filled; filled; cancelled; expired (a cancel request is not a cancellation until the venue confirms it; when our record and the venue's differ, the venue's record prevails, see Source Record LD-C0205); trading capacity: agency; principal; riskless principal (vocabulary in the modelling guidelines)
 
-**Words people use:** “market order” (Execution)
+**Words people use:** “market order” (Execution): ambiguous, Child Order (an order sent to the venue) or the market order type (a value of Order); ask
 
 **Note.** Distinguish client-facing and venue-facing orders; care or algorithmic handling turns one client order into several venue orders. Alignment to verify: FIX order messages and status vocabulary. [01]
 
@@ -30,7 +30,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *fulfilled by* [Execution](#execution) — An order can have zero or multiple fills, directly or through derived child orders; cancellations and partial execution matter.
 - *has handling channel* [Order Handling Channel](#order-handling-channel) — Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed.
 - [Risk Limit](../risk/concepts.md#risk-limit) *applies to* Order — Kind pre-trade limit: before the order reaches the venue, or on entry at the venue. Moved 2026-11 from Pre-trade Limit.
-- Kill Switch Activation (retired) *cancels* Order — Kept for ID stability: Kill Switch Activation is deprecated (decision 28); kill switch practice is described in the risk-expert skill.
 - [Market Conduct Alert](#market-conduct-alert) *concerns* Order — The orders and executions the surveillance review flagged.
 - [Authorised Representative](../parties-and-roles/concepts.md#authorised-representative) *sends* Order
 - [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
@@ -76,7 +75,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Order](#order)
 
-**Words people use:** “slice” (algorithm usage); “venue order” (when sent to a venue); “market order” (Execution); “street-side order” (US usage)
+**Words people use:** “slice” (algorithm usage); “venue order” (when sent to a venue); “market order” (Execution): ambiguous, Child Order (an order sent to the venue) or the market order type (a value of Order); ask; “street-side order” (US usage)
 
 **Before using it, know:** The parent order and the handling party; whether it went to a venue or to another broker; channel changes over time.
 
@@ -100,7 +99,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Market Access Arrangement: that says what the client is allowed to do (for example use direct electronic access); the channel says how this particular order was actually handled.
 
-**Words people use:** “DMA” (Execution)
+**Words people use:** “DMA” (Execution): ambiguous, Direct Electronic Access Arrangement, or the direct market access value of Order Handling Channel; ask
 
 **Connected to:**
 
@@ -139,7 +138,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Average Price Group](#average-price-group) *groups* Execution — Eligibility, weighting, rounding and resulting records depend on context.
 - [Allocation Instruction](#allocation-instruction) *references* Execution — The executions or average-price group whose quantity is split.
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Execution — The chargeable event; periodic charges arise from a period rather than an event.
-- Execution Error (retired) *concerns* Execution — Kept for ID stability: Execution Error is deprecated (decision 28); a “refers to the original” link links Execution Correction to the original execution.
 - [Execution Quality Assessment](#execution-quality-assessment) *reviews* Execution — Over a period, against the execution policy.
 - [Market Conduct Alert](#market-conduct-alert) *concerns* Execution — The orders and executions the surveillance review flagged.
 - [Post-trade Control Check](#post-trade-control-check) *checks* Execution — After execution; it cannot stop the order.
@@ -166,7 +164,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Block Trade](#block-trade) (kind of), [Exchange for Related Position](#exchange-for-related-position) (kind of), [Strategy Leg Execution](#strategy-leg-execution) (kind of)
 
-**Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (Any); “execution report” (Messages, not the event)
+**Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (Any): ambiguous, Venue Execution or Executed Trade; ask; “execution report” (Messages, not the event): ambiguous, the report of Venue Execution (from a venue) or of Client Execution (to a client); ask which side
 
 **Before using it, know:** Venue, entering member, venue identifiers (unique only per venue and session), execution timestamp and the trade date assigned by the venue calendar.
 
@@ -194,7 +192,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Venue Execution](#venue-execution)
 
-**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage)
+**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage): ambiguous, Block Trade, Exchange for Related Position or an OTC trade agreed bilaterally (Executed Trade); ask
 
 **Before using it, know:** Venue, contract and the venue's block rules in force at the trade date; trading capacity of the arranging broker.
 
@@ -223,7 +221,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** exchange for physical; exchange for swap; exchange of options for options; other venue-defined related-position types
 
-**Words people use:** “off-book trade” (EU venue usage); “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (Desk usage)
+**Words people use:** “off-book trade” (EU venue usage): ambiguous, Block Trade, Exchange for Related Position or an OTC trade agreed bilaterally (Executed Trade); ask; “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (Desk usage): ambiguous, Exchange for Related Position, or a trading strategy (not a concept); ask
 
 **Before using it, know:** Venue, contract, related-position type and the venue's rules in force at the trade date; who holds the related leg.
 
@@ -274,7 +272,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Execution](#execution)
 
-**Words people use:** “fill, client fill” (client-facing usage); “execution report” (Messages, not the event)
+**Words people use:** “fill, client fill” (client-facing usage); “execution report” (Messages, not the event): ambiguous, the report of Venue Execution (from a venue) or of Client Execution (to a client); ask which side
 
 **Before using it, know:** Client order; underlying venue executions; the order handling channel of the client order at the time of each underlying venue execution; the broker's trading capacity.
 
@@ -303,7 +301,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Executed Trade](#executed-trade) (kind of), [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade) (kind of), [Client Back-to-Back Trade](../clearing-services-and-accounts/concepts.md#client-back-to-back-trade) (kind of)
 
-**Words people use:** “contract, OTC contract” (Any)
+**Words people use:** “contract, OTC contract” (Any): ambiguous, Contract Specification, Instrument, Clearing Contract or Trade; ask (the ambiguity “Product, instrument and OTC contract”)
 
 **Note.** One pair of counterparties per trade; clearing, compression and porting create successor trades linked by a “succeeds” link, never mutating the predecessor. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06]
 
@@ -349,7 +347,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](#trade)
 
-**Words people use:** “exchange trade” (Any); “off-book trade” (EU venue usage); “pre-clearing trade” (any); “alpha trade” (OTC clearing usage); “matched trade” (venue usage)
+**Words people use:** “exchange trade” (Any): ambiguous, Venue Execution or Executed Trade; ask; “off-book trade” (EU venue usage): ambiguous, Block Trade, Exchange for Related Position or an OTC trade agreed bilaterally (Executed Trade); ask; “pre-clearing trade” (any); “alpha trade” (OTC clearing usage); “matched trade” (venue usage)
 
 **Before using it, know:** Counterparty view (member side or client side) and the trading capacity of the broker; on listed markets the pre-clearing tier is often very short-lived.
 
@@ -420,7 +418,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** form: standing (agreed in advance for a defined scope of activity and effective period, applied to every matching execution unless replaced); with the order before execution (clearing designation); after execution
 
-**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “default allocation” (any)
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage): ambiguous, Allocation Instruction (form: standing) or the standing settlement details of Payment Instruction; ask; “default allocation” (any): contextual, Allocation Instruction (form: standing)
 
 **Before using it, know:** Its form (standing, with the order, after execution); for a standing instruction, its scope, effective period and who may override it; the version in force at the execution time.
 
@@ -450,7 +448,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Allocation Line](#allocation-line) (part of)
 
-**Words people use:** “allocation” (Any)
+**Words people use:** “allocation” (Any): ambiguous, Allocation, Allocation Line or Give-up Line; ask (the ambiguity “Fill”)
 
 **Note.** Allocation to an account carried by another clearing member initiates a give-up; otherwise it is internal. Averaging groups and allocation distributes; they are chained but distinct. [01]
 
@@ -483,7 +481,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** route: internal; give-up; allocation status: pending; booked; amended; cancelled
 
-**Words people use:** “alloc” (desk usage); “booking line” (middle office usage); “allocation” (Any)
+**Words people use:** “alloc” (desk usage); “booking line” (middle office usage); “allocation” (Any): ambiguous, Allocation, Allocation Line or Give-up Line; ask (the ambiguity “Fill”)
 
 **Before using it, know:** Source execution or average price group, target account and its clearing member, route and status, and the version of the instruction applied.
 
@@ -509,7 +507,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Broker](../parties-and-roles/concepts.md#broker)
 
-**Words people use:** “executing firm” (Execution)
+**Words people use:** “executing firm” (Execution): ambiguous, Executing Broker, Trading Venue Member (the ambiguity “Executing broker, firm, entity”)
 
 **Note.** The client-facing service role; not necessarily the Trading Venue Member, the regulatory executing entity or the giving clearing member. Third-party execution through another venue member is in scope (sponsor decision 2026-11-01); memberships are never inferred. [01]
 
@@ -539,7 +537,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Third-party Executing Member](#third-party-executing-member) (kind of)
 
-**Words people use:** “executing firm” (Execution)
+**Words people use:** “executing firm” (Execution): ambiguous, Executing Broker, Trading Venue Member (the ambiguity “Executing broker, firm, entity”)
 
 **Connected to:**
 
@@ -566,7 +564,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trading Venue Member](#trading-venue-member)
 
-**Words people use:** “third-party broker, executing agent” (desk usage); “sub-broker” (Any)
+**Words people use:** “third-party broker, executing agent” (desk usage); “sub-broker” (Any): ambiguous, Third-party Executing Member or Introducing Broker; ask
 
 **Before using it, know:** Venue, membership category and effective period; never inferred from execution activity.
 
@@ -594,7 +592,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: pass; reject; hold for manual review · control checked: pre-trade limit; venue rule provision
 
-**Words people use:** “clearing member pre-execution credit control” (contextual); “pre-trade risk check, pre-trade risk limit” (Execution)
+**Words people use:** “clearing member pre-execution credit control” (contextual); “pre-trade risk check, pre-trade risk limit” (Execution): ambiguous, Risk Limit (kind pre-trade limit) or Pre-trade Control Check (the check); ask
 
 **Before using it, know:** Who applied the check and, for each limit or control, who set it (executing broker, venue member, clearing member, venue), the limit kind and the regime that requires it.
 
@@ -625,7 +623,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** cancellation (bust); price adjustment; quantity correction; correction of non-economic details · cause: execution error, with responsible party (executing broker; third-party executing member; client on direct electronic access; venue)
 
-**Words people use:** “trade bust, busted trade” (venue usage); “error trade” (Execution); “cancel and correct” (desk usage); “trade correction” (Any); “fat finger” (Execution)
+**Words people use:** “trade bust, busted trade” (venue usage); “error trade” (Execution): ambiguous, Execution Correction (the venue's or broker's cancellation or adjustment) or Error Position (the position kept); ask; “cancel and correct” (desk usage); “trade correction” (Any): ambiguous, Execution Correction or Trade Amendment; ask; “fat finger” (Execution): ambiguous, an execution error: the cause value on Execution Correction (if the execution is corrected) or Error Position (if the quantity is kept); ask
 
 **Before using it, know:** Who initiated it (venue, member, broker), on which side (venue-facing or client-facing), and its effect on allocations and give-ups already made.
 

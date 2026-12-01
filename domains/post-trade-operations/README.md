@@ -27,7 +27,6 @@ Post-trade operations is everything that happens to a trade after it is done and
 - **[Lifecycle Event](concepts.md#lifecycle-event)** — Anything that happens to a trade, position or obligation and creates, changes or ends it: a take-up, a transfer, an exercise, an expiry, a correction.
   - **[Expiry](concepts.md#expiry)** — The day a contract series ends and every open position in it is closed out.
   - **[Exercise](concepts.md#exercise)** — The option holder using its right to buy or sell, on instruction or automatically at expiry.
-    - **[Exercise Instruction](concepts.md#exercise-instruction)** — The holder's order to exercise an option, or to override what would happen automatically at expiry.
   - **[Assignment](concepts.md#assignment)** — The CCP and then the clearing broker deciding which short option holders must honour an exercise.
   - **[Final Settlement](concepts.md#final-settlement)** — Closing an expiring position for good, either by paying the difference in cash or by delivering the underlying.
   - **[Trade Amendment](concepts.md#trade-amendment)** — A change to, or early ending of, a trade that already exists, recorded as a new event that points to the original.
@@ -48,6 +47,7 @@ Post-trade operations is everything that happens to a trade after it is done and
 - **[Exception Case](concepts.md#exception-case)** — The ticket that tracks who is fixing an exception, what was done and when it was closed.
 - **[Payment Instruction](concepts.md#payment-instruction)** — The order given to a bank or system to make a payment.
 - **[Settlement Account](concepts.md#settlement-account)** — The bank or delivery account a party uses to pay or receive what it owes.
+- **[Exercise Instruction](concepts.md#exercise-instruction)** — The holder's order to exercise an option, or to override what would happen automatically at expiry.
 - **[Delivery Notice](concepts.md#delivery-notice)** — The notice that starts the physical delivery of a futures contract.
 - **[Option Premium](concepts.md#option-premium)** — The price paid for an option, by the buyer to the seller.
 - **[Cashflow Schedule](concepts.md#cashflow-schedule)** — The dates and amounts a swap will pay over its life.

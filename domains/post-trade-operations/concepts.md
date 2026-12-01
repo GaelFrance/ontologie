@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Payment Instruction](#payment-instruction) · [Settlement Account](#settlement-account) · [Delivery Notice](#delivery-notice) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
+**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Payment Instruction](#payment-instruction) · [Settlement Account](#settlement-account) · [Exercise Instruction](#exercise-instruction) · [Delivery Notice](#delivery-notice) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
 
 ### Lifecycle Event
 
@@ -67,8 +67,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](#lifecycle-event)
 
-**Breaks down into:** [Exercise Instruction](#exercise-instruction) (step in)
-
 **Values (draft list):** exercise at expiry (automatic or instructed); early exercise (American style)
 
 **Before using it, know:** Series, style (American, European), CCP rule on automatic exercise and threshold, tier.
@@ -82,32 +80,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *creates* [Settlement Obligation](#settlement-obligation)
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0217 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
-
-### Exercise Instruction
-
-*The holder's order to exercise an option, or to override what would happen automatically at expiry.*
-
-**Definition.** Instruction from the holder of a long option position (a client to its clearing broker, a clearing member to the CCP) to exercise a stated quantity, or at expiry not to exercise or to exercise against the automatic rule (a contrary instruction), before the applicable cut-off. It can be amended or cancelled until that cut-off.
-
-**Example.** Client A tells Clearing Broker Y not to exercise 10 calls that are just in the money, before Y's firm cut-off on expiry day.
-
-**Not to be confused with.** Exercise: the instruction is the request; the exercise is the event registered by the CCP.
-
-**Step in:** [Exercise](#exercise)
-
-**Values (draft list):** exercise; do not exercise (abandon); contrary instruction against automatic exercise
-
-**Words people use:** “exercise notice”; “abandonment instruction”; “contrary instruction”
-
-**Before using it, know:** Holder and tier, series, quantity, applicable market and firm cut-offs.
-
-**Connected to:**
-
-- [Exercise](#exercise) *is requested by* Exercise Instruction
-- *must arrive before* [Cut-off](#cut-off)
-- *may be subject to* [Firm Cut-off](#firm-cut-off)
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0218 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Assignment
 
@@ -175,7 +147,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** non-economic correction; economic change; partial termination; full termination (unwind)
 
-**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (Any)
+**Words people use:** “amendment”; “unwind” (OTC); “termination” (OTC); “trade correction” (Any): ambiguous, Execution Correction or Trade Amendment; ask
 
 **Before using it, know:** Clearing tier of the trade, whether a successor trade is created, which source records the change.
 
@@ -320,7 +292,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Settlement Obligation](#settlement-obligation)
 
-**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP); “cash call” (Any)
+**Words people use:** “net cash call”; “net settlement amount”; “daily settlement” (CCP): ambiguous, Variation Margin Requirement, Netted Settlement Obligation or Settlement Price; ask; “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default
 
 **Before using it, know:** Parties and tier, currency, cycle, settlement route, list of underlying obligations.
 
@@ -346,7 +318,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** end: settled late; cancelled; replaced by close-out or default procedure; still open
 
-**Words people use:** “fail”; “failed payment”; “failed delivery”; “late payment” (contextual); “default” (Any)
+**Words people use:** “fail”; “failed payment”; “failed delivery”; “late payment” (contextual); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** Obligation, its settlement deadline and calendar, the source asserting non-settlement, tier.
 
@@ -555,7 +527,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** daily; monthly; other periodic
 
-**Words people use:** “monthly statement” (client usage); “daily statement” (broker to client)
+**Words people use:** “monthly statement” (client usage): ambiguous, Client Statement (account statement) or Fee Invoice (fee invoice); “daily statement” (broker to client)
 
 **Before using it, know:** Issuer, client, accounts covered, business date or period.
 
@@ -605,7 +577,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** created; released; rejected; cancelled; executed
 
-**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage): ambiguous, Allocation Instruction (form: standing) or the standing settlement details of Payment Instruction; ask; “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
 
 **Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
 
@@ -645,6 +617,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+
+### Exercise Instruction
+
+*The holder's order to exercise an option, or to override what would happen automatically at expiry.*
+
+**Definition.** Instruction from the holder of a long option position (a client to its clearing broker, a clearing member to the CCP) to exercise a stated quantity, or at expiry not to exercise or to exercise against the automatic rule (a contrary instruction), before the applicable cut-off. It can be amended or cancelled until that cut-off.
+
+**Example.** Client A tells Clearing Broker Y not to exercise 10 calls that are just in the money, before Y's firm cut-off on expiry day.
+
+**Not to be confused with.** Exercise: the instruction is the request; the exercise is the event registered by the CCP.
+
+**Values (draft list):** exercise; do not exercise (abandon); contrary instruction against automatic exercise
+
+**Words people use:** “exercise notice”; “abandonment instruction”; “contrary instruction”
+
+**Before using it, know:** Holder and tier, series, quantity, applicable market and firm cut-offs.
+
+**Connected to:**
+
+- [Exercise](#exercise) *is requested by* Exercise Instruction
+- *must arrive before* [Cut-off](#cut-off)
+- *may be subject to* [Firm Cut-off](#firm-cut-off)
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0218 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Delivery Notice
 

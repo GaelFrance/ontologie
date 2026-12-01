@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Give-up Agreement](#give-up-agreement) · [Give-up / Take-up Process](#give-up--take-up-process) · [Clearing Member Acceptance](#clearing-member-acceptance) · [Take-up](#take-up) · [Submission Acceptance](#submission-acceptance) · [Give-up Designated in Advance](#give-up-designated-in-advance) · [Give-up after First Registration](#give-up-after-first-registration) · [Give-up Line](#give-up-line) · [Give-up Registration](#give-up-registration) · [Clearing Acceptance](#clearing-acceptance) · [CCP Interposition](#ccp-interposition) · [Novation](#novation) · [Giving Clearing Member](#giving-clearing-member) · [Receiving Clearing Member](#receiving-clearing-member) · [Clearing Limit](#clearing-limit) · [Take-up Deadline](#take-up-deadline) · [Clearing Submission](#clearing-submission) · [Execution Agreement for Cleared Trades](#execution-agreement-for-cleared-trades)
+**Contents:** [Give-up Agreement](#give-up-agreement) · [Give-up / Take-up Process](#give-up--take-up-process) · [Give-up Designated in Advance](#give-up-designated-in-advance) · [Give-up after First Registration](#give-up-after-first-registration) · [Take-up](#take-up) · [Give-up Line](#give-up-line) · [Give-up Registration](#give-up-registration) · [Clearing Member Acceptance](#clearing-member-acceptance) · [Submission Acceptance](#submission-acceptance) · [Clearing Acceptance](#clearing-acceptance) · [CCP Interposition](#ccp-interposition) · [Novation](#novation) · [Giving Clearing Member](#giving-clearing-member) · [Receiving Clearing Member](#receiving-clearing-member) · [Clearing Limit](#clearing-limit) · [Take-up Deadline](#take-up-deadline) · [Clearing Submission](#clearing-submission) · [Execution Agreement for Cleared Trades](#execution-agreement-for-cleared-trades)
 
 ### Give-up Agreement
 
@@ -42,9 +42,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Position Transfer: a transfer moves open positions between accounts later, under transfer rules; a give-up attributes a newly executed trade.
 
-**Breaks down into:** [Clearing Member Acceptance](#clearing-member-acceptance) (part of), [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
+**Breaks down into:** [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
 
-**Words people use:** “give-in” (Listed give-up, receiving side's view); “give-up (OTC or FX)” (OTC and FX prime brokerage)
+**Words people use:** “give-in” (Listed give-up, receiving side's view)
 
 **Note.** Listed derivatives. Two kinds by attribution timing: [Give-up Designated in Advance](#give-up-designated-in-advance) and [Give-up after First Registration](#give-up-after-first-registration), the latter registered first to the executing side's clearing member. Both directions (give-up out, give-in) are in scope (sponsor decision 2026-11-01). OTC trades reach a CCP by [Clearing Submission](#clearing-submission). [01, 02, 03]
 
@@ -69,87 +69,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0022 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
-
-### Clearing Member Acceptance
-
-*The receiving clearing member's yes or no (or partial yes) to taking clearing responsibility for a trade, whether by an explicit take-up, automatically within a limit, or by consenting to an OTC clearing submission.*
-
-**Definition.** Decision by a clearing member to accept, wholly or partly, or to reject clearing responsibility for an identified trade or allocated quantity, for an identified client or account in a specified clearing service. It is explicit (the take-up or claim of a listed give-up line, or consent to an OTC clearing submission) or automatic within a clearing limit set before execution. Outcome values: accepted in full, accepted in part, rejected. Distinct from CCP acceptance or registration (Clearing Acceptance) and from CCP Interposition.
-
-**Example.** Clearing Broker Y takes up a give-up line for Client A's account after checking the give-up agreement and Client A's limit.
-
-**Not to be confused with.** Clearing Acceptance: that is the CCP accepting or registering the trade; the member's decision can come before it or at the same moment.
-
-**Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
-
-**Breaks down into:** [Take-up](#take-up) (kind of), [Submission Acceptance](#submission-acceptance) (kind of)
-
-**Connected to:**
-
-- *decided by* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — Record outcome (accepted, partially accepted, rejected), quantity and time.
-- *concerns* [Trade](../execution/concepts.md#trade) — Or an allocated quantity of it; designation of a member is not its acceptance.
-- [Give-up Line](#give-up-line) *is answered by* Clearing Member Acceptance
-- [Receiving Clearing Member](#receiving-clearing-member) *decides* Clearing Member Acceptance
-
-**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0053 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
-
-### Take-up
-
-*The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).*
-
-**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member accepts (claims), explicitly or automatically under a standing rule within a clearing limit, all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
-
-**Example.** Clearing Broker Y claims 60 of the 100 lots on Client A's give-up line and rejects 40 because the account is not set up.
-
-**Not to be confused with.** Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart.
-
-**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
-
-**Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
-
-**Words people use:** “take-up, claim” (Listed give-up, receiving member); “claim” (listed, contextual); “accept give-in” (contextual)
-
-**Before using it, know:** Clearing service, deadline, whether the facility is the CCP's own or a third party's, partial take-up allowed or not.
-
-**Connected to:**
-
-- *answers* [Give-up Line](#give-up-line)
-- *may be applied automatically within* [Clearing Limit](#clearing-limit)
-- *is checked against* [Give-up Agreement](#give-up-agreement)
-
-**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0136 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
-
-### Submission Acceptance
-
-*The OTC clearing broker's yes or no to clearing a swap that has been sent for clearing.*
-
-**Definition.** Kind of Clearing Member Acceptance in which a clearing member, or the clearing broker acting through it, accepts or refuses to clear an identified OTC trade submitted for clearing, for an identified client or account in a specified clearing service, usually after checking it against a clearing limit, manually or automatically.
-
-**Example.** Client A's swap with Dealer D is sent to CCP Z; Clearing Broker Y's limit check passes and Y consents automatically.
-
-**Not to be confused with.** Take-up: take-up answers a listed give-up line; submission acceptance answers an OTC clearing submission.
-
-**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance)
-
-**Values (draft list):** outcome: accepted; rejected; non-acceptance reason (seed values for Phase 3): clearing limit exceeded; product not eligible; missing or invalid account; no execution agreement for cleared trades
-
-**Words people use:** “consent” (OTC clearing, contextual); “limit check or credit check” (OTC, contextual); “clearing broker approval” (contextual)
-
-**Before using it, know:** Clearing service, regime and its acceptance-timing rules, whether the check was pre-execution or post-execution.
-
-**Connected to:**
-
-- *answers* [Clearing Submission](#clearing-submission)
-- *applies* [Clearing Limit](#clearing-limit)
-- *precedes* [Clearing Acceptance](#clearing-acceptance)
-
-**Open questions on its meaning:** “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0137 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
 ### Give-up Designated in Advance
 
@@ -199,6 +118,34 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0133 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
+### Take-up
+
+*The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).*
+
+**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member accepts (claims), explicitly or automatically under a standing rule within a clearing limit, all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
+
+**Example.** Clearing Broker Y claims 60 of the 100 lots on Client A's give-up line and rejects 40 because the account is not set up.
+
+**Not to be confused with.** Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart.
+
+**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
+
+**Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
+
+**Words people use:** “take-up, claim” (Listed give-up, receiving member); “claim” (listed, contextual); “accept give-in” (contextual)
+
+**Before using it, know:** Clearing service, deadline, whether the facility is the CCP's own or a third party's, partial take-up allowed or not.
+
+**Connected to:**
+
+- *answers* [Give-up Line](#give-up-line)
+- *may be applied automatically within* [Clearing Limit](#clearing-limit)
+- *is checked against* [Give-up Agreement](#give-up-agreement)
+
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0136 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
+
 ### Give-up Line
 
 *One request to hand a stated quantity of a trade to one other clearing member's account; give-up progress is tracked line by line.*
@@ -213,7 +160,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (no record, which is not pending) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break
 
-**Words people use:** “give-up instruction” (listed, giving side); “allocation” (Any); “alleged give-in” (receiving side, contextual)
+**Words people use:** “give-up instruction” (listed, giving side); “allocation” (Any): ambiguous, Allocation, Allocation Line or Give-up Line; ask (the ambiguity “Fill”); “alleged give-in” (receiving side, contextual)
 
 **Before using it, know:** Clearing service and clearing date; which side the firm is on (giving or receiving); for each status, whether it comes from the CCP record or an internal record; line, registered and remaining quantities at the as-of time.
 
@@ -243,7 +190,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Step in:** [Give-up / Take-up Process](#give-up--take-up-process)
 
-**Words people use:** “transfer” (Any); “claim processed” (contextual)
+**Words people use:** “transfer” (Any): ambiguous, Give-up Registration, Position Transfer, Porting or Collateral Movement; ask (the ambiguity “Give-up, transfer, porting”); “claim processed” (contextual)
 
 **Before using it, know:** Clearing service; clearing date; CCP record as the authoritative source.
 
@@ -258,6 +205,59 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0139 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
+
+### Clearing Member Acceptance
+
+*The receiving clearing member's yes or no (or partial yes) to taking clearing responsibility for a trade, whether by an explicit take-up, automatically within a limit, or by consenting to an OTC clearing submission.*
+
+**Definition.** Decision by a clearing member to accept, wholly or partly, or to reject clearing responsibility for an identified trade or allocated quantity, for an identified client or account in a specified clearing service. It is explicit (the take-up or claim of a listed give-up line, or consent to an OTC clearing submission) or automatic within a clearing limit set before execution. Outcome values: accepted in full, accepted in part, rejected. Distinct from CCP acceptance or registration (Clearing Acceptance) and from CCP Interposition.
+
+**Example.** Clearing Broker Y takes up a give-up line for Client A's account after checking the give-up agreement and Client A's limit.
+
+**Not to be confused with.** Clearing Acceptance: that is the CCP accepting or registering the trade; the member's decision can come before it or at the same moment.
+
+**Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
+
+**Breaks down into:** [Take-up](#take-up) (kind of), [Submission Acceptance](#submission-acceptance) (kind of)
+
+**Connected to:**
+
+- *decided by* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) — Record outcome (accepted, partially accepted, rejected), quantity and time.
+- *concerns* [Trade](../execution/concepts.md#trade) — Or an allocated quantity of it; designation of a member is not its acceptance.
+- [Give-up Line](#give-up-line) *is answered by* Clearing Member Acceptance
+- [Receiving Clearing Member](#receiving-clearing-member) *decides* Clearing Member Acceptance
+
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0053 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
+
+### Submission Acceptance
+
+*The OTC clearing broker's yes or no to clearing a swap that has been sent for clearing.*
+
+**Definition.** Kind of Clearing Member Acceptance in which a clearing member, or the clearing broker acting through it, accepts or refuses to clear an identified OTC trade submitted for clearing, for an identified client or account in a specified clearing service, usually after checking it against a clearing limit, manually or automatically.
+
+**Example.** Client A's swap with Dealer D is sent to CCP Z; Clearing Broker Y's limit check passes and Y consents automatically.
+
+**Not to be confused with.** Take-up: take-up answers a listed give-up line; submission acceptance answers an OTC clearing submission.
+
+**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance)
+
+**Values (draft list):** outcome: accepted; rejected; non-acceptance reason (seed values for Phase 3): clearing limit exceeded; product not eligible; missing or invalid account; no execution agreement for cleared trades
+
+**Words people use:** “consent” (OTC clearing, contextual); “limit check or credit check” (OTC, contextual); “clearing broker approval” (contextual)
+
+**Before using it, know:** Clearing service, regime and its acceptance-timing rules, whether the check was pre-execution or post-execution.
+
+**Connected to:**
+
+- *answers* [Clearing Submission](#clearing-submission)
+- *applies* [Clearing Limit](#clearing-limit)
+- *precedes* [Clearing Acceptance](#clearing-acceptance)
+
+**Open questions on its meaning:** “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0137 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
 ### Clearing Acceptance
 
@@ -304,7 +304,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
 
-**Words people use:** “cleared” (Any clearing service); “open offer” (Clearing)
+**Words people use:** “cleared” (Any clearing service): derived status, State resulting from CCP Interposition; “open offer” (Clearing): mechanism value, Value of the mechanism of CCP Interposition, not a concept
 
 **Connected to:**
 
@@ -406,7 +406,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Risk Limit](../risk/concepts.md#risk-limit)
 
-**Words people use:** “clearing member credit limit” (contextual); “limit” (Any); “credit limit, client credit limit” (clearing broker toward a client)
+**Words people use:** “clearing member credit limit” (contextual); “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”); “credit limit, client credit limit” (clearing broker toward a client): contextual, Risk Limit (kind client credit limit); Clearing Limit where it governs acceptance for clearing
 
 **Before using it, know:** Who set the limit, for which scope and basis, version in force at the time of the trade.
 

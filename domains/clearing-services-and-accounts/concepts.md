@@ -16,9 +16,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Service Offering: the clearing service a broker sells to its clients, not the CCP's.
 
-**Breaks down into:** [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of), [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) (part of), [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (part of)
+**Breaks down into:** [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) (part of), [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (part of)
 
-**Words people use:** “service” (Any)
+**Words people use:** “service” (Any): ambiguous, Clearing Service, Service Offering (the ambiguity “Service”)
 
 **Connected to:**
 
@@ -69,7 +69,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
+**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks): contextual, Membership Category (a category of Clearing Member)
 
 **Note.** Membership is per clearing service. A non-clearing member is a venue member without this role. FCM is a US registration, not this role. [02, 03]
 
@@ -133,7 +133,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “DCO” (US)
+**Words people use:** “DCO” (US): contextual, Central Counterparty holding a Regulatory Authorisation registration as a derivatives clearing organization
 
 **Note.** Exercised through one or more clearing services. Authorisation (EMIR Art. 14, extension per service Art. 15), recognition of third-country CCPs (Art. 25) and QCCP status (CRR Art. 4(1)(88)) are time-bounded Regulatory Classifications, to verify. [02, 06]
 
@@ -201,7 +201,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [CCP Account](#ccp-account)
 
-**Words people use:** “proprietary account” (any); “house origin” (US); “own account” (EU); “house margin” (Any; avoid)
+**Words people use:** “proprietary account” (any); “house origin” (US); “own account” (EU); “house margin” (Any; avoid): ambiguous, Client Margin Uplift, or margin on House Account; ask
 
 **Before using it, know:** Clearing service; whether affiliates are cleared here or as clients.
 
@@ -229,7 +229,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** net omnibus (EU, UK); gross omnibus (EU, UK); US futures customer account (Section 4d segregation, to verify); US foreign futures customer account (Part 30 secured amount, to verify); US cleared swaps customer account (Part 22, LSOC, to verify)
 
-**Words people use:** “customer account” (US usage); “customer segregated origin” (US); “OSA, omnibus segregated account” (EU usage)
+**Words people use:** “customer account” (US usage): ambiguous, Client Account or the US customer segregated account class (Client Omnibus Account); ask; “customer segregated origin” (US); “OSA, omnibus segregated account” (EU usage)
 
 **Before using it, know:** Clearing service, regime, net or gross basis, and the internal accounts mapped to it as of the clearing date.
 
@@ -308,7 +308,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [CCP Account](#ccp-account)
 
-**Words people use:** “sub-account” (Any); “position-keeping account” (any)
+**Words people use:** “sub-account” (Any): ambiguous, CCP Position Account (at the CCP) or Client Account (in the firm's books); ask; “position-keeping account” (any)
 
 **Before using it, know:** Clearing service and the CCP's account structure as of the clearing date.
 
@@ -394,7 +394,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *elects* [Segregation Model](#segregation-model) — Per clearing service and time-bounded; legal protection is a Legal conclusion, never inferred from the model name.
 - [Third-party Credit Support](../risk/concepts.md#third-party-credit-support) *supports* Client Clearing Agreement — Or the agreement under which the client owes the broker.
-- Client Default Management (retired) *is governed by* Client Clearing Agreement — Kept for ID stability: Client Default Management is deprecated (decision 28); a “arises under” link links Client Default to Client Clearing Agreement.
 - [Access Agreement](../service-offering-and-market-access/concepts.md#access-agreement) *is distinct from* Client Clearing Agreement
 - [Indirect Clearing Arrangement](../service-offering-and-market-access/concepts.md#indirect-clearing-arrangement) *is documented at each link by a* Client Clearing Agreement
 - [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit) *may be allowed by* Client Clearing Agreement
@@ -521,7 +520,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Position](#position)
 
-**Words people use:** “cleared portfolio” (OTC); “book of cleared swaps” (any)
+**Words people use:** “cleared portfolio” (OTC): ambiguous, Cleared OTC Position or Portfolio; ask; “book of cleared swaps” (any)
 
 **Before using it, know:** Account, clearing service, tier, clearing date, source, and which measure is asked for (count, notional, sensitivity).
 
@@ -547,7 +546,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](../execution/concepts.md#trade)
 
-**Words people use:** “cleared trade” (Any); “CCP trade” (contextual); “beta and gamma trades” (OTC clearing, one per side)
+**Words people use:** “cleared trade” (Any): ambiguous, CCP-facing Trade or Client Back-to-Back Trade; ask; “CCP trade” (contextual); “beta and gamma trades” (OTC clearing, one per side)
 
 **Before using it, know:** Clearing service, CCP account and tier; the legal model of the client relationship for a client account.
 
@@ -578,7 +577,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trade](../execution/concepts.md#trade)
 
-**Words people use:** “cleared trade” (Any); “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
+**Words people use:** “cleared trade” (Any): ambiguous, CCP-facing Trade or Client Back-to-Back Trade; ask; “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
 
 **Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client).
 
@@ -609,7 +608,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** trigger: client changes clearing broker; trigger: account correction; trigger: clearing member exit or restructuring; trigger: client default; scope: within one member, between members
 
-**Words people use:** “transfer” (Any); “position move” (any)
+**Words people use:** “transfer” (Any): ambiguous, Give-up Registration, Position Transfer, Porting or Collateral Movement; ask (the ambiguity “Give-up, transfer, porting”); “position move” (any)
 
 **Before using it, know:** Clearing service, source and target accounts and members, trigger, effective clearing date; collateral moves separately if at all.
 
@@ -638,13 +637,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** step: hedge; port; close out; auction (with any juniorisation of poor bidders); apply waterfall; return balance
 
-**Words people use:** “default event” (Any); “declaration of default” (CCP rules); “close-out” (Any); “default auction, hedged auction” (CCP default management); “default” (Any)
+**Words people use:** “default event” (Any): ambiguous, Clearing Member Default, Client Default or CCP Recovery and Resolution; ask (the ambiguity “Default”); “declaration of default” (CCP rules); “close-out” (Any): ambiguous, Position Adjustment, Client Default, Clearing Member Default or Porting; ask; “default auction, hedged auction” (CCP default management): contextual, Clearing Member Default (step auction); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** Clearing service, declaring CCP, date and time of declaration under its rules.
 
 **Connected to:**
 
-- Default Management Auction (retired) *follows* Clearing Member Default — The CCP's default management of the defaulter's house and client accounts not ported. Corrected 2026-11 (was step_in). Kept for ID stability: Default Management Auction is deprecated (decision 28); the auction is now a step value of Clearing Member Default.
 - *may use* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution)
 - *may start* [Porting](#porting)
 
@@ -664,13 +662,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: ported, closed out, partly ported; leg: positions, collateral
 
-**Words people use:** “transfer” (Any); “transfer of client positions on default” (EMIR); “close-out” (Any)
+**Words people use:** “transfer” (Any): ambiguous, Give-up Registration, Position Transfer, Porting or Collateral Movement; ask (the ambiguity “Give-up, transfer, porting”); “transfer of client positions on default” (EMIR); “close-out” (Any): ambiguous, Position Adjustment, Client Default, Clearing Member Default or Porting; ask
 
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, legal form of collateral; whether it actually succeeds is a Legal and CCP fact, never inferred from the account kind.
 
 **Connected to:**
 
-- Default Management Auction (retired) *is distinct from* Porting — Kept for ID stability: Default Management Auction is deprecated (decision 28); auction and porting are now separate step values of Clearing Member Default.
 - [Portability Assessment](#portability-assessment) *assesses* Porting — Whether porting could work; it does not decide that it will.
 - *follows* [Clearing Member Default](#clearing-member-default) — Level-2 structure (2026-11 domain review). Corrected 2026-11 (was step_in).
 - *transfers to* [Back-up Clearing Member](#back-up-clearing-member)
@@ -749,7 +746,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** long-short close-out; open-close correction; other rule-defined adjustment
 
-**Words people use:** “position maintenance”; “position change”; “close-out” (Any)
+**Words people use:** “position maintenance”; “position change”; “close-out” (Any): ambiguous, Position Adjustment, Client Default, Clearing Member Default or Porting; ask
 
 **Before using it, know:** CCP account and its gross or net basis, series, clearing date, applicable cut-off.
 
@@ -777,13 +774,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: close-out; transfer; hedge · steps: stop new business; hedge; close out; terminate; transfer by Position Transfer; apply collateral and credit support; set off; return excess; claim shortfall
 
-**Words people use:** “default event” (Any); “close-out” (Any); “close-out of a client, client liquidation” (Clearing broker after a client default); “default” (Any)
+**Words people use:** “default event” (Any): ambiguous, Clearing Member Default, Client Default or CCP Recovery and Resolution; ask (the ambiguity “Default”); “close-out” (Any): ambiguous, Position Adjustment, Client Default, Clearing Member Default or Porting; ask; “close-out of a client, client liquidation” (Clearing broker after a client default): contextual, Client Default (its steps); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** Client clearing agreement and legal model, regime, date of declaration.
 
 **Connected to:**
 
-- Client Default Management (retired) *follows* Client Default — Kept for ID stability: Client Default Management is deprecated (decision 28); its steps are now step values of Client Default.
 - *arises under* [Client Clearing Agreement](#client-clearing-agreement)
 - *ends* [Client Back-to-Back Trade](#client-back-to-back-trade)
 - *may use* [Collateral](../margin-and-collateral/concepts.md#collateral)
@@ -828,7 +824,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency
 
-**Words people use:** “excess” (margin statements and calls); “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
+**Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
 
 **Before using it, know:** Regime, account class, legal entity, as-of time, currency.
 
