@@ -408,7 +408,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Client Clearing Agreement](#client-clearing-agreement)
 
-**Values (draft list):** omnibus (net or gross where offered); individual; indirect: basic or gross omnibus (EU); no election recorded
+**Values (draft list):** omnibus (net or gross where offered); individual; indirect: basic or gross omnibus (EU); no election recorded; not applicable (set by regime)
 
 **Words people use:** “segregation choice” (EU); “account type election” (any)
 
@@ -551,7 +551,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0143 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Agreement · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0143 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Back-to-Back Trade
 
@@ -594,7 +594,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
 
-**Values (draft list):** trigger: client changes clearing broker; trigger: account correction; trigger: clearing member exit or restructuring; scope: within one member, between members
+**Values (draft list):** trigger: client changes clearing broker; trigger: account correction; trigger: clearing member exit or restructuring; trigger: client default; scope: within one member, between members
 
 **Words people use:** “transfer” (Any); “position move” (any)
 

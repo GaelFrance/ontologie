@@ -87,7 +87,7 @@
 - **[Client Risk Group](domains/risk/concepts.md#client-risk-group)** — The clients our risk function treats as one for risk, because their credit is connected. *(Risk: client clearing, execution and CCP risk)*
 - **Client Risk Rating** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Client Credit Assessment: the client risk rating is now the recorded outcome of the assessment, "client risk rating (internal, time-bounded)"; it is never an external credit rating and not a Regulatory Classification.
 - **[Client Statement](domains/post-trade-operations/concepts.md#client-statement)** — The daily or monthly report a broker sends a client on its accounts. *(Post-trade operations)*
-- **[Collateral](domains/margin-and-collateral/concepts.md#collateral)** — Cash or securities actually held by one party from another to cover margin. *(Margin and collateral)*
+- **[Collateral](domains/margin-and-collateral/concepts.md#collateral)** — Cash or securities actually held by one party from another to cover margin or a default fund contribution. *(Margin and collateral)*
 - **[Collateral Arrangement](domains/margin-and-collateral/concepts.md#collateral-arrangement)** — The legal terms under which collateral is given, valued, paid interest and returned. *(Margin and collateral)*
 - **[Collateral Asset](domains/margin-and-collateral/concepts.md#collateral-asset)** — Something that could be used as collateral, such as cash in a currency or a bond. *(Margin and collateral)*
 - **[Collateral Eligibility Schedule](domains/margin-and-collateral/concepts.md#collateral-eligibility-schedule)** — The list of what a collateral taker accepts, with haircuts and limits. *(Margin and collateral)*
@@ -95,7 +95,7 @@
 - **[Collateral Instruction](domains/margin-and-collateral/concepts.md#collateral-instruction)** — A request to deliver, return or swap collateral, before anything has moved. *(Margin and collateral)*
 - **[Collateral Movement](domains/margin-and-collateral/concepts.md#collateral-movement)** — An actual transfer of collateral: delivery, return, substitution or move between accounts. *(Margin and collateral)*
 - **[Collateral Revenue](domains/fees-revenue-and-contribution/concepts.md#collateral-revenue)** — What the business earns from holding clients' collateral, reported separately from clearing fees. *(Fees, revenue and contribution)*
-- **[Commercial Group](domains/parties-and-roles/concepts.md#commercial-group)** — The set of clients a provider treats as one relationship for sales, pricing and revenue. *(Parties, roles, clients and accounts)*
+- **[Commercial Group](domains/parties-and-roles/concepts.md#commercial-group)** — The set of clients and related parties a provider treats as one relationship for sales, pricing and revenue. *(Parties, roles, clients and accounts)*
 - **[Commission](domains/fees-revenue-and-contribution/concepts.md#commission)** — A loose commercial word for what a broker charges per contract; it must be resolved to a specific fee before use. *(Fees, revenue and contribution)*
 - **[Concentration Limit](domains/margin-and-collateral/concepts.md#concentration-limit)** — A limit on how much of one kind of asset can count towards margin. *(Margin and collateral)*
 - **[Connectivity Route](domains/service-offering-and-market-access/concepts.md#connectivity-route)** — The technical line used to reach a venue or clearing house. *(Service offering and market access)*
@@ -192,7 +192,7 @@
 ## L
 
 - **[Legal Entity](domains/parties-and-roles/concepts.md#legal-entity)** — A party the law treats as a distinct person, able to sign contracts and owe money in its own name. *(Parties, roles, clients and accounts)*
-- **[Lifecycle Event](domains/post-trade-operations/concepts.md#lifecycle-event)** — Anything that happens to a trade, position or obligation after it exists and changes it: a take-up, a transfer, an exercise, an expiry, a correction. *(Post-trade operations)*
+- **[Lifecycle Event](domains/post-trade-operations/concepts.md#lifecycle-event)** — Anything that happens to a trade, position or obligation and creates, changes or ends it: a take-up, a transfer, an exercise, an expiry, a correction. *(Post-trade operations)*
 - **[Limit Breach](domains/risk/concepts.md#limit-breach)** — The moment a limit is exceeded, and what was done about it. *(Risk: client clearing, execution and CCP risk)*
 - **[Limit Utilisation](domains/risk/concepts.md#limit-utilisation)** — How much of a limit is used right now. *(Risk: client clearing, execution and CCP risk)*
 - **[Listed Position](domains/clearing-services-and-accounts/concepts.md#listed-position)** — How many contracts of a listed future or option series are open, long and short, in one account on one day. *(Clearing: services, accounts and client clearing)*

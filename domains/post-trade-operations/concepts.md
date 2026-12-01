@@ -8,7 +8,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Lifecycle Event
 
-*Anything that happens to a trade, position or obligation after it exists and changes it: a take-up, a transfer, an exercise, an expiry, a correction.*
+*Anything that happens to a trade, position or obligation and creates, changes or ends it: a take-up, a transfer, an exercise, an expiry, a correction.*
 
 **Definition.** Dated occurrence that creates, changes or ends a trade, position, give-up, obligation or other business object of the trading and clearing lifecycle, or its legal effect, recorded with when it happened, when it takes effect and when it was recorded, plus business dates by role. A correction or cancellation is a new event that references the original; nothing is deleted. Changes to rules, calendars or fee schedules are Rule Changes, not lifecycle events.
 
@@ -331,7 +331,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An amount or asset that should have been paid or delivered by the deadline and was not.*
 
-**Definition.** The record of one settlement obligation not settled in full by its settlement deadline: the unsettled amount or quantity, the deadline missed, its age, and how it ended (settled late, cancelled, replaced by a close-out or default procedure). A partial settlement leaves the unsettled part in fail. The general settlement status of an obligation (pending, settled, partially settled, failed, cancelled, unknown) is a value list on Settlement Obligation, not this concept.
+**Definition.** State of a settlement obligation not settled in full by its settlement deadline, recorded with the unsettled amount or quantity, the deadline missed, its age, and how it ended (settled late, cancelled, replaced by a close-out or default procedure). A partial settlement leaves the unsettled part in fail. The general settlement status of an obligation (pending, settled, partially settled, failed, cancelled, unknown) is a value list on Settlement Obligation, not this concept.
 
 **Example.** Client A's variation margin payment to Clearing Broker Y due by the client deadline on date D is still unpaid at the deadline: settlement fail.
 
@@ -566,7 +566,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The ticket that tracks who is fixing an exception, what was done and when it was closed.*
 
-**Definition.** The record of handling one or more operational exceptions: owner, priority, the business objects and counterparties concerned, actions taken, handling state, deadline and outcome. One case can group several exceptions with the same cause. Closing a case does not change any source record; corrections are made by new lifecycle events or source corrections.
+**Definition.** Process of handling one or more operational exceptions, recorded with owner, priority, the business objects and counterparties concerned, actions taken, handling state, deadline and outcome. One case can group several exceptions with the same cause. Closing a case does not change any source record; corrections are made by new lifecycle events or source corrections.
 
 **Example.** One case groups the three give-up lines to Clearing Broker Y that lapsed on the same clearing date because the give-up reference was wrong.
 

@@ -43,4 +43,4 @@ This domain describes **what is traded, where it is traded, and on which day it 
 - **[Clearing Contract](concepts.md#clearing-contract)** — The CCP's own version of a contract, under which it records positions, even when the contract is traded on more than one venue.
 - **[Clearing Eligibility Schedule](concepts.md#clearing-eligibility-schedule)** — The CCP's published list of what it can clear, and within which limits.
 
-Also relevant here, owned by another domain: [Cut-off](../post-trade-operations/concepts.md#cut-off), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service).
+Also relevant here, owned by another domain: [Cut-off](../post-trade-operations/concepts.md#cut-off), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Market Operator](../parties-and-roles/concepts.md#market-operator).

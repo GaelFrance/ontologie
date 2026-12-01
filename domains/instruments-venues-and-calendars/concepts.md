@@ -93,7 +93,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The rule that says, for each series, when it stops trading, when it expires and when it settles, for example 'third Friday of the month, or the day before if that is a holiday'.*
 
-**Definition.** Rule within a contract specification that determines, for each series, its role-qualified key dates (first trading day, last trading day, expiry, exercise deadline, first notice day, final settlement day, delivery day) from the expiry cycle and one or more named business calendars, including how a date falling on a non-business day is moved.
+**Definition.** Rule within a contract specification that determines, for each series, its role-qualified key dates (first trading day, last trading day, expiry, last exercise day, first notice day, final settlement day, delivery day) from the expiry cycle and one or more named business calendars, including how a date falling on a non-business day is moved.
 
 **Example.** Contract K: last trading day is the third Friday of the expiry month on Venue V's calendar; if closed, the preceding business day.
 
@@ -334,7 +334,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 1 · Approved (interim) · reference LD-C0066 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0066 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Trading Session
 
@@ -402,7 +402,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Product Family classification codes: a CFI code describes what kind of thing an instrument is; it does not say which one.
 
-**Values (draft list):** ISIN; UPI; CFI (a classification code, not an identity); MIC (venue and segment); LEI (with its registration status kept as reference data); UTI; venue product code; CCP product code; venue order identifier; client order identifier (issued by the broker or client); venue execution or trade identifier (unique per venue and session); CCP trade identifier; venue member and trader identifiers; CCP member codes; executing broker codes used on give-ups; CCP account numbers; give-up reference or account mnemonic (per venue or CCP); the firm's own party and account codes
+**Values (draft list):** ISIN; UPI; MIC (venue and segment); LEI (with its registration status kept as reference data); UTI; venue product code; CCP product code; venue order identifier; client order identifier (issued by the broker or client); venue execution or trade identifier (unique per venue and session); CCP trade identifier; venue member and trader identifiers; CCP member codes; executing broker codes used on give-ups; CCP account numbers; give-up reference or account mnemonic (per venue or CCP); the firm's own party and account codes
 
 **Words people use:** “identifier type” (any); “symbology” (market data); “security ID source” (FIX)
 

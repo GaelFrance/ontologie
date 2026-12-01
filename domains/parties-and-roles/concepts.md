@@ -535,7 +535,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Commercial Group
 
-*The set of clients a provider treats as one relationship for sales, pricing and revenue.*
+*The set of clients and related parties a provider treats as one relationship for sales, pricing and revenue.*
 
 **Definition.** Grouping of parties that an identified provider manages as one commercial relationship over a stated period, for coverage, pricing and performance views; the provider sets its membership, which need not follow legal ownership. It carries no legal or regulatory status and is distinct from ownership groups and regulatory consolidation groups.
 
@@ -682,7 +682,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 
-**Values (draft list):** financial counterparty above the clearing threshold (per asset class and calculation period); financial counterparty below the clearing threshold; non-financial counterparty above the clearing threshold; non-financial counterparty below the clearing threshold; third-country entity; eligible contract participant (US); US person (CFTC cross-border meaning, to verify); unknown
+**Values (draft list):** financial counterparty above the clearing threshold (EU EMIR: subject in all asset classes once any threshold is exceeded; per calculation period); financial counterparty below the clearing threshold; non-financial counterparty above the clearing threshold (EU EMIR: subject only in the asset classes whose threshold is exceeded); non-financial counterparty below the clearing threshold; third-country entity; eligible contract participant (US); US person (CFTC cross-border meaning, to verify); unknown
 
 **Words people use:** “EMIR classification” (EU, UK); “counterparty classification” (any)
 

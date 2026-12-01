@@ -253,7 +253,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Collateral
 
-*Cash or securities actually held by one party from another to cover margin.*
+*Cash or securities actually held by one party from another to cover margin or a default fund contribution.*
 
 **Definition.** Quantity of a collateral asset provided by a collateral provider to a collateral taker at a stated tier, under an identified collateral arrangement, by title transfer or security interest, for an account as of a time, with its market value and its value after haircuts and concentration limits; distinct from assets that are merely eligible. — *meaning changed in 2026-11, accepted by decision 16*
 

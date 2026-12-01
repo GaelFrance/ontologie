@@ -685,7 +685,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Cost Perimeter
 

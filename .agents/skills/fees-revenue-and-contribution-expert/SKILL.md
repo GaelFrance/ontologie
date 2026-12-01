@@ -17,7 +17,7 @@ In scope (the Revenue domain owner approves these; the Collateral Manager approv
 - **Revenue**, **Execution Revenue**, **Clearing Revenue**, and at level 2 **Collateral Revenue** and the **Management Reporting Basis** that every revenue figure needs.
 - **Cost**, **Contribution** and the **Cost Perimeter** that says which costs a contribution measure deducts.
 - **Activity Volume** (contract sides, round turns, tickets, notional) and **Cash Collateral Interest** as building blocks the revenue owner needs.
-- Knowledge layers: load layer 0 and 1 concepts for any fee, revenue or contribution question; open layer 2 cards (for example executing broker brokerage charge, published fee schedule, fee incentive programme, pass-through charge, bundled execution and clearing fee, regulatory transaction fee) only when the question names them; look up layer 3 (commission, fee rate, management reporting basis, cost perimeter) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
+- Knowledge layers: load layer 0 and 1 concepts for any fee, revenue or contribution question; open layer 2 cards (for example executing broker brokerage charge, published fee schedule, fee incentive programme, pass-through charge, bundled execution and clearing fee, regulatory transaction fee) only when the question names them; look up layer 3 (commission, fee rate, cost perimeter) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** supplies the chargeable events (client execution, venue execution), the order handling channel and average price residuals. A residual is not a fee.

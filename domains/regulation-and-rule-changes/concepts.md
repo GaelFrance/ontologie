@@ -407,7 +407,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Definition.** Time-bounded status that a named regulatory regime gives to a legal entity (or a branch where the regime says so), a role assignment, an account, a trading venue or venue segment, a CCP or clearing service, an instrument, contract specification or product family, a trade, or a pair of legal entities where the regime gives the status to the pair (for example an intragroup exemption), with its basis (authority decision or registration, notification, calculation, self-assessment, representation by the counterparty), the source that asserts it and the evidence; valid time and record time are both kept, and 'unknown' is a value, never a default. — *meaning changed in 2026-11, accepted by decision 16*
 
-**Example.** Client A represents that it is a financial counterparty above the clearing threshold for interest rate derivatives under EU EMIR from a stated date.
+**Example.** Client A represents that it is a financial counterparty above the clearing threshold under EU EMIR from a stated date, so the clearing obligation applies to it in every class subject to it.
 
 **Not to be confused with.** Regulatory Obligation: the duty that follows from a status; and a commercial client segment, which carries no regulatory meaning.
 
@@ -496,7 +496,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Regulator R supervises CCP Z, approves its rule changes and publishes guidance on the clearing obligation.
 
-**Not to be confused with.** CCP or venue operator: they issue rulebooks but do not hold this role.
+**Not to be confused with.** CCP or venue operator: they issue rulebooks but are not Regulatory Authorities, except when exercising delegated self-regulatory powers.
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 

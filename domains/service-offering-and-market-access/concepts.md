@@ -89,7 +89,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Market Access Arrangement
 
