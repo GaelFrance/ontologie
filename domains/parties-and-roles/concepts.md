@@ -692,7 +692,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “EMIR classification” (EU, UK); “counterparty classification” (any)
 
-**Before using it, know:** Regime (EU and UK kept separate), asset class where relevant, basis, calculation perimeter (group or fund), rule version, source, as-of date and period.
+**Before using it, know:** Regime (EU and UK kept separate), asset class where relevant, basis, calculation perimeter (group or fund), rule version, source, as-of date and period; the calculation measure and population under the applicable regime version, including uncleared versus aggregate positions where relevant (amended EU EMIR Art. 4a) and the applicable transition (Art. 5 of Regulation (EU) 2024/2987); threshold amounts stay in dated references, and the EU distinction is not copied into UK classifications.
 
 **Connected to:**
 

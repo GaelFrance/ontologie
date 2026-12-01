@@ -580,7 +580,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “cleared trade” (Any): ambiguous, CCP-facing Trade or Client Back-to-Back Trade; ask; “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
 
-**Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client). It exists only where the agreement creates it: not under agency, nor under a model whose rules exclude a member-client trade.
+**Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client). It exists only where the agreement creates it: not under agency, nor under a model whose rules exclude a member-client trade. Example: under LCH SwapClear Trust Client Clearing Services the member contracts with LCH as principal, and no corresponding member-client or client-LCH trade arises (LCH General Regulations, November 2026 edition, Regulation 60D(h)(ii) and (iii), as checked by the external review of 2026-12-01); being principal at the CCP therefore never implies a client back-to-back trade.
 
 **Connected to:**
 
