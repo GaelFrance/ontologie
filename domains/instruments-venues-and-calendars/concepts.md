@@ -514,4 +514,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0101 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0101 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>

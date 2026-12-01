@@ -215,7 +215,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is set for the obligation created by* [Margin Call](../margin-and-collateral/concepts.md#margin-call)
 - *is read against* [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar)
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0214 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0214 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Firm Cut-off
 
@@ -708,7 +708,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is derived from* [Trade](../execution/concepts.md#trade) — Its economic terms and the conventions they reference; OTC trades only.
 - *gives rise to* [Settlement Obligation](#settlement-obligation) — Once a cashflow is fixed.
 
-<sub>Reference Concept · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Service Incident
 

@@ -329,7 +329,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 1 · Approved (interim) · reference LD-C0072 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 1 · Approved (interim) · reference LD-C0072 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Collateral Haircut
 
@@ -354,7 +354,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Collateral Asset](#collateral-asset)
 - *gives the value after haircut of* [Collateral](#collateral)
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0167 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0167 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Concentration Limit
 
@@ -441,7 +441,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0165 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0165 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Cash Collateral Interest
 
