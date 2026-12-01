@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Cost](#cost) · [Contribution](#contribution) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume) · [Management Reporting Basis](#management-reporting-basis) · [Cost Perimeter](#cost-perimeter) · [Attributed Capital Cost](#attributed-capital-cost)
+**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Cost](#cost) · [Contribution](#contribution) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume) · [Management Reporting Basis](#management-reporting-basis) · [Cost Perimeter](#cost-perimeter) · [Attributed Capital Cost](#attributed-capital-cost)
 
 ### Fee Charge
 
@@ -16,7 +16,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Revenue: a charge is what is owed on one event; revenue is a management total built from many charges under a stated basis.
 
-**Breaks down into:** [Client Execution Fee](#client-execution-fee) (kind of), [CCP Fee Charge](#ccp-fee-charge) (kind of), [Pass-through Charge](#pass-through-charge) (kind of), [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) (kind of), [Regulatory Transaction Fee](#regulatory-transaction-fee) (kind of), [Fee Rebate](#fee-rebate) (kind of)
+**Breaks down into:** [Client Execution Fee](#client-execution-fee) (kind of), [Client Clearing Fee](#client-clearing-fee) (kind of), [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) (kind of), [Exchange Fee Charge](#exchange-fee-charge) (kind of), [CCP Fee Charge](#ccp-fee-charge) (kind of), [Pass-through Charge](#pass-through-charge) (kind of), [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) (kind of), [Regulatory Transaction Fee](#regulatory-transaction-fee) (kind of), [Fee Rebate](#fee-rebate) (kind of)
 
 **Note.** Facets: amount certainty (estimated, final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off). Proposed definitional cardinality: exactly one debtor and one creditor. [05, 08]
 
@@ -51,7 +51,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any); “all-in commission” (Fees)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “all-in commission” (Fees): ambiguous, Bundled Execution and Clearing Fee, or Client Execution Fee quoted in an all-in form; ask (the ambiguity “Commission”)
 
 **Note.** State the charge basis (per contract side, round turn, allocation, ticket, notional) and grain. An all-in rate must be decomposed before comparison with [Exchange Fee Charge](#exchange-fee-charge) or [CCP Fee Charge](#ccp-fee-charge). [01]
 
@@ -62,6 +62,74 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0033 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Client Clearing Fee
+
+*What a client pays its clearing broker for clearing its trades, listed or OTC.*
+
+**Definition.** Fee charge owed by a client to its clearing broker for clearing its trades in one or more clearing services, arising from clearing events (registration of a listed lot or an OTC trade, give-in, exercise, assignment or delivery, transfer) or from a period (OTC maintenance on open trades or notional, account fees), stated on a charge basis and pricing form. Distinct from CCP fee charges passed on to the client and from income earned on the client's collateral.
+
+**Example.** Client A pays Clearing Broker Y a fee per lot cleared at CCP Z and a monthly maintenance fee per open interest rate swap.
+
+**Not to be confused with.** CCP Fee Charge: the CCP's own fee to its clearing member, which may be passed on.
+
+**Kind of:** [Fee Charge](#fee-charge)
+
+**Open questions on its meaning:** “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0034 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Executing Broker Brokerage Charge
+
+*What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client.*
+
+**Definition.** Fee charge owed to an executing broker for executing orders, most often for executions given up to a clearing broker, whose debtor (the client, or the broker that engaged the executing broker) and actual payer (often the clearing broker, which then recharges the client) are stated. From the firm's view it is brokerage received when the firm is the executing broker and brokerage paid when the firm owes or pays another executing broker.
+
+**Example.** Executing Broker X executes for Client A and gives the trades up to Clearing Broker Y, which pays X's brokerage and debits Client A.
+
+**Not to be confused with.** Client Execution Fee: overlaps when the client owes its own executing broker; brokerage can also be owed by a broker that hired a third-party executing member.
+
+**Kind of:** [Fee Charge](#fee-charge)
+
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “brokerage” (UK/EU usage): ambiguous, Executing Broker Brokerage Charge or client remuneration (the ambiguity “Commission”)
+
+**Note.** Viewpoint matters: received as executing broker, paid and recharged as clearing broker; debtor, payer and recharge explicit. Label unchanged. [01, 05]
+
+**Connected to:**
+
+- [Third-Party Execution Arrangement](../service-offering-and-market-access/concepts.md#third-party-execution-arrangement) *gives rise to brokerage owed to the intermediary* Executing Broker Brokerage Charge
+- [Third-party Executing Member](../execution/concepts.md#third-party-executing-member) *is owed* Executing Broker Brokerage Charge
+- [Pass-through Charge](#pass-through-charge) *may pass on* Executing Broker Brokerage Charge
+
+**Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Obligation · layer 2 (specialist) · added in review round 1 · Approved (interim) · reference LD-C0035 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Exchange Fee Charge
+
+*A fee charged by the venue operator, for trading or related services such as market data or connectivity.*
+
+**Definition.** Fee charge whose creditor is the operator of a trading venue, for a stated service nature (trading, registration of negotiated trades, market data, connectivity, membership or other), owed by the venue member, clearing member or other debtor that the venue's fee schedule names, and possibly collected by another organisation such as the CCP. Distinct from the CCP's own fees, from regulatory transaction fees and from any charge passing it on to a client.
+
+**Example.** Venue V charges its member a fee per contract side traded in its order book, collected through CCP Z.
+
+**Not to be confused with.** CCP Fee Charge: charged by the clearing house, not the venue, even when both appear on one bill.
+
+**Kind of:** [Fee Charge](#fee-charge)
+
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”)
+
+**Note.** Creditor is the venue operator; record the collector separately; service-nature facet mandatory. [05, 02]
+
+**Connected to:**
+
+- [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *may be charged per leg or per strategy by venue rule* Exchange Fee Charge
+- [Venue Execution](../execution/concepts.md#venue-execution) *can give rise to* Exchange Fee Charge
+- [Pass-through Charge](#pass-through-charge) *may pass on* Exchange Fee Charge
+
+**Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0036 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### CCP Fee Charge
 
@@ -127,7 +195,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any); “all-in commission” (Fees); “round-turn rate” (listed usage, contextual)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “all-in commission” (Fees): ambiguous, Bundled Execution and Clearing Fee, or Client Execution Fee quoted in an all-in form; ask (the ambiguity “Commission”); “round-turn rate” (listed usage): ambiguous, Fee Rate (charge basis per round turn), or Bundled Execution and Clearing Fee where execution and clearing are priced together; ask the service scope
 
 **Before using it, know:** The service offering, the split rule, the charge basis.
 
@@ -153,7 +221,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any); “regulatory fee” (any); “assessment fee” (US usage, to verify)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “regulatory fee” (any); “assessment fee” (US usage, to verify)
 
 **Before using it, know:** Regime, levying body, rule and version, collector.
 
@@ -292,7 +360,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** scope: product family, contract specification or clearing contract; trading venue or venue segment; strategy versus leg; flexible versus standard series; block or negotiated trade versus on-book; account type or segregation level; service nature (for venue, CCP and regulatory fees) or service component (for the firm's own client charges); charge basis: per contract side; per round turn; per ticket or allocation; per notional; percentage of premium; periodic
 
-**Words people use:** “tariff line” (any); “price point” (any)
+**Words people use:** “tariff line” (any); “price point” (any); “round-turn rate” (listed usage): ambiguous, Fee Rate (charge basis per round turn), or Bundled Execution and Clearing Fee where execution and clearing are priced together; ask the service scope
 
 **Before using it, know:** Schedule version, scope qualifiers, charge basis, currency, tier.
 
@@ -331,68 +399,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Activity Volume](#activity-volume) *may decide eligibility under* Fee Incentive Programme
 
 <sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0178 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
-### Client Clearing Fee
-
-*What a client pays its clearing broker for clearing its trades, listed or OTC.*
-
-**Definition.** Fee charge owed by a client to its clearing broker for clearing its trades in one or more clearing services, arising from clearing events (registration of a listed lot or an OTC trade, give-in, exercise, assignment or delivery, transfer) or from a period (OTC maintenance on open trades or notional, account fees), stated on a charge basis and pricing form. Distinct from CCP fee charges passed on to the client and from income earned on the client's collateral.
-
-**Example.** Client A pays Clearing Broker Y a fee per lot cleared at CCP Z and a monthly maintenance fee per open interest rate swap.
-
-**Not to be confused with.** CCP Fee Charge: the CCP's own fee to its clearing member, which may be passed on.
-
-**Open questions on its meaning:** “Commission” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0034 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
-### Executing Broker Brokerage Charge
-
-*What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client.*
-
-**Definition.** Fee charge owed to an executing broker for executing orders, most often for executions given up to a clearing broker, whose debtor (the client, or the broker that engaged the executing broker) and actual payer (often the clearing broker, which then recharges the client) are stated. From the firm's view it is brokerage received when the firm is the executing broker and brokerage paid when the firm owes or pays another executing broker.
-
-**Example.** Executing Broker X executes for Client A and gives the trades up to Clearing Broker Y, which pays X's brokerage and debits Client A.
-
-**Not to be confused with.** Client Execution Fee: overlaps when the client owes its own executing broker; brokerage can also be owed by a broker that hired a third-party executing member.
-
-**Words people use:** “execution fee” (Any); “brokerage” (UK/EU usage)
-
-**Note.** Viewpoint matters: received as executing broker, paid and recharged as clearing broker; debtor, payer and recharge explicit. Label unchanged. [01, 05]
-
-**Connected to:**
-
-- [Third-Party Execution Arrangement](../service-offering-and-market-access/concepts.md#third-party-execution-arrangement) *gives rise to brokerage owed to the intermediary* Executing Broker Brokerage Charge
-- [Third-party Executing Member](../execution/concepts.md#third-party-executing-member) *is owed* Executing Broker Brokerage Charge
-- [Pass-through Charge](#pass-through-charge) *may pass on* Executing Broker Brokerage Charge
-
-**Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Obligation · layer 2 (specialist) · added in review round 1 · Approved (interim) · reference LD-C0035 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
-### Exchange Fee Charge
-
-*A fee charged by the venue operator, for trading or related services such as market data or connectivity.*
-
-**Definition.** Fee charge whose creditor is the operator of a trading venue, for a stated service nature (trading, registration of negotiated trades, market data, connectivity, membership or other), owed by the venue member, clearing member or other debtor that the venue's fee schedule names, and possibly collected by another organisation such as the CCP. Distinct from the CCP's own fees, from regulatory transaction fees and from any charge passing it on to a client.
-
-**Example.** Venue V charges its member a fee per contract side traded in its order book, collected through CCP Z.
-
-**Not to be confused with.** CCP Fee Charge: charged by the clearing house, not the venue, even when both appear on one bill.
-
-**Words people use:** “execution fee” (Any)
-
-**Note.** Creditor is the venue operator; record the collector separately; service-nature facet mandatory. [05, 02]
-
-**Connected to:**
-
-- [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *may be charged per leg or per strategy by venue rule* Exchange Fee Charge
-- [Venue Execution](../execution/concepts.md#venue-execution) *can give rise to* Exchange Fee Charge
-- [Pass-through Charge](#pass-through-charge) *may pass on* Exchange Fee Charge
-
-**Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Obligation · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0036 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Commission
 
@@ -510,7 +516,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *What the business spends to deliver its services, measured under stated management rules.*
 
-**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees not recharged, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
+**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees, recharged or not, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
 
 **Example.** Exchange fees the firm owed Venue V and did not pass on to clients last month.
 
@@ -588,7 +594,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** form: invoice; client statement (periodic statement listing charges)
 
-**Words people use:** “bill” (any); “monthly statement” (client usage)
+**Words people use:** “bill” (any); “monthly statement” (client usage): ambiguous, Client Statement (account statement) or Fee Invoice (fee invoice)
 
 **Before using it, know:** Issuer, debtor, billing period, currency, due date; the creditor of each line.
 
@@ -660,7 +666,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The agreed rules that say how revenue figures are put together.*
 
-**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
+**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, and of the matching costs, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
 
 **Example.** Revenue reported per contracting entity, by CCP clearing date, in euro, with exchange fees shown net and collateral income shown separately.
 
@@ -699,7 +705,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Cost: the perimeter selects which costs count; cost is the expense itself.
 
-**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees not recharged; third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
+**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees (recharged or not); third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
 
 **Words people use:** “cost scope” (any); “contribution level” (finance usage, contextual)
 

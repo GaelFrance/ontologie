@@ -45,7 +45,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Offering Eligibility Criterion](../service-offering-and-market-access/concepts.md#offering-eligibility-criterion) (kind of), [Access Requirement](../service-offering-and-market-access/concepts.md#access-requirement) (kind of), [Rulebook](#rulebook) (kind of), [Regulatory Relief](#regulatory-relief) (kind of), [Equivalence Decision](#equivalence-decision) (kind of)
 
-**Words people use:** “limit” (Any)
+**Words people use:** “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”)
 
 **Connected to:**
 
@@ -200,7 +200,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
 
-**Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised).
+**Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised); the Branch through which each counterparty books the trade and the regime's territorial test, where the regime has one.
 
 **Connected to:**
 
@@ -370,7 +370,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** impact type: scope, timing, data, legal effect, cost, process, documentation, client communication; decision: act, plan, monitor, ignore; status: draft, under review, signed off, closed; confidence: high, medium, low
 
-**Words people use:** “impact analysis”; “regulatory change assessment”; “assessment” (Any)
+**Words people use:** “impact analysis”; “regulatory change assessment”; “assessment” (Any): ambiguous, Default Fund Assessment, CCP Risk Assessment, Client Credit Assessment or Change Impact Assessment; ask who assesses what
 
 **Before using it, know:** The rule change and its status, as-of date, assessing and signing-off roles, the 'public-layer reading, not legal advice' label for agent drafts.
 
@@ -449,7 +449,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** CCP authorisation; third-country CCP recognition (with tier where applicable); derivatives clearing organisation registration or exemption; futures commission merchant registration; swap dealer registration; designated contract market or swap execution facility designation; regulated market, MTF or OTF authorisation; investment firm or bank authorisation
 
-**Words people use:** “DCO” (US); “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
+**Words people use:** “DCO” (US): contextual, Central Counterparty holding a Regulatory Authorisation registration as a derivatives clearing organization; “FCM” (US, contextual); “licence”; “registration” (regulatory usage); “recognition”
 
 **Before using it, know:** Regime, granting authority, holder entity, scope (activity, clearing services, asset classes), period, standing, public register consulted and its as-of date.
 
@@ -526,7 +526,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The party a regulation names as responsible for a given report on a trade.*
 
-**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
+**Definition.** Role that a regime assigns to a party for one report type on the object that report covers (order, execution, trade, position or party): for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
 
 **Example.** For Client A's execution on Venue V, Executing Broker X is the executing entity in the transaction report, while Member M entered the order and Clearing Broker Y cleared it.
 
@@ -534,15 +534,15 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Values (draft list):** executing entity in a transaction report; reporting counterparty; entity responsible for reporting
+**Values (draft list):** executing entity in a transaction report; reporting counterparty; entity responsible for reporting; report submitting entity (to verify)
 
-**Before using it, know:** Regime, report type, execution or trade.
+**Before using it, know:** Regime, report type, the object the report covers (order, execution, trade, position or party).
 
 **Connected to:**
 
 - [Regulatory Report](#regulatory-report) *is produced by the holder of* Regulatory Reporting Role — Or by its delegate.
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
-- *is held on* [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade) — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
+- *is held on* [Order](../execution/concepts.md#order), [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade), [Position](../clearing-services-and-accounts/concepts.md#position) — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -561,7 +561,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined
 
-**Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any); “position limit breach, position limit excess” (regulator or venue limits)
+**Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”); “position limit breach, position limit excess” (regulator or venue limits): contextual, Position Limit Exceedance (a level of Position Limit passed); never a Limit Breach
 
 **Note.** Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition.
 
@@ -591,7 +591,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** status: submitted; accepted; rejected; corrected; cancelled · delegation: none; delegated to a broker; delegated to a third party
 
-**Words people use:** “STOR, suspicious transaction and order report” (EU and UK)
+**Words people use:** “STOR, suspicious transaction and order report” (EU and UK): contextual, Regulatory Report (report type suspicious order report)
 
 **Before using it, know:** Regime, report type, reporting party and any delegate, subject (execution, trade, position or party), version, submission date.
 
@@ -617,7 +617,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** level kind: limit; accountability level; reportable level · response: reduce position; provide information; report
 
-**Words people use:** “position limit breach, position limit excess” (regulator or venue limits)
+**Words people use:** “position limit breach, position limit excess” (regulator or venue limits): contextual, Position Limit Exceedance (a level of Position Limit passed); never a Limit Breach
 
 **Before using it, know:** Position Limit and level kind, holder or group, contract, date and time, response.
 

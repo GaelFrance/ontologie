@@ -16,7 +16,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Contract Specification: a family groups many venues' contracts; a contract specification is one venue's listing of one contract.
 
-**Words people use:** “product” (Any)
+**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”)
 
 **Note.** Label changed from "Product" on 2026-11-01 (decision 6); the definition was later sharpened to name its levels. OTC classification can align with the ISDA OTC taxonomy, CFI (ISO 10962) and UPI (ISO 4914), to verify. [03, 05, 07]
 
@@ -46,7 +46,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Underlying](#underlying) (part of), [Key-Date Rule](#key-date-rule) (part of)
 
-**Words people use:** “product” (Any); “exchange product code, listed contract” (Listed markets); “contract, OTC contract” (Any)
+**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “exchange product code, listed contract” (Listed markets); “contract, OTC contract” (Any): ambiguous, Contract Specification, Instrument, Clearing Contract or Trade; ask (the ambiguity “Product, instrument and OTC contract”)
 
 **Connected to:**
 
@@ -136,7 +136,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Listed Strategy](#listed-strategy) (kind of), [Flexible Series](#flexible-series) (kind of), [Settlement Price](#settlement-price) (state of)
 
-**Words people use:** “product” (Any); “contract, OTC contract” (Any); “series” (Listed markets)
+**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “contract, OTC contract” (Any): ambiguous, Contract Specification, Instrument, Clearing Contract or Trade; ask (the ambiguity “Product, instrument and OTC contract”); “series” (Listed markets): contextual, Instrument (Clearing Contract for the clearing series)
 
 **Note.** An OTC derivative has an Instrument only where a standard instrument identifier is assigned; trades with the same identifier can still differ in rate and notional, so the Trade carries the full terms. Listed strategies are instruments with legs. [01, 03, 07]
 
@@ -220,7 +220,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** daily settlement price; final settlement price; provisional; corrected
 
-**Words people use:** “EDSP” (exchange delivery settlement price, final kind); “daily settlement” (CCP)
+**Words people use:** “EDSP” (exchange delivery settlement price, final kind); “daily settlement” (CCP): ambiguous, Variation Margin Requirement, Netted Settlement Obligation or Settlement Price; ask
 
 **Before using it, know:** Publisher (venue or CCP), kind (daily or final), business date and whether it is provisional or corrected.
 
@@ -245,7 +245,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Trading Venue Segment](#trading-venue-segment) (part of)
 
-**Words people use:** “exchange” (Any); “trading platform” (Venue usage)
+**Words people use:** “exchange” (Any): ambiguous, Trading Venue, its Market Operator Market Operator, or the exchange group; “trading platform” (Venue usage): ambiguous, Trading Venue Segment or Trading Venue; ask
 
 **Note.** Identify by ISO 10383 MIC; operating MIC for the venue, segment MIC for a segment (to verify per use). Venue type (regulated market, MTF, OTF; US DCM, SEF) is a Regulatory Classification. [01, 05, 06]
 
@@ -287,7 +287,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Trading Venue](#trading-venue)
 
-**Words people use:** “segment MIC” (ISO 10383); “market segment”; “trading platform” (Venue usage)
+**Words people use:** “segment MIC” (ISO 10383); “market segment”; “trading platform” (Venue usage): ambiguous, Trading Venue Segment or Trading Venue; ask
 
 **Before using it, know:** Whether a record or rule refers to the whole venue (operating level) or to one segment.
 
@@ -470,7 +470,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 
-**Words people use:** “contract, OTC contract” (Any); “series” (Listed markets); “clearing series” (for one series of the clearing contract); “CCP contract” (contextual)
+**Words people use:** “contract, OTC contract” (Any): ambiguous, Contract Specification, Instrument, Clearing Contract or Trade; ask (the ambiguity “Product, instrument and OTC contract”); “series” (Listed markets): contextual, Instrument (Clearing Contract for the clearing series); “clearing series” (for one series of the clearing contract); “CCP contract” (contextual)
 
 **Before using it, know:** The clearing service and date; whether the venue-to-CCP mapping is one-to-one.
 

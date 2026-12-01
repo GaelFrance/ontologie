@@ -28,7 +28,7 @@ This domain describes how a client's order to buy or sell listed futures and opt
   - **[Client Order](concepts.md#client-order)** — The order as the client gave it to the broker, before the broker splits or routes it.
   - **[Child Order](concepts.md#child-order)** — A smaller order the broker cuts from the client's order and sends to the market.
 - **[Order Handling Channel](concepts.md#order-handling-channel)** — How one order was worked and reached the venue: by a person at the broker, by the broker's algorithm, by the client through the broker's systems, or by the client directly under the broker's membership.
-- **[Execution](concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.
+- **[Execution](concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by a privately negotiated trade then registered on the venue.
   - **[Venue Execution](concepts.md#venue-execution)** — A fill as the venue records it, against the order the member entered there.
     - **[Block Trade](concepts.md#block-trade)** — A large trade agreed privately between two parties and then registered on the venue under special rules.
     - **[Exchange for Related Position](concepts.md#exchange-for-related-position)** — A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.

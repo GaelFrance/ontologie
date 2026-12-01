@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · risk area: clients we clear; execution; CCPs · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation · wrong-way risk: none stated; general (exposure and counterparty depend on the same market factors); specific (positions or collateral issued by or closely linked to the counterparty) · as-of time: end of day; intraday (state the time)
 
-**Words people use:** “stress test result, stress exposure” (Any); “WWR, wrong-way risk” (Risk)
+**Words people use:** “stress test result, stress exposure” (Any): contextual, Risk Exposure (measure basis stress loss); “unallocated risk” (Execution): contextual, Risk Exposure (risk area execution; scope: quantity executed for a client and not yet allocated); not Unaccepted Give-up Exposure, not an Error Position (decision 38); “WWR, wrong-way risk” (Risk): contextual, Risk Exposure (value wrong-way risk: general or specific)
 
 **Before using it, know:** Observing entity, risk bearer where different, counterparty or scope, risk area, risk type where relevant, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted.
 
@@ -31,8 +31,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement)
 - [Risk Limit](#risk-limit) *caps* Risk Exposure — Or a quantity or activity, on the limit's stated basis.
 - *applies to* [Portfolio](../margin-and-collateral/concepts.md#portfolio) — For the stress loss basis: a portfolio, or an account, counterparty or clearing service. Moved 2026-11 from Stress Loss.
-- Intraday Risk Monitoring (retired) *measures* Risk Exposure — Kept for ID stability: Intraday Risk Monitoring is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time.
-- Wrong-way Risk (retired) *qualifies* Risk Exposure — Kept for ID stability: Wrong-way Risk is deprecated (decision 37); wrong-way risk is now a value of Risk Exposure.
 - [Prudential Capital Requirement](#prudential-capital-requirement) *is held for* Risk Exposure — Under the prudential regime of the entity.
 
 **Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -53,7 +51,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: clients we clear
 
-**Words people use:** “exposure” (Any); “credit exposure, counterparty exposure” (clearing broker toward a client)
+**Words people use:** “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”); “credit exposure, counterparty exposure” (clearing broker toward a client)
 
 **Before using it, know:** Clearing broker, client or group of clients defined for risk purposes, clearing service or all, as-of time, currency.
 
@@ -83,7 +81,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: execution
 
-**Words people use:** “exposure” (Any); “give-up risk” (Giving clearing member before registration to the receiving member)
+**Words people use:** “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”); “give-up risk” (Giving clearing member before registration to the receiving member)
 
 **Before using it, know:** Observing party (giving clearing member or executing broker), client, receiving member, trades or quantities pending, rejected or lapsed, as-of time.
 
@@ -113,7 +111,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs · component: replacement of house positions; amounts due from the CCP not yet received; collateral posted for margin, including any excess and, under collateralised-to-market treatment, variation margin collateral; default fund contribution; committed assessments up to their cap; client trades and client collateral where the member stays liable to its clients (principal-to-principal model or a guarantee it has given)
 
-**Words people use:** “exposure” (Any); “exposure to the CCP, CCP counterparty risk” (Clearing member toward a CCP)
+**Words people use:** “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”); “exposure to the CCP, CCP counterparty risk” (Clearing member toward a CCP)
 
 **Before using it, know:** Clearing member, CCP and clearing service, as-of time, components counted.
 
@@ -135,9 +133,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The risk on a swap sent for clearing that the CCP has not accepted yet.*
 
-**Definition.** Kind of risk exposure carried by an executing party or a clearing broker on an OTC trade submitted for clearing and not yet accepted by the CCP, or rejected: the counterparty and market risk of a bilateral trade the parties expected to be cleared, until it is accepted or resubmitted or, if rejected, is void where the venue's rules or the regime so provide, or is terminated or kept bilateral as the execution agreement for cleared trades states. Each figure states its observing party. Distinct from Unaccepted Give-up Exposure, which covers listed quantities not yet registered to the receiving member.
+**Definition.** Kind of risk exposure carried by an executing party or a clearing broker on an OTC trade submitted for clearing and not yet accepted by the CCP, or rejected: the counterparty and market risk of a bilateral trade the parties expected to be cleared, until it is accepted (possibly after a resubmission, which does not end it) or, if rejected, is void where the venue's rules or the regime so provide, or is terminated or kept bilateral as the execution agreement for cleared trades states. Each figure states its observing party. Distinct from Unaccepted Give-up Exposure, which covers listed quantities not yet registered to the receiving member.
 
-**Example.** Client A's bilaterally agreed swap with Dealer D is submitted to CCP Z and rejected; until it is resubmitted or terminated under their execution agreement, Client A and Dealer D carry each other's counterparty risk.
+**Example.** Client A's bilaterally agreed swap with Dealer D is submitted to CCP Z and rejected; until a resubmission is accepted or the trade is terminated under their execution agreement, Client A and Dealer D carry each other's counterparty risk.
 
 **Not to be confused with.** Unaccepted Give-up Exposure: listed give-ups not yet registered.
 
@@ -145,13 +143,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: clients we clear · status: pending; rejected; resubmitted
 
-**Words people use:** “exposure” (Any)
+**Words people use:** “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”)
 
 **Before using it, know:** Observing party, trade, clearing service, submission time, status.
 
 **Connected to:**
 
-- *arises from* [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) — Until acceptance, resubmission or termination.
+- *arises from* [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) — Until acceptance, voiding or termination; one exposure per underlying trade across submission attempts. Corrected 2026-12-01 (decision 38).
 - *is distinct from* [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) — OTC submission versus listed give-up.
 
 **Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -172,7 +170,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · kind: clearing limit; pre-trade limit; client credit limit; CCP exposure limit · monitoring time: intraday; end of day · action: warn; refer; reject; block; reduce · access: direct electronic access; sponsored access · basis: quantity; notional; margin; credit exposure; stress loss
 
-**Words people use:** “limit” (Any); “credit limit, client credit limit” (clearing broker toward a client); “pre-trade risk check, pre-trade risk limit” (Execution); “concentration limit” (collateral)
+**Words people use:** “limit” (Any): ambiguous, Risk Limit (including its pre-trade limit kind), Clearing Limit, Rule Provision (a venue's order control published for all participants), Position Limit or Concentration Limit; ask who set it and on what (see the ambiguity “Limit”); “credit limit, client credit limit” (clearing broker toward a client): contextual, Risk Limit (kind client credit limit); Clearing Limit where it governs acceptance for clearing; “pre-trade risk check, pre-trade risk limit” (Execution): ambiguous, Risk Limit (kind pre-trade limit) or Pre-trade Control Check (the check); ask; “concentration limit” (collateral): contextual, Concentration Limit; a firm cap on position concentration is Risk Limit; a CCP concentration add-on is Margin Requirement Component
 
 **Note.** The requirement to have such limits is a Regulatory Obligation. A venue parameter published for all participants (for example a price band or a maximum order quantity) is applied in the same check as a pre-trade limit, and a change to it is a Rule Change; a limit a participant sets in the venue's risk tools is a Risk Limit.
 
@@ -207,14 +205,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared
 
-**Words people use:** “limit usage, headroom” (Any risk limit)
+**Words people use:** “limit usage” (Any risk limit); “headroom” (Any risk limit): contextual, Limit Utilisation (the unused part of the limit, same limit and as-of time)
 
 **Before using it, know:** Limit and version, as-of time, whether pending orders and unaccepted trades are counted.
 
 **Connected to:**
 
 - *measures use of* [Risk Limit](#risk-limit) — On the limit's own basis and version.
-- Intraday Risk Monitoring (retired) *measures* Limit Utilisation — Kept for ID stability: Intraday Risk Monitoring is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time.
 
 **Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -232,7 +229,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · action: referral; temporary increase; margin call through an ad hoc run or raised uplift; block of new orders or trades; reduction
 
-**Words people use:** “excess” (margin statements and calls); “limit excess, limit breach” (Firm risk limits)
+**Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “limit excess, limit breach” (Firm risk limits)
 
 **Before using it, know:** Limit and version, time, excess, action taken.
 
@@ -283,13 +280,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: clients we clear · outcome: approved; approved with conditions; declined · while it runs: under review · recorded outcome: client risk rating (internal, time-bounded)
 
-**Words people use:** “credit review, credit approval” (Client onboarding and review); “internal rating, client rating” (Provider's risk function); “assessment” (Any)
+**Words people use:** “credit review, credit approval” (Client onboarding and review); “internal rating, client rating” (Provider's risk function): contextual, Client Credit Assessment (the client risk rating it records); never an external credit rating; “assessment” (Any): ambiguous, Default Fund Assessment, CCP Risk Assessment, Client Credit Assessment or Change Impact Assessment; ask who assesses what
 
 **Before using it, know:** Assessing entity, client or group, date, outcome, conditions.
 
 **Connected to:**
 
-- *assigns* Client Risk Rating (retired) — Kept for ID stability: Client Risk Rating is deprecated (decision 28); the client risk rating is now the recorded outcome of Client Credit Assessment (its values).
 - *sets* [Risk Limit](#risk-limit) — Including the Clearing Limit.
 - *may set* [Client Margin Uplift](../margin-and-collateral/concepts.md#client-margin-uplift) — The client margin uplift.
 - *is distinct from* [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) — The client risk rating it records is an internal grade, not a regulatory status. Moved 2026-11 from Client Risk Rating.
@@ -335,7 +331,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: execution · cause: execution error, with responsible party (executing broker; third-party executing member)
 
-**Words people use:** “error trade” (Execution); “fat finger” (Execution); “error account” (Execution)
+**Words people use:** “error trade” (Execution): ambiguous, Execution Correction (the venue's or broker's cancellation or adjustment) or Error Position (the position kept); ask; “fat finger” (Execution): ambiguous, an execution error: the cause value on Execution Correction (if the execution is corrected) or Error Position (if the quantity is kept); ask; “error account” (Execution)
 
 **Note.** Closing out an error position is dealing on own account, which matters for regulatory trade reporting of the close-out (to verify per regime).
 
@@ -343,7 +339,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- Execution Error (retired) *may give rise to* Error Position — Kept for ID stability: Execution Error is deprecated (decision 28); the cause is now a value on Error Position.
 - *is held by* [Executing Broker](../execution/concepts.md#executing-broker) — Or by the third-party executing member responsible; not a client account.
 
 <sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0244 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
@@ -360,7 +355,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs
 
-**Words people use:** “CCP due diligence, CCP credit review” (Clearing member); “assessment” (Any)
+**Words people use:** “CCP due diligence, CCP credit review” (Clearing member); “assessment” (Any): ambiguous, Default Fund Assessment, CCP Risk Assessment, Client Credit Assessment or Change Impact Assessment; ask who assesses what
 
 **Before using it, know:** Assessing member, CCP and clearing services, date, outcome.
 
@@ -383,7 +378,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs · layer: defaulter's house margin collateral; defaulter's default fund contribution; CCP dedicated own resources (skin in the game: junior layer; second layer, as the rules or regime place it); non-defaulters' default fund contributions; assessments (where the rules place them here); further CCP resources
 
-**Words people use:** “waterfall, default waterfall” (CCP default resources); “skin in the game, SITG” (CCP default resources)
+**Words people use:** “waterfall, default waterfall” (CCP default resources); “skin in the game, SITG” (CCP default resources): contextual, Default Waterfall (layer CCP dedicated own resources)
 
 **Before using it, know:** Clearing service, rule version, effective date.
 
@@ -391,7 +386,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is defined by* [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook) — The clearing service's rulebook; a change is a Rule Change.
 - *applies to* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
-- CCP Dedicated Own Resources (retired) *is used in* Default Waterfall — A stated layer. Corrected 2026-11 (was part_of). Kept for ID stability: CCP Dedicated Own Resources is deprecated (decision 28); the layer is now a value of Default Waterfall.
 - [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) *is used in* Default Waterfall — One member's share, used through the Default Fund. Corrected 2026-11 (was part_of).
 - [Default Fund Assessment](#default-fund-assessment) *is used in* Default Waterfall — After the prefunded default fund, where the clearing service's rules place it. Corrected 2026-11 (was part_of).
 - [CCP Loss Allocation](#ccp-loss-allocation) *follows* Default Waterfall — For losses from a member default only; non-default losses are allocated under the rules directly.
@@ -414,7 +408,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs
 
-**Words people use:** “assessment” (after a clearing member default); “cash call” (Any); “assessment” (Any)
+**Words people use:** “assessment” (after a clearing member default); “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default; “assessment” (Any): ambiguous, Default Fund Assessment, CCP Risk Assessment, Client Credit Assessment or Change Impact Assessment; ask who assesses what
 
 **Before using it, know:** Clearing service, triggering default, cap, payment period.
 
@@ -442,7 +436,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs · tool: assessment or cash call; variation margin gains haircutting; partial tear-up; full tear-up; resolution tool · trigger: member default; non-default loss
 
-**Words people use:** “cash call” (Any); “VMGH, variation margin gains haircutting, tear-up” (CCP recovery); “default” (Any)
+**Words people use:** “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default; “VMGH, variation margin gains haircutting, tear-up” (CCP recovery); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** CCP, clearing service, tool, triggering event, date.
 
@@ -450,7 +444,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *uses* [Default Fund Assessment](#default-fund-assessment) — Assessment is one loss allocation tool, where the clearing service's rules place it.
 - *follows* [Default Waterfall](#default-waterfall) — For losses from a member default only; non-default losses are allocated under the rules directly.
-- [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *follows* CCP Loss Allocation — Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability.
+- [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *includes* CCP Loss Allocation — Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match CCP Recovery and Resolution.
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -538,13 +532,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs · stage: recovery; resolution
 
-**Words people use:** “default event” (Any); “cash call” (Any); “default” (Any)
+**Words people use:** “default event” (Any): ambiguous, Clearing Member Default, Client Default or CCP Recovery and Resolution; ask (the ambiguity “Default”); “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default; “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** CCP, clearing service, regime, authority, stage, date.
 
 **Connected to:**
 
-- *follows* [CCP Loss Allocation](#ccp-loss-allocation) — Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability.
+- *includes* [CCP Loss Allocation](#ccp-loss-allocation) — Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match CCP Recovery and Resolution.
 - *may be led by* [Regulatory Authority](../regulation-and-rule-changes/concepts.md#regulatory-authority) — As resolution authority.
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -563,7 +557,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · kind: value at risk; stress scenario; sensitivity
 
-**Words people use:** “VaR, value at risk” (Firm's own positions)
+**Words people use:** “VaR, value at risk” (Firm's own positions): contextual, Market Risk Measure (kind value at risk); a CCP's VaR margin model is Margin Methodology
 
 **Before using it, know:** Positions covered, measure kind, horizon, confidence or scenario, as-of time, currency.
 
@@ -589,7 +583,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: CCPs
 
-**Words people use:** “default fund, guarantee fund, guaranty fund, clearing fund” (CCP)
+**Words people use:** “default fund, guarantee fund, guaranty fund, clearing fund” (CCP): contextual, Default Fund; one member's share is Default Fund Contribution
 
 **Before using it, know:** CCP, clearing service, as-of date.
 

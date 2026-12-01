@@ -26,6 +26,9 @@ This domain describes what is charged for executing and clearing listed and OTC 
 
 - **[Fee Charge](concepts.md#fee-charge)** — An amount one party owes another for a service, such as an exchange fee or a client clearing fee.
   - **[Client Execution Fee](concepts.md#client-execution-fee)** — What a client pays its broker for executing its orders.
+  - **[Client Clearing Fee](concepts.md#client-clearing-fee)** — What a client pays its clearing broker for clearing its trades, listed or OTC.
+  - **[Executing Broker Brokerage Charge](concepts.md#executing-broker-brokerage-charge)** — What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client.
+  - **[Exchange Fee Charge](concepts.md#exchange-fee-charge)** — A fee charged by the venue operator, for trading or related services such as market data or connectivity.
   - **[CCP Fee Charge](concepts.md#ccp-fee-charge)** — A fee charged by a clearing house to its clearing members for clearing and related services.
   - **[Pass-through Charge](concepts.md#pass-through-charge)** — A third-party fee that the broker recharges to its client.
   - **[Bundled Execution and Clearing Fee](concepts.md#bundled-execution-and-clearing-fee)** — One combined price for executing and clearing the same trades.
@@ -36,9 +39,6 @@ This domain describes what is charged for executing and clearing listed and OTC 
   - **[Client Pricing Terms](concepts.md#client-pricing-terms)** — The prices a broker has agreed with one client for its services.
   - **[Fee Rate](concepts.md#fee-rate)** — One line of a price list: how much is charged for one kind of activity.
   - **[Fee Incentive Programme](concepts.md#fee-incentive-programme)** — A scheme that lowers fees or pays rebates to those who meet agreed volume or quoting obligations.
-- **[Client Clearing Fee](concepts.md#client-clearing-fee)** — What a client pays its clearing broker for clearing its trades, listed or OTC.
-- **[Executing Broker Brokerage Charge](concepts.md#executing-broker-brokerage-charge)** — What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client.
-- **[Exchange Fee Charge](concepts.md#exchange-fee-charge)** — A fee charged by the venue operator, for trading or related services such as market data or connectivity.
 - **[Commission](concepts.md#commission)** — A loose commercial word for what a broker charges per contract; it must be resolved to a specific fee before use.
 - **[Revenue](concepts.md#revenue)** — What the business earns over a period, measured under stated management rules.
   - **[Execution Revenue](concepts.md#execution-revenue)** — What the business earns from executing orders, per client and per handling channel.

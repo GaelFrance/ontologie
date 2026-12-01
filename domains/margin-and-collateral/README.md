@@ -31,8 +31,8 @@ When a derivatives trade is cleared, the central counterparty (CCP) guarantees i
   - **[Initial Margin Requirement](concepts.md#initial-margin-requirement)** — Margin held to cover the loss of closing out a defaulter's positions over a few days.
   - **[Variation Margin Requirement](concepts.md#variation-margin-requirement)** — Margin that reflects the change in value of positions at current prices, settled daily or held as collateral.
   - **[Margin Requirement Component](concepts.md#margin-requirement-component)** — One of the pieces a margin requirement is broken into on a CCP or client statement.
-  - **[Margin Excess or Shortfall](concepts.md#margin-excess-or-shortfall)** — How much more, or less, collateral is held than is required.
-- **[Margin Call](concepts.md#margin-call)** — A demand to deliver margin by a deadline, for the part of the requirement not already covered.
+  - **[Margin Excess or Shortfall](concepts.md#margin-excess-or-shortfall)** — How much more, or less, recognised cover (collateral, or account equity where the agreement says so) there is than is required.
+- **[Margin Call](concepts.md#margin-call)** — A demand to deliver margin by a deadline, for the part of the requirement not already covered by recognised cover.
 - **[Collateral](concepts.md#collateral)** — Cash or securities actually held by one party from another to cover margin or a default fund contribution.
 - **[Collateral Asset](concepts.md#collateral-asset)** — Something that could be used as collateral, such as cash in a currency or a bond.
 - **[Collateral Eligibility Schedule](concepts.md#collateral-eligibility-schedule)** — The list of what a collateral taker accepts, with haircuts and limits.
