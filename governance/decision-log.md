@@ -243,3 +243,13 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("approve
 | 35. Knowledge layers for all concepts | Every active concept has a knowledge layer. Layer 0 holds 14 concepts: the five set for execution (Order, Execution, Trade, Allocation, Executing Broker) and Client, Clearing Member, Clearing Broker, Central Counterparty, Instrument, Trading Venue, Business Date, Position and Give-up / Take-up Process. In all, 14 concepts are in layer 0, 93 in layer 1, 130 in layer 2 and 29 in layer 3. | 205 rows added to the Knowledge layers section of the concept annotations; the generated pages of all eleven domains show each concept's layer. The layers stay open to each domain owner's confirmation. | LD-C0001 to LD-C0005, LD-C0007 to LD-C0015, LD-C0022 to LD-C0057, LD-C0059, LD-C0062 to LD-C0116, LD-C0131 to LD-C0227, LD-C0229 to LD-C0230 |
 
 This decision approves no definition and changes none.
+
+## Ontology Lead decision — 2026-12-01 (Commission)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("Commission: approved"), after the end-to-end review found that the resolution flags still called Commission deferred and Draft while decision 32 approved it.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 36. Commission | Commission is approved as a commercial label: the 2026-09-20 deferral (Phase 1 point 5) ends for Commission. The word "commission" stays blocked: it never resolves to one concept, because the label covers the client execution fee, the client clearing fee and the bundled execution and clearing fee. | LD-C0038 keeps its definition and status Approved (interim). The resolution flag and the ambiguous alias stay; their notes, LD-A0004 and the fees expert skill no longer call it deferred. Transaction (LD-C0019) stays deprecated (decision 29). | LD-C0038, LD-A0004 |
+
+This decision changes no definition.
