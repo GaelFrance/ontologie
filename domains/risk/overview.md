@@ -34,6 +34,7 @@ The domain describes these risks in words: who could lose, toward whom, what lim
 5. **Which default.** A client defaulting toward us, a clearing member declared in default by the CCP, and a CCP in recovery are three different events.
 6. **Prefunded versus committed.** The default fund contribution is paid in advance; an assessment is a further payment the CCP may call after a default.
 7. **Internal rating versus external rating.** Our grade of a client is not an agency rating or a regulatory classification.
+8. **Exposure versus funding.** What we could lose if a client does not pay is an exposure; the cash we must find to pay a CCP before the client pays us is a funding requirement, a liquidity need and not a loss.
 
 ## What is deliberately elsewhere
 

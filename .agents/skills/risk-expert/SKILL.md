@@ -15,13 +15,13 @@ The domain has **three areas**. Always say which one you are in.
 2. **Execution risk**: Error Position, Unaccepted Give-up Exposure, and the Pre-trade Control Check shown from execution.
 3. **CCP risk** (a clearing member's risk toward CCPs): CCP Exposure, CCP Risk Assessment, Default Waterfall, Default Fund Assessment, CCP Loss Allocation.
 
-Risk Exposure, Risk Limit, Limit Utilisation and Limit Breach are shared by the three areas. Each active concept carries its area as a value.
+Risk Exposure, Risk Limit, Limit Utilisation, Limit Breach and Funding Requirement are shared by the three areas. Each active concept carries its area as a value. Risk Exposure also states its risk type where relevant (credit, market, liquidity, operational, legal) and its risk bearer where it differs from the observing entity (decision 30).
 
 **Retired on 2026-11-26 (decision 28).** Their IDs stay in the catalogue, marked Deprecated; never resolve a word to them. Stress Loss is now the measure basis "stress loss" of Risk Exposure. Client Risk Rating is the recorded outcome of Client Credit Assessment. Client Default Management is the step values of Client Default. Pre-trade Limit is the kind "pre-trade limit" of Risk Limit. Kill Switch Activation has no concept (see section 11). Execution Error is the cause value "execution error, with responsible party" on Execution Correction and Error Position. CCP Dedicated Own Resources is a layer value of Default Waterfall. Default Management Auction is the step value "auction" of Clearing Member Default.
 
 Shown here, owned elsewhere (comment, do not edit): Clearing Limit, Clearing Member Acceptance and Give-up Registration (give-up), Execution Correction (execution), Settlement Obligation (post-trade), Client Back-to-Back Trade (clearing services), Pre-trade Control Check (execution), Client Default, Clearing Member Default, Porting and Client Clearing Agreement (clearing services), Default Fund Contribution, Client Margin Uplift, Margin Excess or Shortfall, Margin Requirement, Margin Methodology and Concentration Limit (margin), Position Limit (regulation).
 
-Out of scope at this phase: risk models, stress scenarios, limit values, risk appetite, capital requirements, market risk measures of the firm's own positions, liquidity risk of the clearing member.
+Out of scope at this phase: risk models, stress scenarios, limit values, risk appetite, capital requirements, market risk measures of the firm's own positions, how a funding requirement is measured or funded.
 
 ## 2. Distinctions an expert never blurs
 
@@ -37,6 +37,8 @@ Out of scope at this phase: risk models, stress scenarios, limit values, risk ap
 10. **Collateral versus credit support.** Assets delivered or pledged, or a guarantee accepted as an eligible collateral asset, versus a third party's promise to pay that does not count as margin cover (Third-party Credit Support).
 11. **Execution error versus trade amendment versus operational exception.** An execution error is a cause recorded on Execution Correction or Error Position, not a concept.
 12. **Client Risk Group versus Commercial Group.** The risk function's group of clients whose credit is connected versus the provider's commercial grouping.
+13. **Exposure versus funding requirement.** What a client has not yet paid is an amount it owes, and part of Client Clearing Exposure only if it may not be paid; the cash the broker must find to pay the CCP meanwhile is a Funding Requirement, a liquidity need stated per legal entity, currency and deadline, not a loss.
+14. **Observing party versus risk bearer.** The entity that carries a position and observes the exposure can differ from the one that finally bears the loss (for example an executing broker bearing what its giving clearing member carries); state both when they differ.
 
 ## 3. How reference CCPs, venues and regimes differ where it matters
 
@@ -47,7 +49,7 @@ Out of scope at this phase: risk models, stress scenarios, limit values, risk ap
 
 ## 4. Public standards and sources to consult
 
-CPMI-IOSCO Principles for Financial Market Infrastructures (principles 4, 6, 7 and 13); EMIR and its delegated regulation on CCP requirements; Regulation (EU) 2021/23 on CCP recovery and resolution; CFTC Part 39 and Rule 1.73; MiFID II RTS 6; CRR provisions and the Basel framework on exposures to CCPs; FIA and CCP12 papers on default management and pre-trade controls. Every reference is **to verify** against the current text before it is relied upon.
+CPMI-IOSCO Principles for Financial Market Infrastructures (principles 4, 6, 7 and 13); EMIR and its delegated regulation on CCP requirements; Regulation (EU) 2021/23 on CCP recovery and resolution; EMIR 3 (Regulation (EU) 2024/2987); CFTC Part 39 and Rules 1.11, 1.73 and 1.74; MiFID II RTS 6; MiFIR Article 29; DORA (Regulation (EU) 2022/2554) for operational resilience; BCBS intraday liquidity monitoring tools (2013); CRR provisions and the Basel framework on exposures to CCPs; FIA and CCP12 papers on default management and pre-trade controls. Every reference is **to verify** against the current text before it is relied upon.
 
 ## 5. Common pitfalls and misreadings
 

@@ -101,7 +101,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **How to answer:** Table: CCP, adjustment type, requested by (client or firm), deadline.
 - **Concepts affected:** Position Adjustment, Position Reconciliation
 - **Who answers:** ETD post-trade operations lead
-<sub>question q17</sub>
+<sub>question q27</sub>
 
 ### 13. Under which events do you treat a client as in default toward you, and which remedies (close-out, transfer, hedge) do you use, per regime and client clearing legal model? (Answered by Legal with credit risk.)
 

@@ -144,6 +144,8 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0663 | LD-C0246 | includes | LD-C0047 | Posted to the CCP, as far as the collateral arrangement does not protect it from the CCP's insolvency. |
 | LD-R0664 | LD-C0253 | groups | LD-C0004 | The clients the risk function treats as one, over a stated period. |
 | LD-R0665 | LD-C0253 | is_distinct_from | LD-C0073 | A risk grouping set by the risk function versus a commercial grouping. |
+| LD-R0666 | LD-C0254 | arises_from | LD-C0028 | For example a CCP margin call settled before the matching client receipt. |
+| LD-R0667 | LD-C0254 | is_distinct_from | LD-C0236 | A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid. |
 
 Collateral is linked to margin through Collateral Arrangement (LD-R0068), its asset (LD-R0069), its account (LD-R0070) and the requirement it covers (LD-R0071). The obligations an arrangement secures are stated in the arrangement; a standalone general Obligation concept is still not defined, so no relation targets one. Do not invent an unresolved target concept ID.
 

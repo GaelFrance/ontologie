@@ -146,6 +146,7 @@
 - **[Final Settlement](domains/post-trade-operations/concepts.md#final-settlement)** — Closing an expiring position for good, either by paying the difference in cash or by delivering the underlying. *(Post-trade operations)*
 - **[Firm Cut-off](domains/post-trade-operations/concepts.md#firm-cut-off)** — An earlier deadline the firm gives clients or its own teams so that the market deadline can be met. *(Post-trade operations)*
 - **[Flexible Series](domains/instruments-venues-and-calendars/concepts.md#flexible-series)** — A series with custom terms, such as an unusual expiry date or strike, that a venue creates on demand for a participant. *(Instruments, venues and calendars)*
+- **[Funding Requirement](domains/risk/concepts.md#funding-requirement)** — Cash we must find to pay a CCP or other creditor before our clients pay us. *(Risk: client clearing, execution and CCP risk)*
 
 ## G
 
@@ -498,6 +499,7 @@ Informal words and abbreviations, and the concept they point to.
 - “forbearance” (contextual) → [Regulatory Relief](domains/regulation-and-rule-changes/concepts.md#regulatory-relief)
 - “fund” (any) → [Investment Fund](domains/parties-and-roles/concepts.md#investment-fund)
 - “fund manager” (any) → [Investment Manager](domains/parties-and-roles/concepts.md#investment-manager)
+- “funding need, liquidity need, intraday funding” (Liquidity of a clearing member or broker) → [Funding Requirement](domains/risk/concepts.md#funding-requirement)
 - “give-in” (Listed give-up, receiving side's view) → [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - “give-in side” (firm's view, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
 - “give-up (OTC or FX)” (OTC and FX prime brokerage) → [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)

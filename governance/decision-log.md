@@ -176,3 +176,17 @@ Evidence: Ontology Lead approval in the project conversation, 2026-11-26 ("ok go
 | 29. Execution simplification and knowledge layers | Prefer values on existing concepts to new concepts. Execution method, trading capacity and order state become values on Order and Execution. Transaction is retired, and the word stays ambiguous. Standing Allocation Instruction is merged into Allocation Instruction as its form "standing". Every concept gets a knowledge layer (0 Business Core, 1 Domain Core, 2 Specialist, 3 Reference), starting with the execution domain. | Value rows on LD-C0016, LD-C0017 and LD-C0060. LD-C0019 and LD-C0128 are deprecated in place. LD-R0269 moves to LD-C0060 and LD-R0270 is deprecated. A "Knowledge layers" section is added to the concept annotations. The generated pages show the layer, and say "added in review round" instead of "level". Execution method and trading capacity leave the execution backlog. | LD-C0016, LD-C0017, LD-C0019, LD-C0060, LD-C0128, LD-R0269, LD-R0270 |
 
 This decision approves no definition: the values and layers stay Draft until the Listed Execution product owner confirms them. Merging Executed Trade (LD-C0126) into Trade is not decided; it waits for the clearing owner and the open question on the clearing tier.
+
+## Ontology Lead decision — 2026-12-01 (risk domain external review)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("ok go for 1 to 4 & 6"), on the advice given about an external review of the risk domain. Item 5 of that advice (adding competency questions to the consuming hub) was not approved and is not applied.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 30. Funding requirement | New concept Funding Requirement: the cash or acceptable assets a legal entity must have by a deadline to meet its settlement obligations ahead of matching receipts, a liquidity need and not a loss. | New level-2 concept, primary in risk and shown on margin; relationships LD-R0666 (arises from Settlement Obligation) and LD-R0667 (distinct from Client Clearing Exposure). The funding item leaves the margin backlog and the liquidity item leaves the risk backlog and the risk-expert out-of-scope list. | LD-C0254, LD-C0028, LD-C0236 |
+| 30. Funding out of Client Clearing Exposure | Meaning change: amounts the broker has paid or committed to the CCP for a client before receiving them count in Client Clearing Exposure only as amounts the client owes; the need to fund them meanwhile is a Funding Requirement. | LD-C0236 sentence replaced. | LD-C0236 |
+| 30. Risk type and risk bearer | Risk Exposure states its risk type where relevant (credit, market, liquidity, operational, legal) and its risk bearer where it differs from the observing entity. | LD-C0231 definition, required context and values extended. | LD-C0231 |
+| 30. Questions for our firm | Four questions added: aggregation across legal entities (q30), funding by CCP and currency (q31), stale data (q32), out of hours (q33). | Risk company questions and workbook. | — |
+| 30. Regulatory references | EMIR 3 (Regulation (EU) 2024/2987), DORA (Regulation (EU) 2022/2554), CFTC Rules 1.11 and 1.74 and MiFIR Article 29 added as sources to verify. CFTC 1.74 and MiFIR Article 29 were already in the alignment of LD-C0053. | Alignment of LD-C0070 and LD-C0254; risk-expert skill sources. | LD-C0070, LD-C0254 |
+
+This decision approves no definition: the new and changed definitions remain Draft until the risk domain owner approves them.

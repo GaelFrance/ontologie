@@ -7,9 +7,9 @@ A broker that executes and clears derivatives for clients can lose money in thre
 | Read | What you will find |
 |---|---|
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
-| [Concepts](concepts.md) | 15 concepts, each with a definition, an example and what not to confuse it with |
+| [Concepts](concepts.md) | 16 concepts, each with a definition, an example and what not to confuse it with |
 | [Review sheet](review.md) | What each reviewer is asked, open questions on meaning, decisions already taken |
-| [Questions for our firm](company-questions.md) | 29 questions that capture how our firm works in this domain |
+| [Questions for our firm](company-questions.md) | 33 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
 
 **Owner:** Head of clearing risk (risk function) or delegate  
@@ -39,6 +39,7 @@ Three areas, read separately. Risk we take on the clients we clear: [Client Cred
 - **[Default Waterfall](concepts.md#default-waterfall)** — The order in which a CCP uses its resources to absorb a defaulting member's losses.
 - **[Default Fund Assessment](concepts.md#default-fund-assessment)** — A further payment a CCP can demand from surviving members after the default fund is used.
 - **[CCP Loss Allocation](concepts.md#ccp-loss-allocation)** — How a CCP passes on losses once its prefunded resources are used.
+- **[Funding Requirement](concepts.md#funding-requirement)** — Cash we must find to pay a CCP or other creditor before our clients pay us.
 
 Also relevant here, owned by another domain: [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit), [Client Margin Uplift](../margin-and-collateral/concepts.md#client-margin-uplift), [Margin Excess or Shortfall](../margin-and-collateral/concepts.md#margin-excess-or-shortfall), [Client Default](../clearing-services-and-accounts/concepts.md#client-default), [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement), [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check), [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance), [Give-up after First Registration](../clearing-give-up-and-acceptance/concepts.md#give-up-after-first-registration), [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default), [Porting](../clearing-services-and-accounts/concepts.md#porting), [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement), [Position Limit](../regulation-and-rule-changes/concepts.md#position-limit), [Concentration Limit](../margin-and-collateral/concepts.md#concentration-limit), [Give-up Registration](../clearing-give-up-and-acceptance/concepts.md#give-up-registration), [Execution Correction](../execution/concepts.md#execution-correction), [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation), [Client Back-to-Back Trade](../clearing-services-and-accounts/concepts.md#client-back-to-back-trade).
 
