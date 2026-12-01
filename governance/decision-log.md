@@ -306,3 +306,16 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("approve
 | 40. Regulation | LCH SwapClear Trust Client Clearing is the example of a model where the member is principal at the CCP and no member-client trade arises. Counterparty regulatory status states the calculation measure and population (uncleared or aggregate positions) and the EMIR 3 transition. Delegated Regulation (EU) 2026/305 is cited as checked. | Contexts of LD-C0144 and LD-C0089, LD-C0190 alignment and the legal model vocabulary changed. | LD-C0144, LD-C0089, LD-C0190 |
 
 The changed concepts are approved by this decision with the wording applied and stay Approved (interim).
+
+## Ontology Lead decision — 2026-12-01 (second external review)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("approved", on findings 3, 11, 12 and 13 of the external review of e1ace3e, ontologie PR #30).
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 41. Option premium | Trade price times quantity and multiplier is the premium of a premium-style option, paid on the settlement of the trade. For a futures-style option, the amount and timing of any premium settled on exercise, assignment or expiry follow the CCP's rules, separately from variation margin. | Definition, values and summary of LD-C0226 changed; LD-R0601 condition extended. | LD-C0226, LD-R0601 |
+| 41. Order cancellation | A venue-facing order is cancelled when the venue confirms it. A client order the broker holds is cancelled by the broker's acknowledgement once its child orders are cancelled or reconciled; one cancelled child order does not cancel the parent. | Order state values of LD-C0016 changed. | LD-C0016 |
+| 41. Pass-through charge | A pass-through charge covers a third-party charge the broker owes or pays on the client's behalf, and keeps the original debtor, the actual payer and the link to the charge. | Definition, context and summary of LD-C0179 changed. | LD-C0179 |
+| 41. CCP loss allocation | Loss allocation happens at the stage specified by the applicable CCP rules or resolution regime; some tools, such as assessments, are part of the default waterfall. | Definition and summary of LD-C0252 changed; LD-R0657 condition states the stage per tool. | LD-C0252, LD-R0657 |
+
+The changed concepts are approved by this decision with the wording applied and stay Approved (interim).

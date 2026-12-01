@@ -31,7 +31,7 @@ This domain describes what is charged for executing and clearing listed and OTC 
   - **[Executing Broker Brokerage Charge](concepts.md#executing-broker-brokerage-charge)** — What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client.
   - **[Exchange Fee Charge](concepts.md#exchange-fee-charge)** — A fee charged by the venue operator, for trading or related services such as market data or connectivity.
   - **[CCP Fee Charge](concepts.md#ccp-fee-charge)** — A fee charged by a clearing house to its clearing members for clearing and related services.
-  - **[Pass-through Charge](concepts.md#pass-through-charge)** — A third-party fee that the broker recharges to its client.
+  - **[Pass-through Charge](concepts.md#pass-through-charge)** — A third-party fee that the broker owes or pays on the client's behalf and recharges to the client.
   - **[Bundled Execution and Clearing Fee](concepts.md#bundled-execution-and-clearing-fee)** — One combined price for executing and clearing the same trades.
   - **[Regulatory Transaction Fee](concepts.md#regulatory-transaction-fee)** — A per-trade fee levied by a regulator or industry body, not by the venue or the CCP.
   - **[Fee Rebate](concepts.md#fee-rebate)** — Money a venue, CCP or broker pays back after volume or quoting conditions are met.

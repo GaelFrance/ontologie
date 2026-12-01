@@ -43,7 +43,7 @@
 - **[CCP Exposure](domains/risk/concepts.md#ccp-exposure)** — What we could lose toward a CCP if it failed or used our resources after another member's default. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP Fee Charge](domains/fees-revenue-and-contribution/concepts.md#ccp-fee-charge)** — A fee charged by a clearing house to its clearing members for clearing and related services. *(Fees, revenue and contribution)*
 - **[CCP Interposition](domains/clearing-give-up-and-acceptance/concepts.md#ccp-interposition)** — The legal moment when the CCP becomes the buyer to every seller and the seller to every buyer for a trade; this is what 'cleared' really means. *(Clearing: give-up and acceptance)*
-- **[CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)** — How a CCP passes on losses once its prefunded resources are used. *(Risk: client clearing, execution and CCP risk)*
+- **[CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)** — How a CCP passes losses on to its members, at the stage its rules or the resolution regime set. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP Position Account](domains/clearing-services-and-accounts/concepts.md#ccp-position-account)** — A sub-account at the CCP where positions are kept apart inside a larger account. *(Clearing: services, accounts and client clearing)*
 - **[CCP Recovery and Resolution](domains/risk/concepts.md#ccp-recovery-and-resolution)** — What happens when a CCP itself is failing. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP Report](domains/post-trade-operations/concepts.md#ccp-report)** — The daily (or intraday) statement a CCP sends a clearing member about its trades, positions, margin and payments. *(Post-trade operations)*
@@ -241,7 +241,7 @@
 - **[Parent Entity](domains/parties-and-roles/concepts.md#parent-entity)** — The company that owns or controls another company, directly or at the top of the chain. *(Parties, roles, clients and accounts)*
 - **[Party](domains/parties-and-roles/concepts.md#party)** — Anyone who can act or hold rights in a business relationship: a person, a company, a branch or a fund. *(Parties, roles, clients and accounts)*
 - **[Party Role](domains/parties-and-roles/concepts.md#party-role)** — One party doing one job toward someone else, in a given service, for a given period. *(Parties, roles, clients and accounts)*
-- **[Pass-through Charge](domains/fees-revenue-and-contribution/concepts.md#pass-through-charge)** — A third-party fee that the broker recharges to its client. *(Fees, revenue and contribution)*
+- **[Pass-through Charge](domains/fees-revenue-and-contribution/concepts.md#pass-through-charge)** — A third-party fee that the broker owes or pays on the client's behalf and recharges to the client. *(Fees, revenue and contribution)*
 - **[Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)** — The order given to a bank or system to make a payment. *(Post-trade operations)*
 - **[Phase-in Step](domains/regulation-and-rule-changes/concepts.md#phase-in-step)** — One of the dates at which a new rule starts to apply to one group of firms or products. *(Regulation and rule changes)*
 - **[Portability Assessment](domains/clearing-services-and-accounts/concepts.md#portability-assessment)** — A check of whether a client's positions could be moved to another member if its member failed. *(Clearing: services, accounts and client clearing)*

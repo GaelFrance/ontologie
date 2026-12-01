@@ -274,7 +274,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Settlement Deadline](#settlement-deadline) *applies to* Settlement Obligation
 - [Exercise](#exercise) *creates* Settlement Obligation
 - [Assignment](#assignment) *creates* Settlement Obligation
-- [Option Premium](#option-premium) *gives rise to* Settlement Obligation — Premium-style options; futures-style options carry no upfront premium.
+- [Option Premium](#option-premium) *gives rise to* Settlement Obligation — Premium-style options, on the settlement of the trade; futures-style options only where the CCP's rules settle a premium on exercise, assignment or expiry.
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -670,13 +670,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The price paid for an option, by the buyer to the seller.*
 
-**Definition.** Amount the buyer of an option pays the seller for it: the trade price times quantity and contract multiplier. For premium-style listed options it is paid in full on the settlement of the trade, through the CCP and down each clearing tier, giving rise to settlement obligations; for futures-style options no premium is paid on the settlement of the trade; the option's value moves through variation margin, and any premium settlement on exercise, assignment or expiry follows the CCP's rules. For OTC options the premium amount and payment date are terms of the trade. Premium paid or received is posted to the account's cash balance.
+**Definition.** Amount the buyer of an option pays the seller for it. For premium-style listed options it is the trade price times quantity and contract multiplier, paid in full on the settlement of the trade, through the CCP and down each clearing tier, giving rise to settlement obligations; for futures-style options no premium is paid on the settlement of the trade: the option's value moves through variation margin, and the amount and timing of any premium settled on exercise, assignment or expiry follow the CCP's rules, separately from variation margin. For OTC options the premium amount and payment date are terms of the trade. Premium paid or received is posted to the account's cash balance.
 
 **Example.** Client A buys options on Exchange X; the premium is paid the next day through CCP Z and debited from its cash balance.
 
-**Not to be confused with.** Option value: the premium is paid once at the trade price; the option's value then changes every day.
+**Not to be confused with.** Option value: for a premium-style option the premium is paid once at the trade price and the option's value then changes every day; for a futures-style option that daily change is settled as variation margin instead.
 
-**Values (draft list):** premium-style (paid upfront); futures-style (no upfront premium)
+**Values (draft list):** premium-style (paid on the settlement of the trade); futures-style (none on the settlement of the trade; any premium on exercise, assignment or expiry follows the CCP's rules)
 
 **Words people use:** “premium” (options)
 
@@ -684,7 +684,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *gives rise to* [Settlement Obligation](#settlement-obligation) — Premium-style options; futures-style options carry no upfront premium.
+- *gives rise to* [Settlement Obligation](#settlement-obligation) — Premium-style options, on the settlement of the trade; futures-style options only where the CCP's rules settle a premium on exercise, assignment or expiry.
 - *is owed on* [Trade](../execution/concepts.md#trade) — The option trade.
 
 <sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0226 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
