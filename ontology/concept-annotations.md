@@ -1785,4 +1785,4 @@ Concepts not listed here are Draft; deprecated concepts are never approved. "App
 
 | Concepts | Status | Approved by | Date | Evidence |
 |---|---|---|---|---|
-| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32; the changes of decisions 37 and 38 approved the same day |
+| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32; the changes of decisions 37, 38 and 40 approved the same day |

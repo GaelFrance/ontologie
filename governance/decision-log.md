@@ -294,3 +294,15 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("Approve
 | 39. Prerequisites in layer 1 | Concepts an agent needs to reason about a domain's main tasks are layer 1, even when their values are looked up: Clearing Limit, Take-up Deadline, Offering Eligibility Criterion, Access Requirement, Margin Call Terms, Executing Broker Brokerage Charge, Bundled Execution and Clearing Fee, Cost Perimeter. | Knowledge layers changed. | LD-C0138, LD-C0140, LD-C0107, LD-C0110, LD-C0165, LD-C0035, LD-C0180, LD-C0189 |
 | 39. Reference meanings in layer 2 | Clearing Eligibility Schedule, Collateral Eligibility Schedule, Collateral Haircut, Settlement Deadline and Cashflow Schedule move from layer 3 to layer 2; their tables, dates and rates stay looked up. | Knowledge layers changed. | LD-C0101, LD-C0072, LD-C0167, LD-C0214, LD-C0265 |
 | 39. Layer 3 rule | A concept whose meaning an agent needs to reason is never layer 3 only because its values are looked up; layer 3 is for concepts that are themselves reference data. | Rule added to the Knowledge layers section. Layers: 14 in layer 0, 105 in layer 1, 128 in layer 2, 17 in layer 3. | — |
+
+## Ontology Lead decision — 2026-12-01 (external review follow-ups)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("approve", on the five follow-ups of the external reviewer's second pass, ontologie PR #28).
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 40. Margin Call | A margin call is a demand to provide additional recognised cover or to make a margin-related cash settlement (for example variation margin settled to market) under the applicable agreement or CCP rules; cover committed to another requirement does not discharge it unless the rules permit its use or set-off. | Definition and summary of LD-C0046 changed; its note and the LD-C0166 context name the dependencies LD-C0165, LD-C0072 and LD-C0167. | LD-C0046, LD-C0166 |
+| 40. Dependencies | Concepts named in a concept's required context are its dependencies: a task relying on the concept loads their short meaning and looks up their values as needed. | Rule added to the Knowledge layers section. | — |
+| 40. Regulation | LCH SwapClear Trust Client Clearing is the example of a model where the member is principal at the CCP and no member-client trade arises. Counterparty regulatory status states the calculation measure and population (uncleared or aggregate positions) and the EMIR 3 transition. Delegated Regulation (EU) 2026/305 is cited as checked. | Contexts of LD-C0144 and LD-C0089, LD-C0190 alignment and the legal model vocabulary changed. | LD-C0144, LD-C0089, LD-C0190 |
+
+The changed concepts are approved by this decision with the wording applied and stay Approved (interim).
