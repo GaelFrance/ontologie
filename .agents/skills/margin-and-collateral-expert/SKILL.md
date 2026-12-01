@@ -18,6 +18,7 @@ In scope (the Collateral Manager approves these, with Risk and Legal as reviewer
 - **Collateral** (what is actually held), **Collateral Asset** (what could be held), the **Collateral Eligibility Schedule** with its **haircuts** and **concentration limits**, the **Collateral Arrangement** (legal terms), **collateral instructions** and **Collateral Movements**.
 - **Price alignment** amounts, **interest on cash collateral**, and **default fund contributions** (default resources, not margin, but owned here).
 - **Portfolio**, in its margin sense: the set of positions margined together.
+- Knowledge layers: load layer 0 and 1 concepts for any margin or collateral question; open layer 2 cards (for example margin methodology, collateral arrangement, portfolio, margin run, margin requirement component, client margin uplift) only when the question names them; look up layer 3 (collateral eligibility schedule, margin parameter set, margin call terms, collateral haircut, concentration limit) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Two tiers always exist, and often three: CCP to clearing member (house account or client account), clearing member or clearing broker to client, and client to indirect client.
 

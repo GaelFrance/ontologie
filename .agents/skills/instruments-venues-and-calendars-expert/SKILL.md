@@ -18,6 +18,7 @@ In this domain (approved by the Reference & Client Data owner role):
 - **Instrument**: the standardised, counterparty-independent tradeable thing; for listed derivatives, the series; for OTC, only where a standard instrument identifier exists.
 - **Trading Venue**: the organised multilateral marketplace, distinct from its operator and from the CCP.
 - **Business Date** and **Business Calendar**: every date has a role and is read against a named calendar in a time zone.
+- Knowledge layers: load layer 0 and 1 concepts for any instrument, venue or calendar question; open layer 2 cards (for example trading venue segment, listed strategy, flexible series, underlying, contract adjustment) only when the question names them; look up layer 3 (business calendar, identifier scheme, key-date rule, clearing eligibility schedule, trading session, processing window) only when the question needs it. See the "Knowledge layers" section of the concept annotations.
 
 Level 2 work in this domain covers: venue segments, listed strategies and legs, flexible series, the underlying, key-date rules, listing status, contract adjustments, the CCP's view of a contract, clearing eligibility schedules, identifier schemes, trading sessions, calendar days, date roles and official settlement prices.
 
