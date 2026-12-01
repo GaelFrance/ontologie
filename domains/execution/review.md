@@ -7,7 +7,7 @@
 **Review wave:** 2  
 **Concepts:** 26 to confirm, 17 shown for context; status: all Approved (interim)
 
-**Scope:** The page ends where clearing takes over. Trade: review the pre-clearing tier only (the open question “The trade (clearing tier)”). Market Access Arrangement: access to venues only. Give-up: review the giving side only. OTC derivatives traded on swap execution facilities, MTFs and OTFs are out of scope for the listed pilot and planned as a later extension of this page (decision 21).
+**Scope:** The page ends where clearing takes over. Trade: review the pre-clearing tier only (the ambiguity “The trade (clearing tier)”). Market Access Arrangement: access to venues only. Give-up: review the giving side only. OTC derivatives traded on swap execution facilities, MTFs and OTFs are out of scope for the listed pilot and planned as a later extension of this page (decision 21).
 
 ## What you are asked to review
 
@@ -18,7 +18,7 @@
 - **Revenue domain owner:** Can the client execution fee, executing brokerage (received as executing broker, or paid as clearing broker and recharged) and the venue fee be separated by creditor and charge basis (per side, round turn, ticket)? With Finance and Operations: how are average-pricing residuals treated (open question 4)?
 - **Listed Execution product owner:** Trade Confirmation is new: does it describe the confirmations clients receive?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -74,90 +74,106 @@
 | **[Regulatory Report](../regulation-and-rule-changes/concepts.md#regulatory-report)** | [Regulation and rule changes](../regulation-and-rule-changes/review.md) | Report that a regime requires on an identified execution, trade, position or party (for example a transaction report, a derivatives trade report, a position report, a large-trader report, a suspicious order report), produced by or for the party holding the Regulatory Reporting Role for that report type and submitted to an authority or a trade repository; it is followed through submission, feedback (accepted or rejected), correction and cancellation, and each version refers to the one it corrects. Where reporting is delegated, the delegating party stays responsible unless the regime says otherwise. | |
 | **[Market Risk Measure](../risk/concepts.md#market-risk-measure)** | [Risk: client clearing, execution and CCP risk](../risk/review.md) | Measure of the potential loss on the firm's own positions (house positions, error positions, positions taken on from a defaulting client) from changes in market prices, over a stated horizon and at a stated confidence or under a stated scenario (for example value at risk, a stress scenario, a sensitivity), at an as-of time and in a currency basis. How it is calculated is set by the firm's risk methodology and is not part of this definition. Distinct from a Risk Exposure toward a counterparty and from a Margin Requirement. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Trade, transaction and execution (Open, answer proposed)
+### Brokerage paid (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Establish identity and lineage; Transaction is provisional and must not collapse all lifecycle events.
+**Distinction:** Identify debtor, actual payer, beneficiary and recharge treatment.
 
-**Proposed answer:** Three identity levels linked by directional lineage, never by a fixed cardinality: the execution event, the trade, and successor trades after clearing. Each level carries its own identifiers (for example venue trade IDs, UTI ISO 23897). The MiFIR "transaction" (Art. 26) is a regulatory reporting unit and an ambiguous alias, never Transaction, which is retired (decision 29): the word stays ambiguous and always returns candidates. Confidence high. [01, 03, 06, 07, 08]
+**Answer:** Two senses. Under a give-up, the client usually owes executing brokerage and the clearing broker often pays it and recharges it as a Pass-through Charge, linked by a “recharges” link; the Give-up Agreement sets who pays. Under third-party execution, the firm owes brokerage to a Third-party Executing Member under a Third-Party Execution Arrangement and may recharge its client. The debtor sits on the charge; the actual payer is the payer of the Cash Movement. "We paid" needs the observing entity named by the Management Reporting Basis. Firm decision: which model applies per client or market. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0003</sub>
+
+### Trade, transaction and execution (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Establish identity and lineage; Transaction is deprecated (decision 29) and the word stays ambiguous.
+
+**Answer:** Three identity levels linked by directional lineage, never by a fixed cardinality: the execution (Venue Execution Venue Execution, Client Execution Client Execution), the Executed Trade and its successors after clearing (CCP-facing Trade, Client Back-to-Back Trade). Each level carries its own identifiers (venue trade ID, UTI ISO 23897). Transaction is deprecated (decision 29) and the word stays ambiguous: it returns candidates, an Execution, a Trade, a Lifecycle Event, a Cash Movement or a MiFIR Art. 26 transaction report, a Regulatory Report. Ask which. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0008</sub>
 
 ### Successful give-up (Decided 2026-11-01 (sponsor; see decision log))
 
-**To decide:** Define completion, partial acceptance, rejection, correction and current versus historical status.
+**Distinction:** Define completion, partial acceptance, rejection, correction and current versus historical status.
 
-**Proposed answer:** States per give-up line: pending, accepted (in full or in part), rejected, lapsed (not taken up by the cut-off, so the trade stays with the giving member), cancelled, reversed where permitted, and unknown (no record), which is not "pending". Proposed definition of complete: the full allocated quantity is registered to the receiving clearing member's CCP account, as evidenced by the CCP record; partial take-ups are reported separately and both member acceptance time and registration time are kept. Where the take-up is made in the CCP's system the two coincide. Current versus historical follows the open question “Current, as of, as known at”. Clarified 2026-11-09 without changing the decision: the receiver's decision and the CCP registration are two statuses of the give-up line, with line, registered and remaining quantities; complete is derived from valid CCP registration records only (Give-up Line). Confidence high on the pattern, medium on state names. Firm decision: definition of complete and source of record. **Decided 2026-11-01: the proposed definition is accepted and the CCP record is authoritative; discrepancies with internal records are reported as breaks** (see the [decision log](../../governance/decision-log.md)). [01, 02, 07]
+**Answer:** States per give-up line: pending, accepted (in full or in part), rejected, lapsed (not taken up by the cut-off, so the trade stays with the giving member), cancelled, reversed where permitted, and unknown (no record), which is not "pending". Proposed definition of complete: the full allocated quantity is registered to the receiving clearing member's CCP account, as evidenced by the CCP record; partial take-ups are reported separately and both member acceptance time and registration time are kept. Where the take-up is made in the CCP's system the two coincide. Current versus historical follows the ambiguity “Current, as of, as known at”. Clarified 2026-11-09 without changing the decision: the receiver's decision and the CCP registration are two statuses of the give-up line, with line, registered and remaining quantities; complete is derived from valid CCP registration records only (Give-up Line). Confidence high on the pattern, medium on state names. Firm decision: definition of complete and source of record. **Decided 2026-11-01: the proposed definition is accepted and the CCP record is authoritative; discrepancies with internal records are reported as breaks** (see the [decision log](../../governance/decision-log.md)). [01, 02, 07]
 
 <sub>reference LD-A0010</sub>
 
-### Product, instrument and OTC contract (Open, answer proposed)
+### Product, instrument and OTC contract (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Validate identity boundaries for listed series and bespoke OTC agreements.
+**Distinction:** Validate identity boundaries for listed series and bespoke OTC agreements.
 
-**Proposed answer:** Proposed (implemented in the Draft definitions of Product Family, Instrument and Contract Specification): Product Family is a classification (CFI ISO 10962 and the UPI ISO 4914 are classification and product identifiers); Contract Specification is a venue's versioned listing template; Instrument is a standardised, counterparty-independent specification at the level at which it is listed or assigned an instrument identifier (a listed series; an OTC ISIN where assigned, with the Trade still carrying full terms); a bespoke OTC contract is a Trade, not an Instrument. Confidence high. Reference Data and OTC Product to confirm the meaning change of Instrument. [01, 03, 07, 08]
+**Answer:** "Contract" or "OTC contract": ask whether the venue's listing template, a Contract Specification; a listed series, an Instrument; the CCP's contract, a Clearing Contract; or one bespoke deal, a Trade, is meant. A bespoke OTC contract is a Trade, not an Instrument. The CFI code (ISO 10962) classifies; the UPI (ISO 4914) identifies an OTC product at Product Family level; an OTC ISIN, where assigned, identifies an Instrument but does not carry the trade's terms. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0016</sub>
 
-### Fill (Open, answer proposed)
+### Fill (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Venue-facing fill versus client-facing fill versus allocation line versus execution-report message; counts differ.
+**Distinction:** Venue-facing fill versus client-facing fill versus allocation line versus execution-report message; counts differ.
 
-**Proposed answer:** Contextual alias of Execution from an order's perspective; a broker's venue-facing and client-facing executions are separate Executions linked through the order hierarchy, and allocation lines are not fills. Confidence high. [01, 08]
+**Answer:** Ask who speaks. A venue-facing fill is a Venue Execution; a client-facing fill is a Client Execution; a fill of one leg of a strategy is a Strategy Leg Execution, so state whether strategies or legs are counted. An execution report is a message about one of these. An Allocation Line or a give-up line is never a fill. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0024</sub>
 
-### The trade (clearing tier) (Open, answer proposed)
+### The trade (clearing tier) (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Pre-clearing (executed) trade versus CCP-facing trade versus member-client trade; which tier, identifier and counterparty view a question uses.
+**Distinction:** Pre-clearing (executed) trade versus CCP-facing trade versus member-client trade; which tier, identifier and counterparty view a question uses.
 
-**Proposed answer:** State the tier: pre-clearing trade, CCP-facing trade, member–client trade (principal model). Successor trades are linked by a “succeeds” link and may carry new identifiers. Confidence high. [03]
+**Answer:** State the tier and the counterparty view: pre-clearing trade, an Executed Trade; CCP-facing Trade; member-to-client trade, a Client Back-to-Back Trade, principal model only; client to indirect client. Clearing, give-up registration and porting create successor trades linked by a “succeeds” link, which may carry new identifiers. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0025</sub>
 
-### OTC and listed (Open, answer proposed)
+### OTC and listed (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Regulatory "OTC" (derivatives not executed on a regulated market or equivalent) versus off-venue versus not exchange-listed; cleared is a separate dimension.
+**Distinction:** Regulatory "OTC" (derivatives not executed on a regulated market or equivalent) versus off-venue versus not exchange-listed; cleared is a separate dimension.
 
-**Proposed answer:** Under EMIR Art. 2(7) a derivative not executed on a regulated market or an equivalent third-country market is OTC, so MTF and OTF trades count as OTC; venue type is a Regulatory Classification of Trading Venue. Scope modules by listing and clearing structure, not by that label. Confidence high. [06, 02, 03]
+**Answer:** Under EMIR Art. 2(7) a derivative not executed on a regulated market or an equivalent third-country market is OTC, so MTF and OTF trades count as OTC (to verify against the text as amended by Regulation (EU) 2024/2987). Block trades and exchanges for related positions (Block Trade, Exchange for Related Position) are registered on the venue and are not off-venue. In the US the line is future versus swap versus security-based swap. Venue type is a Regulatory Classification of Trading Venue; cleared is a separate dimension. OTC execution on MTFs, OTFs and SEFs is out of scope (decision 21). **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0032</sub>
 
-### Volume (Open, answer proposed)
+### Volume (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Per side versus round turn versus trades versus notional; single- or double-counted; executed versus cleared; published versus firm data.
+**Distinction:** Per side versus round turn versus trades versus notional; single- or double-counted; executed versus cleared; published versus firm data.
 
-**Proposed answer:** State unit (contract side, round turn, trade, notional), counting basis (single or double), stage (executed or cleared) and source (published or firm). Confidence high. [05, 01]
+**Answer:** "Volume" resolves to Activity Volume: ask its unit (contract side, round turn, trade, notional), counting basis (single or double), stage (executed, cleared, open) and source (published or firm). State whether strategies or legs are counted. Executed and cleared volumes differ by service kind and are never added as one figure. Exercised, assigned or transferred quantities are lifecycle quantities, not traded volume. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0033</sub>
 
-### Executing broker, firm, entity (Open, answer proposed)
+### Executing broker, firm, entity (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Client-facing executing broker versus trading venue member entering the order versus regulatory executing entity in transaction reports versus giving clearing member.
+**Distinction:** Client-facing executing broker versus trading venue member entering the order versus regulatory executing entity in transaction reports versus giving clearing member.
 
-**Proposed answer:** Executing Broker is the client-facing service role; the Trading Venue Member enters the order in its own name; the executing entity of a transaction report is a regulatory reporting role; the giving clearing member is the clearing member that holds the trade before the give-up. One party may hold several of these roles; never infer one from another. Confidence high. [01]
+**Answer:** Executing Broker is the client-facing service role. The Trading Venue Member enters the order in its own name; where the broker uses a Third-Party Execution Arrangement, that member is a Third-party Executing Member. The executing entity of a transaction report is a Regulatory Reporting Role. The Giving Clearing Member holds the trade before the give-up. One party may hold several of these roles; never infer one from another. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0035</sub>
 
+### Limit (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Firm risk limit (clearing limit, pre-trade limit, client credit limit, CCP exposure limit) versus position limit set by a regulator or venue versus concentration limit on collateral.
+
+**Answer:** Ask who set the limit, on what, under what authority, and who applies it. A Risk Limit is set by a firm for one counterparty or scope; its kinds are the Clearing Limit, which decides automatic acceptance for clearing (beyond it the trade is referred or rejected), the pre-trade limit applied in a Pre-trade Control Check, the client credit limit and the CCP exposure limit. Exceeding one is a Limit Breach. A parameter a venue publishes for all participants is a Rule Provision. A Position Limit is a regulator's or venue's rule; passing it is a Position Limit Exceedance. A limit a CCP sets on its members is the CCP's control. In a collateral context "concentration limit" is Concentration Limit; a CCP concentration add-on is a Margin Requirement Component. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0037</sub>
+
 Also touching this domain, answered elsewhere:
 
-- “Execution fee” (open, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Brokerage paid” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Commission” (open, deferred by sponsor, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Exchange fees” (open, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Client” (open, narrowed 2026-09-20, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Revenue by client” (open, narrowed 2026-09-20 and 2026-11-01, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Business date” (open, answer proposed): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Post-trade operations](../post-trade-operations/review.md)
-- “Fee Charge and Commission types” (open, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Service” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Product” (open, answer proposed): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Give-up, transfer, porting” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md)
-- “Eligible, mandatory, offered, covered” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Client clearing model” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Exposure” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Commission” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
+- “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
+- “Client” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Business date” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
+- “Service” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Product” (decided 2026-12-01 (ontology lead; decision 34)): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
+- “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Margin and collateral](../margin-and-collateral/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Risk” (decided 2026-12-01 (ontology lead; decision 34)): see [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Exposure” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
 
 ## 4. Decisions already taken
 
@@ -166,11 +182,11 @@ Also touching this domain, answered elsewhere:
 | **2. Revenue split by order handling channel** — Yes: care, algorithm, DMA and sponsored access must be distinguishable. | Order Handling Channel added at P1 and made required context of Execution Revenue. |
 | **3. Third-party execution** — In scope: executions routed through another venue member where the firm is not a member. Memberships are never inferred. | Trading Venue Member kept distinct from Executing Broker; third-party access is an access model of Market Access Arrangement. |
 | **4. Average pricing** — Both venue or CCP average-price facilities and broker-side averaging are in scope. The treatment of rounding residuals is not known by the sponsor. | Average Price Group qualifier "averaging performed by" takes both values. Residuals remain an open question for Finance and Operations; proposed default: separately identifiable amounts. |
-| **5. Give-up completion and authoritative record** — A give-up is complete when the full allocated quantity is registered to the receiving clearing member's CCP account, per the CCP record. Partial take-ups are reported separately. Member acceptance and CCP registration times are both kept. When internal and CCP records disagree, the CCP record is authoritative for completion and the discrepancy is reported as a break, never silently resolved. | the open question “Successful give-up” decided for the default answer of the give-up and clearing acceptance agent; the definitions of Give-up / Take-up Process, Clearing Acceptance and Clearing Member Acceptance remain Draft. |
+| **5. Give-up completion and authoritative record** — A give-up is complete when the full allocated quantity is registered to the receiving clearing member's CCP account, per the CCP record. Partial take-ups are reported separately. Member acceptance and CCP registration times are both kept. When internal and CCP records disagree, the CCP record is authoritative for completion and the discrepancy is reported as a break, never silently resolved. | the ambiguity “Successful give-up” decided for the default answer of the give-up and clearing acceptance agent; the definitions of Give-up / Take-up Process, Clearing Acceptance and Clearing Member Acceptance remain Draft. |
 | **15. Revenue domain** — Revenue is a governance domain with its own owner, who answers the revenue questions. Collateral revenue is a sub-domain owned by the Collateral Manager. | Open questions 9 and 10 are assigned to the Revenue owner (collateral income part of 9 to the Collateral Manager); question 11 to the Collateral Manager with Risk. Defaults stay proposals until they answer. |
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **18. Third-party execution** — Third-party execution also covers an executing broker that is a venue member but chooses not to use its own membership for that business (extends decision 3). | Third-Party Execution Arrangement and Third-party Executing Member widened. |
-| **24. Other missing concepts** — Option Premium and Client Statement (post-trade), Trade Confirmation (execution) and Position Limit (regulation) are added. "Maintenance margin" stays a call trigger level in Margin Call Terms, as proposed for the open question “Margin and initial margin”; a client funds requirement stays in the backlog. | Concepts added as Draft; alias rows for maintenance margin and monthly statement; backlog item and firm question on client funds. |
+| **24. Other missing concepts** — Option Premium and Client Statement (post-trade), Trade Confirmation (execution) and Position Limit (regulation) are added. "Maintenance margin" stays a call trigger level in Margin Call Terms, as proposed for the ambiguity “Margin and initial margin”; a client funds requirement stays in the backlog. | Concepts added as Draft; alias rows for maintenance margin and monthly statement; backlog item and firm question on client funds. |
 | **26. Risk domain owner** — The risk domain is owned by a role in the risk function: the head of clearing risk or a delegate. Existing concepts on limits, defaults and default resources keep their primary domain and are shown on the risk page. | Owner role set in the review domains; no concept moves. |
 | **28. Risk domain peer review** — All recommendations of the review are applied: eight concepts retired into values of the concepts they belong to, sixteen meaning changes with the recommended option, one new concept, clarifications, aliases, relationship corrections and questions for our firm. | The risk domain keeps 15 active concepts (14 kept, 1 new) and 8 deprecated rows whose IDs stay. Relationship corrections and new rows a “observed by” link to a “is distinct from” link; a “ends with” link now ends with Give-up Registration. |
 | **28. M1 Firm limit versus venue rule** — Option A: a parameter a venue publishes for all participants is a Rule Provision; a limit set for one participant is a Risk Limit. | Risk Limit and Pre-trade Control Check reworded; value "control checked"; new row Pre-trade Control Check may apply Rule Provision. |
@@ -178,6 +194,7 @@ Also touching this domain, answered elsewhere:
 | **31. Backlog promoted** — Every backlog item not yet covered becomes a Draft concept: Membership Category, Client Relationship Lifecycle, Introducing Broker (promoted from a value of Authorised Representative), Execution Quality Assessment, Market Conduct Alert, Regulatory Report, Portfolio Compression, Client Funds Requirement, Portability Assessment, Attributed Capital Cost, Cashflow Schedule, Service Incident, Risk Appetite Statement, Intraday Risk Monitoring, Wrong-way Risk, Prudential Capital Requirement, CCP Recovery and Resolution, Market Risk Measure, Unaccepted Clearing Submission Exposure, Default Fund, Position Limit Exceedance and Post-trade Control Check. | New concepts with primary domain, required context, summary, values, alignment to verify and knowledge layer; relationships a “is held under” link to a “is distinct from” link. Clarifications: Unaccepted Give-up Exposure names the OTC counterpart; the alias "position limit breach" now resolves to Position Limit Exceedance. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |
 | **32. Interim approval** — As arbiter while the domain owners are not named, the Ontology Lead approves for now every active concept as it stands on 2026-12-01, with its annotations (aliases, required context, summaries, values, knowledge layers) and the relationships that exist on that date. Deprecated concepts are not approved. | New status "Approved (interim)" in the governance guide; an Approval status section in the concept annotations lists the approved range, and the generated pages show each concept's status. Domain owners may confirm a concept or reopen it with a meaning change; a concept added or changed later is Draft until approved. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |
 
 ## 5. Not yet in the catalogue
 

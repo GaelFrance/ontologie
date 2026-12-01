@@ -33,7 +33,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Portfolio](../margin-and-collateral/concepts.md#portfolio) — For the stress loss basis: a portfolio, or an account, counterparty or clearing service. Moved 2026-11 from Stress Loss.
 - [Wrong-way Risk](#wrong-way-risk) *qualifies* Risk Exposure — Not a separate amount.
 
-**Open questions on its meaning:** “Risk” (open, answer proposed); “Exposure” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0231 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -63,7 +63,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [CCP Exposure](#ccp-exposure)
 - [Funding Requirement](#funding-requirement) *is distinct from* Client Clearing Exposure — A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid.
 
-**Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0236 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -93,7 +93,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *arises in* [Give-up after First Registration](../clearing-give-up-and-acceptance/concepts.md#give-up-after-first-registration) — Or where a give-up designated in advance is not accepted.
 - [Unaccepted Clearing Submission Exposure](#unaccepted-clearing-submission-exposure) *is distinct from* Unaccepted Give-up Exposure — OTC submission versus listed give-up.
 
-**Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0245 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -124,7 +124,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *includes* [Default Fund Assessment](#default-fund-assessment) — As a committed further contribution, up to its cap.
 - *includes* [Collateral](../margin-and-collateral/concepts.md#collateral) — Posted to the CCP, as far as the collateral arrangement does not protect it from the CCP's insolvency.
 
-**Open questions on its meaning:** “Exposure” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0246 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -148,6 +148,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *arises from* [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) — Until acceptance, resubmission or termination.
 - *is distinct from* [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) — OTC submission versus listed give-up.
+
+**Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0273 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -182,7 +184,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Risk Assessment](#ccp-risk-assessment) *sets* Risk Limit — The CCP exposure limit and conditions.
 - *is derived from* [Risk Appetite Statement](#risk-appetite-statement) — Limits are set within the appetite.
 
-**Open questions on its meaning:** “Risk” (open, answer proposed); “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0232 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -205,6 +207,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *measures use of* [Risk Limit](#risk-limit) — On the limit's own basis and version.
+
+**Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0233 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -230,6 +234,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may lead to* [Margin Call](../margin-and-collateral/concepts.md#margin-call) — Through an ad hoc margin run or a raised client margin uplift whose resulting shortfall is called.
 - [Position Limit Exceedance](../regulation-and-rule-changes/concepts.md#position-limit-exceedance) *is distinct from* Limit Breach — A regulator's or venue's limit versus a firm's own.
 
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0234 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Client Risk Group
@@ -252,6 +258,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *groups* [Client](../parties-and-roles/concepts.md#client) — The clients the risk function treats as one, over a stated period.
 - *is distinct from* [Commercial Group](../parties-and-roles/concepts.md#commercial-group) — A risk grouping set by the risk function versus a commercial grouping.
+
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0253 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -382,6 +390,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules.
 - [Default Fund](#default-fund) *is used in* Default Waterfall — As the non-defaulting members' layer.
 
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0248 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Default Fund Assessment
@@ -408,6 +418,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Loss Allocation](#ccp-loss-allocation) *uses* Default Fund Assessment — Assessment is one loss allocation tool, where the clearing service's rules place it.
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0250 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### CCP Loss Allocation
@@ -432,7 +444,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *follows* [Default Waterfall](#default-waterfall) — For losses from a member default only; non-default losses are allocated under the rules directly.
 - [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *follows* CCP Loss Allocation — When loss allocation is used up or cannot work.
 
-**Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0252 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -456,6 +468,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *arises from* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — For example a CCP margin call settled before the matching client receipt.
 - *is distinct from* [Client Clearing Exposure](#client-clearing-exposure) — A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid.
+
+**Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0254 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
@@ -565,6 +579,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *follows* [CCP Loss Allocation](#ccp-loss-allocation) — When loss allocation is used up or cannot work.
 - *may be led by* [Regulatory Authority](../regulation-and-rule-changes/concepts.md#regulatory-authority) — As resolution authority.
 
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Process · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0271 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Market Risk Measure
@@ -586,6 +602,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is measured on* [Position](../clearing-services-and-accounts/concepts.md#position) — The firm's own positions only.
+
+**Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0272 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 

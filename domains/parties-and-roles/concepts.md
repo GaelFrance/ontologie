@@ -24,7 +24,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *has debtor* Party — Debtor may differ from actual payer.
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *has creditor* Party — Creditor may differ from collector or ultimate beneficiary.
 - [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision) *issued by* Party — Regulator, CCP, venue operator or the firm.
-- *member of* [Commercial Group](#commercial-group) — Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (the open question “Group”).
+- *member of* [Commercial Group](#commercial-group) — Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (the ambiguity “Group”).
 - [Account Identifier](#account-identifier) *is issued by* Party
 - [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook) *is issued by* Party
 
@@ -44,7 +44,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Branch](#branch) (part of)
 
-**Words people use:** “market operator” (MiFID II); “exchange” (Any)
+**Words people use:** “market operator” (MiFID II)
 
 **Note.** Identified by LEI (ISO 17442); certain international branches can also hold an LEI (to verify). An LEI never identifies an account, desk or commercial group, and public parent data describe accounting consolidation, not a commercial group. Holder of entity-level regulatory classifications. [06, 07]
 
@@ -56,7 +56,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Identifier Scheme](../instruments-venues-and-calendars/concepts.md#identifier-scheme) *identifies through lei* Legal Entity
 - [Regulatory Authorisation](../regulation-and-rule-changes/concepts.md#regulatory-authorisation) *is held by* Legal Entity
 
-**Open questions on its meaning:** “Client” (open, narrowed 2026-09-20, answer proposed); “Group” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0002 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -154,7 +154,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *measured for* Party Role — The counterparty in its role (client, executing broker, central counterparty), or an account or clearing service; never an internal team.
 - [Regulatory Obligation](../regulation-and-rule-changes/concepts.md#regulatory-obligation) *is held by parties in* Party Role
 
-**Open questions on its meaning:** “Client” (open, narrowed 2026-09-20, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 1 · Approved (interim) · reference LD-C0003 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -197,7 +197,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Margin Uplift](../margin-and-collateral/concepts.md#client-margin-uplift) *applies to* Client
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *is agreed with* Client
 
-**Open questions on its meaning:** “Client” (open, narrowed 2026-09-20, answer proposed); “Revenue by client” (open, narrowed 2026-09-20 and 2026-11-01, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 1 · Approved (interim) · reference LD-C0004 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -225,6 +225,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *reaches clearing through* [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement)
 - [Indirect Clearing Arrangement](../service-offering-and-market-access/concepts.md#indirect-clearing-arrangement) *confers* Indirect Client
 
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0081 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Intra-group Client
@@ -249,6 +251,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may be recorded in house or client accounts of* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *is flagged for elimination in* [Revenue](../fees-revenue-and-contribution/concepts.md#revenue)
 
+**Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0085 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Non-Clearing Member
@@ -263,7 +267,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Client](#client)
 
-**Words people use:** “NCM” (listed markets); “trading member without clearing rights” (venue usage)
+**Words people use:** “non-clearing member” (Listed markets); “NCM” (listed markets); “trading member without clearing rights” (venue usage)
 
 **Before using it, know:** Clearing service and the CCP's rules: whether the status is formally recognised there or the firm is simply a client.
 
@@ -295,7 +299,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Statement](../post-trade-operations/concepts.md#client-statement) *is issued by* Broker — Clearing or executing broker, to its client.
 - [Trade Confirmation](../execution/concepts.md#trade-confirmation) *is issued by* Broker
 
-**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 1 · Approved (interim) · reference LD-C0005 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -351,6 +355,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *gives* [Allocation Instruction](../execution/concepts.md#allocation-instruction)
 - *often anchors* [Commercial Group](#commercial-group)
 
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0079 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Economic Beneficiary
@@ -373,6 +379,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *bears the result of positions in* [Account](#account)
 - *is often an* [Indirect Client](#indirect-client)
+
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0080 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -399,6 +407,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is held by and points to another* [Legal Entity](#legal-entity)
 - *may inform but never defines* [Commercial Group](#commercial-group)
 - *decides whether a client is* [Intra-group Client](#intra-group-client)
+
+**Open questions on its meaning:** “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0083 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -450,6 +460,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is admitted under* [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
 - *normally also holds toward its sponsor* [Client](#client)
 
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0087 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Market Operator
@@ -464,6 +476,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](#party-role)
 
+**Words people use:** “exchange” (Any)
+
 **Before using it, know:** Venue or venues operated, period.
 
 **Connected to:**
@@ -471,6 +485,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *operates* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *issues* [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook)
 - *issues* [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule)
+
+**Open questions on its meaning:** “Exchange fees” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0091 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -535,14 +551,14 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Party](#party) *member of* Commercial Group — Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (the open question “Group”).
+- [Party](#party) *member of* Commercial Group — Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (the ambiguity “Group”).
 - [Client Risk Group](../risk/concepts.md#client-risk-group) *is distinct from* Commercial Group — A risk grouping set by the risk function versus a commercial grouping.
 - [Investment Manager](#investment-manager) *often anchors* Commercial Group
 - [Parent Entity](#parent-entity) *may inform but never defines* Commercial Group
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *may be agreed at the level of* Commercial Group
 - [Management Reporting Basis](../fees-revenue-and-contribution/concepts.md#management-reporting-basis) *rolls revenue up to* Commercial Group
 
-**Open questions on its meaning:** “Client” (open, narrowed 2026-09-20, answer proposed); “Revenue by client” (open, narrowed 2026-09-20 and 2026-11-01, answer proposed); “Group” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0073 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -573,7 +589,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Omnibus Account](../clearing-services-and-accounts/concepts.md#client-omnibus-account) *is mapped from the clients internal accounts* Account
 - [CCP Position Account](../clearing-services-and-accounts/concepts.md#ccp-position-account) *is mapped from internal client accounts* Account
 
-**Open questions on its meaning:** “Account” (open, answer proposed); “Position” (open, answer proposed); “Omnibus, house and client” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0010 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -602,6 +618,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is targeted by* [Allocation](../execution/concepts.md#allocation)
 - *records* [Position](../clearing-services-and-accounts/concepts.md#position)
 
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0090 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Account Identifier
@@ -627,6 +645,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is used to route* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - *is issued by* [Party](#party)
 - [Identifier Scheme](../instruments-venues-and-calendars/concepts.md#identifier-scheme) *is the scheme of* Account Identifier
+
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0082 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -654,6 +674,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is assigned by* [Contracting Entity](#contracting-entity)
 - *is defined under* [Regulatory Regime](../regulation-and-rule-changes/concepts.md#regulatory-regime)
 
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0088 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Counterparty Regulatory Status
@@ -679,6 +701,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *classifies* [Legal Entity](#legal-entity)
 - *is defined under* [Regulatory Regime](../regulation-and-rule-changes/concepts.md#regulatory-regime)
 
+**Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0089 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Membership Category
@@ -701,6 +725,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) *is held under* Membership Category — Per clearing service; a trading venue member holds a trading category of the venue's rules.
 - *is defined in* [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook) — Read with the venue or clearing service whose rules define it.
+
+**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0255 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 

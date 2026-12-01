@@ -7,17 +7,17 @@
 **Review wave:** 3  
 **Concepts:** 18 to confirm, 2 shown for context; status: all Approved (interim)
 
-**Scope:** "Product" here means a traded product; a service sold to clients is a Service Offering (Service Offering, ambiguity the open question “Product”).
+**Scope:** "Product" here means a traded product; a service sold to clients is a Service Offering (Service Offering, ambiguity the ambiguity “Product”).
 
 ## What you are asked to review
 
 - **Reference & Client Data:** For one listed future and one listed option, is the chain product family, contract specification, instrument (series) how reference data is structured?
-- **OTC Clearing product owner:** Do you confirm the narrowed meaning of Instrument, under which an OTC contract with an ISIN is an instrument and a bespoke swap is a trade (the open question “Product, instrument and OTC contract”)?
-- **ETD and OTC Clearing product owners:** Is clearing eligibility stated per clearing service and date (listed: contract specification; OTC: product family plus trade-term ranges), and kept apart from the clearing obligation and from the firm's offering (the open question “Eligible, mandatory, offered, covered”)?
+- **OTC Clearing product owner:** Do you confirm the narrowed meaning of Instrument, under which an OTC contract with an ISIN is an instrument and a bespoke swap is a trade (the ambiguity “Product, instrument and OTC contract”)?
+- **ETD and OTC Clearing product owners:** Is clearing eligibility stated per clearing service and date (listed: contract specification; OTC: product family plus trade-term ranges), and kept apart from the clearing obligation and from the firm's offering (the ambiguity “Eligible, mandatory, offered, covered”)?
 - **Listed Execution product owner:** Is a listed strategy (spread, option combination) an instrument with legs? Are trade dates of evening and overnight sessions assigned by the venue calendar?
 - **ETD post-trade operations lead:** Which calendars (venue, CCP, payment system) and which date roles must every date carry? Whose calendar governs a clearing cut-off?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -50,69 +50,77 @@
 | **[Cut-off](../post-trade-operations/concepts.md#cut-off)** | [Post-trade operations](../post-trade-operations/review.md) | Rule fixing the latest time by which a stated process step must be completed, set by a rule provision (regulation, CCP or venue rulebook, payment system rule, firm procedure) or by a term of an agreement, the source kind being recorded on each cut-off; expressed either as a local time on a business date of a named business calendar, read against the relevant processing window, or as a period after a stated triggering event; it states the consequence of missing it (rejection, lapse, late handling, charge, default procedure) and the authority that sets it. Only cut-offs set by a rule provision follow the Rule Change lifecycle. Versioned; on a given day it resolves to one exact time, which can move with early closes or extended trading hours. | |
 | **[Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)** | [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md) | Distinct line of clearing operated by one central counterparty under its rules for a defined product scope (its eligible contracts or OTC products), with its own membership categories, CCP account types, margin methodology, fee schedule and default-management arrangements; default resources may be shared with other services of the same CCP. Not the firm's Service Offering. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Business date (Open, answer proposed)
+### Position (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Distinguish trade, clearing, value and accounting dates and calendars/time zones.
+**Distinction:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
 
-**Proposed answer:** Every date has a role (trade date, CCP clearing date, value date, booking date, reporting date, contract key dates such as last trading day or expiry, as-of date), resolved against a named Business Calendar and time zone; event timestamps are kept in UTC. Evening or overnight sessions can carry the next day's trade date (venue-specific). Extended trading hours move cut-offs, margin runs and give-up deadlines relative to the clearing date. Confidence high. Firm decision: default role and time zone of "today". [01, 02, 07]
+**Answer:** "Position" is a Listed Position, held in a series of a Clearing Contract, or a Cleared OTC Position, measured by count or notional. Key: account (CCP Account, CCP Position Account CCP Position Account or Client Account Client Account) × instrument × clearing service × side or net basis, as of a clearing date (decision 10), with the asserting source. CCP-reported and internal positions are two records of one position; a difference is a Reconciliation Break. Sensitivities and exposures are measures of a position (Market Risk Measure, Risk Exposure), not the position. Firm decision: default basis and source, or return both labelled. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0013</sub>
+
+### Business date (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Distinguish trade, clearing, value and accounting dates and calendars/time zones.
+
+**Answer:** Every date has a role (trade date, CCP clearing date, value date, booking date, reporting date, contract key dates, as-of date), resolved against a named Business Calendar and time zone; event timestamps are kept in UTC. The Trading Session assigns the trade date, so evening sessions can carry the next day's date. Cut-offs, including the Take-up Deadline, are read against the CCP's Processing Window. Dates of a rule or notice follow the ambiguity “Dates of a rule change”. Default (decision 10): "today" is the clearing date of the relevant CCP, in its time zone, stated in every answer. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0015</sub>
 
-### Product, instrument and OTC contract (Open, answer proposed)
+### Product, instrument and OTC contract (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Validate identity boundaries for listed series and bespoke OTC agreements.
+**Distinction:** Validate identity boundaries for listed series and bespoke OTC agreements.
 
-**Proposed answer:** Proposed (implemented in the Draft definitions of Product Family, Instrument and Contract Specification): Product Family is a classification (CFI ISO 10962 and the UPI ISO 4914 are classification and product identifiers); Contract Specification is a venue's versioned listing template; Instrument is a standardised, counterparty-independent specification at the level at which it is listed or assigned an instrument identifier (a listed series; an OTC ISIN where assigned, with the Trade still carrying full terms); a bespoke OTC contract is a Trade, not an Instrument. Confidence high. Reference Data and OTC Product to confirm the meaning change of Instrument. [01, 03, 07, 08]
+**Answer:** "Contract" or "OTC contract": ask whether the venue's listing template, a Contract Specification; a listed series, an Instrument; the CCP's contract, a Clearing Contract; or one bespoke deal, a Trade, is meant. A bespoke OTC contract is a Trade, not an Instrument. The CFI code (ISO 10962) classifies; the UPI (ISO 4914) identifies an OTC product at Product Family level; an OTC ISIN, where assigned, identifies an Instrument but does not carry the trade's terms. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0016</sub>
 
-### Product (Open, answer proposed)
+### Product (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Product family classification versus a venue's contract specification versus a listed series versus a service offering ("our clearing product").
+**Distinction:** Product family classification versus a venue's contract specification versus a listed series versus a service offering ("our clearing product").
 
-**Proposed answer:** "Product" returns candidates Product Family, Contract Specification, Instrument and Service Offering unless context selects one; a venue's "product code" usually designates a Contract Specification. Confidence high. [01, 05, 07]
+**Answer:** "Product" returns candidates unless context selects one: Product Family, Contract Specification, Instrument, Clearing Contract, Service Offering, Regulated Product Class. A venue's product code designates a Contract Specification and is unique only within that venue; a CCP's product code designates a Clearing Contract; "our product" usually means a Service Offering. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0021</sub>
 
-### Dates of a rule change (Open, answer proposed)
+### Dates of a rule change (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Publication, entry into force, application, phase-in and end of transition versus the date the firm recorded the change.
+**Distinction:** Publication, entry into force, application, phase-in and end of transition versus the date the firm recorded the change.
 
-**Proposed answer:** Each Rule Change carries role-qualified dates: publication, entry into force, application, phase-in and end of transition, plus the date the firm recorded it. "Effective date" without a role is ambiguous. Confidence high. [02, 05, 06, 08]
+**Answer:** "Effective date" without a role is ambiguous: ask which date is meant. Defaults by source: a CCP or venue notice usually means the application date; an EU act separates entry into force from application; a US rule separates its effective date from its compliance date, which is a Phase-in Step. Publication belongs to the Change Notice; approval or self-certification is a Rule Change Approval. Never treat publication as application. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0022</sub>
 
-### Current, as of, as known at (Open, answer proposed)
+### Current, as of, as known at (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
+**Distinction:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
 
-**Proposed answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Confidence high. Firm decision: whether "as known at" history is needed. [07, 08, 06]
+**Answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Default (decision 10): "today" and "current" mean the clearing date of the relevant CCP, in its time zone. For figures produced by runs (margin, exposure), "current" also names the run: latest intraday or last end-of-day. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Record time is kept (decision 10); still open: whether agents must answer "as known at" questions. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0023</sub>
 
-### Eligible, mandatory, offered, covered (Open, answer proposed)
+### Eligible, mandatory, offered, covered (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
+**Distinction:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
 
-**Proposed answer:** Eligibility is a CCP fact; a clearing obligation applies to a counterparty pair, a product class including trade-term ranges, and a date; offering and coverage are firm facts in the internal overlay, through a Market Access Arrangement. Never infer one from another. Confidence high. [03, 05, 06]
+**Answer:** Ask which sense and which "market" (venue, segment, clearing service, product family, jurisdiction). Eligible: on a CCP's Clearing Eligibility Schedule (Clearing Eligibility Schedule, a “eligible in” link); in a collateral context, on a Collateral Eligibility Schedule, which is not collateral held. Mandatory: a Clearing Obligation on a Regulated Product Class, applying in the EU and UK to a counterparty pair and in the US to the class unless an exception applies, from a Phase-in Step. Offered: a Service Offering. Covered: an Offering Coverage Line relying on a live Market Access Arrangement. A membership alone answers none of these. Never infer one from another. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0029</sub>
 
-### OTC and listed (Open, answer proposed)
+### OTC and listed (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Regulatory "OTC" (derivatives not executed on a regulated market or equivalent) versus off-venue versus not exchange-listed; cleared is a separate dimension.
+**Distinction:** Regulatory "OTC" (derivatives not executed on a regulated market or equivalent) versus off-venue versus not exchange-listed; cleared is a separate dimension.
 
-**Proposed answer:** Under EMIR Art. 2(7) a derivative not executed on a regulated market or an equivalent third-country market is OTC, so MTF and OTF trades count as OTC; venue type is a Regulatory Classification of Trading Venue. Scope modules by listing and clearing structure, not by that label. Confidence high. [06, 02, 03]
+**Answer:** Under EMIR Art. 2(7) a derivative not executed on a regulated market or an equivalent third-country market is OTC, so MTF and OTF trades count as OTC (to verify against the text as amended by Regulation (EU) 2024/2987). Block trades and exchanges for related positions (Block Trade, Exchange for Related Position) are registered on the venue and are not off-venue. In the US the line is future versus swap versus security-based swap. Venue type is a Regulatory Classification of Trading Venue; cleared is a separate dimension. OTC execution on MTFs, OTFs and SEFs is out of scope (decision 21). **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0032</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Service” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Service” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
 
 ## 4. Decisions already taken
 
@@ -124,3 +132,4 @@ Also touching this domain, answered elsewhere:
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **31. Concepts named in the sponsor question** — Identifier Scheme, Source Record, Activity Volume, Clearing Submission, Change Notice, Regulatory Obligation and Cash Collateral Interest were already promoted by decision 19, and Clearing Limit was already in the catalogue; nothing further is held for them. | No change. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |

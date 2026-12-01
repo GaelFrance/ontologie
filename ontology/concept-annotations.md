@@ -152,12 +152,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | open offer | mechanism value | Clearing | Value of the mechanism of LD-C0054, not a concept |
 | alpha trade | contextual | OTC clearing | LD-C0018 at the pre-clearing tier |
 | clearing broker | exact | Client clearing | LD-C0057 |
-| FCM | contextual | US | LD-C0057 role plus a LD-C0068 registration of the legal entity |
 | DCO | contextual | US | LD-C0008 plus a LD-C0068 registration |
-| non-clearing member | contextual | Listed markets | Holder of LD-C0058 without LD-C0007 for that service |
+| non-clearing member | contextual | Listed markets | LD-C0086 |
 | executing firm | ambiguous | Execution | LD-C0006, LD-C0058 (LD-A0035) |
 | market operator | contextual | MiFID II | LD-C0002 related by LD-R0051 |
-| exchange | ambiguous | Any | LD-C0009, its operator LD-C0002, or the exchange group |
+| exchange | ambiguous | Any | LD-C0009, its Market Operator LD-C0091, or the exchange group |
 | product | ambiguous | Any | LD-C0013, LD-C0062, LD-C0014, LD-C0052 (LD-A0021) |
 | exchange product code, listed contract | contextual | Listed markets | LD-C0062 |
 | service | ambiguous | Any | LD-C0051, LD-C0052 (LD-A0020) |
@@ -252,7 +251,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | connectivity | contextual | Any | LD-C0111 |
 | session, gateway | contextual | venue usage, contextual | LD-C0111 |
 | DEA | contextual | EU | LD-C0112 |
-| DMA | contextual | ambiguous: also any low-touch electronic flow | LD-C0112 |
+| DMA | contextual | ambiguous: also any low-touch electronic flow | LD-C0112, or the direct market access value of LD-C0061 |
 | sponsored access | contextual | execution | LD-C0112 |
 | naked access | contextual | informal, avoid | LD-C0112 |
 | third-party execution | contextual | sponsor usage | LD-C0113 |
@@ -262,7 +261,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | NCM-GCM relationship | contextual | listed markets | LD-C0114 |
 | sponsored clearing | contextual | CCP usage | LD-C0115 |
 | direct-client model | contextual | CCP usage | LD-C0115 |
-| sponsored | contextual | ambiguous: execution or clearing | LD-C0115 |
+| sponsored | contextual | ambiguous: execution or clearing | LD-C0112 (sponsored access) or LD-C0115 (sponsored clearing) |
 | indirect clearing | contextual | any | LD-C0116 |
 | parent order | contextual | desk and algorithm usage | LD-C0117 |
 | client-facing order | contextual | execution | LD-C0117 |
@@ -345,7 +344,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | position move | contextual | any | LD-C0153 |
 | default event | contextual | any, ambiguous | LD-C0154 |
 | declaration of default | contextual | CCP rules | LD-C0154 |
-| portability | contextual | regulatory, the property of being portable | LD-C0155 |
+| portability | contextual | regulatory, the property of being portable | LD-C0263 |
 | transfer of client positions on default | contextual | EMIR | LD-C0155 |
 | back-up clearing broker | contextual | any | LD-C0156 |
 | transferee clearing member | contextual | CCP rules | LD-C0156 |

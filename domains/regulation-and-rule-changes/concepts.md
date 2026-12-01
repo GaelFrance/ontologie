@@ -62,7 +62,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulatory Authority](#regulatory-authority) *issues* Rule Provision
 - [Position Limit](#position-limit) *set by* Rule Provision — A regulator's or a venue's rule.
 
-**Open questions on its meaning:** “Dates of a rule change” (open, answer proposed); “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0063 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -93,6 +93,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *governs* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *governs* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *is changed after* [Rule Change Approval](#rule-change-approval)
+
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0194 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -206,6 +208,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Trade](../execution/concepts.md#trade)
 - *applies through* [Phase-in Step](#phase-in-step)
 
+**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0191 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Phase-in Step
@@ -229,6 +233,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulatory Obligation](#regulatory-obligation) *applies through* Phase-in Step
 - [Clearing Obligation](#clearing-obligation) *applies through* Phase-in Step
 - *can also stage* [Rule Change](#rule-change)
+
+**Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0193 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -258,6 +264,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is the value of product level* [Regulatory Classification](#regulatory-classification)
 - *sets the product scope of* [Regulatory Obligation](#regulatory-obligation)
 
+**Open questions on its meaning:** “Product” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0192 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Rule Change
@@ -276,7 +284,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *changes* [Rule Provision](#rule-provision), [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Collateral Eligibility Schedule](../margin-and-collateral/concepts.md#collateral-eligibility-schedule) — Change type new, amend, withdraw or propose; dates qualified by date role (the open question “Dates of a rule change”).
+- *changes* [Rule Provision](#rule-provision), [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar), [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology), [Collateral Eligibility Schedule](../margin-and-collateral/concepts.md#collateral-eligibility-schedule) — Change type new, amend, withdraw or propose; dates qualified by date role (the ambiguity “Dates of a rule change”).
 - *affects* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account), [Segregation Model](../clearing-services-and-accounts/concepts.md#segregation-model), [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance), [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement), [Collateral](../margin-and-collateral/concepts.md#collateral) — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - [Default Waterfall](../risk/concepts.md#default-waterfall) *is changed by* Rule Change — A change to its order, layers, caps or tools; not a periodic recalculation of a layer's amount under unchanged rules.
 - [Key-Date Rule](../instruments-venues-and-calendars/concepts.md#key-date-rule) *is changed by and a calendar change can move its results* Rule Change
@@ -290,7 +298,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Phase-in Step](#phase-in-step) *can also stage* Rule Change
 - [Change Notice](#change-notice) *announces* Rule Change — One notice can announce several rule changes and one change several notices. Corrected 2026-11-09 (was part_of).
 
-**Open questions on its meaning:** “Dates of a rule change” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · added in review round 1 · Approved (interim) · reference LD-C0064 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -341,6 +349,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is decided by* [Regulatory Authority](#regulatory-authority)
 - *concerns a change to* [Rulebook](#rulebook)
+
+**Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0199 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -407,7 +417,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Regulatory Category](../parties-and-roles/concepts.md#client-regulatory-category) (kind of), [Counterparty Regulatory Status](../parties-and-roles/concepts.md#counterparty-regulatory-status) (kind of), [Regulatory Authorisation](#regulatory-authorisation) (kind of)
 
-**Words people use:** “FCM” (US); “DCO” (US)
+**Words people use:** “DCO” (US)
 
 **Before using it, know:** Regime, asset class where relevant, basis, effective period, evidence, as-of and record time
 
@@ -423,7 +433,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulated Product Class](#regulated-product-class) *is the value of product level* Regulatory Classification
 - [Regulatory Relief](#regulatory-relief) *can depend on* Regulatory Classification
 
-**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (open, answer proposed); “Current, as of, as known at” (open, answer proposed); “Group” (open, answer proposed); “OTC and listed” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)); “Group” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 1 · Approved (interim) · reference LD-C0068 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -454,6 +464,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *can be limited to* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *can depend on* [Equivalence Decision](#equivalence-decision)
 
+**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)); “Service” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0202 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Change Notice
@@ -477,6 +489,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) *is announced by* Change Notice — A market notice or clearing advisory announces the adjustment; the adjustment is not itself a rule change. Corrected 2026-11-09 (target was Rule Change).
 - *announces* [Rule Change](#rule-change) — One notice can announce several rule changes and one change several notices. Corrected 2026-11-09 (was part_of).
 - [Consultation](#consultation) *is opened by* Change Notice
+
+**Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0197 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -514,7 +528,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The party a regulation names as responsible for a given report on a trade.*
 
-**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report object itself stays in the backlog.
+**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
 
 **Example.** For Client A's execution on Venue V, Executing Broker X is the executing entity in the transaction report, while Member M entered the order and Clearing Broker Y cleared it.
 
@@ -532,6 +546,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
 - *is held on* [Execution](../execution/concepts.md#execution)
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
+
+**Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0204 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -559,7 +575,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Position](../clearing-services-and-accounts/concepts.md#position) — Positions aggregated by holder or controller across accounts and firms, as the rule states.
 - *is distinct from* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
 
-**Open questions on its meaning:** “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0229 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
@@ -585,6 +601,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is produced by the holder of* [Regulatory Reporting Role](#regulatory-reporting-role) — Or by its delegate.
 - *fulfils* [Regulatory Obligation](#regulatory-obligation) — The reporting obligation of the regime.
 
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0260 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Position Limit Exceedance
@@ -607,5 +625,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *passes a level of* [Position Limit](#position-limit) — The level kind decides whether it is a breach.
 - *is distinct from* [Limit Breach](../risk/concepts.md#limit-breach) — A regulator's or venue's limit versus a firm's own.
+
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0275 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>

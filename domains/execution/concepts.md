@@ -31,7 +31,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - Kill Switch Activation (retired) *cancels* Order — Kept for ID stability: Kill Switch Activation is deprecated (decision 28); kill switch practice is described in the risk-expert skill.
 - [Authorised Representative](../parties-and-roles/concepts.md#authorised-representative) *sends* Order
 
-**Open questions on its meaning:** “Fill” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Instruction · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0016 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -113,6 +113,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may apply* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
 - *requires for direct market access or sponsored access orders a live* [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement)
 
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0119 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Order Handling Channel
@@ -124,6 +126,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Example.** Client A's order starts as a care order on the desk; two hours later the trader passes the rest to a broker algorithm, so the channel changes.
 
 **Not to be confused with.** Market Access Arrangement: that says what the client is allowed to do (for example use direct electronic access); the channel says how this particular order was actually handled.
+
+**Words people use:** “DMA” (ambiguous: also any low-touch electronic flow)
 
 **Connected to:**
 
@@ -166,7 +170,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
 - [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution
 
-**Open questions on its meaning:** “Trade, transaction and execution” (open, answer proposed); “Fill” (open, answer proposed); “Volume” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0017 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -195,6 +199,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Execution](#client-execution) *reflects one or more* Venue Execution
 - [Strategy Leg Execution](#strategy-leg-execution) *is produced with* Venue Execution
 
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0120 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Client Execution
@@ -222,6 +228,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is split by* [Allocation](#allocation)
 - [Trade Confirmation](#trade-confirmation) *confirms* Client Execution — One execution, or the allocations made from it.
 
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0121 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Block Trade
@@ -246,6 +254,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *has minimum size set per* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
 - *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
 - *can be given up like any other execution* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
+
+**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0122 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -273,6 +283,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
 - *is linked to the trade in the related position which is not a listed trade* [Trade](#trade)
 
+**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0123 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Strategy Leg Execution
@@ -297,6 +309,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is in the leg* [Instrument](../instruments-venues-and-calendars/concepts.md#instrument)
 - *is usually allocated per leg by* [Allocation](#allocation)
 
+**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0124 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Trade
@@ -315,7 +329,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Note.** One pair of counterparties per trade; clearing, compression and porting create successor trades linked by a “succeeds” link, never mutating the predecessor. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06]
 
-**Before using it, know:** Clearing tier and counterparty view (the open question “The trade (clearing tier)”)
+**Before using it, know:** Clearing tier and counterparty view (the ambiguity “The trade (clearing tier)”)
 
 **Connected to:**
 
@@ -335,7 +349,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Trade Amendment](../post-trade-operations/concepts.md#trade-amendment) *changes or ends* Trade
 - [Option Premium](../post-trade-operations/concepts.md#option-premium) *is owed on* Trade — The option trade.
 
-**Open questions on its meaning:** “Trade, transaction and execution” (open, answer proposed); “Product, instrument and OTC contract” (open, answer proposed); “The trade (clearing tier)” (open, answer proposed); “OTC and listed” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0018 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -361,6 +375,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is succeeded by* [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade)
 - *is succeeded by under the principal model* [Client Back-to-Back Trade](../clearing-services-and-accounts/concepts.md#client-back-to-back-trade)
 - *may be given up through* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
+
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0126 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -461,7 +477,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Execution](#client-execution) *is split by* Allocation
 - [Strategy Leg Execution](#strategy-leg-execution) *is usually allocated per leg by* Allocation
 
-**Open questions on its meaning:** “Fill” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0020 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -488,6 +504,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *targets* [Account](../parties-and-roles/concepts.md#account)
 - *gives rise to when routed to another clearing member* [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line)
 - *must be completed by* [Cut-off](../post-trade-operations/concepts.md#cut-off)
+
+**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0129 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -516,7 +534,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Third-party Executing Member](#third-party-executing-member) *acts for* Executing Broker
 - [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) *clears for* Executing Broker
 
-**Open questions on its meaning:** “Executing broker, firm, entity” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0006 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -534,7 +552,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Third-party Executing Member](#third-party-executing-member) (kind of)
 
-**Words people use:** “non-clearing member” (Listed markets); “executing firm” (Execution)
+**Words people use:** “executing firm” (Execution)
 
 **Connected to:**
 
@@ -545,7 +563,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Child Order](#child-order) *is entered on the venue by* Trading Venue Member
 - [Fee Incentive Programme](../fees-revenue-and-contribution/concepts.md#fee-incentive-programme) *is joined by* Trading Venue Member
 
-**Open questions on its meaning:** “Executing broker, firm, entity” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0058 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -572,6 +590,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is admitted to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *is the intermediary of* [Third-Party Execution Arrangement](../service-offering-and-market-access/concepts.md#third-party-execution-arrangement)
 - *is owed* [Executing Broker Brokerage Charge](../fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)
+
+**Open questions on its meaning:** “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0130 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 

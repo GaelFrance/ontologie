@@ -17,7 +17,7 @@
 - **Revenue domain owner:** Is the service offering the right key for revenue per service?
 - **Product development lead:** Is a client that clears for indirect clients a clearing broker toward them (decision 28, Client Clearing Exposure)?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -58,61 +58,86 @@
 | **[Membership Category](../parties-and-roles/concepts.md#membership-category)** | [Parties, roles, clients and accounts](../parties-and-roles/review.md) | Category of admission defined in the rules of a trading venue or clearing service (for example general clearing member, direct or individual clearing member, trading member, non-clearing member, sponsored participant) that states what business its holder may do (own account, affiliates, clients, non-clearing members) and the requirements it must meet. Versioned with the rules that define it; the same name can carry a different scope at another venue or CCP, so a category is always read with its venue or clearing service. | |
 | **[Client Relationship Lifecycle](../parties-and-roles/concepts.md#client-relationship-lifecycle)** | [Parties, roles, clients and accounts](../parties-and-roles/review.md) | Process by which a provider admits a party as a client for one or more services, reviews the relationship periodically or on a trigger event, restricts it (for example close-only, reduced services, suspended access) and ends it, each step dated and approved and stating the service entitlements it grants or removes. Admission checks (client identification, regulatory classification, credit assessment, signed agreements) are steps of it recorded in their own concepts. Distinct from Access Onboarding, by which the firm itself joins a venue or clearing service. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Service (Open, answer proposed)
+### Execution fee (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** A CCP's clearing service versus the firm's service offering versus a MiFID investment service; also the service mix (execution-only, clearing-only, execute-and-clear).
+**Distinction:** Separate client execution charges, executing-broker brokerage and exchange charges.
 
-**Proposed answer:** Two concepts, no common parent for now: a CCP's Clearing Service and a provider's Service Offering, linked by a “relies on” link. A MiFID "investment service" is a regulatory category, not either concept. Confidence high. [02, 03, 05, 07, 08]
+**Answer:** "Execution fee" is an ambiguous alias with five candidates: the client execution charge (Client Execution Fee); executing brokerage (Executing Broker Brokerage Charge), owed to another executing broker on a give-up or to a Third-party Executing Member under a Third-Party Execution Arrangement; the venue transaction fee (Exchange Fee Charge); a Bundled Execution and Clearing Fee; a Regulatory Transaction Fee. Ask whose view (client, executing broker, clearing broker). Firm decision: all-in versus fees-plus client pricing. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0001</sub>
+
+### Brokerage paid (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Identify debtor, actual payer, beneficiary and recharge treatment.
+
+**Answer:** Two senses. Under a give-up, the client usually owes executing brokerage and the clearing broker often pays it and recharges it as a Pass-through Charge, linked by a “recharges” link; the Give-up Agreement sets who pays. Under third-party execution, the firm owes brokerage to a Third-party Executing Member under a Third-Party Execution Arrangement and may recharge its client. The debtor sits on the charge; the actual payer is the payer of the Cash Movement. "We paid" needs the observing entity named by the Management Reporting Basis. Firm decision: which model applies per client or market. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0003</sub>
+
+### Revenue by client (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Use the approved management perspective; specify client attribution, consolidation, internal eliminations, measurement period, reporting currency and any separately defined cost deductions.
+
+**Answer:** Sponsor decision 2026-11-01: execution-only, clearing-only and execute-and-clear are all offered, give-up and give-in are both supported, revenue is attributed per Service Offering. Attribute to the contractual client of each service relationship, show the service mix, roll up to Commercial Group, and flag Intra-group Clients for elimination. Every answer states its Management Reporting Basis: observing entity, period, currency, pass-through presentation, bundled-fee split, Collateral Revenue. Contribution needs a Cost Perimeter, including any Attributed Capital Cost; none is approved yet. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0014</sub>
+
+### Service (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** A CCP's clearing service versus the firm's service offering versus a MiFID investment service; also the service mix (execution-only, clearing-only, execute-and-clear).
+
+**Answer:** Two concepts, no common parent: a CCP's Clearing Service and a provider's Service Offering, linked by a “relies on” link. The service mix (execution-only, clearing-only, execute-and-clear) is the service-kind value of Service Offering; a building block such as average pricing is a Service Component. A MiFID "investment service" is the activity scope of a Regulatory Authorisation, neither concept. "Our clearing service" usually means the offering: ask whose service. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0020</sub>
 
-### Product (Open, answer proposed)
+### Product (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Product family classification versus a venue's contract specification versus a listed series versus a service offering ("our clearing product").
+**Distinction:** Product family classification versus a venue's contract specification versus a listed series versus a service offering ("our clearing product").
 
-**Proposed answer:** "Product" returns candidates Product Family, Contract Specification, Instrument and Service Offering unless context selects one; a venue's "product code" usually designates a Contract Specification. Confidence high. [01, 05, 07]
+**Answer:** "Product" returns candidates unless context selects one: Product Family, Contract Specification, Instrument, Clearing Contract, Service Offering, Regulated Product Class. A venue's product code designates a Contract Specification and is unique only within that venue; a CCP's product code designates a Clearing Contract; "our product" usually means a Service Offering. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0021</sub>
 
-### Eligible, mandatory, offered, covered (Open, answer proposed)
+### Eligible, mandatory, offered, covered (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
+**Distinction:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
 
-**Proposed answer:** Eligibility is a CCP fact; a clearing obligation applies to a counterparty pair, a product class including trade-term ranges, and a date; offering and coverage are firm facts in the internal overlay, through a Market Access Arrangement. Never infer one from another. Confidence high. [03, 05, 06]
+**Answer:** Ask which sense and which "market" (venue, segment, clearing service, product family, jurisdiction). Eligible: on a CCP's Clearing Eligibility Schedule (Clearing Eligibility Schedule, a “eligible in” link); in a collateral context, on a Collateral Eligibility Schedule, which is not collateral held. Mandatory: a Clearing Obligation on a Regulated Product Class, applying in the EU and UK to a counterparty pair and in the US to the class unless an exception applies, from a Phase-in Step. Offered: a Service Offering. Covered: an Offering Coverage Line relying on a live Market Access Arrangement. A membership alone answers none of these. Never infer one from another. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0029</sub>
 
-### Client clearing model (Open, answer proposed)
+### Client clearing model (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Combination of access model, legal model, segregation model and margining basis; model offered versus legal protection or portability actually achieved.
+**Distinction:** Combination of access model, legal model, segregation model and margining basis; model offered versus legal protection or portability actually achieved.
 
-**Proposed answer:** Never resolve to a single concept: decompose into access model (Market Access Arrangement), legal model (Client Clearing Agreement), Segregation Model and margining basis (CCP Account). The model offered says nothing by itself about legal protection or portability achieved, which only Legal concludes. Confidence high. [05, 06]
+**Answer:** Never resolve to a single concept. Decompose into: access model, the kind of Market Access Arrangement (Market Access Arrangement; Non-Clearing Member Arrangement to Indirect Clearing Arrangement); legal model, a qualifier of the Client Clearing Agreement in any regime (decision 11); the Segregation Election under the CCP's Segregation Model; and the CCP account kind with its net or gross basis (House Account to Indirect Client Account). The model offered says nothing by itself about protection or portability achieved, which only a Portability Assessment, concluded with Legal, establishes. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0030</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Brokerage paid” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Client” (open, narrowed 2026-09-20, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Revenue by client” (open, narrowed 2026-09-20 and 2026-11-01, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Product, instrument and OTC contract” (open, answer proposed): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md)
-- “Clearing broker, clearing member, FCM” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “Current, as of, as known at” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Post-trade operations](../post-trade-operations/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “Group” (open, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “OTC and listed” (open, answer proposed): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “Executing broker, firm, entity” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Listed derivatives execution](../execution/review.md)
+- “Client” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md)
+- “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Post-trade operations](../post-trade-operations/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Group” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the open question “Revenue by client” narrowed. |
+| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the ambiguity “Revenue by client” narrowed. |
 | **3. Third-party execution** — In scope: executions routed through another venue member where the firm is not a member. Memberships are never inferred. | Trading Venue Member kept distinct from Executing Broker; third-party access is an access model of Market Access Arrangement. |
 | **11. Access models and client clearing legal models** — Model all access models and both client clearing legal models (principal-to-principal and agency) generically, in every regime, including agency treatment in Europe. The firm's current and target models are internal facts and are not recorded in this repository. | No regime is tied to a single legal model; the legal model is a qualifier of the client clearing arrangement, validated by Legal in the internal layer. |
+| **15. Revenue domain** — Revenue is a governance domain with its own owner, who answers the revenue questions. Collateral revenue is a sub-domain owned by the Collateral Manager. | Open questions 9 and 10 are assigned to the Revenue owner (collateral income part of 9 to the Collateral Manager); question 11 to the Collateral Manager with Risk. Defaults stay proposals until they answer. |
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **18. Third-party execution** — Third-party execution also covers an executing broker that is a venue member but chooses not to use its own membership for that business (extends decision 3). | Third-Party Execution Arrangement and Third-party Executing Member widened. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |
+| **34. Ambiguity register** — The 38 open entries are decided with the arbitrated answers. Each answer names the candidate concepts for the ambiguous word and the context to ask for; it does not restate definitions. | Status "Decided 2026-12-01 (Ontology Lead; decision 34)"; answers rewritten; affected IDs updated (concepts added since the proposals cited, retired IDs removed or marked); register introduction updated. Parts named "Firm decision" or "Legal decision" stay open. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |

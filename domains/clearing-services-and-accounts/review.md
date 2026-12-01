@@ -12,13 +12,13 @@
 ## What you are asked to review
 
 - **ETD and OTC Clearing product owners:** Take one client cleared under EU rules at a European CCP and under US rules at a US CCP. Can it be described in four separate parts: access model, legal model (principal-to-principal or agency), segregation election and CCP account type? Are clearing member (admission per category), clearing broker (service to the client) and FCM (US registration) kept apart? Is a position keyed by CCP account, instrument, clearing service, net or gross basis and clearing date?
-- **Legal:** Are the legal model, the segregation level and the protection it gives kept as separate conclusions (the open question “Client clearing model”)?
+- **Legal:** Are the legal model, the segregation level and the protection it gives kept as separate conclusions (the ambiguity “Client clearing model”)?
 - **Collateral Manager:** Does the CCP account type fix the margining basis (net or gross omnibus, individual)?
 - **Reference & Client Data:** Is the three-level account structure (CCP account, internal client account, give-up reference) and its mapping workable?
 - **All:** Do you need Porting or Position Transfer before the next release?
 - **ETD Clearing product owner:** After a client default, is a move of the client's positions to the clearing broker's house account a Position Transfer (decision 28, Client Default)?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -75,130 +75,135 @@
 | **[CCP Recovery and Resolution](../risk/concepts.md#ccp-recovery-and-resolution)** | [Risk: client clearing, execution and CCP risk](../risk/review.md) | Process by which a central counterparty under its recovery plan, or a resolution authority under a resolution regime, deals with a CCP that is failing or likely to fail once its default waterfall and loss allocation tools are used up or cannot work: the recovery tools in the CCP's rules, then the resolution powers the authority may use even where the rules do not provide them (for example transfer of the business, write-down, a further cash call on members, a stay on termination rights). Distinct from CCP Loss Allocation, one event of this process or the step before it. | |
 | **[Default Fund](../risk/concepts.md#default-fund)** | [Risk: client clearing, execution and CCP risk](../risk/review.md) | Mutualised pool of financial resources that a central counterparty holds for one clearing service or a group of them, made up of its clearing members' default fund contributions and sized under its rules to cover losses from member defaults beyond the defaulters' own resources; it is a layer of the Default Waterfall and is recalibrated over time. Distinct from a Default Fund Contribution, one member's share, and from a Default Fund Assessment, a further call once the pool is used. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Brokerage paid (Open, answer proposed)
+### Brokerage paid (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Identify debtor, actual payer, beneficiary and recharge treatment.
+**Distinction:** Identify debtor, actual payer, beneficiary and recharge treatment.
 
-**Proposed answer:** Under a give-up the client usually owes executing brokerage and the clearing broker often pays it and debits the client: two charges linked by a “recharges” link, with debtor, payer and observing entity explicit. "We paid" cannot be answered without the observing entity. Confidence high. Firm decision: which model applies per client or market. [05, 02, 01]
+**Answer:** Two senses. Under a give-up, the client usually owes executing brokerage and the clearing broker often pays it and recharges it as a Pass-through Charge, linked by a “recharges” link; the Give-up Agreement sets who pays. Under third-party execution, the firm owes brokerage to a Third-party Executing Member under a Third-Party Execution Arrangement and may recharge its client. The debtor sits on the charge; the actual payer is the payer of the Cash Movement. "We paid" needs the observing entity named by the Management Reporting Basis. Firm decision: which model applies per client or market. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0003</sub>
 
-### Account (Open, answer proposed)
+### Account (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Specify function, maintaining party, holder, beneficiary and account-to-account relationships.
+**Distinction:** Specify function, maintaining party, holder, beneficiary and account-to-account relationships.
 
-**Proposed answer:** Three levels: the CCP Account of each clearing service; the member's internal client account; execution-side and give-up references, which are identifiers rather than accounts. Levels are related only by an explicit, time-bounded mapping. Segregation regime and regulatory account statuses are separate, time-bounded dimensions. Confidence high. [02, 07, 06]
+**Answer:** Four levels: the CCP Account of a clearing service, with its CCP Position Accounts; the provider's Client Account; the Settlement Account for cash, delivery or collateral; and execution-side or give-up references, which are Account Identifiers, not accounts. Levels are related only by an explicit, time-bounded mapping, never by name. Ask the level, the maintaining party and the holder; the holder does not prove who bears the result. Segregation regime and regulatory statuses are separate, time-bounded dimensions. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0007</sub>
 
-### Margin required (Open, answer proposed)
+### Margin required (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Distinguish IM/VM, member–CCP/client–member relationship, risk scope, time and collateral coverage.
+**Distinction:** Distinguish IM/VM, member–CCP/client–member relationship, risk scope, time and collateral coverage.
 
-**Proposed answer:** Undefined until five qualifiers are fixed: tier (from margin provider and taker role assignments: CCP–member house, CCP–member client account, member–client, client–indirect client); component (IM, VM, add-ons, total); account and gross or net basis; as-of time and run; currency basis. Under net omnibus accounts a client-level figure exists only in the member's own calculation. Member–client IM is a CCP replication, a replication with multiplier or add-on, or an own model (Margin Methodology). Confidence high. Firm decision: default tier, if any. [04]
+**Answer:** Undefined until five qualifiers are fixed: tier, from the Margin Provider and Margin Taker roles; component (IM, VM, add-ons, total); account and gross or net basis; Margin Run, end-of-day or intraday; currency basis. Under a net omnibus account a client-level figure exists only in the member's own calculation. Member-to-client IM follows a methodology (Margin Methodology): CCP replication, replication with a Client Margin Uplift, or an own model. Not a Funding Requirement, a Client Funds Requirement or a Risk Exposure. Firm decision: default tier, if any. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0011</sub>
 
-### Position (Open, answer proposed)
+### Position (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
+**Distinction:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
 
-**Proposed answer:** Key: account (CCP or internal) × instrument × clearing service × side or net basis, as of a business date and cycle, with the asserting source (CCP statement or internal). House accounts are generally net; client omnibus accounts are net or gross by account type. CCP-reported and internal positions are two records of one position; a difference is a break. OTC positions are sets of open cleared trades measured by count, notional or risk sensitivity. Confidence high. Firm decision: default basis and source, or return both labelled. [02, 03, 07]
+**Answer:** "Position" is a Listed Position, held in a series of a Clearing Contract, or a Cleared OTC Position, measured by count or notional. Key: account (CCP Account, CCP Position Account CCP Position Account or Client Account Client Account) × instrument × clearing service × side or net basis, as of a clearing date (decision 10), with the asserting source. CCP-reported and internal positions are two records of one position; a difference is a Reconciliation Break. Sensitivities and exposures are measures of a position (Market Risk Measure, Risk Exposure), not the position. Firm decision: default basis and source, or return both labelled. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0013</sub>
 
-### Clearing broker, clearing member, FCM (Open, answer proposed)
+### Novation and acceptance (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Service role toward the client versus admission at a CCP versus a regulatory registration (FCM in the US).
+**Distinction:** Do not assume all clearing uses the same legal mechanism or timestamp.
 
-**Proposed answer:** Clearing Broker is the service role toward the client and may exist without membership of the clearing service; Clearing Member is admission at the CCP; FCM is a US regulatory registration held by a legal entity, recorded as a Regulatory Classification, and only a contextual alias. Confidence high. [02, 03, 05, 06, 08]
+**Answer:** Four distinct steps: clearing member acceptance (Take-up Take-up for listed, Submission Acceptance Submission Acceptance for OTC); CCP acceptance or registration (Clearing Acceptance); CCP interposition with its mechanism (novation, open offer, other); settlement finality of the registration (outside scope; not payment finality). Under the principal-to-principal model the client's contract with the clearing member is a Client Back-to-Back Trade arising from the client clearing agreement, not from the CCP's novation. Under the agency model the clearing broker guarantees the client's performance to the CCP. OTC "novation" also names bilateral step-in and step-out, which is not clearing. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0017</sub>
+
+### Clearing broker, clearing member, FCM (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Service role toward the client versus admission at a CCP versus a regulatory registration (FCM in the US).
+
+**Answer:** Clearing Broker is the service role toward the client and may exist without membership of the clearing service. Clearing Member is admission at a CCP for a named clearing service, under a Membership Category read per CCP. FCM is a US Regulatory Authorisation held by a legal entity, and only a contextual alias of Clearing Broker. Never infer a role from an authorisation, or the reverse. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0019</sub>
 
-### Service (Open, answer proposed)
+### Service (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** A CCP's clearing service versus the firm's service offering versus a MiFID investment service; also the service mix (execution-only, clearing-only, execute-and-clear).
+**Distinction:** A CCP's clearing service versus the firm's service offering versus a MiFID investment service; also the service mix (execution-only, clearing-only, execute-and-clear).
 
-**Proposed answer:** Two concepts, no common parent for now: a CCP's Clearing Service and a provider's Service Offering, linked by a “relies on” link. A MiFID "investment service" is a regulatory category, not either concept. Confidence high. [02, 03, 05, 07, 08]
+**Answer:** Two concepts, no common parent: a CCP's Clearing Service and a provider's Service Offering, linked by a “relies on” link. The service mix (execution-only, clearing-only, execute-and-clear) is the service-kind value of Service Offering; a building block such as average pricing is a Service Component. A MiFID "investment service" is the activity scope of a Regulatory Authorisation, neither concept. "Our clearing service" usually means the offering: ask whose service. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0020</sub>
 
-### Current, as of, as known at (Open, answer proposed)
+### Current, as of, as known at (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
+**Distinction:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
 
-**Proposed answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Confidence high. Firm decision: whether "as known at" history is needed. [07, 08, 06]
+**Answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Default (decision 10): "today" and "current" mean the clearing date of the relevant CCP, in its time zone. For figures produced by runs (margin, exposure), "current" also names the run: latest intraday or last end-of-day. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Record time is kept (decision 10); still open: whether agents must answer "as known at" questions. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0023</sub>
 
-### Give-up, transfer, porting (Open, answer proposed)
+### The trade (clearing tier) (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Listed give-up versus voluntary position transfer versus a Position Transfer started by the clearing broker after a client default versus default porting versus OTC or FX prime-brokerage "give-up"; trigger, consent, rule, fees and whether collateral moves.
+**Distinction:** Pre-clearing (executed) trade versus CCP-facing trade versus member-client trade; which tier, identifier and counterparty view a question uses.
 
-**Proposed answer:** Give-up (Give-up / Take-up Process) attributes a listed trade to a receiving clearing member; a position transfer moves open positions between CCP accounts under transfer rules, usually voluntarily; porting is the default-triggered transfer of a defaulting member's client positions and collateral to a back-up member, or their close-out (EMIR Art. 48(5) to (7), to verify). Positions and collateral port as separate legs. A Position Transfer can also be started by the clearing broker after a client default. OTC or FX "give-up" usually means prime-brokerage give-up. Position Transfer and Porting are backlog concepts. Confidence high. [02, 03, 04, 06]
+**Answer:** State the tier and the counterparty view: pre-clearing trade, an Executed Trade; CCP-facing Trade; member-to-client trade, a Client Back-to-Back Trade, principal model only; client to indirect client. Clearing, give-up registration and porting create successor trades linked by a “succeeds” link, which may carry new identifiers. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0025</sub>
+
+### Give-up, transfer, porting (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Listed give-up versus voluntary position transfer versus a Position Transfer started by the clearing broker after a client default versus default porting versus OTC or FX prime-brokerage "give-up"; trigger, consent, rule, fees and whether collateral moves.
+
+**Answer:** A give-up (Give-up / Take-up Process) attributes a newly executed listed trade to a receiving clearing member before the Take-up Deadline; moving it later is a Position Transfer, which moves open positions between CCP accounts under transfer rules, usually voluntarily, or started by the clearing broker after a Client Default. Porting is the default-triggered move of a defaulting member's client positions and collateral to a Back-up Clearing Member, or their close-out (EMIR Art. 48(5) to (7)); positions and collateral port as separate legs, the collateral by a Collateral Movement. Whether porting can work is a Portability Assessment. A Position Adjustment is not a transfer. OTC or FX prime-brokerage "give-up" is out of scope (decision 32) and returns no concept. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0026</sub>
 
-### Omnibus, house and client (Open, answer proposed)
+### Omnibus, house and client (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** EMIR omnibus (net or gross) versus US customer omnibus versus indirect omnibus versus internal pooled account; CCP account type versus economic relationship of affiliates.
+**Distinction:** EMIR omnibus (net or gross) versus US customer omnibus versus indirect omnibus versus internal pooled account; CCP account type versus economic relationship of affiliates.
 
-**Proposed answer:** EMIR omnibus and individual client segregation (Art. 39(2) and (3), to verify), US futures-customer omnibus, indirect-client omnibus account types (Delegated Regulations (EU) 2017/2154 and 2017/2155, to verify) and internal pooled accounts are different things; the CCP account type does not determine the economic relationship (affiliates may be cleared as clients or in the house account). Confidence high. [02, 04, 03]
+**Answer:** Ask CCP, clearing service, regime and account type. Candidates: House Account, Client Omnibus Account (Client Omnibus Account, net or gross), Individually Segregated Client Account, Indirect Client Account, and the provider's internal pooled Client Account, mapped by a “mapped to” link (EMIR Art. 39(2) and (3); Delegated Regulations (EU) 2017/2154 and 2017/2155). In the US, futures customer, foreign futures and cleared swaps customer accounts are different classes. The account type does not determine the economic relationship: affiliates may be cleared as clients or in the house account. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0028</sub>
 
-### Eligible, mandatory, offered, covered (Open, answer proposed)
+### Eligible, mandatory, offered, covered (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
+**Distinction:** CCP clearing eligibility versus a regulatory clearing obligation for a counterparty pair versus the firm's offering versus "we cover market X" (membership, third-party access or actual offering).
 
-**Proposed answer:** Eligibility is a CCP fact; a clearing obligation applies to a counterparty pair, a product class including trade-term ranges, and a date; offering and coverage are firm facts in the internal overlay, through a Market Access Arrangement. Never infer one from another. Confidence high. [03, 05, 06]
+**Answer:** Ask which sense and which "market" (venue, segment, clearing service, product family, jurisdiction). Eligible: on a CCP's Clearing Eligibility Schedule (Clearing Eligibility Schedule, a “eligible in” link); in a collateral context, on a Collateral Eligibility Schedule, which is not collateral held. Mandatory: a Clearing Obligation on a Regulated Product Class, applying in the EU and UK to a counterparty pair and in the US to the class unless an exception applies, from a Phase-in Step. Offered: a Service Offering. Covered: an Offering Coverage Line relying on a live Market Access Arrangement. A membership alone answers none of these. Never infer one from another. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0029</sub>
 
-### Client clearing model (Open, answer proposed)
+### Client clearing model (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Combination of access model, legal model, segregation model and margining basis; model offered versus legal protection or portability actually achieved.
+**Distinction:** Combination of access model, legal model, segregation model and margining basis; model offered versus legal protection or portability actually achieved.
 
-**Proposed answer:** Never resolve to a single concept: decompose into access model (Market Access Arrangement), legal model (Client Clearing Agreement), Segregation Model and margining basis (CCP Account). The model offered says nothing by itself about legal protection or portability achieved, which only Legal concludes. Confidence high. [05, 06]
+**Answer:** Never resolve to a single concept. Decompose into: access model, the kind of Market Access Arrangement (Market Access Arrangement; Non-Clearing Member Arrangement to Indirect Clearing Arrangement); legal model, a qualifier of the Client Clearing Agreement in any regime (decision 11); the Segregation Election under the CCP's Segregation Model; and the CCP account kind with its net or gross basis (House Account to Indirect Client Account). The model offered says nothing by itself about protection or portability achieved, which only a Portability Assessment, concluded with Legal, establishes. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0030</sub>
 
-### Executing broker, firm, entity (Open, answer proposed)
+### Default (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Client-facing executing broker versus trading venue member entering the order versus regulatory executing entity in transaction reports versus giving clearing member.
+**Distinction:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
 
-**Proposed answer:** Executing Broker is the client-facing service role; the Trading Venue Member enters the order in its own name; the executing entity of a transaction report is a regulatory reporting role; the giving clearing member is the clearing member that holds the trade before the give-up. One party may hold several of these roles; never infer one from another. Confidence high. [01]
-
-<sub>reference LD-A0035</sub>
-
-### Default (Open, answer proposed)
-
-**To decide:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
-
-**Proposed answer:** Ask who defaults toward whom. A Client Default is declared by the clearing broker under the client clearing agreement and is followed by the steps listed on it (close-out, hedging, transfer, use of collateral and credit support). Where the client clears for indirect clients, say from which tier the default is seen; a clearing broker can also default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting of client positions and collateral, close-out or an auction of house positions and non-ported client positions, and use of the Default Waterfall. A sponsored clearing participant can be declared in default by the CCP; how that is modelled is pending a question for our firm. A CCP in recovery allocates losses (CCP Loss Allocation). A settlement fail or an unmet margin call can lead to a default but is not one. "Default" can also mean a default value or setting, which is not an event. Confidence high.
+**Answer:** Ask who defaults toward whom, seen from which tier. A Client Default is declared by the clearing broker under the client clearing agreement; a client that clears for Indirect Clients can default toward them, and a clearing broker can default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting, close-out or auction, and use of the Default Waterfall, Default Fund Assessments and CCP Loss Allocation. A Sponsored Clearing Participant can be declared in default by the CCP under its rulebook (per CCP, to verify). CCP failure is CCP Recovery and Resolution. A Settlement Fail or an unmet Margin Call can lead to a default but is not one. "Default" can also mean a default value or setting. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0039</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Cleared” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
-- “Variation margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
-- “Novation and acceptance” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
-- “The trade (clearing tier)” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md)
-- “Margin and initial margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md)
-- “Group” (open, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “OTC and listed” (open, answer proposed): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “Exposure” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Cleared” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md)
+- “Group” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Exposure” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **3. Third-party execution** — In scope: executions routed through another venue member where the firm is not a member. Memberships are never inferred. | Trading Venue Member kept distinct from Executing Broker; third-party access is an access model of Market Access Arrangement. |
 | **7. Reference clearing services for rulebook evidence** — Five public CCPs seed the evidence for the give-up and clearing acceptance agent: Eurex Clearing, ICE Clear Europe, LCH (SwapClear service), CME Clearing and Euronext Clearing. | These become the first Clearing Service instances whose public rulebooks are cited for interposition mechanism and moment, give-up deadlines and cut-offs. Instances and rulebook facts belong to an evidence layer outside the ontology, not to the concept catalogue; each fact must cite the public rule and its version. |
 | **10. Default meaning of "today" and "current"** — The clearing date of the relevant CCP, in that CCP's time zone, stated in every answer. | Date role "clearing date" is the default for operational questions; other date roles must be requested explicitly. Record time stays in the model for later audit needs. |
 | **11. Access models and client clearing legal models** — Model all access models and both client clearing legal models (principal-to-principal and agency) generically, in every regime, including agency treatment in Europe. The firm's current and target models are internal facts and are not recorded in this repository. | No regime is tied to a single legal model; the legal model is a qualifier of the client clearing arrangement, validated by Legal in the internal layer. |
@@ -207,6 +212,8 @@ Also touching this domain, answered elsewhere:
 | **26. Risk domain owner** — The risk domain is owned by a role in the risk function: the head of clearing risk or a delegate. Existing concepts on limits, defaults and default resources keep their primary domain and are shown on the risk page. | Owner role set in the review domains; no concept moves. |
 | **28. Risk domain peer review** — All recommendations of the review are applied: eight concepts retired into values of the concepts they belong to, sixteen meaning changes with the recommended option, one new concept, clarifications, aliases, relationship corrections and questions for our firm. | The risk domain keeps 15 active concepts (14 kept, 1 new) and 8 deprecated rows whose IDs stay. Relationship corrections and new rows a “observed by” link to a “is distinct from” link; a “ends with” link now ends with Give-up Registration. |
 | **28. M11 Client default and indirect clients** — Option A: the steps after a client default include handling the indirect clients' positions and collateral (to verify). | Sentence added to Client Default. |
-| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the open question “Default” extended. |
+| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the ambiguity “Default” extended. |
 | **28. M16 CCP default management process** — Option A: no new concept; the steps are values of Clearing Member Default. | a “follows” link and a “follows” link corrected to follows. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |
+| **34. Ambiguity register** — The 38 open entries are decided with the arbitrated answers. Each answer names the candidate concepts for the ambiguous word and the context to ask for; it does not restate definitions. | Status "Decided 2026-12-01 (Ontology Lead; decision 34)"; answers rewritten; affected IDs updated (concepts added since the proposals cited, retired IDs removed or marked); register introduction updated. Parts named "Firm decision" or "Legal decision" stay open. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |

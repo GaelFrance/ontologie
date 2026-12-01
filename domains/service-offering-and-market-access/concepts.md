@@ -30,7 +30,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *is agreed for* Service Offering
 - [Bundled Execution and Clearing Fee](../fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee) *is charged for with service kind execute and clear* Service Offering
 
-**Open questions on its meaning:** “Service” (open, answer proposed); “Product” (open, answer proposed); “Eligible, mandatory, offered, covered” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Service” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0052 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
@@ -57,6 +57,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is priced by for the firm s own client charges* [Fee Rate](../fees-revenue-and-contribution/concepts.md#fee-rate)
 - [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is relied on by delegated reporting* Service Component
 
+**Open questions on its meaning:** “Service” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0105 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Offering Coverage Line
@@ -82,6 +84,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *covers clearing in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *states its product scope by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
 - *is available through* [Order Handling Channel](../execution/concepts.md#order-handling-channel)
+
+**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0106 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
@@ -111,7 +115,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Access Requirement](#access-requirement) *must be met for* Market Access Arrangement
 - [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from an indirect clearing access arrangement* Market Access Arrangement
 
-**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (open, answer proposed); “Client clearing model” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0059 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
@@ -129,7 +133,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid)
+**Words people use:** “DEA” (EU); “DMA” (ambiguous: also any low-touch electronic flow); “sponsored access” (execution); “naked access” (informal, avoid); “sponsored” (ambiguous: execution or clearing)
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 
@@ -164,6 +168,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *lets the firm act as the client s executing broker while another party is the venue member so it never implies* [Executing Broker](../execution/concepts.md#executing-broker)
 - *gives rise to brokerage owed to the intermediary* [Executing Broker Brokerage Charge](../fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)
 - [Third-party Executing Member](../execution/concepts.md#third-party-executing-member) *is the intermediary of* Third-Party Execution Arrangement
+
+**Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0113 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 

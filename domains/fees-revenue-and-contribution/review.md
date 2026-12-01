@@ -17,7 +17,7 @@
 - **Listed Execution product owner:** Is execution revenue split by handling channel, and is executing brokerage counted once when the clearing broker pays it and recharges the client?
 - **ETD and OTC Clearing product owners:** Do client clearing fees and CCP fees cover both structures: per lot for listed, and per ticket or notional maintenance for OTC?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -67,92 +67,94 @@
 | **[Introducing Broker](../parties-and-roles/concepts.md#introducing-broker)** | [Parties, roles, clients and accounts](../parties-and-roles/review.md) | Role of a party that solicits or accepts a client's orders for listed derivatives and transmits them to an executing or clearing broker, without holding the client's funds or clearing the trades itself; it may be paid a share of the fees the client pays. In the US it is also a regulatory registration of the legal entity, which is recorded separately. Distinct from the Authorised Representative, which instructs on the client's behalf, and from the Executing Broker, which is answerable for execution. | |
 | **[Prudential Capital Requirement](../risk/concepts.md#prudential-capital-requirement)** | [Risk: client clearing, execution and CCP risk](../risk/review.md) | Own-funds amount a regulated entity must hold under a prudential regime for an identified exposure or activity at a stated date (for example its trade exposures and default fund contributions to a CCP, or the credit risk on a cleared client), set by the regime's method and the entity's permissions. How it is computed is set by the regime and is not part of this definition. Distinct from Margin Requirement and Default Fund Contribution, which are paid to a CCP. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Execution fee (Open, answer proposed)
+### Execution fee (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Separate client execution charges, executing-broker brokerage and exchange charges.
+**Distinction:** Separate client execution charges, executing-broker brokerage and exchange charges.
 
-**Proposed answer:** Three charges, separated by creditor and service: the client execution charge (Client Execution Fee); executing brokerage on given-up executions (Executing Broker Brokerage Charge); the venue transaction fee (Exchange Fee Charge), whose debtor is set by venue or CCP rules. "Execution fee" is an ambiguous alias of all three. Confidence high. Firm decision: all-in versus fees-plus client pricing. [01, 05]
+**Answer:** "Execution fee" is an ambiguous alias with five candidates: the client execution charge (Client Execution Fee); executing brokerage (Executing Broker Brokerage Charge), owed to another executing broker on a give-up or to a Third-party Executing Member under a Third-Party Execution Arrangement; the venue transaction fee (Exchange Fee Charge); a Bundled Execution and Clearing Fee; a Regulatory Transaction Fee. Ask whose view (client, executing broker, clearing broker). Firm decision: all-in versus fees-plus client pricing. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0001</sub>
 
-### Fee, revenue and cash received (Open, narrowed 2026-09-20, answer proposed)
+### Fee, revenue and cash received (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Separate charges, management revenue and cash settlement; define timing, gross/net, pass-through treatment and the boundary with contribution after costs.
+**Distinction:** Separate charges, management revenue and cash settlement; define timing, gross/net, pass-through treatment and the boundary with contribution after costs.
 
-**Proposed answer:** A charge accrues at its chargeable event, is then invoiced or debited and finally settled (Cash Movement); amount certainty (estimated or final) and billing stage are facets of Fee Charge. Collateral income is a separate stream whose inclusion in clearing revenue is undecided. Gross or net treatment of pass-through charges is a Finance decision; accounting principal-versus-agent guidance is only an analogue. Confidence high on stages, medium on treatment. [05, 04, 02]
+**Answer:** A charge accrues at its chargeable event, is invoiced in a Fee Invoice or debited, and gives a Settlement Obligation that a Cash Movement settles. "Cash received" names its evidence source (bank or CCP statement versus the firm's books). Amount certainty and billing stage are facets of Fee Charge. Collateral income is Collateral Revenue; its inclusion in clearing revenue and the gross or net treatment of pass-through charges are stated in the Management Reporting Basis, never implied. Contribution uses a Cost Perimeter. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0002</sub>
 
-### Brokerage paid (Open, answer proposed)
+### Brokerage paid (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Identify debtor, actual payer, beneficiary and recharge treatment.
+**Distinction:** Identify debtor, actual payer, beneficiary and recharge treatment.
 
-**Proposed answer:** Under a give-up the client usually owes executing brokerage and the clearing broker often pays it and debits the client: two charges linked by a “recharges” link, with debtor, payer and observing entity explicit. "We paid" cannot be answered without the observing entity. Confidence high. Firm decision: which model applies per client or market. [05, 02, 01]
+**Answer:** Two senses. Under a give-up, the client usually owes executing brokerage and the clearing broker often pays it and recharges it as a Pass-through Charge, linked by a “recharges” link; the Give-up Agreement sets who pays. Under third-party execution, the firm owes brokerage to a Third-party Executing Member under a Third-Party Execution Arrangement and may recharge its client. The debtor sits on the charge; the actual payer is the payer of the Cash Movement. "We paid" needs the observing entity named by the Management Reporting Basis. Firm decision: which model applies per client or market. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0003</sub>
 
-### Commission (Open, deferred by sponsor, answer proposed)
+### Commission (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Validate whether this is a remuneration category, contractual charge type or local label.
+**Distinction:** Validate whether this is a remuneration category, contractual charge type or local label.
 
-**Proposed answer:** In listed derivatives usually the client-facing per-contract remuneration (per side or round turn) for execution, clearing or both: a commercial label, not an economic category. Keep Commission Draft with no fee parent and treat "commission" as a blocked alias that returns candidates (Client Execution Fee, Client Clearing Fee, a bundled execute-and-clear charge). Deferred by the sponsor. Confidence medium. [05, 01]
+**Answer:** A commercial label for per-contract client remuneration (per side or round turn), not an economic category. Commission is Approved (interim) as a label with no fee parent; its resolution stays blocked by the sponsor's deferral. "Commission" is an ambiguous alias that returns candidates: Client Execution Fee, Client Clearing Fee, Bundled Execution and Clearing Fee. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0004</sub>
 
-### Exchange fees (Open, answer proposed)
+### Exchange fees (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Separate service nature, economic beneficiary and collecting organisation; bundled bills need explicit decomposition.
+**Distinction:** Separate service nature, economic beneficiary and collecting organisation; bundled bills need explicit decomposition.
 
-**Proposed answer:** Decompose bundled bills by service nature (trading, post-trade, market data, connectivity, membership) before aggregating; the creditor is the venue operator and the collecting organisation (often the CCP) is recorded separately. CCPs and clearing members publicly disclose prices and fees per service, including discounts and rebates (EMIR Art. 38(1), to verify). Confidence high. Firm decision: treatment of market data, connectivity and rebate netting. [05, 02]
+**Answer:** Decompose bundled bills by service nature (trading, post-trade, market data, connectivity, membership) before aggregating. The creditor is the Market Operator under its Published Fee Schedule; the collecting party is a Fee Collector, often the CCP. A regulatory levy on the same bill (Regulatory Transaction Fee) is neither venue nor CCP fee. CCPs and clearing members publicly disclose prices and fees per service, including discounts and rebates (EMIR Art. 38(1), to verify once against the consolidated text). Firm decision: treatment of market data, connectivity and rebate netting. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0005</sub>
 
-### Revenue by client (Open, narrowed 2026-09-20 and 2026-11-01, answer proposed)
+### Revenue by client (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Use the approved management perspective; specify client attribution, consolidation, internal eliminations, measurement period, reporting currency and any separately defined cost deductions.
+**Distinction:** Use the approved management perspective; specify client attribution, consolidation, internal eliminations, measurement period, reporting currency and any separately defined cost deductions.
 
-**Proposed answer:** Sponsor decision 2026-11-01: execution-only, clearing-only and execute-and-clear are all offered; give-up and give-in are both supported; revenue is attributed per service. Proposed: attribute to the contractual client of each service relationship, show the service mix, roll up to Commercial Group, flag intra-group clients for elimination; mandatory context is observing entity, management basis, period and currency. Open: cost perimeter for Contribution, pass-through and collateral income treatment. [05, 01, 04]
+**Answer:** Sponsor decision 2026-11-01: execution-only, clearing-only and execute-and-clear are all offered, give-up and give-in are both supported, revenue is attributed per Service Offering. Attribute to the contractual client of each service relationship, show the service mix, roll up to Commercial Group, and flag Intra-group Clients for elimination. Every answer states its Management Reporting Basis: observing entity, period, currency, pass-through presentation, bundled-fee split, Collateral Revenue. Contribution needs a Cost Perimeter, including any Attributed Capital Cost; none is approved yet. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0014</sub>
 
-### Fee Charge and Commission types (Open, answer proposed)
+### Fee Charge and Commission types (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Validate estimated versus enforceable charges and avoid additive counting of overlapping fee categories.
+**Distinction:** Validate estimated versus enforceable charges and avoid additive counting of overlapping fee categories.
 
-**Proposed answer:** An estimated charge is a Fee Charge whose amount certainty is "estimated"; billing stage is a facet. Proposed additive key: creditor × service nature × chargeable event; "commission", "execution fee" and bundled labels are non-additive views over it. Confidence high. Firm decision: Finance confirms the additive key. [05, 08]
+**Answer:** An estimated charge is a Fee Charge whose amount certainty is "estimated"; billing stage is a facet. Additive key: observing entity and direction (receivable or payable) × creditor × service nature × chargeable event. A Pass-through Charge is never added to the charge it passes on. Rebates (Fee Rebate) and adjustments (Fee Adjustment) are shown separately or netted as the reporting basis states. "Commission", "execution fee" and bundled labels are non-additive views. Firm decision: the Revenue owner confirms the key (decision 15). **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0018</sub>
 
-### Volume (Open, answer proposed)
+### Volume (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Per side versus round turn versus trades versus notional; single- or double-counted; executed versus cleared; published versus firm data.
+**Distinction:** Per side versus round turn versus trades versus notional; single- or double-counted; executed versus cleared; published versus firm data.
 
-**Proposed answer:** State unit (contract side, round turn, trade, notional), counting basis (single or double), stage (executed or cleared) and source (published or firm). Confidence high. [05, 01]
+**Answer:** "Volume" resolves to Activity Volume: ask its unit (contract side, round turn, trade, notional), counting basis (single or double), stage (executed, cleared, open) and source (published or firm). State whether strategies or legs are counted. Executed and cleared volumes differ by service kind and are never added as one figure. Exercised, assigned or transferred quantities are lifecycle quantities, not traded volume. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0033</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Client” (open, narrowed 2026-09-20, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Variation margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
-- “Service” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Product” (open, answer proposed): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Margin and initial margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md)
-- “Eligible, mandatory, offered, covered” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Group” (open, answer proposed): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Client” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
+- “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Service” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Product” (decided 2026-12-01 (ontology lead; decision 34)): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md)
+- “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Margin and collateral](../margin-and-collateral/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Group” (decided 2026-12-01 (ontology lead; decision 34)): see [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Risk: client clearing, execution and CCP risk](../risk/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the open question “Revenue by client” narrowed. |
+| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the ambiguity “Revenue by client” narrowed. |
 | **2. Revenue split by order handling channel** — Yes: care, algorithm, DMA and sponsored access must be distinguishable. | Order Handling Channel added at P1 and made required context of Execution Revenue. |
 | **15. Revenue domain** — Revenue is a governance domain with its own owner, who answers the revenue questions. Collateral revenue is a sub-domain owned by the Collateral Manager. | Open questions 9 and 10 are assigned to the Revenue owner (collateral income part of 9 to the Collateral Manager); question 11 to the Collateral Manager with Risk. Defaults stay proposals until they answer. |
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **20. Late and penalty charges** — Fee Charge includes late and penalty charges arising from a missed cut-off or a settlement fail. | Fee Charge definition widened; no separate concept. |
 | **31. Concepts named in the sponsor question** — Identifier Scheme, Source Record, Activity Volume, Clearing Submission, Change Notice, Regulatory Obligation and Cash Collateral Interest were already promoted by decision 19, and Clearing Limit was already in the catalogue; nothing further is held for them. | No change. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |
+| **34. Ambiguity register** — The 38 open entries are decided with the arbitrated answers. Each answer names the candidate concepts for the ambiguous word and the context to ask for; it does not restate definitions. | Status "Decided 2026-12-01 (Ontology Lead; decision 34)"; answers rewritten; affected IDs updated (concepts added since the proposals cited, retired IDs removed or marked); register introduction updated. Parts named "Firm decision" or "Legal decision" stay open. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |

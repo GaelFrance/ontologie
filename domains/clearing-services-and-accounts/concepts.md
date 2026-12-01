@@ -25,7 +25,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *operated by* [Central Counterparty](#central-counterparty) — Exactly one CCP per clearing service (definitional); a CCP operates one or more services.
 - [Clearing Member](#clearing-member) *admitted to* Clearing Service — Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members).
 - [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) *within* Clearing Service — Mechanism and legal moment are rulebook facts per clearing service and date.
-- [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Product Family](../instruments-venues-and-calendars/concepts.md#product-family) *eligible in* Clearing Service — Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (the open question “Eligible, mandatory, offered, covered”).
+- [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Product Family](../instruments-venues-and-calendars/concepts.md#product-family) *eligible in* Clearing Service — Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (the ambiguity “Eligible, mandatory, offered, covered”).
 - [CCP Account](#ccp-account) *within* Clearing Service — Account types and their margining basis are defined per clearing service.
 - [CCP Risk Assessment](../risk/concepts.md#ccp-risk-assessment) *concerns* Clearing Service — Each clearing service the member uses or plans to use.
 - [Default Waterfall](../risk/concepts.md#default-waterfall) *applies to* Clearing Service
@@ -47,7 +47,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulatory Authorisation](../regulation-and-rule-changes/concepts.md#regulatory-authorisation) *can be limited to* Clearing Service
 - [CCP Report](../post-trade-operations/concepts.md#ccp-report) *is issued for* Clearing Service
 
-**Open questions on its meaning:** “Service” (open, answer proposed); “Eligible, mandatory, offered, covered” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Service” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0051 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -63,7 +63,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “non-clearing member” (Listed markets); “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
+**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
 
 **Note.** Membership is per clearing service. A non-clearing member is a venue member without this role. FCM is a US registration, not this role. [02, 03]
 
@@ -87,7 +87,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Indirect Client Account](#indirect-client-account) *is held in the name of* Clearing Member
 - [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) *is owed by the holder of* Clearing Member
 
-**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (open, answer proposed); “Executing broker, firm, entity” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 1 · Approved (interim) · reference LD-C0007 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -103,7 +103,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Broker](../parties-and-roles/concepts.md#broker)
 
-**Words people use:** “clearing broker” (Client clearing); “FCM” (US)
+**Words people use:** “clearing broker” (Client clearing)
 
 **Connected to:**
 
@@ -112,7 +112,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Receiving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member) *acts for* Clearing Broker
 - [Client Back-to-Back Trade](#client-back-to-back-trade) *has as one party* Clearing Broker
 
-**Open questions on its meaning:** “Brokerage paid” (open, answer proposed); “Clearing broker, clearing member, FCM” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 1 · Approved (interim) · reference LD-C0057 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -178,7 +178,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Position Reconciliation](../post-trade-operations/concepts.md#position-reconciliation) *is keyed by* CCP Account
 - [Settlement Account](../post-trade-operations/concepts.md#settlement-account) *settles obligations of* CCP Account
 
-**Open questions on its meaning:** “Account” (open, answer proposed); “Margin required” (open, answer proposed); “Position” (open, answer proposed); “Omnibus, house and client” (open, answer proposed); “Client clearing model” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0069 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -203,6 +203,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is held in the name of* [Clearing Member](#clearing-member)
 - *is opened within* [Clearing Service](#clearing-service)
 - *may contain* [CCP Position Account](#ccp-position-account)
+
+**Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0145 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -231,6 +233,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *contains when gross* [CCP Position Account](#ccp-position-account)
 - *is mapped from the clients internal accounts* [Account](../parties-and-roles/concepts.md#account)
 
+**Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0146 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Individually Segregated Client Account
@@ -254,6 +258,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is held in the name of* [Clearing Member](#clearing-member)
 - *is opened following* [Segregation Election](#segregation-election)
 - *holds collateral attributed to one client* [Collateral](../margin-and-collateral/concepts.md#collateral)
+
+**Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0147 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -279,6 +285,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is held in the name of* [Clearing Member](#clearing-member)
 - *results from an indirect clearing access arrangement* [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement)
+
+**Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0148 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -307,6 +315,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *receives given up trades designated by a give up reference* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - [Listed Position](#listed-position) *is recorded in* CCP Position Account
 
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0149 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Segregation Model
@@ -330,7 +340,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Segregation Election](#segregation-election) *selects one option of* Segregation Model
 - [Porting](#porting) *depends on the segregation applied to* Segregation Model
 
-**Open questions on its meaning:** “Account” (open, answer proposed); “Omnibus, house and client” (open, answer proposed); “Client clearing model” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0011 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -385,7 +395,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Margin Call Terms](../margin-and-collateral/concepts.md#margin-call-terms) *may be set in* Client Clearing Agreement
 - [Firm Cut-off](../post-trade-operations/concepts.md#firm-cut-off) *may be set in* Client Clearing Agreement
 
-**Open questions on its meaning:** “Client clearing model” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0056 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -414,6 +424,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *determines the kind of* [CCP Account](#ccp-account)
 - *is made per* [Clearing Service](#clearing-service)
 - *is made by* [Client](../parties-and-roles/concepts.md#client)
+
+**Open questions on its meaning:** “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0150 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -456,7 +468,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Position Valuation](../margin-and-collateral/concepts.md#position-valuation) *values* Position
 - [Position Limit](../regulation-and-rule-changes/concepts.md#position-limit) *applies to* Position — Positions aggregated by holder or controller across accounts and firms, as the rule states.
 
-**Open questions on its meaning:** “Position” (open, answer proposed); “Current, as of, as known at” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 1 · Approved (interim) · reference LD-C0026 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -484,6 +496,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is recorded in* [CCP Position Account](#ccp-position-account)
 - *is compared in position reconciliation* [Reconciliation](../post-trade-operations/concepts.md#reconciliation)
 
+**Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0151 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Cleared OTC Position
@@ -507,6 +521,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is made of* [CCP-facing Trade](#ccp-facing-trade)
 - *is recorded in* [CCP Account](#ccp-account)
 - *may be included in a margin portfolio* [Portfolio](../margin-and-collateral/concepts.md#portfolio)
+
+**Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0152 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -537,6 +553,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *makes up* [Position](#position)
 - [Cleared OTC Position](#cleared-otc-position) *is made of* CCP-facing Trade
 
+**Open questions on its meaning:** “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0143 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Back-to-Back Trade
@@ -563,6 +581,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *has as one party* [Clearing Broker](#clearing-broker)
 - *has as the other party* [Client](../parties-and-roles/concepts.md#client)
 - [Client Default](#client-default) *ends* Client Back-to-Back Trade
+
+**Open questions on its meaning:** “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0144 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -591,7 +611,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may give rise to a transfer fee* [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge)
 - *is not* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 
-**Open questions on its meaning:** “Give-up, transfer, porting” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0153 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -619,7 +639,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may use* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution)
 - *may start* [Porting](#porting)
 
-**Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0154 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -635,7 +655,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** outcome: ported, closed out, partly ported; leg: positions, collateral
 
-**Words people use:** “portability” (regulatory, the property of being portable); “transfer of client positions on default” (EMIR)
+**Words people use:** “transfer of client positions on default” (EMIR)
 
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, legal form of collateral; whether it actually succeeds is a Legal and CCP fact, never inferred from the account kind.
 
@@ -649,7 +669,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *moves as a separate leg* [Collateral](../margin-and-collateral/concepts.md#collateral)
 - *depends on the segregation applied to* [Segregation Model](#segregation-model)
 
-**Open questions on its meaning:** “Give-up, transfer, porting” (open, answer proposed); “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · added in review round 2 · Approved (interim) · reference LD-C0155 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -677,6 +697,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *receives positions by* [Porting](#porting)
 - *is named by* [Client](../parties-and-roles/concepts.md#client)
 - *is held per* [Clearing Service](#clearing-service)
+
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0156 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -728,6 +750,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies within* [CCP Account](#ccp-account)
 - *must be done before* [Cut-off](../post-trade-operations/concepts.md#cut-off)
 
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0158 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Default
@@ -755,7 +779,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *ends* [Client Back-to-Back Trade](#client-back-to-back-trade)
 - *may use* [Collateral](../margin-and-collateral/concepts.md#collateral)
 
-**Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0159 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
@@ -818,11 +842,15 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** porting unit: one account; one client; one omnibus group · outcome: portable; portable with conditions; not portable
 
+**Words people use:** “portability” (regulatory, the property of being portable)
+
 **Before using it, know:** Clearing service, account kind, segregation election, back-up member, date.
 
 **Connected to:**
 
 - *assesses* [Porting](#porting) — Whether porting could work; it does not decide that it will.
 - *names* [Back-up Clearing Member](#back-up-clearing-member) — Where a back-up clearing member is named.
+
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0263 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>

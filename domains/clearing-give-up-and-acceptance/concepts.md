@@ -28,6 +28,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Execution Agreement for Cleared Trades](#execution-agreement-for-cleared-trades) *is the otc counterpart of* Give-up Agreement
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *may set brokerage terms together with* Give-up Agreement
 
+**Open questions on its meaning:** “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0055 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
 ### Give-up / Take-up Process
@@ -62,7 +64,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) *is not* Give-up / Take-up Process
 - [Exception Case](../post-trade-operations/concepts.md#exception-case) *may concern* Give-up / Take-up Process
 
-**Open questions on its meaning:** “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Give-up, transfer, porting” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Process · added in review round 1 · Approved (interim) · reference LD-C0022 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -89,7 +91,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up Line](#give-up-line) *is answered by* Clearing Member Acceptance
 - [Receiving Clearing Member](#receiving-clearing-member) *decides* Clearing Member Acceptance
 
-**Open questions on its meaning:** “Cleared” (open, answer proposed); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (open, answer proposed); “Break, exception, reject, fail” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0053 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -117,6 +119,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may be applied automatically within* [Clearing Limit](#clearing-limit)
 - *is checked against* [Give-up Agreement](#give-up-agreement)
 
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0136 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
 ### Submission Acceptance
@@ -142,6 +146,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *answers* [Clearing Submission](#clearing-submission)
 - *applies* [Clearing Limit](#clearing-limit)
 - *precedes* [Clearing Acceptance](#clearing-acceptance)
+
+**Open questions on its meaning:** “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0137 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -221,6 +227,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is completed by* [Give-up Registration](#give-up-registration)
 - [Take-up](#take-up) *answers* Give-up Line
 
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Instruction · added in review round 2 · Approved (interim) · reference LD-C0131 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
 ### Give-up Registration
@@ -246,6 +254,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up after First Registration](#give-up-after-first-registration) *ends with* Give-up Registration
 - *records the quantity in* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *changes* [Position](../clearing-services-and-accounts/concepts.md#position)
+
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0139 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -275,7 +285,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Clearing Submission](#clearing-submission) *leads to* Clearing Acceptance
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Clearing Acceptance
 
-**Open questions on its meaning:** “Cleared” (open, answer proposed); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0023 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -301,7 +311,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *within* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Mechanism and legal moment are rulebook facts per clearing service and date.
 - [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade) *is created by* CCP Interposition
 
-**Open questions on its meaning:** “Cleared” (open, answer proposed); “Novation and acceptance” (open, answer proposed); “The trade (clearing tier)” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0054 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -324,7 +334,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *transforms* [Trade](../execution/concepts.md#trade) — Preserve predecessor and successor obligations/trades with directional lineage.
 - [CCP Interposition](#ccp-interposition) *effected through* Novation — Only when the mechanism is novation; open offer replaces no prior bilateral contract.
 
-**Open questions on its meaning:** “Cleared” (open, answer proposed); “Novation and acceptance” (open, answer proposed); “Give-up, transfer, porting” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Cleared” (decided 2026-12-01 (ontology lead; decision 34)); “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0024 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -351,6 +361,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *clears for* [Executing Broker](../execution/concepts.md#executing-broker)
 - *gives up in* [Give-up / Take-up Process](#give-up--take-up-process)
 - *holds the trade in until registration to the receiving member* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account) — Per quantity: the giving member keeps each quantity in its CCP account until the CCP records it in the receiving member's account; a take-up decision alone does not move it. Corrected 2026-11-09 (was until take-up).
+
+**Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0134 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -405,7 +417,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is applied in* [Submission Acceptance](#submission-acceptance)
 - [Position Limit](../regulation-and-rule-changes/concepts.md#position-limit) *is distinct from* Clearing Limit
 
-**Open questions on its meaning:** “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0138 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 
@@ -430,6 +442,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up after First Registration](#give-up-after-first-registration) *must finish before* Take-up Deadline
 - *applies to* [Give-up / Take-up Process](#give-up--take-up-process)
 - *is set against* [Business Calendar](../instruments-venues-and-calendars/concepts.md#business-calendar)
+
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0140 · accountable owner: the ETD Clearing product owner (may confirm or reopen)</sub>
 

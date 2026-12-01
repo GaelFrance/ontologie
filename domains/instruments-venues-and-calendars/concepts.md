@@ -27,7 +27,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Clearing Eligibility Schedule](#clearing-eligibility-schedule) *lists as eligible with trade term ranges otc* Product Family
 - [Regulated Product Class](../regulation-and-rule-changes/concepts.md#regulated-product-class) *is mapped to never equal to* Product Family
 
-**Open questions on its meaning:** “Product, instrument and OTC contract” (open, answer proposed); “Product” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0013 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -59,7 +59,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule) *applies to* Contract Specification
 - [Delivery Notice](../post-trade-operations/concepts.md#delivery-notice) *is governed by* Contract Specification
 
-**Open questions on its meaning:** “Product, instrument and OTC contract” (open, answer proposed); “Product” (open, answer proposed); “Eligible, mandatory, offered, covered” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0062 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -144,7 +144,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is held in* Instrument
 - [Expiry](../post-trade-operations/concepts.md#expiry) *ends* Instrument
 
-**Open questions on its meaning:** “Product, instrument and OTC contract” (open, answer proposed); “Product” (open, answer proposed); “OTC and listed” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0014 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -260,7 +260,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook) *governs* Trading Venue
 - [Equivalence Decision](../regulation-and-rule-changes/concepts.md#equivalence-decision) *can change the treatment of trades on* Trading Venue
 
-**Open questions on its meaning:** “OTC and listed” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0009 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -309,7 +309,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Management Reporting Basis](../fees-revenue-and-contribution/concepts.md#management-reporting-basis) *sets the date role of* Business Date
 - [Consultation](../regulation-and-rule-changes/concepts.md#consultation) *closes on a* Business Date
 
-**Open questions on its meaning:** “Business date” (open, answer proposed); “Dates of a rule change” (open, answer proposed); “Current, as of, as known at” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)); “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0015 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -335,7 +335,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Take-up Deadline](../clearing-give-up-and-acceptance/concepts.md#take-up-deadline) *is set against* Business Calendar
 - [Settlement Deadline](../post-trade-operations/concepts.md#settlement-deadline) *is read against* Business Calendar
 
-**Open questions on its meaning:** “Business date” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0066 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -364,6 +364,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *positions cut offs relative to* [Cut-off](../post-trade-operations/concepts.md#cut-off)
 - *is changed by hours extensions* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0102 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Processing Window
@@ -388,6 +390,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *dates* [CCP Report](../post-trade-operations/concepts.md#ccp-report)
 - *dates* [Margin Run](../margin-and-collateral/concepts.md#margin-run)
 - *dates* [Position](../clearing-services-and-accounts/concepts.md#position)
+
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0104 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -466,6 +470,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is listed in* [Clearing Eligibility Schedule](#clearing-eligibility-schedule)
 - [Settlement Price](#settlement-price) *may be published per series of* Clearing Contract
 
+**Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0100 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Clearing Eligibility Schedule
@@ -491,5 +497,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *lists as eligible with trade term ranges otc* [Product Family](#product-family)
 - *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
 - *is relied on by never equal to* [Service Offering](../service-offering-and-market-access/concepts.md#service-offering)
+
+**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0101 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>

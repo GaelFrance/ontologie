@@ -14,10 +14,10 @@
 - **Reference & Client Data:** Is the split between legal entity, contractual client and commercial group the one your client-data and sales teams use? Which account levels do you maintain (CCP account, internal client account, give-up reference as an identifier)?
 - **Legal:** Can one legal entity hold the client, executing broker, venue member, clearing member and clearing broker roles at the same time, and does each role say toward whom and under which agreement?
 - **Compliance:** Is client classification attached to the right party and role?
-- **Listed Execution product owner:** For one execution, executing broker, venue member, regulatory executing entity and giving clearing member can be four different parties (the open question “Executing broker, firm, entity”). Can your data tell them apart?
+- **Listed Execution product owner:** For one execution, executing broker, venue member, regulatory executing entity and giving clearing member can be four different parties (the ambiguity “Executing broker, firm, entity”). Can your data tell them apart?
 - **ETD and OTC Clearing product owners:** Can a non-clearing member, an indirect client, an affiliate cleared as a client or in the house account, and a sponsored participant each be expressed as a role within a clearing service, kept apart from the access arrangement that confers it?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -66,81 +66,100 @@
 | **[Agreement](../clearing-services-and-accounts/concepts.md#agreement)** | [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md) | Arrangement creating rights and obligations between identified parties, for example for a service, documented by one or more signed documents or by adherence to published rules (such as a CCP rulebook or a venue's rules), with an effective period. | |
 | **[Client Risk Group](../risk/concepts.md#client-risk-group)** | [Risk: client clearing, execution and CCP risk](../risk/review.md) | Group of clients that a provider's risk function treats as one for risk purposes over a stated period, because their credit is connected (for example a legal group, or a fund manager and the funds it manages); the risk function sets its membership, which need not follow the Commercial Group or the legal group. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Client (Open, narrowed 2026-09-20, answer proposed)
+### Exchange fees (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Separate contractual role, legal entity, commercial group and beneficial owner.
+**Distinction:** Separate service nature, economic beneficiary and collecting organisation; bundled bills need explicit decomposition.
 
-**Proposed answer:** Entity-level statuses attach to the Legal Entity, relationship-level statuses (such as MiFID client category) to the role assignment (Party Role); revenue rolls up from the contractual client of each service relationship to a Commercial Group. Regulatory texts use "client" differently: EMIR Art. 2(15) is a clearing relationship with a clearing member, the MiFID II client (Art. 4(1)(9)) is broader, and the US "customer" is the FCM relationship. Confidence high. [06, 05]
+**Answer:** Decompose bundled bills by service nature (trading, post-trade, market data, connectivity, membership) before aggregating. The creditor is the Market Operator under its Published Fee Schedule; the collecting party is a Fee Collector, often the CCP. A regulatory levy on the same bill (Regulatory Transaction Fee) is neither venue nor CCP fee. CCPs and clearing members publicly disclose prices and fees per service, including discounts and rebates (EMIR Art. 38(1), to verify once against the consolidated text). Firm decision: treatment of market data, connectivity and rebate netting. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0005</sub>
+
+### Client (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Separate contractual role, legal entity, commercial group and beneficial owner.
+
+**Answer:** "Client" resolves to the contractual Client role once the provider entity, service, regime and period are known; otherwise ask. It never resolves to a Legal Entity, a Commercial Group, an Economic Beneficiary or an Investment Manager. A client of a client is an Indirect Client. Relationship-level status is a Client Regulatory Category; entity-level status is a Counterparty Regulatory Status. Revenue rolls up to the Commercial Group; risk groups clients in a Client Risk Group. Regulatory texts differ: EMIR Art. 2(15), MiFID II Art. 4(1)(9), the US "customer" of an FCM. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0006</sub>
 
-### Account (Open, answer proposed)
+### Account (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Specify function, maintaining party, holder, beneficiary and account-to-account relationships.
+**Distinction:** Specify function, maintaining party, holder, beneficiary and account-to-account relationships.
 
-**Proposed answer:** Three levels: the CCP Account of each clearing service; the member's internal client account; execution-side and give-up references, which are identifiers rather than accounts. Levels are related only by an explicit, time-bounded mapping. Segregation regime and regulatory account statuses are separate, time-bounded dimensions. Confidence high. [02, 07, 06]
+**Answer:** Four levels: the CCP Account of a clearing service, with its CCP Position Accounts; the provider's Client Account; the Settlement Account for cash, delivery or collateral; and execution-side or give-up references, which are Account Identifiers, not accounts. Levels are related only by an explicit, time-bounded mapping, never by name. Ask the level, the maintaining party and the holder; the holder does not prove who bears the result. Segregation regime and regulatory statuses are separate, time-bounded dimensions. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0007</sub>
 
-### Position (Open, answer proposed)
+### Position (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
+**Distinction:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
 
-**Proposed answer:** Key: account (CCP or internal) × instrument × clearing service × side or net basis, as of a business date and cycle, with the asserting source (CCP statement or internal). House accounts are generally net; client omnibus accounts are net or gross by account type. CCP-reported and internal positions are two records of one position; a difference is a break. OTC positions are sets of open cleared trades measured by count, notional or risk sensitivity. Confidence high. Firm decision: default basis and source, or return both labelled. [02, 03, 07]
+**Answer:** "Position" is a Listed Position, held in a series of a Clearing Contract, or a Cleared OTC Position, measured by count or notional. Key: account (CCP Account, CCP Position Account CCP Position Account or Client Account Client Account) × instrument × clearing service × side or net basis, as of a clearing date (decision 10), with the asserting source. CCP-reported and internal positions are two records of one position; a difference is a Reconciliation Break. Sensitivities and exposures are measures of a position (Market Risk Measure, Risk Exposure), not the position. Firm decision: default basis and source, or return both labelled. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0013</sub>
 
-### Revenue by client (Open, narrowed 2026-09-20 and 2026-11-01, answer proposed)
+### Revenue by client (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Use the approved management perspective; specify client attribution, consolidation, internal eliminations, measurement period, reporting currency and any separately defined cost deductions.
+**Distinction:** Use the approved management perspective; specify client attribution, consolidation, internal eliminations, measurement period, reporting currency and any separately defined cost deductions.
 
-**Proposed answer:** Sponsor decision 2026-11-01: execution-only, clearing-only and execute-and-clear are all offered; give-up and give-in are both supported; revenue is attributed per service. Proposed: attribute to the contractual client of each service relationship, show the service mix, roll up to Commercial Group, flag intra-group clients for elimination; mandatory context is observing entity, management basis, period and currency. Open: cost perimeter for Contribution, pass-through and collateral income treatment. [05, 01, 04]
+**Answer:** Sponsor decision 2026-11-01: execution-only, clearing-only and execute-and-clear are all offered, give-up and give-in are both supported, revenue is attributed per Service Offering. Attribute to the contractual client of each service relationship, show the service mix, roll up to Commercial Group, and flag Intra-group Clients for elimination. Every answer states its Management Reporting Basis: observing entity, period, currency, pass-through presentation, bundled-fee split, Collateral Revenue. Contribution needs a Cost Perimeter, including any Attributed Capital Cost; none is approved yet. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0014</sub>
 
-### Clearing broker, clearing member, FCM (Open, answer proposed)
+### Clearing broker, clearing member, FCM (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Service role toward the client versus admission at a CCP versus a regulatory registration (FCM in the US).
+**Distinction:** Service role toward the client versus admission at a CCP versus a regulatory registration (FCM in the US).
 
-**Proposed answer:** Clearing Broker is the service role toward the client and may exist without membership of the clearing service; Clearing Member is admission at the CCP; FCM is a US regulatory registration held by a legal entity, recorded as a Regulatory Classification, and only a contextual alias. Confidence high. [02, 03, 05, 06, 08]
+**Answer:** Clearing Broker is the service role toward the client and may exist without membership of the clearing service. Clearing Member is admission at a CCP for a named clearing service, under a Membership Category read per CCP. FCM is a US Regulatory Authorisation held by a legal entity, and only a contextual alias of Clearing Broker. Never infer a role from an authorisation, or the reverse. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0019</sub>
 
-### Omnibus, house and client (Open, answer proposed)
+### Omnibus, house and client (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** EMIR omnibus (net or gross) versus US customer omnibus versus indirect omnibus versus internal pooled account; CCP account type versus economic relationship of affiliates.
+**Distinction:** EMIR omnibus (net or gross) versus US customer omnibus versus indirect omnibus versus internal pooled account; CCP account type versus economic relationship of affiliates.
 
-**Proposed answer:** EMIR omnibus and individual client segregation (Art. 39(2) and (3), to verify), US futures-customer omnibus, indirect-client omnibus account types (Delegated Regulations (EU) 2017/2154 and 2017/2155, to verify) and internal pooled accounts are different things; the CCP account type does not determine the economic relationship (affiliates may be cleared as clients or in the house account). Confidence high. [02, 04, 03]
+**Answer:** Ask CCP, clearing service, regime and account type. Candidates: House Account, Client Omnibus Account (Client Omnibus Account, net or gross), Individually Segregated Client Account, Indirect Client Account, and the provider's internal pooled Client Account, mapped by a “mapped to” link (EMIR Art. 39(2) and (3); Delegated Regulations (EU) 2017/2154 and 2017/2155). In the US, futures customer, foreign futures and cleared swaps customer accounts are different classes. The account type does not determine the economic relationship: affiliates may be cleared as clients or in the house account. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0028</sub>
 
-### Group (Open, answer proposed)
+### Group (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Regulatory consolidation group versus commercial group versus CCP affiliate versus legal parent in public entity-relationship data.
+**Distinction:** Regulatory consolidation group versus commercial group versus CCP affiliate versus legal parent in public entity-relationship data.
 
-**Proposed answer:** A regulatory consolidation group (used in some threshold calculations), a Commercial Group, a CCP's "affiliate" and a legal parent in public entity-relationship data are different; regulatory statuses never attach to a commercial group. Confidence high. [06, 05, 07]
+**Answer:** Ask the purpose (revenue, risk, regulatory threshold, CCP rule) and the source. Candidates: a Commercial Group for revenue; a Client Risk Group for risk; a legal parent, the Parent Entity role, on a stated basis (accounting or regulatory consolidation); a CCP's "affiliate" under its rules. Regulatory statuses never attach to a commercial group; an intragroup exemption is a classification of the counterparty pair (Regulatory Classification), not the Intra-group Client role. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0031</sub>
 
+### Default (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
+
+**Answer:** Ask who defaults toward whom, seen from which tier. A Client Default is declared by the clearing broker under the client clearing agreement; a client that clears for Indirect Clients can default toward them, and a clearing broker can default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting, close-out or auction, and use of the Default Waterfall, Default Fund Assessments and CCP Loss Allocation. A Sponsored Clearing Participant can be declared in default by the CCP under its rulebook (per CCP, to verify). CCP failure is CCP Recovery and Resolution. A Settlement Fail or an unmet Margin Call can lead to a default but is not one. "Default" can also mean a default value or setting. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0039</sub>
+
 Also touching this domain, answered elsewhere:
 
-- “Brokerage paid” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md)
-- “Eligible, mandatory, offered, covered” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Client clearing model” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Executing broker, firm, entity” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Listed derivatives execution](../execution/review.md)
+- “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Listed derivatives execution](../execution/review.md), [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Post-trade operations](../post-trade-operations/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Margin and collateral](../margin-and-collateral/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the open question “Revenue by client” narrowed. |
+| **1. Service mix** — The firm offers execution-only, clearing-only and full execute-and-clear. Both give-up (out) and give-in directions must be supported. Revenue is attributed per service. | Service Offering carries the service kind; Give-up / Take-up Process covers both directions; revenue is attributed per service to that service's contractual client. the ambiguity “Revenue by client” narrowed. |
 | **6. Meaning changes and clarifications from the expert review** — Accepted as Draft: Instrument narrowed to standardised specifications; give-up as attribution at or after CCP registration; Clearing Acceptance as the CCP side with member take-up separate; Collateral as a State (title transfer or security interest); Party Role as the role assignment; Product relabelled Product Family. | The changes stay in the catalogue as Draft. This accepts the direction of the changes, not a Reviewed or Approved status for the definitions. |
 | **15. Revenue domain** — Revenue is a governance domain with its own owner, who answers the revenue questions. Collateral revenue is a sub-domain owned by the Collateral Manager. | Open questions 9 and 10 are assigned to the Revenue owner (collateral income part of 9 to the Collateral Manager); question 11 to the Collateral Manager with Risk. Defaults stay proposals until they answer. |
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **28. Risk domain peer review** — All recommendations of the review are applied: eight concepts retired into values of the concepts they belong to, sixteen meaning changes with the recommended option, one new concept, clarifications, aliases, relationship corrections and questions for our firm. | The risk domain keeps 15 active concepts (14 kept, 1 new) and 8 deprecated rows whose IDs stay. Relationship corrections and new rows a “observed by” link to a “is distinct from” link; a “ends with” link now ends with Give-up Registration. |
+| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the ambiguity “Default” extended. |
 | **31. Backlog promoted** — Every backlog item not yet covered becomes a Draft concept: Membership Category, Client Relationship Lifecycle, Introducing Broker (promoted from a value of Authorised Representative), Execution Quality Assessment, Market Conduct Alert, Regulatory Report, Portfolio Compression, Client Funds Requirement, Portability Assessment, Attributed Capital Cost, Cashflow Schedule, Service Incident, Risk Appetite Statement, Intraday Risk Monitoring, Wrong-way Risk, Prudential Capital Requirement, CCP Recovery and Resolution, Market Risk Measure, Unaccepted Clearing Submission Exposure, Default Fund, Position Limit Exceedance and Post-trade Control Check. | New concepts with primary domain, required context, summary, values, alignment to verify and knowledge layer; relationships a “is held under” link to a “is distinct from” link. Clarifications: Unaccepted Give-up Exposure names the OTC counterpart; the alias "position limit breach" now resolves to Position Limit Exceedance. |
 | **32. Interim approval** — As arbiter while the domain owners are not named, the Ontology Lead approves for now every active concept as it stands on 2026-12-01, with its annotations (aliases, required context, summaries, values, knowledge layers) and the relationships that exist on that date. Deprecated concepts are not approved. | New status "Approved (interim)" in the governance guide; an Approval status section in the concept annotations lists the approved range, and the generated pages show each concept's status. Domain owners may confirm a concept or reopen it with a meaning change; a concept added or changed later is Draft until approved. |
+| **34. Ambiguity register** — The 38 open entries are decided with the arbitrated answers. Each answer names the candidate concepts for the ambiguous word and the context to ask for; it does not restate definitions. | Status "Decided 2026-12-01 (Ontology Lead; decision 34)"; answers rewritten; affected IDs updated (concepts added since the proposals cited, retired IDs removed or marked); register introduction updated. Parts named "Firm decision" or "Legal decision" stay open. |
+| **34. Corrections made by the review** — Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. |

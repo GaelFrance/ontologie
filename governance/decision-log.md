@@ -222,3 +222,14 @@ Evidence: Ontology Lead instruction in the project conversation, 2026-12-01 ("ch
 | Point | Decision | Consequence in the ontology | Affected IDs |
 |---|---|---|---|
 | 33. Type of Rule Change | Rule Change is a Process, as the level-2 review proposed (M11): it is followed from proposal to application with a lifecycle status and several dated roles, and Consultation, Rule Change Approval and Change Impact Assessment are steps in it. The single dated moments (adoption, approval, entry into force, application) stay date roles or the Rule Change Approval event. The objection that the steps would be counted twice does not hold: they are parts of the process, not a second copy of it. | Type column changed from Event to Process; definition, relationships and values unchanged. The concept stays Approved (interim) under decision 32, since the Ontology Lead decided the change. | LD-C0064 |
+
+## Ontology Lead decision — 2026-12-01 (ambiguity register)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("ok approve all 38"), on a review in which the eleven domain expert skills each gave a verdict on every open entry (Agree, Amend, Disagree or No view) and the differences were arbitrated under the ontology principles (minimum viable, concise, reuse existing concepts). No expert disagreed with the direction of any proposed answer; every entry needed an update because it predated decisions 28 to 33.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 34. Ambiguity register | The 38 open entries are decided with the arbitrated answers. Each answer names the candidate concepts for the ambiguous word and the context to ask for; it does not restate definitions. | Status "Decided 2026-12-01 (Ontology Lead; decision 34)"; answers rewritten; affected IDs updated (concepts added since the proposals cited, retired IDs removed or marked); register introduction updated. Parts named "Firm decision" or "Legal decision" stay open. | LD-A0001 to LD-A0009, LD-A0011 to LD-A0039 |
+| 34. Corrections made by the review | Exchange fees: the collecting party is a Fee Collector, not the creditor link. Cleared: the novation moment is set by each service's rulebook. Product and OTC contract: the CFI code classifies, the UPI identifies. Novation: the guarantee belongs to the agency model, not to a regime. FCM: a Regulatory Authorisation. Eligible: in the US the clearing obligation applies to the class; "eligible collateral" added. Client clearing model: Segregation Election and the CCP account kind. Break: a technology incident is a Service Incident. Limit: a clearing limit decides automatic acceptance. | In the answers of the entries concerned. | LD-A0005, LD-A0009, LD-A0016, LD-A0017, LD-A0019, LD-A0029, LD-A0030, LD-A0034, LD-A0037 |
+
+This decision approves no definition and changes none.

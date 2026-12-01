@@ -5,7 +5,7 @@ Canonical sources (never edited by this script):
   ontology/foundation.md            concept catalogue (all levels)
   ontology/concept-annotations.md   kinds, summaries, examples, aliases, notes, values, layers
   relationships/relationships.md    connections between concepts
-  governance/ambiguity-register.md  open questions on meaning, with proposed answers
+  governance/ambiguity-register.md  words with several meanings, with their answers
   governance/decision-log.md        decisions taken
   governance/review-domains.md      domains, owners, reviewers, questions per role
   domains/<page>/overview.md        hand-written introduction to each domain
@@ -259,7 +259,7 @@ class Ctx:
             return " (" + ", ".join(name_or_link(i) for i in ids) + ")"
         text = re.sub(r"\s*\((?:see )?(?:LD-C\d{4}(?:,\s*|\s+and\s+|\s*/\s*)?)+\)", paren, text)
         text = re.sub(CID, lambda m: name_or_link(m.group(0)), text)
-        text = re.sub(r"LD-A\d{4}", lambda m: f"the open question “{self.amb_term.get(m.group(0), m.group(0))}”", text)
+        text = re.sub(r"LD-A\d{4}", lambda m: f"the ambiguity “{self.amb_term.get(m.group(0), m.group(0))}”", text)
         # A relationship ID in brackets is a reference: drop it. A bare one is part of the
         # sentence ("linked by LD-R0080"): say which kind of link it is.
         text = re.sub(r"\s*\(LD-R\d{4}\)", "", text)
@@ -381,7 +381,7 @@ def render_readme(ctx, dom):
     if ov:
         out.append("| [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |")
     out.append(f"| [Concepts](concepts.md) | {len(dom['primary'])} concepts, each with a definition, an example and what not to confuse it with |")
-    out.append("| [Review sheet](review.md) | What each reviewer is asked, open questions on meaning, decisions already taken |")
+    out.append("| [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |")
     if n_q:
         out.append(f"| [Questions for our firm](company-questions.md) | {n_q} questions that capture how our firm works in this domain |")
     if (ROOT / "domains" / page / "questions-for-experts.xlsx").exists():
@@ -451,7 +451,7 @@ def render_review(ctx, dom):
     out += ["- **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and "
             "**worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. "
             "Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.",
-            "- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?",
+            "- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?",
             "- How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. "
             "Internal terms and system names go in your answers, never in the definitions.", "",
             "## 1. Concepts you approve", "", "| Concept | Definition | Your verdict |", "|---|---|---|"]
@@ -472,12 +472,13 @@ def render_review(ctx, dom):
     full = [a for a in ctx.d["amb"] if set(re.findall(CID, a.get("Affected IDs", ""))) & pset]
     brief = [a for a in ctx.d["amb"] if a not in full and set(re.findall(CID, a.get("Affected IDs", ""))) & allset]
     if full or brief:
-        out += ["", "## 3. Open questions on meaning", "",
-                "A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.", ""]
+        out += ["", "## 3. Words with several meanings", "",
+                "Each answer tells an AI agent which concepts a word can mean and what to ask. "
+                "An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.", ""]
         for a in full:
             out += [f"### {a['Term / issue']} ({a['Status']})", "",
-                    f"**To decide:** {ctx.human(a['Required distinction or decision'])}", "",
-                    f"**Proposed answer:** {ctx.human(ctx.d['answers'].get(a['ID'], '—'))}", "",
+                    f"**{'Distinction' if a['Status'].startswith('Decided') else 'To decide'}:** {ctx.human(a['Required distinction or decision'])}", "",
+                    f"**{'Answer' if a['Status'].startswith('Decided') else 'Proposed answer'}:** {ctx.human(ctx.d['answers'].get(a['ID'], '—'))}", "",
                     f"<sub>reference {a['ID']}</sub>", ""]
         if brief:
             out += ["Also touching this domain, answered elsewhere:", ""]
