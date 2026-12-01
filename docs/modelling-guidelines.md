@@ -61,7 +61,7 @@ Keep the registers machine-readable: one row per ID in the catalogue, no `|` ins
 
 ## Knowledge layers
 
-The ontology serves AI agents, so a concept earns its place only if it gives a distinct business meaning that an agent task needs. Each concept carries a knowledge layer in the [concept annotations](../ontology/concept-annotations.md#knowledge-layers), confirmed by its domain owner:
+The ontology serves AI agents. A concept earns its place when it gives a distinct business meaning within the scope; it is added as soon as it is identified, as Draft, and is not held in a backlog until an agent task needs it (decision 31, 2026-12-01). Knowledge layers, not a backlog, keep what an agent loads small. Each concept carries a knowledge layer in the [concept annotations](../ontology/concept-annotations.md#knowledge-layers), confirmed by its domain owner:
 
 | Layer | What it holds | How an agent uses it |
 |---|---|---|

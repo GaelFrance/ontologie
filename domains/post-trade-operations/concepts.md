@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Delivery Notice](#delivery-notice) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Payment Instruction](#payment-instruction) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Settlement Account](#settlement-account) · [Option Premium](#option-premium)
+**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Delivery Notice](#delivery-notice) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Payment Instruction](#payment-instruction) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Settlement Account](#settlement-account) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
 
 ### Lifecycle Event
 
@@ -16,7 +16,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Rule Change: a rule change alters the rules or schedules; a lifecycle event alters a trade, position or obligation.
 
-**Breaks down into:** [Execution](../execution/concepts.md#execution) (kind of), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) (kind of), [Novation](../clearing-give-up-and-acceptance/concepts.md#novation) (kind of), [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) (kind of), [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) (kind of), [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) (kind of), [Execution Correction](../execution/concepts.md#execution-correction) (kind of), [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) (kind of), [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) (kind of), [Position Adjustment](../clearing-services-and-accounts/concepts.md#position-adjustment) (kind of), [Client Default](../clearing-services-and-accounts/concepts.md#client-default) (kind of), [Expiry](#expiry) (kind of), [Exercise](#exercise) (kind of), [Assignment](#assignment) (kind of), [Final Settlement](#final-settlement) (kind of), [Trade Amendment](#trade-amendment) (kind of)
+**Breaks down into:** [Execution](../execution/concepts.md#execution) (kind of), [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) (kind of), [Novation](../clearing-give-up-and-acceptance/concepts.md#novation) (kind of), [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) (kind of), [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) (kind of), [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) (kind of), [Execution Correction](../execution/concepts.md#execution-correction) (kind of), [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) (kind of), [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) (kind of), [Position Adjustment](../clearing-services-and-accounts/concepts.md#position-adjustment) (kind of), [Client Default](../clearing-services-and-accounts/concepts.md#client-default) (kind of), [Expiry](#expiry) (kind of), [Exercise](#exercise) (kind of), [Assignment](#assignment) (kind of), [Final Settlement](#final-settlement) (kind of), [Trade Amendment](#trade-amendment) (kind of), [Portfolio Compression](../clearing-services-and-accounts/concepts.md#portfolio-compression) (kind of)
 
 **Note.** Carries occurrence time, effective time and recording time, plus business dates by role. Corrections and cancellations reference the original; nothing is deleted. Event kinds are a taxonomy facet. [07, 03]
 
@@ -313,6 +313,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the open question “Variation margin”).
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 - [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
+- [Cashflow Schedule](#cashflow-schedule) *gives rise to* Settlement Obligation — Once a cashflow is fixed.
 - [Average Price Residual](../execution/concepts.md#average-price-residual) *may give rise to a settlement obligation settled by a cash movement* Settlement Obligation
 - [Price Alignment Amount](../margin-and-collateral/concepts.md#price-alignment-amount) *gives rise to* Settlement Obligation
 - [Cash Collateral Interest](../margin-and-collateral/concepts.md#cash-collateral-interest) *gives rise to* Settlement Obligation
@@ -631,6 +632,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Service Incident](#service-incident) *causes* Exception Case — Exception cases are linked to the incident.
 - *handles* [Operational Exception](#operational-exception) — One case can handle several exceptions. Corrected 2026-11-09 (was part_of).
 - *may concern* [Reconciliation Break](#reconciliation-break)
 - *may concern* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
@@ -686,3 +688,46 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is owed on* [Trade](../execution/concepts.md#trade) — The option trade.
 
 <sub>Obligation · added in review round 2 · Draft · reference LD-C0226 · accountable owner: the ETD post-trade operations lead (not yet approved)</sub>
+
+### Cashflow Schedule
+
+*The dates and amounts a swap will pay over its life.*
+
+**Definition.** Schedule of the contractual cashflows of an OTC trade, derived from its economic terms and the conventions they reference: calculation periods, fixing or reset dates and the rates observed, payment dates adjusted under the named business calendars, and the fixed or floating amounts due on each date. It drives the coupon and payment events of the trade; for a cleared trade the CCP's schedule is the reference. Distinct from a Settlement Obligation, which is an amount due once a cashflow is fixed.
+
+**Example.** Client A's cleared interest rate swap at CCP Z fixes its floating rate each quarter and pays on the adjusted payment dates of its schedule.
+
+**Not to be confused with.** Settlement Obligation: one amount due on one date.
+
+**Words people use:** “payment schedule, coupon schedule” (OTC)
+
+**Before using it, know:** Trade, leg, calendars and conventions, as-of date, source (CCP or party).
+
+**Connected to:**
+
+- *is derived from* [Trade](../execution/concepts.md#trade) — Its economic terms and the conventions they reference; OTC trades only.
+- *gives rise to* [Settlement Obligation](#settlement-obligation) — Once a cashflow is fixed.
+
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Draft · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (not yet approved)</sub>
+
+### Service Incident
+
+*An outage or failure that causes many problems at once.*
+
+**Definition.** Event in which a service or process of the firm, a venue, a CCP or another provider is unavailable, degraded or wrong for a period (for example a feed outage, a late CCP report, a failed batch), affecting several business objects at once; it is recorded with its provider, start and end, scope and the exception cases it caused, which are linked to it rather than handled one by one. Distinct from an Exception Case, which is one situation someone must act on.
+
+**Example.** CCP Z's end-of-day report arrives three hours late, so every give-up and position check of that night is held under one incident.
+
+**Not to be confused with.** Exception Case: one item to act on; an incident groups many.
+
+**Values (draft list):** kind: unavailable; degraded; wrong output · provider: firm; venue; CCP; other
+
+**Words people use:** “outage, service incident” (Operations)
+
+**Before using it, know:** Provider, service, start and end, scope, business date.
+
+**Connected to:**
+
+- *causes* [Exception Case](#exception-case) — Exception cases are linked to the incident.
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (not yet approved)</sub>

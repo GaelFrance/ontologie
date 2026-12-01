@@ -44,7 +44,7 @@ glossary.md           every concept A to Z (generated)
 ontology/             the registers: foundation.md (catalogue, one row per concept)
                       and concept-annotations.md (aliases, summaries, context, values)
 relationships/        relationships.md: how concepts connect
-governance/           ambiguity register, review domains (owners, reviewers, backlog),
+governance/           ambiguity register, review domains (owners, reviewers, scope),
                       decision log, open questions, governance model proposal
 docs/                 architecture, scope and principles; modelling guidelines;
                       governance and contributing

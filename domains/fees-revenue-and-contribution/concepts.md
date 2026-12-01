@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Management Reporting Basis](#management-reporting-basis) · [Cost](#cost) · [Contribution](#contribution) · [Cost Perimeter](#cost-perimeter) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume)
+**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Management Reporting Basis](#management-reporting-basis) · [Cost](#cost) · [Contribution](#contribution) · [Cost Perimeter](#cost-perimeter) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume) · [Attributed Capital Cost](#attributed-capital-cost)
 
 ### Fee Charge
 
@@ -638,6 +638,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Attributed Capital Cost](#attributed-capital-cost) *may be included in* Cost Perimeter — When contribution is stated after capital.
 - *selects categories of* [Cost](#cost)
 - *is versioned with* [Management Reporting Basis](#management-reporting-basis)
 
@@ -690,3 +691,22 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *counts* [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance)
 
 <sub>Measure · added in review round 1 · Draft · reference LD-C0186 · accountable owner: the Revenue domain owner (not yet approved)</sub>
+
+### Attributed Capital Cost
+
+*The cost of the capital an activity ties up, charged to the client or service that causes it.*
+
+**Definition.** Cost, for a period, of the capital an observing entity must hold for an activity under prudential rules, attributed to a target (client relationship, commercial group, service offering, clearing service) on an approved attribution basis and at a stated cost of capital; a cost perimeter may include it, with funding and shared costs, when contribution is stated after capital. No formula, rate or default basis is approved.
+
+**Example.** Last quarter's contribution of Client A's clearing at CCP Z, stated after the cost of the capital held for that exposure.
+
+**Not to be confused with.** Prudential Capital Requirement: the capital amount; this is its cost over a period.
+
+**Before using it, know:** Observing entity, target, period, currency, attribution basis, cost of capital, cost perimeter.
+
+**Connected to:**
+
+- *may be included in* [Cost Perimeter](#cost-perimeter) — When contribution is stated after capital.
+- *is the cost of* [Prudential Capital Requirement](../risk/concepts.md#prudential-capital-requirement) — Over a period, at a stated cost of capital.
+
+<sub>Measure · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0264 · accountable owner: the Revenue domain owner (not yet approved)</sub>

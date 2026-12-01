@@ -7,7 +7,7 @@ Every question the business asks starts with "who": who is the client, who execu
 | Read | What you will find |
 |---|---|
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
-| [Concepts](concepts.md) | 25 concepts, each with a definition, an example and what not to confuse it with |
+| [Concepts](concepts.md) | 28 concepts, each with a definition, an example and what not to confuse it with |
 | [Review sheet](review.md) | What each reviewer is asked, open questions on meaning, decisions already taken |
 | [Questions for our firm](company-questions.md) | 17 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
@@ -39,11 +39,14 @@ Every question the business asks starts with "who": who is the client, who execu
   - **[Sponsored Clearing Participant](concepts.md#sponsored-clearing-participant)** — A client that becomes a direct participant at a CCP with a clearing member as its sponsor.
   - **[Market Operator](concepts.md#market-operator)** — The company that runs a trading venue.
   - **[Settlement or Custody Agent](concepts.md#settlement-or-custody-agent)** — The bank, custodian or triparty agent a party uses to pay, deliver or hold collateral.
+  - **[Introducing Broker](concepts.md#introducing-broker)** — A firm that brings clients' orders to a broker without executing or clearing them itself.
 - **[Commercial Group](concepts.md#commercial-group)** — The set of clients a provider treats as one relationship for sales, pricing and revenue.
 - **[Account](concepts.md#account)** — A place in someone's books where a holder's trades, positions, cash or charges are recorded for a stated purpose.
   - **[Client Account](concepts.md#client-account)** — The account a broker keeps in its own books for one client.
   - **[Account Identifier](concepts.md#account-identifier)** — A code that points to an account, unique only in the books of whoever issued it.
 - **[Client Regulatory Category](concepts.md#client-regulatory-category)** — How a provider has categorised a client under conduct rules, for example professional client or eligible counterparty.
 - **[Counterparty Regulatory Status](concepts.md#counterparty-regulatory-status)** — The regulatory status a company has in its own right, which decides rules such as whether it must clear.
+- **[Membership Category](concepts.md#membership-category)** — The kind of membership a venue or CCP grants, which says what business the member may do.
+- **[Client Relationship Lifecycle](concepts.md#client-relationship-lifecycle)** — How a client relationship is opened, reviewed, restricted and closed.
 
 Also relevant here, owned by another domain: [Executing Broker](../execution/concepts.md#executing-broker), [Trading Venue Member](../execution/concepts.md#trading-venue-member), [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member), [Clearing Broker](../clearing-services-and-accounts/concepts.md#clearing-broker), [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty), [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement), [Agreement](../clearing-services-and-accounts/concepts.md#agreement), [Client Risk Group](../risk/concepts.md#client-risk-group).

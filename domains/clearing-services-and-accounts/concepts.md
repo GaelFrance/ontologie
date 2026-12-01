@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Clearing Service](#clearing-service) · [Clearing Member](#clearing-member) · [Clearing Broker](#clearing-broker) · [Central Counterparty](#central-counterparty) · [CCP Account](#ccp-account) · [House Account](#house-account) · [Client Omnibus Account](#client-omnibus-account) · [Individually Segregated Client Account](#individually-segregated-client-account) · [Indirect Client Account](#indirect-client-account) · [CCP Position Account](#ccp-position-account) · [Segregation Model](#segregation-model) · [Agreement](#agreement) · [Client Clearing Agreement](#client-clearing-agreement) · [Segregation Election](#segregation-election) · [Position](#position) · [Listed Position](#listed-position) · [Cleared OTC Position](#cleared-otc-position) · [CCP-facing Trade](#ccp-facing-trade) · [Client Back-to-Back Trade](#client-back-to-back-trade) · [Position Transfer](#position-transfer) · [Clearing Member Default](#clearing-member-default) · [Porting](#porting) · [Back-up Clearing Member](#back-up-clearing-member) · [Sponsoring Clearing Member](#sponsoring-clearing-member) · [Position Adjustment](#position-adjustment) · [Client Default](#client-default)
+**Contents:** [Clearing Service](#clearing-service) · [Clearing Member](#clearing-member) · [Clearing Broker](#clearing-broker) · [Central Counterparty](#central-counterparty) · [CCP Account](#ccp-account) · [House Account](#house-account) · [Client Omnibus Account](#client-omnibus-account) · [Individually Segregated Client Account](#individually-segregated-client-account) · [Indirect Client Account](#indirect-client-account) · [CCP Position Account](#ccp-position-account) · [Segregation Model](#segregation-model) · [Agreement](#agreement) · [Client Clearing Agreement](#client-clearing-agreement) · [Segregation Election](#segregation-election) · [Position](#position) · [Listed Position](#listed-position) · [Cleared OTC Position](#cleared-otc-position) · [CCP-facing Trade](#ccp-facing-trade) · [Client Back-to-Back Trade](#client-back-to-back-trade) · [Position Transfer](#position-transfer) · [Clearing Member Default](#clearing-member-default) · [Porting](#porting) · [Back-up Clearing Member](#back-up-clearing-member) · [Sponsoring Clearing Member](#sponsoring-clearing-member) · [Position Adjustment](#position-adjustment) · [Client Default](#client-default) · [Portfolio Compression](#portfolio-compression) · [Client Funds Requirement](#client-funds-requirement) · [Portability Assessment](#portability-assessment)
 
 ### Clearing Service
 
@@ -63,7 +63,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Words people use:** “non-clearing member” (Listed markets)
+**Words people use:** “non-clearing member” (Listed markets); “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
 
 **Note.** Membership is per clearing service. A non-clearing member is a venue member without this role. FCM is a US registration, not this role. [02, 03]
 
@@ -77,6 +77,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Account](#ccp-account) *held in name of* Clearing Member — The clearing member in whose name the CCP opens the account.
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *observed by* Clearing Member — Per clearing service.
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *is owed by the holder of* Clearing Member — A non-defaulting clearing member of the clearing service. Corrected 2026-11 (was is_owed_by), aligned with a “is owed by the holder of” link.
+- *is held under* [Membership Category](../parties-and-roles/concepts.md#membership-category) — Per clearing service; a trading venue member holds a trading category of the venue's rules.
 - [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *clears through a general* Clearing Member
 - [Non-Clearing Member Arrangement](../service-offering-and-market-access/concepts.md#non-clearing-member-arrangement) *is intermediated by the general clearing member role of* Clearing Member
 - [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) *is intermediated by the sponsoring* Clearing Member
@@ -434,6 +435,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *recorded in* [Account](../parties-and-roles/concepts.md#account) — Recording does not assert beneficial ownership.
 - *included in* [Portfolio](../margin-and-collateral/concepts.md#portfolio) — Membership is purpose-specific and time-bound.
+- [Market Risk Measure](../risk/concepts.md#market-risk-measure) *is measured on* Position — The firm's own positions only.
 - [Client Account](../parties-and-roles/concepts.md#client-account) *records* Position
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *results in positions in its legs* Position
 - [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) *changes the terms of positions in* Position
@@ -526,6 +528,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Portfolio Compression](#portfolio-compression) *terminates or replaces* CCP-facing Trade — Each terminated and new CCP-facing trade is linked to the run.
 - [Executed Trade](../execution/concepts.md#executed-trade) *is succeeded by* CCP-facing Trade
 - *is created by* [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition)
 - *is recorded in* [CCP Account](#ccp-account)
@@ -639,6 +642,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - Default Management Auction (retired) *is distinct from* Porting — Kept for ID stability: Default Management Auction is deprecated (decision 28); auction and porting are now separate step values of Clearing Member Default.
+- [Portability Assessment](#portability-assessment) *assesses* Porting — Whether porting could work; it does not decide that it will.
 - *follows* [Clearing Member Default](#clearing-member-default) — Level-2 structure (2026-11 domain review). Corrected 2026-11 (was step_in).
 - *transfers to* [Back-up Clearing Member](#back-up-clearing-member)
 - *moves the content of* [CCP Account](#ccp-account)
@@ -669,6 +673,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Portability Assessment](#portability-assessment) *names* Back-up Clearing Member — Where a back-up clearing member is named.
 - *receives positions by* [Porting](#porting)
 - *is named by* [Client](../parties-and-roles/concepts.md#client)
 - *is held per* [Clearing Service](#clearing-service)
@@ -753,3 +758,71 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 2 · Draft · reference LD-C0159 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (not yet approved)</sub>
+
+### Portfolio Compression
+
+*A run that cancels offsetting cleared trades to cut their number and size, leaving the risk about the same.*
+
+**Definition.** Lifecycle event, run by a central counterparty or a compression service under the clearing service's rules, that reduces the number or gross notional of a participant's cleared trades without changing its net market risk beyond stated tolerances, by terminating trades and, where needed, replacing them with new ones; each terminated and new trade is linked to the run. Closing long against short in one listed position account is a Position Adjustment, not compression.
+
+**Example.** CCP Z's monthly run terminates fifty of Clearing Broker Y's offsetting swaps for Client A and replaces them with three new ones.
+
+**Not to be confused with.** Position Adjustment: a listed close-out of long against short in one account.
+
+**Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
+
+**Values (draft list):** run by: CCP; compression service · kind: multilateral; bilateral
+
+**Words people use:** “trade compression, compression run” (OTC clearing)
+
+**Before using it, know:** Clearing service, run, participant and accounts, tolerances, effective date.
+
+**Connected to:**
+
+- *terminates or replaces* [CCP-facing Trade](#ccp-facing-trade) — Each terminated and new CCP-facing trade is linked to the run.
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0261 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (not yet approved)</sub>
+
+### Client Funds Requirement
+
+*What a broker must keep set aside for its clients under client money rules.*
+
+**Definition.** Amount that a clearing broker must hold for its clients at a stated time under a regime's client asset or customer funds rules (for example US segregated and secured amounts per customer account class, UK client money), set by the regime's own method and compared with what is held to give an excess or a deficiency; any of the broker's own funds added as a buffer (residual interest) are stated separately. Distinct from Margin Requirement, which a margin provider owes, and from Collateral.
+
+**Example.** Clearing Broker Y's daily computation shows it holds more than required in its US futures customer accounts, part of it its own funds as a buffer.
+
+**Not to be confused with.** Margin Requirement: what a client must post, not what the broker must keep aside.
+
+**Values (draft list):** account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency
+
+**Words people use:** “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
+
+**Before using it, know:** Regime, account class, legal entity, as-of time, currency.
+
+**Connected to:**
+
+- *is set by* [Regulatory Regime](../regulation-and-rule-changes/concepts.md#regulatory-regime) — The regime's client asset or customer funds rules.
+- *is distinct from* [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement) — Kept aside for clients versus owed by a margin provider.
+
+<sub>Measure · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0262 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (not yet approved)</sub>
+
+### Portability Assessment
+
+*A check of whether a client's positions could be moved to another member if its member failed.*
+
+**Definition.** Process by which a clearing member, a client or a back-up clearing member assesses, for an identified clearing service, account kind and segregation election, whether the client's positions and collateral could be ported after a clearing member default: the legal enforceability of the transfer, the readiness of a back-up clearing member, the porting unit (one account, one client, one omnibus group) and the time the rules allow; it records its outcome and date. It does not decide whether porting will succeed.
+
+**Example.** Client A, cleared in an omnibus account at CCP Z, asks Clearing Broker Y whether a back-up member is named and how its positions would be ported.
+
+**Not to be confused with.** Porting: the transfer itself after a default.
+
+**Values (draft list):** porting unit: one account; one client; one omnibus group · outcome: portable; portable with conditions; not portable
+
+**Before using it, know:** Clearing service, account kind, segregation election, back-up member, date.
+
+**Connected to:**
+
+- *assesses* [Porting](#porting) — Whether porting could work; it does not decide that it will.
+- *names* [Back-up Clearing Member](#back-up-clearing-member) — Where a back-up clearing member is named.
+
+<sub>Process · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0263 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (not yet approved)</sub>

@@ -481,7 +481,7 @@ def render_review(ctx, dom):
         out.append("")
     if content.get("Not yet in the catalogue") not in EMPTY:
         out += ["## 5. Not yet in the catalogue", "",
-                "These items are in the backlog. **Does a decision you need now depend on one of them?**", ""]
+                "These items are outside the current scope by a decision; they are not a backlog waiting for an agent need (decision 31).", ""]
         out += [f"- {b.strip()}" for b in content["Not yet in the catalogue"].split(";")]
         out.append("")
     return "\n".join(out)

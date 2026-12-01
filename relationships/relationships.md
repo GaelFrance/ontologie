@@ -34,7 +34,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0026 | LD-C0007 | admitted_to | LD-C0051 | Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members). |
 | LD-R0027 | LD-C0053 | decided_by | LD-C0007 | Record outcome (accepted, partially accepted, rejected), quantity and time. |
 | LD-R0028 | LD-C0053 | concerns | LD-C0018 | Or an allocated quantity of it; designation of a member is not its acceptance (LD-R0011). |
-| LD-R0029 | LD-C0053 | part_of | LD-C0022 | In listed give-up workflows; in OTC clearing it answers a clearing submission (backlog). Precedes or coincides with CCP acceptance; the order is stated per clearing service. |
+| LD-R0029 | LD-C0053 | part_of | LD-C0022 | In listed give-up workflows; in OTC clearing it answers a Clearing Submission (LD-C0141). Precedes or coincides with CCP acceptance; the order is stated per clearing service. |
 | LD-R0030 | LD-C0054 | concerns | LD-C0018 | Interposition creates the CCP-facing trades; under novation the predecessor is extinguished (LD-R0014). |
 | LD-R0031 | LD-C0054 | evidenced_by | LD-C0023 | Order and timing are set per clearing service; under open offer interposition can precede the acceptance message. |
 | LD-R0032 | LD-C0054 | effected_through | LD-C0024 | Only when the mechanism is novation; open offer replaces no prior bilateral contract. |
@@ -146,6 +146,42 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0665 | LD-C0253 | is_distinct_from | LD-C0073 | A risk grouping set by the risk function versus a commercial grouping. |
 | LD-R0666 | LD-C0254 | arises_from | LD-C0028 | For example a CCP margin call settled before the matching client receipt. |
 | LD-R0667 | LD-C0254 | is_distinct_from | LD-C0236 | A liquidity need versus a possible loss; an unpaid client amount becomes client clearing exposure only if it may not be paid. |
+| LD-R0668 | LD-C0007 | is_held_under | LD-C0255 | Per clearing service; a trading venue member holds a trading category of the venue's rules. |
+| LD-R0669 | LD-C0255 | is_defined_in | LD-C0194 | Read with the venue or clearing service whose rules define it. |
+| LD-R0670 | LD-C0256 | concerns | LD-C0004 | One provider and one client, per service. |
+| LD-R0671 | LD-C0237 | is_a_step_of | LD-C0256 | At admission, at periodic review and on trigger events. |
+| LD-R0672 | LD-C0257 | transmits_orders_to | LD-C0006 / LD-C0057 | Without executing or clearing them itself. |
+| LD-R0673 | LD-C0257 | is_distinct_from | LD-C0078 | An introducer acts toward the broker; a representative instructs for the client. |
+| LD-R0674 | LD-C0258 | reviews | LD-C0017 | Over a period, against the execution policy. |
+| LD-R0675 | LD-C0259 | concerns | LD-C0016 / LD-C0017 | The orders and executions the surveillance review flagged. |
+| LD-R0676 | LD-C0259 | may_lead_to | LD-C0260 | A suspicious order report to the authority, where the outcome is to report. |
+| LD-R0677 | LD-C0260 | is_produced_by_the_holder_of | LD-C0204 | Or by its delegate. |
+| LD-R0678 | LD-C0260 | fulfils | LD-C0190 | The reporting obligation of the regime. |
+| LD-R0679 | LD-C0261 | terminates_or_replaces | LD-C0143 | Each terminated and new CCP-facing trade is linked to the run. |
+| LD-R0680 | LD-C0262 | is_set_by | LD-C0067 | The regime's client asset or customer funds rules. |
+| LD-R0681 | LD-C0262 | is_distinct_from | LD-C0043 | Kept aside for clients versus owed by a margin provider. |
+| LD-R0682 | LD-C0263 | assesses | LD-C0155 | Whether porting could work; it does not decide that it will. |
+| LD-R0683 | LD-C0263 | names | LD-C0156 | Where a back-up clearing member is named. |
+| LD-R0684 | LD-C0264 | may_be_included_in | LD-C0189 | When contribution is stated after capital. |
+| LD-R0685 | LD-C0264 | is_the_cost_of | LD-C0270 | Over a period, at a stated cost of capital. |
+| LD-R0686 | LD-C0265 | is_derived_from | LD-C0018 | Its economic terms and the conventions they reference; OTC trades only. |
+| LD-R0687 | LD-C0265 | gives_rise_to | LD-C0028 | Once a cashflow is fixed. |
+| LD-R0688 | LD-C0266 | causes | LD-C0209 | Exception cases are linked to the incident. |
+| LD-R0689 | LD-C0232 | is_derived_from | LD-C0267 | Limits are set within the appetite. |
+| LD-R0690 | LD-C0268 | measures | LD-C0231 / LD-C0233 | During the business day, with the as-of time stated. |
+| LD-R0691 | LD-C0269 | qualifies | LD-C0231 | Not a separate amount. |
+| LD-R0692 | LD-C0270 | is_held_for | LD-C0246 / LD-C0231 | Under the prudential regime of the entity. |
+| LD-R0693 | LD-C0271 | follows | LD-C0252 | When loss allocation is used up or cannot work. |
+| LD-R0694 | LD-C0271 | may_be_led_by | LD-C0203 | As resolution authority. |
+| LD-R0695 | LD-C0272 | is_measured_on | LD-C0026 | The firm's own positions only. |
+| LD-R0696 | LD-C0273 | arises_from | LD-C0141 | Until acceptance, resubmission or termination. |
+| LD-R0697 | LD-C0273 | is_distinct_from | LD-C0245 | OTC submission versus listed give-up. |
+| LD-R0698 | LD-C0172 | is_part_of | LD-C0274 | One member's share of the pool. |
+| LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | As the non-defaulting members' layer. |
+| LD-R0700 | LD-C0275 | passes_a_level_of | LD-C0229 | The level kind decides whether it is a breach. |
+| LD-R0701 | LD-C0275 | is_distinct_from | LD-C0234 | A regulator's or venue's limit versus a firm's own. |
+| LD-R0702 | LD-C0276 | checks | LD-C0017 / LD-C0018 | After execution; it cannot stop the order. |
+| LD-R0703 | LD-C0276 | is_distinct_from | LD-C0119 | After versus before execution. |
 
 Collateral is linked to margin through Collateral Arrangement (LD-R0068), its asset (LD-R0069), its account (LD-R0070) and the requirement it covers (LD-R0071). The obligations an arrangement secures are stated in the arrangement; a standalone general Obligation concept is still not defined, so no relation targets one. Do not invent an unresolved target concept ID.
 

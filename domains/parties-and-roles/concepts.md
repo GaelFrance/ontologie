@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Party](#party) · [Legal Entity](#legal-entity) · [Branch](#branch) · [Natural Person](#natural-person) · [Investment Fund](#investment-fund) · [Party Role](#party-role) · [Client](#client) · [Indirect Client](#indirect-client) · [Intra-group Client](#intra-group-client) · [Non-Clearing Member](#non-clearing-member) · [Broker](#broker) · [Authorised Representative](#authorised-representative) · [Investment Manager](#investment-manager) · [Economic Beneficiary](#economic-beneficiary) · [Parent Entity](#parent-entity) · [Contracting Entity](#contracting-entity) · [Sponsored Clearing Participant](#sponsored-clearing-participant) · [Market Operator](#market-operator) · [Settlement or Custody Agent](#settlement-or-custody-agent) · [Commercial Group](#commercial-group) · [Account](#account) · [Client Account](#client-account) · [Account Identifier](#account-identifier) · [Client Regulatory Category](#client-regulatory-category) · [Counterparty Regulatory Status](#counterparty-regulatory-status)
+**Contents:** [Party](#party) · [Legal Entity](#legal-entity) · [Branch](#branch) · [Natural Person](#natural-person) · [Investment Fund](#investment-fund) · [Party Role](#party-role) · [Client](#client) · [Indirect Client](#indirect-client) · [Intra-group Client](#intra-group-client) · [Non-Clearing Member](#non-clearing-member) · [Broker](#broker) · [Authorised Representative](#authorised-representative) · [Investment Manager](#investment-manager) · [Economic Beneficiary](#economic-beneficiary) · [Parent Entity](#parent-entity) · [Contracting Entity](#contracting-entity) · [Sponsored Clearing Participant](#sponsored-clearing-participant) · [Market Operator](#market-operator) · [Settlement or Custody Agent](#settlement-or-custody-agent) · [Introducing Broker](#introducing-broker) · [Commercial Group](#commercial-group) · [Account](#account) · [Client Account](#client-account) · [Account Identifier](#account-identifier) · [Client Regulatory Category](#client-regulatory-category) · [Counterparty Regulatory Status](#counterparty-regulatory-status) · [Membership Category](#membership-category) · [Client Relationship Lifecycle](#client-relationship-lifecycle)
 
 ### Party
 
@@ -140,7 +140,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Market Access Arrangement: the arrangement is the set of agreements that grants a role; the role is the function held.
 
-**Breaks down into:** [Client](#client) (kind of), [Broker](#broker) (kind of), [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) (kind of), [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty) (kind of), [Trading Venue Member](../execution/concepts.md#trading-venue-member) (kind of), [Authorised Representative](#authorised-representative) (kind of), [Economic Beneficiary](#economic-beneficiary) (kind of), [Parent Entity](#parent-entity) (kind of), [Contracting Entity](#contracting-entity) (kind of), [Sponsored Clearing Participant](#sponsored-clearing-participant) (kind of), [Market Operator](#market-operator) (kind of), [Settlement or Custody Agent](#settlement-or-custody-agent) (kind of), [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) (kind of), [Receiving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member) (kind of), [Back-up Clearing Member](../clearing-services-and-accounts/concepts.md#back-up-clearing-member) (kind of), [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) (kind of), [Margin Provider](../margin-and-collateral/concepts.md#margin-provider) (kind of), [Margin Taker](../margin-and-collateral/concepts.md#margin-taker) (kind of), [Fee Collector](../fees-revenue-and-contribution/concepts.md#fee-collector) (kind of), [Regulatory Authority](../regulation-and-rule-changes/concepts.md#regulatory-authority) (kind of), [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) (kind of)
+**Breaks down into:** [Client](#client) (kind of), [Broker](#broker) (kind of), [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) (kind of), [Central Counterparty](../clearing-services-and-accounts/concepts.md#central-counterparty) (kind of), [Trading Venue Member](../execution/concepts.md#trading-venue-member) (kind of), [Authorised Representative](#authorised-representative) (kind of), [Economic Beneficiary](#economic-beneficiary) (kind of), [Parent Entity](#parent-entity) (kind of), [Contracting Entity](#contracting-entity) (kind of), [Sponsored Clearing Participant](#sponsored-clearing-participant) (kind of), [Market Operator](#market-operator) (kind of), [Settlement or Custody Agent](#settlement-or-custody-agent) (kind of), [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) (kind of), [Receiving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member) (kind of), [Back-up Clearing Member](../clearing-services-and-accounts/concepts.md#back-up-clearing-member) (kind of), [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) (kind of), [Margin Provider](../margin-and-collateral/concepts.md#margin-provider) (kind of), [Margin Taker](../margin-and-collateral/concepts.md#margin-taker) (kind of), [Fee Collector](../fees-revenue-and-contribution/concepts.md#fee-collector) (kind of), [Regulatory Authority](../regulation-and-rule-changes/concepts.md#regulatory-authority) (kind of), [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) (kind of), [Introducing Broker](#introducing-broker) (kind of)
 
 **Note.** Read as the role assignment (party-in-role); there is no separate role-assignment concept. Regulatory relationship statuses attach here. Alignment to verify: FIBO party-in-role pattern, CDM party role. [08, 06]
 
@@ -181,6 +181,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *submits* [Order](../execution/concepts.md#order) — Distinguish contractual client, representative and technical sender.
 - [Client Clearing Exposure](../risk/concepts.md#client-clearing-exposure) *concerns* Client — Or a group of clients defined for risk purposes, which need not be the Commercial Group.
 - [Client Risk Group](../risk/concepts.md#client-risk-group) *groups* Client — The clients the risk function treats as one, over a stated period.
+- [Client Relationship Lifecycle](#client-relationship-lifecycle) *concerns* Client — One provider and one client, per service.
 - [Natural Person](#natural-person) *can hold the role of* Client
 - [Investment Fund](#investment-fund) *usually holds the role of* Client
 - [Authorised Representative](#authorised-representative) *acts for* Client
@@ -312,7 +313,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Investment Manager](#investment-manager) (kind of)
 
-**Values (draft list):** investment manager; authorised trader; introducing broker or introducer (transmits orders); other agent under power of attorney
+**Values (draft list):** investment manager; authorised trader; other agent under power of attorney
 
 **Words people use:** “authorised person” (any); “instructing party” (any); “order originator” (execution usage, ambiguous)
 
@@ -320,6 +321,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Introducing Broker](#introducing-broker) *is distinct from* Authorised Representative — An introducer acts toward the broker; a representative instructs for the client.
 - [Natural Person](#natural-person) *can hold the role of* Authorised Representative
 - *acts for* [Client](#client)
 - *sends* [Order](../execution/concepts.md#order)
@@ -496,6 +498,31 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Role · added in review round 2 · Draft · reference LD-C0092 · accountable owner: the Reference & Client Data (not yet approved)</sub>
 
+### Introducing Broker
+
+*A firm that brings clients' orders to a broker without executing or clearing them itself.*
+
+**Definition.** Role of a party that solicits or accepts a client's orders for listed derivatives and transmits them to an executing or clearing broker, without holding the client's funds or clearing the trades itself; it may be paid a share of the fees the client pays. In the US it is also a regulatory registration of the legal entity, which is recorded separately. Distinct from the Authorised Representative, which instructs on the client's behalf, and from the Executing Broker, which is answerable for execution.
+
+**Example.** Introducer I passes Client A's orders to Executing Broker X and receives part of the fees Client A pays X.
+
+**Not to be confused with.** Authorised Representative: acts for the client; an introducing broker acts toward the broker.
+
+**Kind of:** [Party Role](#party-role)
+
+**Values (draft list):** remuneration: fee share; fixed fee; none
+
+**Words people use:** “introducing broker, IB, introducer” (Listed derivatives)
+
+**Before using it, know:** Party, broker it introduces to, clients introduced, regime where registered, remuneration basis.
+
+**Connected to:**
+
+- *transmits orders to* [Executing Broker](../execution/concepts.md#executing-broker), [Clearing Broker](../clearing-services-and-accounts/concepts.md#clearing-broker) — Without executing or clearing them itself.
+- *is distinct from* [Authorised Representative](#authorised-representative) — An introducer acts toward the broker; a representative instructs for the client.
+
+<sub>Role · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0257 · accountable owner: the Reference & Client Data (not yet approved)</sub>
+
 ### Commercial Group
 
 *The set of clients a provider treats as one relationship for sales, pricing and revenue.*
@@ -653,3 +680,49 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is defined under* [Regulatory Regime](../regulation-and-rule-changes/concepts.md#regulatory-regime)
 
 <sub>State · added in review round 2 · Draft · reference LD-C0089 · accountable owner: the Reference & Client Data (not yet approved)</sub>
+
+### Membership Category
+
+*The kind of membership a venue or CCP grants, which says what business the member may do.*
+
+**Definition.** Category of admission defined in the rules of a trading venue or clearing service (for example general clearing member, direct or individual clearing member, trading member, non-clearing member, sponsored participant) that states what business its holder may do (own account, affiliates, clients, non-clearing members) and the requirements it must meet. Versioned with the rules that define it; the same name can carry a different scope at another venue or CCP, so a category is always read with its venue or clearing service.
+
+**Example.** Clearing Broker Y is a general clearing member of CCP Z, so it may clear for clients and for non-clearing members; Bank B is a direct clearing member and clears only its own and its affiliates' trades.
+
+**Not to be confused with.** Clearing Member: the role a party holds; the category is the rule-defined class of that role.
+
+**Values (draft list):** clearing scope: own account; affiliates; clients; non-clearing members · kind: trading; clearing; sponsored
+
+**Words people use:** “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks)
+
+**Before using it, know:** Venue or clearing service, rule version, effective date.
+
+**Connected to:**
+
+- [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member) *is held under* Membership Category — Per clearing service; a trading venue member holds a trading category of the venue's rules.
+- *is defined in* [Rulebook](../regulation-and-rule-changes/concepts.md#rulebook) — Read with the venue or clearing service whose rules define it.
+
+<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0255 · accountable owner: the Reference & Client Data (not yet approved)</sub>
+
+### Client Relationship Lifecycle
+
+*How a client relationship is opened, reviewed, restricted and closed.*
+
+**Definition.** Process by which a provider admits a party as a client for one or more services, reviews the relationship periodically or on a trigger event, restricts it (for example close-only, reduced services, suspended access) and ends it, each step dated and approved and stating the service entitlements it grants or removes. Admission checks (client identification, regulatory classification, credit assessment, signed agreements) are steps of it recorded in their own concepts. Distinct from Access Onboarding, by which the firm itself joins a venue or clearing service.
+
+**Example.** Clearing Broker Y admits Client A for listed clearing at CCP Z, reviews it yearly, puts it on close-only after a rating downgrade, then ends the relationship.
+
+**Not to be confused with.** Client Credit Assessment: one step of the lifecycle, done by the risk function.
+
+**Values (draft list):** step: admission; periodic review; event-driven review; restriction; reinstatement; exit · restriction: close-only; reduced services; suspended access
+
+**Words people use:** “client onboarding, client review, client offboarding” (Provider and client)
+
+**Before using it, know:** Provider, client, services concerned, step, effective date.
+
+**Connected to:**
+
+- *concerns* [Client](#client) — One provider and one client, per service.
+- [Client Credit Assessment](../risk/concepts.md#client-credit-assessment) *is a step of* Client Relationship Lifecycle — At admission, at periodic review and on trigger events.
+
+<sub>Process · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0256 · accountable owner: the Reference & Client Data (not yet approved)</sub>

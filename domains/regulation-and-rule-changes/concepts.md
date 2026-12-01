@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Regulatory Regime](#regulatory-regime) · [Rule Provision](#rule-provision) · [Rulebook](#rulebook) · [Regulatory Relief](#regulatory-relief) · [Equivalence Decision](#equivalence-decision) · [Regulatory Obligation](#regulatory-obligation) · [Clearing Obligation](#clearing-obligation) · [Phase-in Step](#phase-in-step) · [Regulated Product Class](#regulated-product-class) · [Rule Change](#rule-change) · [Consultation](#consultation) · [Rule Change Approval](#rule-change-approval) · [Change Impact Assessment](#change-impact-assessment) · [Regulatory Interpretation](#regulatory-interpretation) · [Regulatory Classification](#regulatory-classification) · [Regulatory Authorisation](#regulatory-authorisation) · [Change Notice](#change-notice) · [Regulatory Authority](#regulatory-authority) · [Regulatory Reporting Role](#regulatory-reporting-role) · [Position Limit](#position-limit)
+**Contents:** [Regulatory Regime](#regulatory-regime) · [Rule Provision](#rule-provision) · [Rulebook](#rulebook) · [Regulatory Relief](#regulatory-relief) · [Equivalence Decision](#equivalence-decision) · [Regulatory Obligation](#regulatory-obligation) · [Clearing Obligation](#clearing-obligation) · [Phase-in Step](#phase-in-step) · [Regulated Product Class](#regulated-product-class) · [Rule Change](#rule-change) · [Consultation](#consultation) · [Rule Change Approval](#rule-change-approval) · [Change Impact Assessment](#change-impact-assessment) · [Regulatory Interpretation](#regulatory-interpretation) · [Regulatory Classification](#regulatory-classification) · [Regulatory Authorisation](#regulatory-authorisation) · [Change Notice](#change-notice) · [Regulatory Authority](#regulatory-authority) · [Regulatory Reporting Role](#regulatory-reporting-role) · [Position Limit](#position-limit) · [Regulatory Report](#regulatory-report) · [Position Limit Exceedance](#position-limit-exceedance)
 
 ### Regulatory Regime
 
@@ -21,6 +21,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Regulatory Classification](#regulatory-classification) *under* Regulatory Regime — Record regime, asset class where relevant, basis, effective period and evidence; valid time and record time both kept.
+- [Client Funds Requirement](../clearing-services-and-accounts/concepts.md#client-funds-requirement) *is set by* Regulatory Regime — The regime's client asset or customer funds rules.
 - [Branch](../parties-and-roles/concepts.md#branch) *may bring the business under a further* Regulatory Regime
 - [Client Regulatory Category](../parties-and-roles/concepts.md#client-regulatory-category) *is defined under* Regulatory Regime
 - [Counterparty Regulatory Status](../parties-and-roles/concepts.md#counterparty-regulatory-status) *is defined under* Regulatory Regime
@@ -86,6 +87,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Default Waterfall](../risk/concepts.md#default-waterfall) *is defined by* Rulebook — The clearing service's rulebook; a change is a Rule Change.
+- [Membership Category](../parties-and-roles/concepts.md#membership-category) *is defined in* Rulebook — Read with the venue or clearing service whose rules define it.
 - [Market Operator](../parties-and-roles/concepts.md#market-operator) *issues* Rulebook
 - *is issued by* [Party](../parties-and-roles/concepts.md#party)
 - *governs* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
@@ -168,6 +170,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Regulatory Report](#regulatory-report) *fulfils* Regulatory Obligation — The reporting obligation of the regime.
 - [Access Requirement](../service-offering-and-market-access/concepts.md#access-requirement) *may implement* Regulatory Obligation
 - *is defined in one or more* [Rule Provision](#rule-provision)
 - *applies to holders of* [Regulatory Classification](#regulatory-classification)
@@ -497,6 +500,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [CCP Recovery and Resolution](../risk/concepts.md#ccp-recovery-and-resolution) *may be led by* Regulatory Authority — As resolution authority.
 - [Regulatory Transaction Fee](../fees-revenue-and-contribution/concepts.md#regulatory-transaction-fee) *is owed to including a self regulatory organisation* Regulatory Authority
 - [Regulatory Relief](#regulatory-relief) *is issued by* Regulatory Authority
 - *adopts or supervises* [Regulatory Regime](#regulatory-regime)
@@ -524,6 +528,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Regulatory Report](#regulatory-report) *is produced by the holder of* Regulatory Reporting Role — Or by its delegate.
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
 - *is held on* [Execution](../execution/concepts.md#execution)
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
@@ -549,6 +554,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Risk Limit](../risk/concepts.md#risk-limit) *is distinct from* Position Limit — A firm decision versus a regulator's or venue's rule.
+- [Position Limit Exceedance](#position-limit-exceedance) *passes a level of* Position Limit — The level kind decides whether it is a breach.
 - *set by* [Rule Provision](#rule-provision) — A regulator's or a venue's rule.
 - *applies to* [Position](../clearing-services-and-accounts/concepts.md#position) — Positions aggregated by holder or controller across accounts and firms, as the rule states.
 - *is distinct from* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
@@ -556,3 +562,50 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Limit” (open, answer proposed) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Draft · reference LD-C0229 · accountable owner: the Regulatory Affairs (not yet approved)</sub>
+
+### Regulatory Report
+
+*A report a regulator requires, from submission to acceptance or correction.*
+
+**Definition.** Report that a regime requires on an identified execution, trade, position or party (for example a transaction report, a derivatives trade report, a position report, a large-trader report, a suspicious order report), produced by or for the party holding the Regulatory Reporting Role for that report type and submitted to an authority or a trade repository; it is followed through submission, feedback (accepted or rejected), correction and cancellation, and each version refers to the one it corrects. Where reporting is delegated, the delegating party stays responsible unless the regime says otherwise.
+
+**Example.** Clearing Broker Y reports Client A's cleared future to a trade repository for Client A under delegated reporting; the repository rejects one field and Y resubmits a corrected version.
+
+**Not to be confused with.** Regulatory Reporting Role: who must report; the report is what is sent.
+
+**Values (draft list):** status: submitted; accepted; rejected; corrected; cancelled · delegation: none; delegated to a broker; delegated to a third party
+
+**Words people use:** “STOR, suspicious transaction and order report” (EU and UK)
+
+**Before using it, know:** Regime, report type, reporting party and any delegate, subject (execution, trade, position or party), version, submission date.
+
+**Connected to:**
+
+- [Market Conduct Alert](../execution/concepts.md#market-conduct-alert) *may lead to* Regulatory Report — A suspicious order report to the authority, where the outcome is to report.
+- *is produced by the holder of* [Regulatory Reporting Role](#regulatory-reporting-role) — Or by its delegate.
+- *fulfils* [Regulatory Obligation](#regulatory-obligation) — The reporting obligation of the regime.
+
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0260 · accountable owner: the Regulatory Affairs (not yet approved)</sub>
+
+### Position Limit Exceedance
+
+*A holder's positions pass a regulator's or venue's position level.*
+
+**Definition.** Event in which the positions held or controlled by a person or group pass a level of a Position Limit, recorded with the limit and its level kind, the contract, the amount and time, and the response the rule requires (reduce the position, provide information, report). Passing an accountability or reportable level is not a breach of the rule. Distinct from a Limit Breach of a Risk Limit set by the firm.
+
+**Example.** Fund F's spot-month position in a commodity future at Exchange X passes the limit; the venue requires it to reduce the position by the close.
+
+**Not to be confused with.** Limit Breach: a firm's own limit exceeded.
+
+**Values (draft list):** level kind: limit; accountability level; reportable level · response: reduce position; provide information; report
+
+**Words people use:** “position limit breach, position limit excess” (regulator or venue limits)
+
+**Before using it, know:** Position Limit and level kind, holder or group, contract, date and time, response.
+
+**Connected to:**
+
+- *passes a level of* [Position Limit](#position-limit) — The level kind decides whether it is a breach.
+- *is distinct from* [Limit Breach](../risk/concepts.md#limit-breach) — A regulator's or venue's limit versus a firm's own.
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0275 · accountable owner: the Regulatory Affairs (not yet approved)</sub>

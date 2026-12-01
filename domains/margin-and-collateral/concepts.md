@@ -18,6 +18,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Margin Parameter Set](#margin-parameter-set) (part of), [Client Margin Uplift](#client-margin-uplift) (part of)
 
+**Words people use:** “VaR, value at risk” (Firm's own positions)
+
 **Connected to:**
 
 - [Margin Requirement](#margin-requirement) *determined under* Margin Methodology — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
@@ -104,6 +106,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *determined under* [Margin Methodology](#margin-methodology) — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
 - [Collateral](#collateral) *covers* Margin Requirement — Same provider-taker pair, account, as-of time and currency basis; the difference is the excess or shortfall.
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *is distinct from* Margin Requirement
+- [Client Funds Requirement](../clearing-services-and-accounts/concepts.md#client-funds-requirement) *is distinct from* Margin Requirement — Kept aside for clients versus owed by a margin provider.
 - [Margin Run](#margin-run) *determines* Margin Requirement — A margin run states margin requirements as of its run time. Corrected 2026-11-09 (was step_in: a run is not a step of a measure).
 - [Margin Portfolio](#margin-portfolio) *is the scope of* Margin Requirement
 - [Margin Provider](#margin-provider) *owes* Margin Requirement
@@ -617,7 +620,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** required contribution; contribution held; replenishment after use
 
-**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US)
+**Words people use:** “guarantee fund contribution” (contextual, some CCPs); “clearing fund contribution” (contextual, US); “default fund, guarantee fund, clearing fund” (CCP)
 
 **Before using it, know:** Clearing service, clearing member, recalibration date, currency.
 
@@ -625,6 +628,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *includes* Default Fund Contribution — In all cases, since it can be used for another member's default.
 - *is used in* [Default Waterfall](../risk/concepts.md#default-waterfall) — The defaulter's own contribution, then the non-defaulters' mutualised layer. Corrected 2026-11 (was part_of).
+- *is part of* [Default Fund](../risk/concepts.md#default-fund) — One member's share of the pool.
 - [Clearing Member Default](../clearing-services-and-accounts/concepts.md#clearing-member-default) *may use* Default Fund Contribution
 - *is owed by the holder of* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
 - *may be paid by* [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member)

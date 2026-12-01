@@ -18,6 +18,7 @@
 - **[Allocation Instruction](domains/execution/concepts.md#allocation-instruction)** — The client's instruction saying which accounts, and which clearing brokers, should receive which part of the executed quantity. *(Listed derivatives execution)*
 - **[Allocation Line](domains/execution/concepts.md#allocation-line)** — One row of a split: so many lots, at this price, to this account. *(Listed derivatives execution)*
 - **[Assignment](domains/post-trade-operations/concepts.md#assignment)** — The CCP and then the clearing broker deciding which short option holders must honour an exercise. *(Post-trade operations)*
+- **[Attributed Capital Cost](domains/fees-revenue-and-contribution/concepts.md#attributed-capital-cost)** — The cost of the capital an activity ties up, charged to the client or service that causes it. *(Fees, revenue and contribution)*
 - **[Authorised Representative](domains/parties-and-roles/concepts.md#authorised-representative)** — Someone allowed to instruct the broker on a client's behalf. *(Parties, roles, clients and accounts)*
 - **[Average Price Group](domains/execution/concepts.md#average-price-group)** — A set of fills combined so that the client gets one average price, calculated either by a venue or CCP facility or by the broker. *(Listed derivatives execution)*
 - **[Average Price Residual](domains/execution/concepts.md#average-price-residual)** — The small leftover amount created when an average price is rounded. *(Listed derivatives execution)*
@@ -36,6 +37,7 @@
 
 - **[Cash Collateral Interest](domains/margin-and-collateral/concepts.md#cash-collateral-interest)** — Interest paid or charged on cash given as margin. *(Margin and collateral)*
 - **[Cash Movement](domains/post-trade-operations/concepts.md#cash-movement)** — Money that actually moved from one account to another, with the evidence that says so. *(Post-trade operations)*
+- **[Cashflow Schedule](domains/post-trade-operations/concepts.md#cashflow-schedule)** — The dates and amounts a swap will pay over its life. *(Post-trade operations)*
 - **[CCP Account](domains/clearing-services-and-accounts/concepts.md#ccp-account)** — An account that a CCP opens in one clearing service, for a member's own business or for its clients, where the CCP records positions and attributes margin and collateral. *(Clearing: services, accounts and client clearing)*
 - **CCP Dedicated Own Resources** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Default Waterfall: a CCP's dedicated own resources (skin in the game) are now the layer value "CCP dedicated own resources: junior layer; second layer, as the rules or regime place it" of the waterfall.
 - **[CCP Exposure](domains/risk/concepts.md#ccp-exposure)** — What we could lose toward a CCP if it failed or used our resources after another member's default. *(Risk: client clearing, execution and CCP risk)*
@@ -43,6 +45,7 @@
 - **[CCP Interposition](domains/clearing-give-up-and-acceptance/concepts.md#ccp-interposition)** — The legal moment when the CCP becomes the buyer to every seller and the seller to every buyer for a trade; this is what 'cleared' really means. *(Clearing: give-up and acceptance)*
 - **[CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)** — How a CCP passes on losses once its prefunded resources are used. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP Position Account](domains/clearing-services-and-accounts/concepts.md#ccp-position-account)** — A sub-account at the CCP where positions are kept apart inside a larger account. *(Clearing: services, accounts and client clearing)*
+- **[CCP Recovery and Resolution](domains/risk/concepts.md#ccp-recovery-and-resolution)** — What happens when a CCP itself is failing. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP Report](domains/post-trade-operations/concepts.md#ccp-report)** — The daily (or intraday) statement a CCP sends a clearing member about its trades, positions, margin and payments. *(Post-trade operations)*
 - **[CCP Risk Assessment](domains/risk/concepts.md#ccp-risk-assessment)** — Our review of a CCP before and while we are a member. *(Risk: client clearing, execution and CCP risk)*
 - **[CCP-facing Trade](domains/clearing-services-and-accounts/concepts.md#ccp-facing-trade)** — The cleared trade that a member holds with the CCP after clearing, in its house account or in a client account. *(Clearing: services, accounts and client clearing)*
@@ -74,11 +77,13 @@
 - **Client Default Management** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Client Default: the steps a clearing broker takes after a client default (stop new business, hedge, close out, terminate, transfer, apply collateral and credit support, set off, return excess, claim shortfall) are now step values of Client Default.
 - **[Client Execution](domains/execution/concepts.md#client-execution)** — A fill as the broker reports it to the client. *(Listed derivatives execution)*
 - **[Client Execution Fee](domains/fees-revenue-and-contribution/concepts.md#client-execution-fee)** — What a client pays its broker for executing its orders. *(Fees, revenue and contribution)*
+- **[Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement)** — What a broker must keep set aside for its clients under client money rules. *(Clearing: services, accounts and client clearing)*
 - **[Client Margin Uplift](domains/margin-and-collateral/concepts.md#client-margin-uplift)** — The extra margin a clearing broker asks from a client on top of what the CCP requires. *(Margin and collateral)*
 - **[Client Omnibus Account](domains/clearing-services-and-accounts/concepts.md#client-omnibus-account)** — One CCP account shared by several clients of a clearing member, kept apart from the member's own business. *(Clearing: services, accounts and client clearing)*
 - **[Client Order](domains/execution/concepts.md#client-order)** — The order as the client gave it to the broker, before the broker splits or routes it. *(Listed derivatives execution)*
 - **[Client Pricing Terms](domains/fees-revenue-and-contribution/concepts.md#client-pricing-terms)** — The prices a broker has agreed with one client for its services. *(Fees, revenue and contribution)*
 - **[Client Regulatory Category](domains/parties-and-roles/concepts.md#client-regulatory-category)** — How a provider has categorised a client under conduct rules, for example professional client or eligible counterparty. *(Parties, roles, clients and accounts)*
+- **[Client Relationship Lifecycle](domains/parties-and-roles/concepts.md#client-relationship-lifecycle)** — How a client relationship is opened, reviewed, restricted and closed. *(Parties, roles, clients and accounts)*
 - **[Client Risk Group](domains/risk/concepts.md#client-risk-group)** — The clients our risk function treats as one for risk, because their credit is connected. *(Risk: client clearing, execution and CCP risk)*
 - **Client Risk Rating** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Client Credit Assessment: the client risk rating is now the recorded outcome of the assessment, "client risk rating (internal, time-bounded)"; it is never an external credit rating and not a Regulatory Classification.
 - **[Client Statement](domains/post-trade-operations/concepts.md#client-statement)** — The daily or monthly report a broker sends a client on its accounts. *(Post-trade operations)*
@@ -106,6 +111,7 @@
 
 ## D
 
+- **[Default Fund](domains/risk/concepts.md#default-fund)** — The pool of members' money a CCP uses to absorb a member's default. *(Risk: client clearing, execution and CCP risk)*
 - **[Default Fund Assessment](domains/risk/concepts.md#default-fund-assessment)** — A further payment a CCP can demand from surviving members after the default fund is used. *(Risk: client clearing, execution and CCP risk)*
 - **[Default Fund Contribution](domains/margin-and-collateral/concepts.md#default-fund-contribution)** — A clearing member's share of the CCP's shared pool for covering another member's default. *(Margin and collateral)*
 - **Default Management Auction** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Clearing Member Default: the auction is now the step value "auction (with any juniorisation of poor bidders)" of the CCP's handling of a clearing member default; rulebook details (mandatory bidding, client bidding) are in the risk-expert skill.
@@ -128,6 +134,7 @@
 - **[Execution Agreement for Cleared Trades](domains/clearing-give-up-and-acceptance/concepts.md#execution-agreement-for-cleared-trades)** — The OTC agreement that says what happens to a swap meant for clearing if the clearing broker or CCP refuses it. *(Clearing: give-up and acceptance)*
 - **[Execution Correction](domains/execution/concepts.md#execution-correction)** — A later fix or cancellation of a fill, recorded as a new event that points back to the original. *(Listed derivatives execution)*
 - **Execution Error** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Execution Correction and Error Position: an execution error is now the cause value "execution error, with responsible party" on both.
+- **[Execution Quality Assessment](domains/execution/concepts.md#execution-quality-assessment)** — The periodic review of how well client orders were executed. *(Listed derivatives execution)*
 - **[Execution Revenue](domains/fees-revenue-and-contribution/concepts.md#execution-revenue)** — What the business earns from executing orders, per client and per handling channel. *(Fees, revenue and contribution)*
 - **[Exercise](domains/post-trade-operations/concepts.md#exercise)** — The option holder using its right to buy or sell, on instruction or automatically at expiry. *(Post-trade operations)*
 - **[Exercise Instruction](domains/post-trade-operations/concepts.md#exercise-instruction)** — The holder's order to exercise an option, or to override what would happen automatically at expiry. *(Post-trade operations)*
@@ -172,6 +179,8 @@
 - **[Initial Margin Requirement](domains/margin-and-collateral/concepts.md#initial-margin-requirement)** — Margin held to cover the loss of closing out a defaulter's positions over a few days. *(Margin and collateral)*
 - **[Instrument](domains/instruments-venues-and-calendars/concepts.md#instrument)** — One specific thing you can buy or sell that is the same for everybody: for listed derivatives, a series such as the March future or the June 100 call. *(Instruments, venues and calendars)*
 - **[Intra-group Client](domains/parties-and-roles/concepts.md#intra-group-client)** — A client that belongs to the same ownership group as the provider. *(Parties, roles, clients and accounts)*
+- **[Intraday Risk Monitoring](domains/risk/concepts.md#intraday-risk-monitoring)** — Watching risk during the day rather than only overnight. *(Risk: client clearing, execution and CCP risk)*
+- **[Introducing Broker](domains/parties-and-roles/concepts.md#introducing-broker)** — A firm that brings clients' orders to a broker without executing or clearing them itself. *(Parties, roles, clients and accounts)*
 - **[Investment Fund](domains/parties-and-roles/concepts.md#investment-fund)** — A pool of investors' money run by a manager, which trades and clears derivatives in its own name. *(Parties, roles, clients and accounts)*
 - **[Investment Manager](domains/parties-and-roles/concepts.md#investment-manager)** — The firm that runs funds' money and trades for them. *(Parties, roles, clients and accounts)*
 
@@ -204,7 +213,10 @@
 - **[Margin Run](domains/margin-and-collateral/concepts.md#margin-run)** — One calculation of margin at a point in time, which produces the requirement figures. *(Margin and collateral)*
 - **[Margin Taker](domains/margin-and-collateral/concepts.md#margin-taker)** — The party that requires margin and calls for it. *(Margin and collateral)*
 - **[Market Access Arrangement](domains/service-offering-and-market-access/concepts.md#market-access-arrangement)** — The route by which someone gets into one venue or one clearing house: as a member, through another member, as a client, or under a sponsored model, with its status and dates. *(Service offering and market access)*
+- **[Market Conduct Alert](domains/execution/concepts.md#market-conduct-alert)** — A surveillance warning that some orders or trades may be abusive, to be investigated. *(Listed derivatives execution)*
 - **[Market Operator](domains/parties-and-roles/concepts.md#market-operator)** — The company that runs a trading venue. *(Parties, roles, clients and accounts)*
+- **[Market Risk Measure](domains/risk/concepts.md#market-risk-measure)** — How much the firm could lose on its own positions if prices move. *(Risk: client clearing, execution and CCP risk)*
+- **[Membership Category](domains/parties-and-roles/concepts.md#membership-category)** — The kind of membership a venue or CCP grants, which says what business the member may do. *(Parties, roles, clients and accounts)*
 
 ## N
 
@@ -232,19 +244,24 @@
 - **[Pass-through Charge](domains/fees-revenue-and-contribution/concepts.md#pass-through-charge)** — A third-party fee that the broker recharges to its client. *(Fees, revenue and contribution)*
 - **[Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)** — The order given to a bank or system to make a payment. *(Post-trade operations)*
 - **[Phase-in Step](domains/regulation-and-rule-changes/concepts.md#phase-in-step)** — One of the dates at which a new rule starts to apply to one group of firms or products. *(Regulation and rule changes)*
+- **[Portability Assessment](domains/clearing-services-and-accounts/concepts.md#portability-assessment)** — A check of whether a client's positions could be moved to another member if its member failed. *(Clearing: services, accounts and client clearing)*
 - **[Portfolio](domains/margin-and-collateral/concepts.md#portfolio)** — A named group of positions or other items gathered for a purpose. *(Margin and collateral)*
+- **[Portfolio Compression](domains/clearing-services-and-accounts/concepts.md#portfolio-compression)** — A run that cancels offsetting cleared trades to cut their number and size, leaving the risk about the same. *(Clearing: services, accounts and client clearing)*
 - **[Porting](domains/clearing-services-and-accounts/concepts.md#porting)** — Moving clients' positions and collateral from a failed clearing member to a back-up member, or closing them out if that fails. *(Clearing: services, accounts and client clearing)*
 - **[Position](domains/clearing-services-and-accounts/concepts.md#position)** — What is open in an account on a given day: how many contracts are held long and short, or which cleared swaps are still running. *(Clearing: services, accounts and client clearing)*
 - **[Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)** — A permitted correction or close-out of a position at the CCP that does not involve a new trade. *(Clearing: services, accounts and client clearing)*
 - **[Position Limit](domains/regulation-and-rule-changes/concepts.md#position-limit)** — A cap, set by a regulator or a venue, on how many contracts one holder may hold, or a level above which it is watched or reported. *(Regulation and rule changes)*
+- **[Position Limit Exceedance](domains/regulation-and-rule-changes/concepts.md#position-limit-exceedance)** — A holder's positions pass a regulator's or venue's position level. *(Regulation and rule changes)*
 - **[Position Reconciliation](domains/post-trade-operations/concepts.md#position-reconciliation)** — Checking that the positions in our books match the CCP's (or the client's) for each account and series on a clearing date. *(Post-trade operations)*
 - **[Position Transfer](domains/clearing-services-and-accounts/concepts.md#position-transfer)** — Moving open positions from one CCP account to another on request, for example when a client changes clearing broker. *(Clearing: services, accounts and client clearing)*
 - **[Position Valuation](domains/margin-and-collateral/concepts.md#position-valuation)** — What a position is worth at a point in time, and who valued it with which price. *(Margin and collateral)*
+- **[Post-trade Control Check](domains/execution/concepts.md#post-trade-control-check)** — A check on trades after they are done, which can raise an alert but not stop them. *(Listed derivatives execution)*
 - **[Pre-trade Control Check](domains/execution/concepts.md#pre-trade-control-check)** — An automatic check that stops an order going to the market if it breaks a limit. *(Listed derivatives execution)*
 - **Pre-trade Limit** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Risk Limit: a pre-trade limit is now the kind value "pre-trade limit" of a risk limit, applied in a Pre-trade Control Check; a parameter a venue publishes for all participants is a Rule Provision applied in the same check.
 - **[Price Alignment Amount](domains/margin-and-collateral/concepts.md#price-alignment-amount)** — A small interest-like payment that goes with variation margin on cleared swaps but is not part of it. *(Margin and collateral)*
 - **[Processing Window](domains/instruments-venues-and-calendars/concepts.md#processing-window)** — A named stretch of a clearing day when a CCP or payment system accepts a given step. *(Instruments, venues and calendars)*
 - **[Product Family](domains/instruments-venues-and-calendars/concepts.md#product-family)** — A family of similar traded products, such as 'equity index futures' or 'fixed-to-floating interest rate swaps', described without reference to any exchange. *(Instruments, venues and calendars)*
+- **[Prudential Capital Requirement](domains/risk/concepts.md#prudential-capital-requirement)** — The capital a bank must keep for a risk it takes, under banking rules. *(Risk: client clearing, execution and CCP risk)*
 - **[Published Fee Schedule](domains/fees-revenue-and-contribution/concepts.md#published-fee-schedule)** — The public price list of a venue or CCP, which changes by circular on a set date. *(Fees, revenue and contribution)*
 
 ## R
@@ -260,9 +277,11 @@
 - **[Regulatory Obligation](domains/regulation-and-rule-changes/concepts.md#regulatory-obligation)** — A duty the law puts on firms of a given status for given products from a given date, such as the duty to clear certain swaps. *(Regulation and rule changes)*
 - **[Regulatory Regime](domains/regulation-and-rule-changes/concepts.md#regulatory-regime)** — A body of law and regulation of one jurisdiction, such as EU EMIR or the US Commodity Exchange Act with the CFTC's rules. *(Regulation and rule changes)*
 - **[Regulatory Relief](domains/regulation-and-rule-changes/concepts.md#regulatory-relief)** — An official statement that a rule will not be enforced, or does not apply, for some firms or products, usually for a time and on conditions. *(Regulation and rule changes)*
+- **[Regulatory Report](domains/regulation-and-rule-changes/concepts.md#regulatory-report)** — A report a regulator requires, from submission to acceptance or correction. *(Regulation and rule changes)*
 - **[Regulatory Reporting Role](domains/regulation-and-rule-changes/concepts.md#regulatory-reporting-role)** — The party a regulation names as responsible for a given report on a trade. *(Regulation and rule changes)*
 - **[Regulatory Transaction Fee](domains/fees-revenue-and-contribution/concepts.md#regulatory-transaction-fee)** — A per-trade fee levied by a regulator or industry body, not by the venue or the CCP. *(Fees, revenue and contribution)*
 - **[Revenue](domains/fees-revenue-and-contribution/concepts.md#revenue)** — What the business earns over a period, measured under stated management rules. *(Fees, revenue and contribution)*
+- **[Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)** — The board-approved statement of how much risk the firm accepts. *(Risk: client clearing, execution and CCP risk)*
 - **[Risk Exposure](domains/risk/concepts.md#risk-exposure)** — What we could lose toward someone if they fail, measured at a point in time. *(Risk: client clearing, execution and CCP risk)*
 - **[Risk Limit](domains/risk/concepts.md#risk-limit)** — A cap our risk function sets on how much risk or activity a client, trader or CCP may represent. *(Risk: client clearing, execution and CCP risk)*
 - **[Rule Change](domains/regulation-and-rule-changes/concepts.md#rule-change)** — A change to a rule or to a published specification, followed from proposal or consultation until it applies, with its status and its dates. *(Regulation and rule changes)*
@@ -275,6 +294,7 @@
 - **[Segregation Election](domains/clearing-services-and-accounts/concepts.md#segregation-election)** — The client's recorded choice of how its positions and collateral are segregated at a given CCP. *(Clearing: services, accounts and client clearing)*
 - **[Segregation Model](domains/clearing-services-and-accounts/concepts.md#segregation-model)** — The rules that say how a client's positions and assets are kept apart from the clearing member's and from other clients'. *(Clearing: services, accounts and client clearing)*
 - **[Service Component](domains/service-offering-and-market-access/concepts.md#service-component)** — One building block of a service, for example average pricing inside an execute-and-clear service. *(Service offering and market access)*
+- **[Service Incident](domains/post-trade-operations/concepts.md#service-incident)** — An outage or failure that causes many problems at once. *(Post-trade operations)*
 - **[Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering)** — A service the firm sells to clients, such as execute-and-clear on listed equity index futures for institutional clients, described by what it covers, where and through which channels. *(Service offering and market access)*
 - **[Settlement Account](domains/post-trade-operations/concepts.md#settlement-account)** — The bank or delivery account a party uses to pay or receive what it owes. *(Post-trade operations)*
 - **[Settlement Deadline](domains/post-trade-operations/concepts.md#settlement-deadline)** — The latest time a payment or delivery must reach the other side. *(Post-trade operations)*
@@ -309,6 +329,7 @@
 
 ## U
 
+- **[Unaccepted Clearing Submission Exposure](domains/risk/concepts.md#unaccepted-clearing-submission-exposure)** — The risk on a swap sent for clearing that the CCP has not accepted yet. *(Risk: client clearing, execution and CCP risk)*
 - **[Unaccepted Give-up Exposure](domains/risk/concepts.md#unaccepted-give-up-exposure)** — The risk the giving clearing member, and through it the executing broker, keeps on trades until the CCP registers them to the clearing broker. *(Risk: client clearing, execution and CCP risk)*
 - **[Underlying](domains/instruments-venues-and-calendars/concepts.md#underlying)** — The thing a derivative is 'on': a share, an index, an interest rate, a commodity, or another derivative. *(Instruments, venues and calendars)*
 
@@ -316,6 +337,10 @@
 
 - **[Variation Margin Requirement](domains/margin-and-collateral/concepts.md#variation-margin-requirement)** — Margin that reflects the change in value of positions at current prices, settled daily or held as collateral. *(Margin and collateral)*
 - **[Venue Execution](domains/execution/concepts.md#venue-execution)** — A fill as the venue records it, against the order the member entered there. *(Listed derivatives execution)*
+
+## W
+
+- **[Wrong-way Risk](domains/risk/concepts.md#wrong-way-risk)** — When what a client owes grows just as the client gets weaker. *(Risk: client clearing, execution and CCP risk)*
 
 ## Words people use
 
@@ -348,6 +373,7 @@ Informal words and abbreviations, and the concept they point to.
 - “back-up clearing broker” (any) → [Back-up Clearing Member](domains/clearing-services-and-accounts/concepts.md#back-up-clearing-member)
 - “basis trade” (desk usage, ambiguous) → [Exchange for Related Position](domains/execution/concepts.md#exchange-for-related-position)
 - “beneficial owner” (ambiguous: also the know-your-customer meaning) → [Economic Beneficiary](domains/parties-and-roles/concepts.md#economic-beneficiary)
+- “best execution review, best execution monitoring” (EU and UK) → [Execution Quality Assessment](domains/execution/concepts.md#execution-quality-assessment)
 - “beta and gamma trades” (OTC clearing, one per side) → [CCP-facing Trade](domains/clearing-services-and-accounts/concepts.md#ccp-facing-trade)
 - “bill” (any) → [Fee Invoice](domains/fees-revenue-and-contribution/concepts.md#fee-invoice)
 - “billing agent” (any) → [Fee Collector](domains/fees-revenue-and-contribution/concepts.md#fee-collector)
@@ -360,6 +386,7 @@ Informal words and abbreviations, and the concept they point to.
 - “brokerage” (UK/EU usage) → [Executing Broker Brokerage Charge](domains/fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)
 - “call parameters” (contextual) → [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms)
 - “cancel and correct” (desk usage) → [Execution Correction](domains/execution/concepts.md#execution-correction)
+- “capital charge, own funds requirement” (Prudential) → [Prudential Capital Requirement](domains/risk/concepts.md#prudential-capital-requirement)
 - “carrying broker” (US, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
 - “case” → [Exception Case](domains/post-trade-operations/concepts.md#exception-case)
 - “cash call” (Any) → [Margin Call](domains/margin-and-collateral/concepts.md#margin-call), [Netted Settlement Obligation](domains/post-trade-operations/concepts.md#netted-settlement-obligation), [Default Fund Assessment](domains/risk/concepts.md#default-fund-assessment), [CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)
@@ -398,6 +425,7 @@ Informal words and abbreviations, and the concept they point to.
 - “client cut-off” → [Firm Cut-off](domains/post-trade-operations/concepts.md#firm-cut-off)
 - “client eligibility” (Any) → [Offering Eligibility Criterion](domains/service-offering-and-market-access/concepts.md#offering-eligibility-criterion)
 - “client margin multiplier” (contextual) → [Client Margin Uplift](domains/margin-and-collateral/concepts.md#client-margin-uplift)
+- “client onboarding, client review, client offboarding” (Provider and client) → [Client Relationship Lifecycle](domains/parties-and-roles/concepts.md#client-relationship-lifecycle)
 - “client trade” (OTC client clearing) → [Client Back-to-Back Trade](domains/clearing-services-and-accounts/concepts.md#client-back-to-back-trade)
 - “client-facing order” (execution) → [Client Order](domains/execution/concepts.md#client-order)
 - “close-out” (contextual) → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
@@ -448,6 +476,7 @@ Informal words and abbreviations, and the concept they point to.
 - “default allocation” (any) → [Allocation Instruction](domains/execution/concepts.md#allocation-instruction)
 - “default auction, hedged auction” (CCP default management) → [Clearing Member Default](domains/clearing-services-and-accounts/concepts.md#clearing-member-default)
 - “default event” (any, ambiguous) → [Clearing Member Default](domains/clearing-services-and-accounts/concepts.md#clearing-member-default)
+- “default fund, guarantee fund, clearing fund” (CCP) → [Default Fund](domains/risk/concepts.md#default-fund), [Default Fund Contribution](domains/margin-and-collateral/concepts.md#default-fund-contribution)
 - “deficit” (contextual, US futures) → [Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall)
 - “delivery” (physical, contextual) → [Final Settlement](domains/post-trade-operations/concepts.md#final-settlement)
 - “difference” → [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break)
@@ -500,6 +529,7 @@ Informal words and abbreviations, and the concept they point to.
 - “fund” (any) → [Investment Fund](domains/parties-and-roles/concepts.md#investment-fund)
 - “fund manager” (any) → [Investment Manager](domains/parties-and-roles/concepts.md#investment-manager)
 - “funding need, liquidity need, intraday funding” (Liquidity of a clearing member or broker) → [Funding Requirement](domains/risk/concepts.md#funding-requirement)
+- “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks) → [Membership Category](domains/parties-and-roles/concepts.md#membership-category), [Clearing Member](domains/clearing-services-and-accounts/concepts.md#clearing-member)
 - “give-in” (Listed give-up, receiving side's view) → [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - “give-in side” (firm's view, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
 - “give-up (OTC or FX)” (OTC and FX prime brokerage) → [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
@@ -531,6 +561,7 @@ Informal words and abbreviations, and the concept they point to.
 - “internal deadline” → [Firm Cut-off](domains/post-trade-operations/concepts.md#firm-cut-off)
 - “internal rating, client rating” (Provider's risk function) → [Client Credit Assessment](domains/risk/concepts.md#client-credit-assessment)
 - “international branch” (LEI usage) → [Branch](domains/parties-and-roles/concepts.md#branch)
+- “introducing broker, IB, introducer” (Listed derivatives) → [Introducing Broker](domains/parties-and-roles/concepts.md#introducing-broker)
 - “ISA” (EU usage) → [Individually Segregated Client Account](domains/clearing-services-and-accounts/concepts.md#individually-segregated-client-account)
 - “kill switch, panic button” (Execution) → no concept: an emergency mass cancel of a participant's open orders; not a Pre-trade Control Check, not a trading halt; see the risk-expert skill
 - “last trading day rule” → [Key-Date Rule](domains/instruments-venues-and-calendars/concepts.md#key-date-rule)
@@ -609,6 +640,7 @@ Informal words and abbreviations, and the concept they point to.
 - “order routing to another broker” (Any) → [Third-Party Execution Arrangement](domains/service-offering-and-market-access/concepts.md#third-party-execution-arrangement)
 - “OSA, omnibus segregated account” (EU usage) → [Client Omnibus Account](domains/clearing-services-and-accounts/concepts.md#client-omnibus-account)
 - “OTE” → [Open Trade Equity](domains/margin-and-collateral/concepts.md#open-trade-equity)
+- “outage, service incident” (Operations) → [Service Incident](domains/post-trade-operations/concepts.md#service-incident)
 - “own account” (EU) → [House Account](domains/clearing-services-and-accounts/concepts.md#house-account)
 - “ownership group” (any, for the set of entities under one ultimate parent) → [Parent Entity](domains/parties-and-roles/concepts.md#parent-entity)
 - “PAA” (OTC clearing) → [Price Alignment Amount](domains/margin-and-collateral/concepts.md#price-alignment-amount)
@@ -618,10 +650,11 @@ Informal words and abbreviations, and the concept they point to.
 - “participation requirements” (PFMI) → [Access Requirement](domains/service-offering-and-market-access/concepts.md#access-requirement)
 - “payment deadline” → [Settlement Deadline](domains/post-trade-operations/concepts.md#settlement-deadline)
 - “payment order” → [Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)
+- “payment schedule, coupon schedule” (OTC) → [Cashflow Schedule](domains/post-trade-operations/concepts.md#cashflow-schedule)
 - “phase-in” → [Phase-in Step](domains/regulation-and-rule-changes/concepts.md#phase-in-step)
 - “portability” (regulatory, the property of being portable) → [Porting](domains/clearing-services-and-accounts/concepts.md#porting)
 - “position change” → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
-- “position limit breach, position limit excess” (regulator or venue limits) → [Position Limit](domains/regulation-and-rule-changes/concepts.md#position-limit)
+- “position limit breach, position limit excess” (regulator or venue limits) → [Position Limit Exceedance](domains/regulation-and-rule-changes/concepts.md#position-limit-exceedance), [Position Limit](domains/regulation-and-rule-changes/concepts.md#position-limit)
 - “position maintenance” → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
 - “position move” (any) → [Position Transfer](domains/clearing-services-and-accounts/concepts.md#position-transfer)
 - “position rec” → [Position Reconciliation](domains/post-trade-operations/concepts.md#position-reconciliation)
@@ -658,6 +691,7 @@ Informal words and abbreviations, and the concept they point to.
 - “request for clearing” (OTC, contextual) → [Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)
 - “request for comment” (US usage) → [Consultation](domains/regulation-and-rule-changes/concepts.md#consultation)
 - “risk” (Any) → Ask which risk area (client clearing, execution, CCP) and which measure (see the open question “Risk”)
+- “risk appetite” (Firm governance) → [Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)
 - “risk parameters” (contextual, CCP) → [Margin Parameter Set](domains/margin-and-collateral/concepts.md#margin-parameter-set)
 - “roll convention” (OTC usage) → [Key-Date Rule](domains/instruments-venues-and-calendars/concepts.md#key-date-rule)
 - “round-turn rate” (listed usage, contextual) → [Bundled Execution and Clearing Fee](domains/fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee)
@@ -667,6 +701,7 @@ Informal words and abbreviations, and the concept they point to.
 - “secured party” (contextual, legal) → [Margin Taker](domains/margin-and-collateral/concepts.md#margin-taker)
 - “security ID source” (FIX) → [Identifier Scheme](domains/instruments-venues-and-calendars/concepts.md#identifier-scheme)
 - “segment MIC” (ISO 10383) → [Trading Venue Segment](domains/instruments-venues-and-calendars/concepts.md#trading-venue-segment)
+- “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK) → [Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement)
 - “segregation choice” (EU) → [Segregation Election](domains/clearing-services-and-accounts/concepts.md#segregation-election)
 - “self-certification” (US usage) → [Rule Change Approval](domains/regulation-and-rule-changes/concepts.md#rule-change-approval)
 - “service” (Any) → [Clearing Service](domains/clearing-services-and-accounts/concepts.md#clearing-service), [Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering)
@@ -687,6 +722,7 @@ Informal words and abbreviations, and the concept they point to.
 - “SSI account” → [Settlement Account](domains/post-trade-operations/concepts.md#settlement-account)
 - “standing instruction, SSI-style allocation” (desk usage, ambiguous with settlement instructions) → [Allocation Instruction](domains/execution/concepts.md#allocation-instruction)
 - “statement” (broker, bank or CCP) → [Source Record](domains/post-trade-operations/concepts.md#source-record)
+- “STOR, suspicious transaction and order report” (EU and UK) → [Regulatory Report](domains/regulation-and-rule-changes/concepts.md#regulatory-report)
 - “street-side order” (US usage) → [Child Order](domains/execution/concepts.md#child-order)
 - “stress test result, stress exposure” (Any) → [Risk Exposure](domains/risk/concepts.md#risk-exposure)
 - “sub-account” (CCP usage, ambiguous) → [CCP Position Account](domains/clearing-services-and-accounts/concepts.md#ccp-position-account)
@@ -696,6 +732,7 @@ Informal words and abbreviations, and the concept they point to.
 - “substituted compliance” (US usage, contextual) → [Equivalence Decision](domains/regulation-and-rule-changes/concepts.md#equivalence-decision)
 - “substitution request” (contextual) → [Collateral Instruction](domains/margin-and-collateral/concepts.md#collateral-instruction)
 - “supervisor” → [Regulatory Authority](domains/regulation-and-rule-changes/concepts.md#regulatory-authority)
+- “surveillance alert, market abuse alert” (Execution) → [Market Conduct Alert](domains/execution/concepts.md#market-conduct-alert)
 - “symbology” (market data) → [Identifier Scheme](domains/instruments-venues-and-calendars/concepts.md#identifier-scheme)
 - “take-up, claim” (Listed give-up, receiving member) → [Clearing Member Acceptance](domains/clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance)
 - “tariff” (any) → [Published Fee Schedule](domains/fees-revenue-and-contribution/concepts.md#published-fee-schedule)
@@ -709,6 +746,7 @@ Informal words and abbreviations, and the concept they point to.
 - “tickets” (OTC usage, contextual) → [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume)
 - “total equity” (US futures statements) → [Account Equity](domains/margin-and-collateral/concepts.md#account-equity)
 - “trade bust, busted trade” (venue usage) → [Execution Correction](domains/execution/concepts.md#execution-correction)
+- “trade compression, compression run” (OTC clearing) → [Portfolio Compression](domains/clearing-services-and-accounts/concepts.md#portfolio-compression)
 - “trade correction” (contextual) → [Trade Amendment](domains/post-trade-operations/concepts.md#trade-amendment)
 - “trading hours” → [Trading Session](domains/instruments-venues-and-calendars/concepts.md#trading-session)
 - “trading member without clearing rights” (venue usage) → [Non-Clearing Member](domains/parties-and-roles/concepts.md#non-clearing-member)
@@ -726,6 +764,7 @@ Informal words and abbreviations, and the concept they point to.
 - “unrealised P&L” (Any) → [Open Trade Equity](domains/margin-and-collateral/concepts.md#open-trade-equity), [Position Valuation](domains/margin-and-collateral/concepts.md#position-valuation)
 - “unwind” (OTC) → [Trade Amendment](domains/post-trade-operations/concepts.md#trade-amendment)
 - “valuation percentage” (contextual, bilateral documentation) → [Collateral Haircut](domains/margin-and-collateral/concepts.md#collateral-haircut)
+- “VaR, value at risk” (Firm's own positions) → [Market Risk Measure](domains/risk/concepts.md#market-risk-measure), [Margin Methodology](domains/margin-and-collateral/concepts.md#margin-methodology)
 - “venue order, market order” (when sent to a venue; 'market order' is ambiguous with the order type) → [Child Order](domains/execution/concepts.md#child-order)
 - “VMGH, variation margin gains haircutting, tear-up” (CCP recovery) → [CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)
 - “volume” (Any) → See the open question “Volume”
@@ -733,3 +772,4 @@ Informal words and abbreviations, and the concept they point to.
 - “volume rebate” (any) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
 - “waiver” (contextual) → [Fee Adjustment](domains/fees-revenue-and-contribution/concepts.md#fee-adjustment)
 - “waterfall, default waterfall” (CCP default resources) → [Default Waterfall](domains/risk/concepts.md#default-waterfall)
+- “WWR” (Risk) → [Wrong-way Risk](domains/risk/concepts.md#wrong-way-risk)

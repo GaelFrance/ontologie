@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Pre-trade Control Check](#pre-trade-control-check) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Client Execution](#client-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation)
+**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Pre-trade Control Check](#pre-trade-control-check) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Client Execution](#client-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation) · [Execution Quality Assessment](#execution-quality-assessment) · [Market Conduct Alert](#market-conduct-alert) · [Post-trade Control Check](#post-trade-control-check)
 
 ### Order
 
@@ -109,6 +109,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Risk Limit](../risk/concepts.md#risk-limit) *is applied in* Pre-trade Control Check — Kind pre-trade limit. Moved 2026-11 from Pre-trade Limit.
 - *may apply* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision) — A venue's order controls published for all participants (for example a price band or a maximum order quantity).
+- [Post-trade Control Check](#post-trade-control-check) *is distinct from* Pre-trade Control Check — After versus before execution.
 - *may apply* [Clearing Limit](../clearing-give-up-and-acceptance/concepts.md#clearing-limit)
 - *requires for direct market access or sponsored access orders a live* [Direct Electronic Access Arrangement](../service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement)
 
@@ -159,6 +160,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *contributes to* [Trade](#trade) — Do not assume a universal one-to-one fill/trade representation.
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — When applicable; qualify by execution method: for privately negotiated trades (block, exchange for related position) the venue registers rather than matches; distinguish execution from reporting.
 - Execution Error (retired) *concerns* Execution — Kept for ID stability: Execution Error is deprecated (decision 28); a “refers to the original” link links Execution Correction to the original execution.
+- [Execution Quality Assessment](#execution-quality-assessment) *reviews* Execution — Over a period, against the execution policy.
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *is executed as one execution per leg* Execution
 - [Execution Correction](#execution-correction) *refers to the original* Execution
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
@@ -324,6 +326,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) *concerns* Trade — Or an allocated quantity of it; designation of a member is not its acceptance.
 - [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) *concerns* Trade — Interposition creates the CCP-facing trades; under novation the predecessor is extinguished.
 - *succeeds* [Trade](#trade) — Generic directional lineage qualified by the deriving event (interposition, allocation, compression, transfer, porting, bilateral novation); a “transforms” link remains the novation-specific case. No cardinality asserted.
+- [Cashflow Schedule](../post-trade-operations/concepts.md#cashflow-schedule) *is derived from* Trade — Its economic terms and the conventions they reference; OTC trades only.
 - [Exchange for Related Position](#exchange-for-related-position) *is linked to the trade in the related position which is not a listed trade* Trade
 - [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) *concerns a quantity of* Trade
 - [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) *concerns* Trade
@@ -620,3 +623,69 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is issued by* [Broker](../parties-and-roles/concepts.md#broker)
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0228 · accountable owner: the Listed Execution product owner (not yet approved)</sub>
+
+### Execution Quality Assessment
+
+*The periodic review of how well client orders were executed.*
+
+**Definition.** Process by which an executing broker reviews, for a period and a class of instruments or clients, how orders were executed against its execution policy and the execution factors that apply (price, costs, speed, likelihood of execution and settlement, size), by venue, channel and client category, and records its findings and any change it decides to its policy or venue selection. Distinct from a Pre-trade Control Check on one order and from a Market Conduct Alert.
+
+**Example.** Executing Broker X reviews last quarter's care orders in index futures by venue and channel and changes its venue order for one contract.
+
+**Not to be confused with.** Pre-trade Control Check: one check on one order before it reaches the venue.
+
+**Values (draft list):** outcome: no change; policy change; venue selection change
+
+**Words people use:** “best execution review, best execution monitoring” (EU and UK)
+
+**Before using it, know:** Executing broker, period, instrument class, client category, execution policy version.
+
+**Connected to:**
+
+- *reviews* [Execution](#execution) — Over a period, against the execution policy.
+
+<sub>Process · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0258 · accountable owner: the Listed Execution product owner (not yet approved)</sub>
+
+### Market Conduct Alert
+
+*A surveillance warning that some orders or trades may be abusive, to be investigated.*
+
+**Definition.** Event raised by a surveillance review of orders, executions or trades, run by a venue or by the executing broker, when a pattern may show market abuse or a breach of conduct rules (for example layering, wash trades, insider dealing, marking the close); it names the orders, trades and parties concerned and is followed to a recorded outcome. An alert is not a finding of abuse; a report sent to the authority is a Regulatory Report.
+
+**Example.** Executing Broker X's surveillance flags Client A's orders in Contract K as possible layering; after review the case is closed with no action.
+
+**Not to be confused with.** Limit Breach: a firm limit exceeded, not suspected abuse.
+
+**Values (draft list):** outcome: closed, no action; escalated; reported to the authority
+
+**Words people use:** “surveillance alert, market abuse alert” (Execution)
+
+**Before using it, know:** Party that raised it, orders or trades concerned, pattern, date, outcome.
+
+**Connected to:**
+
+- *concerns* [Order](#order), [Execution](#execution) — The orders and executions the surveillance review flagged.
+- *may lead to* [Regulatory Report](../regulation-and-rule-changes/concepts.md#regulatory-report) — A suspicious order report to the authority, where the outcome is to report.
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0259 · accountable owner: the Listed Execution product owner (not yet approved)</sub>
+
+### Post-trade Control Check
+
+*A check on trades after they are done, which can raise an alert but not stop them.*
+
+**Definition.** Check applied after execution, by the executing broker, the clearing broker or a venue, to executions or trades against stated controls (for example price and size reasonableness, cumulative exposure, unusual activity), with the outcome pass or alert, recording who applied it and who set each control. Distinct from a Pre-trade Control Check, which can stop an order, and from a Market Conduct Alert, which follows a surveillance review.
+
+**Example.** Clearing Broker Y's check flags Client A's fills in Contract K as above the size it expected and asks Executing Broker X to confirm.
+
+**Not to be confused with.** Pre-trade Control Check: before the order reaches the venue.
+
+**Values (draft list):** outcome: pass; alert
+
+**Before using it, know:** Party that applied it, executions or trades checked, control and its setter, outcome.
+
+**Connected to:**
+
+- *checks* [Execution](#execution), [Trade](#trade) — After execution; it cannot stop the order.
+- *is distinct from* [Pre-trade Control Check](#pre-trade-control-check) — After versus before execution.
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Draft · reference LD-C0276 · accountable owner: the Listed Execution product owner (not yet approved)</sub>
