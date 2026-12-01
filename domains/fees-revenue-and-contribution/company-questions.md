@@ -1,6 +1,6 @@
 # Fees, revenue and contribution: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -16,7 +16,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the charge basis values the agents must expect and whether rates can be compared across clients.
 - **How to answer:** List of units per service and asset class, with the unit used as the stored reference.
-- **Concepts affected:** Charge Basis, Fee Rate, Client Pricing Terms
+- **Concepts affected:** Fee Rate, Client Pricing Terms
 - **Who answers:** Revenue domain owner
 <sub>question q02</sub>
 
@@ -94,7 +94,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Collateral Manager
 <sub>question q11</sub>
 
-### 12. For the first contribution measure, which cost categories should be deducted from revenue? Candidates: venue and CCP fees not recharged, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost.
+### 12. For the first contribution measure, which cost categories should be deducted from revenue? Candidates: venue and CCP fees (recharged or not, decision 38), third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost.
 
 - **Why it matters:** Sets the first cost perimeter (open question 10); no contribution can be stated without it.
 - **How to answer:** Confirm or amend the list of categories; anything to exclude explicitly.
@@ -165,7 +165,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Checks that client clearing fee and CCP fee cover OTC structures as well as per-lot listed fees.
 - **How to answer:** List of structures used; link to CCP tariff choice yes or no.
-- **Concepts affected:** Client Clearing Fee, CCP Fee Charge, Charge Basis, Client Pricing Terms
+- **Concepts affected:** Client Clearing Fee, CCP Fee Charge, Fee Rate, Client Pricing Terms
 - **Who answers:** OTC Clearing product owner
 <sub>question q19</sub>
 
@@ -182,7 +182,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Open question 4: residuals must not be mixed with fees; their treatment decides whether they appear in revenue.
 - **How to answer:** One of: firm revenue or cost; client; reported separately; not tracked.
-- **Concepts affected:** Revenue, Execution Revenue, Management Reporting Basis
+- **Concepts affected:** Average Price Residual, Revenue, Execution Revenue, Management Reporting Basis
 - **Who answers:** Business Finance
 - **Joint question:** also covers what Listed derivatives execution needed to ask.
 <sub>question q21</sub>
@@ -191,7 +191,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Ensures volume-tiered rates and volume figures are read in the same unit.
 - **How to answer:** Unit, counting basis and stage per report.
-- **Concepts affected:** Activity Volume, Charge Basis
+- **Concepts affected:** Activity Volume, Fee Rate
 - **Who answers:** Revenue domain owner
 <sub>question q23</sub>
 

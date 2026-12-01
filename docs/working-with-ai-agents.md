@@ -16,7 +16,7 @@ This page explains how to maintain this repository with an AI coding agent: **Op
 | `tools/pr_scope.py` | Both | Before a merge: which domains a branch touches and who must approve |
 | `tools/weekly_report.py` | Both | Weekly report of the changes merged |
 | `tools/next_ids.py` | Both | Prints the next free concept, relationship and ambiguity IDs, so the agent never guesses one |
-| `tools/read_answers.py` | Both | Turns a domain's Excel workbook into a page the agent can read |
+| `tools/read_answers.py` | Both | Turns a domain's Excel workbook into a page the agent can read. Without Python, the agent reads `domains/<d>/questions-for-experts.md` instead |
 | `tools/merge_answers.py`, `tools/setup_computer.py` | Git | Merge two versions of a shared workbook answer by answer; register that merge once per computer |
 
 Review notes are written to `.review-notes/`, which is not committed. Decisions go into the registers and the decision log once a person has taken them.

@@ -1,6 +1,6 @@
 # Parties, roles, clients and accounts: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -41,7 +41,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides which Account Identifier and party identifier values must be supported and how agents match records.
 - **How to answer:** List of identifier kinds with issuer, scope and whether master.
-- **Concepts affected:** Account Identifier, Legal Entity Identifier, Party
+- **Concepts affected:** Account Identifier, Identifier Scheme, Party
 - **Who answers:** Reference & Client Data
 <sub>question q08</sub>
 
@@ -49,7 +49,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the values and attachment level of Client Relationship Status, needed to answer onboarding questions.
 - **How to answer:** List of statuses with effect and level.
-- **Concepts affected:** Client Relationship Status, Client
+- **Concepts affected:** Client Relationship Lifecycle, Client
 - **Who answers:** Reference & Client Data with Compliance
 <sub>question q09</sub>
 
@@ -85,7 +85,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the firm values of Trading Capacity and where it is recorded.
 - **How to answer:** Table: entity, product, capacities used; per agreement or per order.
-- **Concepts affected:** Trading Capacity, Broker
+- **Concepts affected:** Execution, Broker
 - **Who answers:** Listed Execution product owner with Compliance
 - **Joint question:** also covers what Listed derivatives execution needed to ask.
 <sub>question q17</sub>
@@ -103,7 +103,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the business rules carried by Legal Entity Identifier status and the expected coverage of LEIs.
 - **How to answer:** Rule per service; yes or no for branches and sub-funds.
-- **Concepts affected:** Legal Entity Identifier, Branch, Investment Fund
+- **Concepts affected:** Identifier Scheme, Branch, Investment Fund
 - **Who answers:** Reference & Client Data with Compliance
 <sub>question q20</sub>
 

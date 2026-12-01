@@ -11,6 +11,7 @@ Every question the business asks starts with "who": who is the client, who execu
 | [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
 | [Questions for our firm](company-questions.md) | 17 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
+| [Questions for the experts (Markdown)](questions-for-experts.md) | The same workbook as plain text, for anyone who cannot use Excel and for AI agents; answers written here are carried into the workbook |
 
 **Owner:** Reference & Client Data  
 **Reviewers:** Legal; Compliance; Listed Execution product owner; ETD Clearing product owner; OTC Clearing product owner  

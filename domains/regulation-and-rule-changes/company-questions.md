@@ -1,6 +1,6 @@
 # Regulation and rule changes: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -104,12 +104,12 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Joint question:** also covers what Clearing: give-up and acceptance, Clearing: services, accounts and client clearing, Instruments, venues and calendars needed to ask.
 <sub>question q11</sub>
 
-### 13. Does the business rely on any regulatory relief (no-action relief, exemptions, transitional measures, forbearance), and is each tracked with its conditions and expiry?
+### 13. Does the business rely on any regulatory relief (no-action relief, exemptions, transitional measures, forbearance)? For each, is its effect an exemption, a deferral or only a non-enforcement position, and is it tracked with its conditions and expiry?
 
-- **Why it matters:** Relief changes who must comply and when; its expiry is itself a change to watch.
-- **How to answer:** Yes or no per relief type; tracking practice in words.
-- **Concepts affected:** Regulatory Relief
-- **Who answers:** Compliance with Legal
+- **Why it matters:** Relief changes who must comply and when, and its expiry is itself a change to watch. A no-action letter does not remove the obligation: agents must state the legal effect of each relief before concluding that a duty does not apply.
+- **How to answer:** List kept internally: relief, regime, effect, conditions, expiry date, who tracks it; no client names.
+- **Concepts affected:** Regulatory Relief, Regulatory Obligation
+- **Who answers:** Regulatory Affairs with Compliance and Legal
 <sub>question q13</sub>
 
 ### 14. Who signs off a reading marked 'interpretation required' in practice, beyond Regulatory Affairs and business management with Legal and Compliance as already decided; what turnaround is expected, what is recorded, and when is external counsel used?
@@ -189,15 +189,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Compliance with Regulatory Affairs
 <sub>question q26</sub>
 
-### 24. Which exemptions, no-action letters or transitional reliefs does your firm currently rely on, and for each, is its effect an exemption, a deferral or only a non-enforcement position?
-
-- **Why it matters:** A no-action letter does not remove the obligation; agents must state the legal effect of each relief before concluding that a duty does not apply.
-- **How to answer:** List kept internally: relief, regime, effect, expiry date; no client names.
-- **Concepts affected:** Regulatory Relief, Regulatory Obligation
-- **Who answers:** Regulatory Affairs with Legal
-<sub>question q27</sub>
-
-### 25. For which contracts does your firm monitor client positions against position limits, accountability levels and reportable levels, and what action follows when each kind of level is crossed?
+### 24. For which contracts does your firm monitor client positions against position limits, accountability levels and reportable levels, and what action follows when each kind of level is crossed?
 
 - **Why it matters:** The consequence of crossing a level depends on its kind (breach, scrutiny or reporting), never on the amount alone.
 - **How to answer:** Per regime or venue: levels monitored and the action for each kind.
@@ -205,7 +197,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Compliance
 <sub>question q28</sub>
 
-### 26. Must a kill switch activation, a limit breach or an execution error be notified to a venue or an authority, and who decides and records that?
+### 25. Must a kill switch activation, a limit breach or an execution error be notified to a venue or an authority, and who decides and records that?
 
 - **Why it matters:** Tells whether these events carry a notification duty, which is recorded as a Regulatory Obligation, not in the risk definitions.
 - **How to answer:** Per event and regime: notification required yes or no, recipient, deciding and recording role.
@@ -215,7 +207,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 ## Priority 3: later
 
-### 27. Should prudential consequences of a change (qualifying CCP status, default fund and CCP exposure treatment, leverage) be part of change impact, and who owns that view?
+### 26. Should prudential consequences of a change (qualifying CCP status, default fund and CCP exposure treatment, leverage) be part of change impact, and who owns that view?
 
 - **Why it matters:** Decides whether capital impact is an impact type and whether qualifying status must be tracked here.
 - **How to answer:** Yes or no; owner role.
@@ -223,7 +215,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Business management with Finance
 <sub>question q22</sub>
 
-### 28. Under which reporting regimes does the firm report listed and OTC derivatives activity, and does it offer delegated reporting to clients?
+### 27. Under which reporting regimes does the firm report listed and OTC derivatives activity, and does it offer delegated reporting to clients?
 
 - **Why it matters:** Gives the report types and delegation values of Regulatory Report that the firm uses and which reporting obligations to seed.
 - **How to answer:** Tick list of regimes; yes or no on delegated reporting.
@@ -231,10 +223,16 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Compliance (regulatory reporting)
 <sub>question q23</sub>
 
-### 29. Must the team handle official publications in languages other than English, and which version is authoritative for the firm?
+### 28. Must the team handle official publications in languages other than English, and which version is authoritative for the firm?
 
 - **Why it matters:** Affects Change Notice language and the evidence an agent cites.
 - **How to answer:** List of languages; authoritative-language rule.
 - **Concepts affected:** Change Notice, Rule Provision
 - **Who answers:** Regulatory Affairs
 <sub>question q24</sub>
+
+## Withdrawn questions
+
+These references are not reused.
+
+- **q27:** merged into question q13 (regulatory relief relied on, its effect, conditions and expiry).

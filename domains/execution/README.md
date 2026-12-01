@@ -9,8 +9,9 @@ This domain describes how a client's order to buy or sell listed futures and opt
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
 | [Concepts](concepts.md) | 26 concepts, each with a definition, an example and what not to confuse it with |
 | [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
-| [Questions for our firm](company-questions.md) | 16 questions that capture how our firm works in this domain |
+| [Questions for our firm](company-questions.md) | 15 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
+| [Questions for the experts (Markdown)](questions-for-experts.md) | The same workbook as plain text, for anyone who cannot use Excel and for AI agents; answers written here are carried into the workbook |
 
 **Owner:** Listed Execution product owner  
 **Reviewers:** ETD post-trade operations lead; Compliance; ETD Clearing product owner; Revenue domain owner  

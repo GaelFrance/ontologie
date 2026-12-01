@@ -1,6 +1,6 @@
 # Instruments, venues and calendars: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -24,7 +24,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether Listed Strategy and Strategy Leg are needed in the pilot and at which level give-up, fees and revenue operate.
 - **How to answer:** Yes or no per venue; for each function (booking, give-up, fees, reporting): strategy level or leg level.
-- **Concepts affected:** Listed Strategy, Strategy Leg, Instrument
+- **Concepts affected:** Listed Strategy, Instrument
 - **Who answers:** Listed Execution product owner
 <sub>question q06</sub>
 
@@ -32,7 +32,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Determines the Product Family levels the internal layer must carry and the level at which revenue by product can be answered.
 - **How to answer:** Name of the classification by function (no internal system names), number of levels, one synthetic example path.
-- **Concepts affected:** Product Family, OTC Product Definition
+- **Concepts affected:** Product Family
 - **Who answers:** Revenue domain owner
 <sub>question q08</sub>
 
@@ -40,7 +40,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Seeds the calendar scopes an agent may cite and which calendar governs a cut-off by default.
 - **How to answer:** Table: calendar scope, maintained or bought in, used for which processes.
-- **Concepts affected:** Business Calendar, Calendar Day, Cut-off
+- **Concepts affected:** Business Calendar, Business Date, Cut-off
 - **Who answers:** ETD post-trade operations lead
 - **Joint question:** also covers what Post-trade operations needed to ask.
 <sub>question q10</sub>
@@ -49,7 +49,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the firm-specific date role used in booking and revenue, beside the sponsor's default of the CCP clearing date for operational questions.
 - **How to answer:** One choice per use (booking, client statements, management revenue), with any regional exceptions.
-- **Concepts affected:** Business Date, Date Role, Trading Session
+- **Concepts affected:** Business Date, Trading Session
 - **Who answers:** ETD post-trade operations lead
 - **Joint question:** also covers what Listed derivatives execution, Post-trade operations needed to ask.
 <sub>question q11</sub>
@@ -58,7 +58,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the grain the market onboarding agent uses and keeps CCP eligibility separate from the firm's offering.
 - **How to answer:** Level by business line (listed, OTC); recorded where (by role); refresh frequency.
-- **Concepts affected:** Clearing Eligibility Schedule, Contract Specification, OTC Product Definition
+- **Concepts affected:** Clearing Eligibility Schedule, Contract Specification, Product Family
 - **Who answers:** ETD and OTC Clearing product owners
 <sub>question q18</sub>
 
@@ -84,7 +84,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Confirms the narrowed Instrument meaning for OTC and whether OTC Product Definition is the working level for eligibility and onboarding.
 - **How to answer:** Level used by function (onboarding, clearing operations, reporting); OTC ISIN use yes or no and for which purpose.
-- **Concepts affected:** OTC Product Definition, Instrument, Identifier Scheme
+- **Concepts affected:** Product Family, Instrument, Identifier Scheme
 - **Who answers:** OTC Clearing product owner
 <sub>question q09</sub>
 
@@ -92,7 +92,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether a firm-location calendar must be combined with venue and CCP calendars when an agent states a deadline.
 - **How to answer:** Yes or no; list of affected processes; handling rule in words.
-- **Concepts affected:** Business Calendar, Calendar Day, Cut-off
+- **Concepts affected:** Business Calendar, Business Date, Cut-off
 - **Who answers:** ETD post-trade operations lead
 <sub>question q13</sub>
 
@@ -100,7 +100,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Defines the source and timeliness behind change-impact answers and the as-of date an agent may state for reference data.
 - **How to answer:** Channel per change type (new contract, specification change, holiday, trading hours, delisting), reviewer role, target lead time.
-- **Concepts affected:** Contract Specification, Business Calendar, Trading Session, Listing Status
+- **Concepts affected:** Contract Specification, Business Calendar, Trading Session
 - **Who answers:** Reference & Client Data lead
 <sub>question q15</sub>
 
