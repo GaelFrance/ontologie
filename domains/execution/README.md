@@ -27,7 +27,6 @@ This domain describes how a client's order to buy or sell listed futures and opt
 - **[Order](concepts.md#order)** — A request to buy or sell a quantity of a listed contract, under conditions such as a price limit or how long it stays valid.
   - **[Client Order](concepts.md#client-order)** — The order as the client gave it to the broker, before the broker splits or routes it.
   - **[Child Order](concepts.md#child-order)** — A smaller order the broker cuts from the client's order and sends to the market.
-  - **[Pre-trade Control Check](concepts.md#pre-trade-control-check)** — An automatic check that stops an order going to the market if it breaks a limit.
 - **[Order Handling Channel](concepts.md#order-handling-channel)** — How one order was worked and reached the venue: by a person at the broker, by the broker's algorithm, by the client through the broker's systems, or by the client directly under the broker's membership.
 - **[Execution](concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.
   - **[Venue Execution](concepts.md#venue-execution)** — A fill as the venue records it, against the order the member entered there.
@@ -45,6 +44,7 @@ This domain describes how a client's order to buy or sell listed futures and opt
 - **[Executing Broker](concepts.md#executing-broker)** — The firm that provides execution to the client and answers to the client for it, whether or not it is itself a member of the venue.
 - **[Trading Venue Member](concepts.md#trading-venue-member)** — A firm admitted under a venue's rules to enter orders and register trades there in its own name.
   - **[Third-party Executing Member](concepts.md#third-party-executing-member)** — A venue member that another broker uses to reach a venue where it is not a member.
+- **[Pre-trade Control Check](concepts.md#pre-trade-control-check)** — An automatic check that stops an order going to the market if it breaks a limit.
 - **[Execution Correction](concepts.md#execution-correction)** — A later fix or cancellation of a fill, recorded as a new event that points back to the original.
 - **[Trade Confirmation](concepts.md#trade-confirmation)** — The message that confirms to a client what was executed for it, at what price and cost.
 - **[Execution Quality Assessment](concepts.md#execution-quality-assessment)** — The periodic review of how well client orders were executed.

@@ -42,10 +42,10 @@ When a derivatives trade is cleared, the central counterparty (CCP) guarantees i
   - **[Margin Call Terms](concepts.md#margin-call-terms)** — The rules on when a margin call is made, how big it must be and how fast it must be paid.
   - **[Cash Collateral Interest](concepts.md#cash-collateral-interest)** — Interest paid or charged on cash given as margin.
 - **[Collateral Movement](concepts.md#collateral-movement)** — An actual transfer of collateral: delivery, return, substitution or move between accounts.
-  - **[Collateral Instruction](concepts.md#collateral-instruction)** — A request to deliver, return or swap collateral, before anything has moved.
 - **[Portfolio](concepts.md#portfolio)** — A named group of positions or other items gathered for a purpose.
   - **[Margin Portfolio](concepts.md#margin-portfolio)** — The group of positions whose risks are offset against each other when margin is calculated.
 - **[Margin Run](concepts.md#margin-run)** — One calculation of margin at a point in time, which produces the requirement figures.
+- **[Collateral Instruction](concepts.md#collateral-instruction)** — A request to deliver, return or swap collateral, before anything has moved.
 - **[Price Alignment Amount](concepts.md#price-alignment-amount)** — A small interest-like payment that goes with variation margin on cleared swaps but is not part of it.
 - **[Default Fund Contribution](concepts.md#default-fund-contribution)** — A clearing member's share of the CCP's shared pool for covering another member's default.
 - **[Margin Provider](concepts.md#margin-provider)** — The party that has to give margin.

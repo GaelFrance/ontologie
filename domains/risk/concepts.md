@@ -579,6 +579,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Default Fund Contribution: one member's share of the pool.
 
+**Breaks down into:** [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of)
+
 **Values (draft list):** area: CCPs
 
 **Words people use:** “default fund, guarantee fund, guaranty fund, clearing fund” (CCP)
@@ -587,7 +589,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) *is part of* Default Fund — One member's share of the pool.
 - *is used in* [Default Waterfall](#default-waterfall) — The defaulter's contribution first, then the non-defaulting members' mutualised layer.
+- *covers* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — One clearing service or a group of them, as the CCP's rules state.
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0274 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>

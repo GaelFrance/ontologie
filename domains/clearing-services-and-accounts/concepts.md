@@ -16,7 +16,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Service Offering: the clearing service a broker sells to its clients, not the CCP's.
 
-**Breaks down into:** [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) (part of), [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (part of), [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of)
+**Breaks down into:** [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) (part of), [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) (part of), [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (part of)
 
 **Words people use:** “service” (Any)
 
@@ -29,8 +29,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [CCP Account](#ccp-account) *within* Clearing Service — Account types and their margining basis are defined per clearing service.
 - [CCP Risk Assessment](../risk/concepts.md#ccp-risk-assessment) *concerns* Clearing Service — Each clearing service the member uses or plans to use.
 - [Default Waterfall](../risk/concepts.md#default-waterfall) *applies to* Clearing Service
+- [Default Fund](../risk/concepts.md#default-fund) *covers* Clearing Service — One clearing service or a group of them, as the CCP's rules state.
 - [Indirect Client](../parties-and-roles/concepts.md#indirect-client) *is cleared within* Clearing Service
-- [Flexible Series](../instruments-venues-and-calendars/concepts.md#flexible-series) *may have its own eligibility in* Clearing Service
 - [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *covers clearing in* Clearing Service
 - [Non-Clearing Member Arrangement](../service-offering-and-market-access/concepts.md#non-clearing-member-arrangement) *grants clearing access to* Clearing Service
 - [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) *grants clearing access to* Clearing Service
@@ -73,14 +73,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *admitted to* [Clearing Service](#clearing-service) — Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members).
 - [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) *decided by* Clearing Member — Record outcome (accepted, partially accepted, rejected), quantity and time.
 - [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *has giving member* Clearing Member — The clearing member holding the trade before give-up, normally the executing side's clearing member.
-- [Clearing Broker](#clearing-broker) *clears through* Clearing Member — When the clearing broker is not itself a member of the clearing service; at most one per service and period.
-- [CCP Account](#ccp-account) *held in name of* Clearing Member — The clearing member in whose name the CCP opens the account.
+- [Clearing Broker](#clearing-broker) *clears through* Clearing Member — When the clearing broker is not itself a member of the clearing service; one or more, each with its effective period.
+- [CCP Account](#ccp-account) *held in name of* Clearing Member — The clearing member in whose name the CCP opens the account; under a sponsored or direct-client model, the account may be in the sponsored participant's name (Sponsored Clearing Participant).
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *observed by* Clearing Member — Per clearing service.
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *is owed by the holder of* Clearing Member — A non-defaulting clearing member of the clearing service. Corrected 2026-11 (was is_owed_by), aligned with a “is owed by the holder of” link.
 - *is held under* [Membership Category](../parties-and-roles/concepts.md#membership-category) — Per clearing service; a trading venue member holds a trading category of the venue's rules.
-- [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *clears through a general* Clearing Member
 - [Non-Clearing Member Arrangement](../service-offering-and-market-access/concepts.md#non-clearing-member-arrangement) *is intermediated by the general clearing member role of* Clearing Member
-- [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) *is intermediated by the sponsoring* Clearing Member
 - [House Account](#house-account) *is held in the name of* Clearing Member
 - [Client Omnibus Account](#client-omnibus-account) *is held in the name of* Clearing Member
 - [Individually Segregated Client Account](#individually-segregated-client-account) *is held in the name of* Clearing Member
@@ -107,7 +105,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *clears through* [Clearing Member](#clearing-member) — When the clearing broker is not itself a member of the clearing service; at most one per service and period.
+- *clears through* [Clearing Member](#clearing-member) — When the clearing broker is not itself a member of the clearing service; one or more, each with its effective period.
 - [Client Clearing Exposure](../risk/concepts.md#client-clearing-exposure) *observed by* Clearing Broker — The clearing broker toward its client.
 - [Receiving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member) *acts for* Clearing Broker
 - [Client Back-to-Back Trade](#client-back-to-back-trade) *has as one party* Clearing Broker
@@ -156,18 +154,17 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *held in name of* [Clearing Member](#clearing-member) — The clearing member in whose name the CCP opens the account.
+- *held in name of* [Clearing Member](#clearing-member) — The clearing member in whose name the CCP opens the account; under a sponsored or direct-client model, the account may be in the sponsored participant's name (Sponsored Clearing Participant).
 - *within* [Clearing Service](#clearing-service) — Account types and their margining basis are defined per clearing service.
 - *implements* [Segregation Model](#segregation-model) — Together with the clearing service, the model determines the margining basis (gross or net) and collateral attribution.
 - [Indirect Client](../parties-and-roles/concepts.md#indirect-client) *may be recorded in indirect client accounts of* CCP Account
 - [Intra-group Client](../parties-and-roles/concepts.md#intra-group-client) *may be recorded in house or client accounts of* CCP Account
-- [Client Account](../parties-and-roles/concepts.md#client-account) *is mapped to* CCP Account
 - [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) *may open in the participant s name a* CCP Account
 - [Giving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#giving-clearing-member) *holds the trade in until registration to the receiving member* CCP Account — Per quantity: the giving member keeps each quantity in its CCP account until the CCP records it in the receiving member's account; a take-up decision alone does not move it. Corrected 2026-11-09 (was until take-up).
 - [Receiving Clearing Member](../clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member) *receives the trade in* CCP Account
 - [Give-up Registration](../clearing-give-up-and-acceptance/concepts.md#give-up-registration) *records the quantity in* CCP Account
 - [CCP-facing Trade](#ccp-facing-trade) *is recorded in* CCP Account
-- [Segregation Election](#segregation-election) *determines the kind of* CCP Account
+- [Segregation Election](#segregation-election) *constrains the kind of* CCP Account — Where the regime gives the client a choice; the CCP's offer and the clearing member's policy also apply. Relabelled 2026-12-01 (decision 37; was determines_the_kind_of).
 - [Cleared OTC Position](#cleared-otc-position) *is recorded in* CCP Account
 - [Position Transfer](#position-transfer) *moves positions from and to* CCP Account
 - [Porting](#porting) *moves the content of* CCP Account
@@ -231,7 +228,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is held in the name of* [Clearing Member](#clearing-member)
 - *applies* [Segregation Model](#segregation-model)
 - *contains when gross* [CCP Position Account](#ccp-position-account)
-- *is mapped from the clients internal accounts* [Account](../parties-and-roles/concepts.md#account)
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -284,7 +280,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is held in the name of* [Clearing Member](#clearing-member)
-- *results from an indirect clearing access arrangement* [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement)
+- *results from* [Indirect Clearing Arrangement](../service-offering-and-market-access/concepts.md#indirect-clearing-arrangement) — Corrected 2026-12-01 (decision 37; was results_from_an_indirect_clearing_access_arrangement Market Access Arrangement).
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -311,7 +307,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [House Account](#house-account) *may contain* CCP Position Account
 - [Client Omnibus Account](#client-omnibus-account) *contains when gross* CCP Position Account
 - *records* [Position](#position)
-- *is mapped from internal client accounts* [Account](../parties-and-roles/concepts.md#account)
 - *receives given up trades designated by a give up reference* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - [Listed Position](#listed-position) *is recorded in* CCP Position Account
 
@@ -423,7 +418,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Individually Segregated Client Account](#individually-segregated-client-account) *is opened following* Segregation Election
 - *selects one option of* [Segregation Model](#segregation-model)
-- *determines the kind of* [CCP Account](#ccp-account)
+- *constrains the kind of* [CCP Account](#ccp-account) — Where the regime gives the client a choice; the CCP's offer and the clearing member's policy also apply. Relabelled 2026-12-01 (decision 37; was determines_the_kind_of).
 - *is made per* [Clearing Service](#clearing-service)
 - *is made by* [Client](../parties-and-roles/concepts.md#client)
 
@@ -453,7 +448,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Client Account](../parties-and-roles/concepts.md#client-account) *records* Position
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *results in positions in its legs* Position
 - [Contract Adjustment](../instruments-venues-and-calendars/concepts.md#contract-adjustment) *changes the terms of positions in* Position
-- [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) *is the contract in which positions are held* Position
 - [Processing Window](../instruments-venues-and-calendars/concepts.md#processing-window) *dates* Position
 - [Give-up Registration](../clearing-give-up-and-acceptance/concepts.md#give-up-registration) *changes* Position
 - [CCP-facing Trade](#ccp-facing-trade) *makes up* Position
@@ -494,9 +488,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is held in* [Instrument](../instruments-venues-and-calendars/concepts.md#instrument)
+- *is held in* [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) — Corrected 2026-12-01 (decision 37; was Instrument).
 - *is recorded in* [CCP Position Account](#ccp-position-account)
-- *is compared in position reconciliation* [Reconciliation](../post-trade-operations/concepts.md#reconciliation)
+- *is compared in* [Position Reconciliation](../post-trade-operations/concepts.md#position-reconciliation) — Corrected 2026-12-01 (decision 37; was is_compared_in_position_reconciliation Reconciliation).
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -522,7 +516,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is made of* [CCP-facing Trade](#ccp-facing-trade)
 - *is recorded in* [CCP Account](#ccp-account)
-- *may be included in a margin portfolio* [Portfolio](../margin-and-collateral/concepts.md#portfolio)
+- *may be included in* [Margin Portfolio](../margin-and-collateral/concepts.md#margin-portfolio) — Corrected 2026-12-01 (decision 37; was may_be_included_in_a_margin_portfolio Portfolio).
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -696,7 +690,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Portability Assessment](#portability-assessment) *names* Back-up Clearing Member — Where a back-up clearing member is named.
-- *receives positions by* [Porting](#porting)
+- [Porting](#porting) *transfers to* Back-up Clearing Member
 - *is named by* [Client](../parties-and-roles/concepts.md#client)
 - *is held per* [Clearing Service](#clearing-service)
 

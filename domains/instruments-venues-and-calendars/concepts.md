@@ -83,9 +83,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *drives the classification of* [Product Family](#product-family)
-- *can itself be option on a future* [Instrument](#instrument)
+- *may itself be* [Instrument](#instrument) — For example the future underlying an option on a future. Relabelled 2026-12-01 (decision 37; was can_itself_be_option_on_a_future).
 - *corporate events on it can trigger* [Contract Adjustment](#contract-adjustment)
-- *its market s holidays can close a contract* [Business Calendar](#business-calendar)
+- *has holidays in* [Business Calendar](#business-calendar) — The underlying market's holidays can close a contract. Relabelled 2026-12-01 (decision 37; was its_market_s_holidays_can_close_a_contract).
 
 <sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0097 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -112,7 +112,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is resolved against* [Business Calendar](#business-calendar)
 - *produces key dates of* [Business Date](#business-date)
 - *gives each series its key dates* [Instrument](#instrument)
-- *is changed by and a calendar change can move its results* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
+- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — A calendar change can also move its results. Relabelled 2026-12-01 (decision 37; was is_changed_by_and_a_calendar_change_can_move_its_results).
 
 <sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0098 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
@@ -136,11 +136,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *listed under* [Contract Specification](#contract-specification) — Listed instruments only; one specification version effective at listing.
 - [Listed Strategy](#listed-strategy) *has leg* Instrument — Each leg states its instrument, ratio and side. Corrected 2026-11-09 (was a strategy made of strategies).
-- [Underlying](#underlying) *can itself be option on a future* Instrument
+- [Underlying](#underlying) *may itself be* Instrument — For example the future underlying an option on a future. Relabelled 2026-12-01 (decision 37; was can_itself_be_option_on_a_future).
 - [Key-Date Rule](#key-date-rule) *gives each series its key dates* Instrument
 - [Contract Adjustment](#contract-adjustment) *changes or creates* Instrument
 - [Strategy Leg Execution](../execution/concepts.md#strategy-leg-execution) *is in the leg* Instrument
-- [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is held in* Instrument
 - [Expiry](../post-trade-operations/concepts.md#expiry) *ends* Instrument
 
 **Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)); “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -193,7 +192,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is created within the limits of* [Contract Specification](#contract-specification)
-- *may have its own eligibility in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
+- *may have its own eligibility in* [Clearing Eligibility Schedule](#clearing-eligibility-schedule) — Corrected 2026-12-01 (decision 37; was Clearing Service).
 - *may have its own fees under* [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule)
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0096 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
@@ -220,7 +219,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *may be published per series of* [Clearing Contract](#clearing-contract)
 - *values listed positions for* [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement)
-- *is used in its final kind by* [Final Settlement](../post-trade-operations/concepts.md#final-settlement)
+- [Final Settlement](../post-trade-operations/concepts.md#final-settlement) *uses the final kind of* Settlement Price
 - [Position Valuation](../margin-and-collateral/concepts.md#position-valuation) *uses* Settlement Price — Listed positions; cleared OTC positions are valued by the CCP's own valuation, not by a settlement price.
 
 <sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0103 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
@@ -328,7 +327,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Cut-off](../post-trade-operations/concepts.md#cut-off) *relative to* Business Calendar — Deadline in local time against the named calendar's business date.
 - [Business Date](#business-date) *resolved against* Business Calendar — Together with a date-role value and time zone; both mandatory in operational queries.
 - [Trading Venue Segment](#trading-venue-segment) *can have its own calendar or sessions* Business Calendar
-- [Underlying](#underlying) *its market s holidays can close a contract* Business Calendar
+- [Underlying](#underlying) *has holidays in* Business Calendar — The underlying market's holidays can close a contract. Relabelled 2026-12-01 (decision 37; was its_market_s_holidays_can_close_a_contract).
 - [Key-Date Rule](#key-date-rule) *is resolved against* Business Calendar
 - [Take-up Deadline](../clearing-give-up-and-acceptance/concepts.md#take-up-deadline) *is set against* Business Calendar
 - [Settlement Deadline](../post-trade-operations/concepts.md#settlement-deadline) *is read against* Business Calendar
@@ -360,7 +359,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *assigns trade dates of* [Business Date](#business-date)
 - *is defined by* [Trading Venue](#trading-venue)
 - *positions cut offs relative to* [Cut-off](../post-trade-operations/concepts.md#cut-off)
-- *is changed by hours extensions* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
+- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — For example an extension of trading hours. Relabelled 2026-12-01 (decision 37; was is_changed_by_hours_extensions).
 
 **Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -463,7 +462,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *maps one or more of* [Contract Specification](#contract-specification)
-- *is the contract in which positions are held* [Position](../clearing-services-and-accounts/concepts.md#position)
+- *is the contract in which positions are held* [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) — Corrected 2026-12-01 (decision 37; was Position).
 - *is margined under* [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology)
 - *is listed in* [Clearing Eligibility Schedule](#clearing-eligibility-schedule)
 - [Settlement Price](#settlement-price) *may be published per series of* Clearing Contract
@@ -490,11 +489,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Flexible Series](#flexible-series) *may have its own eligibility in* Clearing Eligibility Schedule — Corrected 2026-12-01 (decision 37; was Clearing Service).
 - [Clearing Contract](#clearing-contract) *is listed in* Clearing Eligibility Schedule
 - *lists as eligible* [Contract Specification](#contract-specification)
 - *lists as eligible with trade term ranges otc* [Product Family](#product-family)
 - *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
-- *is relied on by never equal to* [Service Offering](../service-offering-and-market-access/concepts.md#service-offering)
+- *is relied on by* [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Never equal to the offering. Relabelled 2026-12-01 (decision 37; was is_relied_on_by_never_equal_to).
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 

@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Delivery Notice](#delivery-notice) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Payment Instruction](#payment-instruction) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Settlement Account](#settlement-account) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
+**Contents:** [Lifecycle Event](#lifecycle-event) · [Expiry](#expiry) · [Exercise](#exercise) · [Exercise Instruction](#exercise-instruction) · [Assignment](#assignment) · [Final Settlement](#final-settlement) · [Trade Amendment](#trade-amendment) · [Cut-off](#cut-off) · [Settlement Deadline](#settlement-deadline) · [Firm Cut-off](#firm-cut-off) · [Settlement Obligation](#settlement-obligation) · [Netted Settlement Obligation](#netted-settlement-obligation) · [Settlement Fail](#settlement-fail) · [Cash Movement](#cash-movement) · [Operational Exception](#operational-exception) · [Reconciliation](#reconciliation) · [Position Reconciliation](#position-reconciliation) · [Reconciliation Break](#reconciliation-break) · [Source Record](#source-record) · [CCP Report](#ccp-report) · [Client Statement](#client-statement) · [Exception Case](#exception-case) · [Payment Instruction](#payment-instruction) · [Settlement Account](#settlement-account) · [Delivery Notice](#delivery-notice) · [Option Premium](#option-premium) · [Cashflow Schedule](#cashflow-schedule) · [Service Incident](#service-incident)
 
 ### Lifecycle Event
 
@@ -143,8 +143,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](#lifecycle-event)
 
-**Breaks down into:** [Delivery Notice](#delivery-notice) (step in)
-
 **Values (draft list):** cash settlement; physical delivery
 
 **Words people use:** “delivery” (physical, contextual)
@@ -155,33 +153,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Expiry](#expiry) *leads to* Final Settlement
 - *uses the final kind of* [Settlement Price](../instruments-venues-and-calendars/concepts.md#settlement-price)
+- [Delivery Notice](#delivery-notice) *requests* Final Settlement — Relabelled 2026-12-01 (decision 37; was step_in).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0220 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
-
-### Delivery Notice
-
-*The notice that starts the physical delivery of a futures contract.*
-
-**Definition.** Notice, for a physically delivered futures contract, by which a short position holder declares its intention to deliver (and, where the rules require, a long holder states its readiness or preferences), within the notice period set by the contract specification, after which the CCP allocates the delivery to long positions.
-
-**Example.** Client B, short a physically delivered commodity future at CCP Z, gives notice of intention to deliver through Clearing Broker Y on a notice day.
-
-**Not to be confused with.** Exercise Instruction: exercise is an option holder's right; a delivery notice starts the delivery of a future.
-
-**Step in:** [Final Settlement](#final-settlement)
-
-**Values (draft list):** notice of intention to deliver; delivery allocation to longs
-
-**Words people use:** “notice of intention”; “tender” (contextual)
-
-**Before using it, know:** Contract, notice period dates by role (first notice day), tier.
-
-**Connected to:**
-
-- *must arrive before* [Cut-off](#cut-off)
-- *is governed by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Trade Amendment
 
@@ -231,7 +205,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Processing Window](../instruments-venues-and-calendars/concepts.md#processing-window) *frames* Cut-off
 - [Allocation Line](../execution/concepts.md#allocation-line) *must be completed by* Cut-off
 - [Position Adjustment](../clearing-services-and-accounts/concepts.md#position-adjustment) *must be done before* Cut-off
-- [Margin Call Terms](../margin-and-collateral/concepts.md#margin-call-terms) *names the deadline as* Cut-off
 - [Exercise Instruction](#exercise-instruction) *must arrive before* Cut-off
 - [Delivery Notice](#delivery-notice) *must arrive before* Cut-off
 - *set by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision), [Agreement](../clearing-services-and-accounts/concepts.md#agreement) — A cut-off is set by a rule provision or by a term of an agreement (sponsor decision 2026-11-01); only rule-set cut-offs follow the rule change lifecycle.
@@ -260,6 +233,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Margin Call Terms](../margin-and-collateral/concepts.md#margin-call-terms) *names the deadline as* Settlement Deadline — Corrected 2026-12-01 (decision 37; was Cut-off).
 - [Settlement Fail](#settlement-fail) *is assessed against* Settlement Deadline
 - *applies to* [Settlement Obligation](#settlement-obligation)
 - *is set for the obligation created by* [Margin Call](../margin-and-collateral/concepts.md#margin-call)
@@ -301,7 +275,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Cash Movement: the obligation is what is owed; the cash movement is what was actually paid.
 
-**Breaks down into:** [Netted Settlement Obligation](#netted-settlement-obligation) (kind of), [Settlement Fail](#settlement-fail) (state of), [Payment Instruction](#payment-instruction) (step in)
+**Breaks down into:** [Netted Settlement Obligation](#netted-settlement-obligation) (kind of), [Settlement Fail](#settlement-fail) (state of)
 
 **Note.** Purpose facet includes price alignment (never part of VM) and cash or physical settlement. [04, 02]
 
@@ -319,6 +293,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Cash Collateral Interest](../margin-and-collateral/concepts.md#cash-collateral-interest) *gives rise to* Settlement Obligation
 - [Fee Rebate](../fees-revenue-and-contribution/concepts.md#fee-rebate) *gives rise to* Settlement Obligation — When the rebate is paid rather than netted on an invoice; the settlement obligation is met by a Cash Movement. Corrected 2026-12-01 (decision 37; was is_settled_by Cash Movement).
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *gives rise to* Settlement Obligation
+- [Payment Instruction](#payment-instruction) *is given to settle* Settlement Obligation — Relabelled 2026-12-01 (decision 37; was step_in).
 - [Settlement Deadline](#settlement-deadline) *applies to* Settlement Obligation
 - [Exercise](#exercise) *creates* Settlement Obligation
 - [Assignment](#assignment) *creates* Settlement Obligation
@@ -378,31 +353,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0210 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
-
-### Payment Instruction
-
-*The order given to a bank or system to make a payment.*
-
-**Definition.** Instruction given by or for the payer (or, under a direct debit arrangement, by the payee) to a settlement bank, payment system or the firm's own ledger, to transfer a stated amount in a currency on a value date in order to settle one or more settlement obligations. It can be released, rejected, amended or cancelled; it is not the cash movement it asks for.
-
-**Example.** Clearing Broker Y's settlement bank receives CCP Z's direct debit for the net euro amount of the morning cycle.
-
-**Not to be confused with.** Cash Movement: the instruction asks for the payment; the cash movement is the payment that happened.
-
-**Step in:** [Settlement Obligation](#settlement-obligation)
-
-**Values (draft list):** created; released; rejected; cancelled; executed
-
-**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
-
-**Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
-
-**Connected to:**
-
-- *carries out for cash collateral* [Collateral Instruction](../margin-and-collateral/concepts.md#collateral-instruction)
-- [Settlement Account](#settlement-account) *is named in* Payment Instruction
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Cash Movement
 
@@ -465,7 +415,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is compared in position reconciliation* Reconciliation
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is checked by a fee reconciliation* Reconciliation
 - [Source Record](#source-record) *is compared in* Reconciliation
 - [CCP Report](#ccp-report) *is the counterpart record in* Reconciliation
@@ -490,6 +439,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Listed Position](../clearing-services-and-accounts/concepts.md#listed-position) *is compared in* Position Reconciliation — Corrected 2026-12-01 (decision 37; was is_compared_in_position_reconciliation Reconciliation).
 - *uses* [CCP Report](#ccp-report)
 - *compares* [Position](../clearing-services-and-accounts/concepts.md#position)
 - *is keyed by* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
@@ -638,6 +588,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0209 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
+### Payment Instruction
+
+*The order given to a bank or system to make a payment.*
+
+**Definition.** Instruction given by or for the payer (or, under a direct debit arrangement, by the payee) to a settlement bank, payment system or the firm's own ledger, to transfer a stated amount in a currency on a value date in order to settle one or more settlement obligations. It can be released, rejected, amended or cancelled; it is not the cash movement it asks for.
+
+**Example.** Clearing Broker Y's settlement bank receives CCP Z's direct debit for the net euro amount of the morning cycle.
+
+**Not to be confused with.** Cash Movement: the instruction asks for the payment; the cash movement is the payment that happened.
+
+**Values (draft list):** created; released; rejected; cancelled; executed
+
+**Words people use:** “standing instruction, SSI-style allocation” (Desk usage); “payment order”; “SSI” (standing settlement instructions, contextual: the standing details, not the instruction); “direct debit” (CCP)
+
+**Before using it, know:** Payer, payee, settlement account, currency, value date, settlement route.
+
+**Connected to:**
+
+- *is given to settle* [Settlement Obligation](#settlement-obligation) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *carries out for cash collateral* [Collateral Instruction](../margin-and-collateral/concepts.md#collateral-instruction)
+- [Settlement Account](#settlement-account) *is named in* Payment Instruction
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0212 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+
 ### Settlement Account
 
 *The bank or delivery account a party uses to pay or receive what it owes.*
@@ -666,6 +640,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+
+### Delivery Notice
+
+*The notice that starts the physical delivery of a futures contract.*
+
+**Definition.** Notice, for a physically delivered futures contract, by which a short position holder declares its intention to deliver (and, where the rules require, a long holder states its readiness or preferences), within the notice period set by the contract specification, after which the CCP allocates the delivery to long positions.
+
+**Example.** Client B, short a physically delivered commodity future at CCP Z, gives notice of intention to deliver through Clearing Broker Y on a notice day.
+
+**Not to be confused with.** Exercise Instruction: exercise is an option holder's right; a delivery notice starts the delivery of a future.
+
+**Values (draft list):** notice of intention to deliver; delivery allocation to longs
+
+**Words people use:** “notice of intention”; “tender” (contextual)
+
+**Before using it, know:** Contract, notice period dates by role (first notice day), tier.
+
+**Connected to:**
+
+- *requests* [Final Settlement](#final-settlement) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *must arrive before* [Cut-off](#cut-off)
+- *is governed by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0221 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Option Premium
 

@@ -219,7 +219,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Economic Beneficiary](#economic-beneficiary) *is often an* Indirect Client
 - *is cleared within* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *may be recorded in indirect client accounts of* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
-- *reaches clearing through* [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement)
 - [Indirect Clearing Arrangement](../service-offering-and-market-access/concepts.md#indirect-clearing-arrangement) *confers* Indirect Client
 
 **Open questions on its meaning:** “Client” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -244,7 +243,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is determined through* [Parent Entity](#parent-entity)
+- [Parent Entity](#parent-entity) *decides whether a client is* Intra-group Client
 - *may be recorded in house or client accounts of* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *is flagged for elimination in* [Revenue](../fees-revenue-and-contribution/concepts.md#revenue)
 
@@ -271,8 +270,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is held together with* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
-- *clears through a general* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
-- *is conferred by* [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement)
 - [Non-Clearing Member Arrangement](../service-offering-and-market-access/concepts.md#non-clearing-member-arrangement) *confers* Non-Clearing Member
 
 <sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0086 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
@@ -453,9 +450,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is sponsored by* [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member)
-- *is admitted under* [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
 - *normally also holds toward its sponsor* [Client](#client)
+- [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) *confers* Sponsored Clearing Participant
+- [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) *sponsors* Sponsored Clearing Participant
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -583,8 +580,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Collateral](../margin-and-collateral/concepts.md#collateral) *held for* Account — Account or segregation unit for which the collateral is held.
 - [Economic Beneficiary](#economic-beneficiary) *bears the result of positions in* Account
 - [Allocation Line](../execution/concepts.md#allocation-line) *targets* Account
-- [Client Omnibus Account](../clearing-services-and-accounts/concepts.md#client-omnibus-account) *is mapped from the clients internal accounts* Account
-- [CCP Position Account](../clearing-services-and-accounts/concepts.md#ccp-position-account) *is mapped from internal client accounts* Account
 
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -611,7 +606,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *is held for* [Client](#client)
-- *is mapped to* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
+- *is mapped to* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account), [CCP Position Account](../clearing-services-and-accounts/concepts.md#ccp-position-account) — A client account in the firm's books maps to a CCP account or a CCP position account. Widened 2026-12-01 (decision 37).
 - *is targeted by* [Allocation](../execution/concepts.md#allocation)
 - *records* [Position](../clearing-services-and-accounts/concepts.md#position)
 

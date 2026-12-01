@@ -31,8 +31,6 @@ This domain describes what is charged for executing and clearing listed and OTC 
   - **[Bundled Execution and Clearing Fee](concepts.md#bundled-execution-and-clearing-fee)** — One combined price for executing and clearing the same trades.
   - **[Regulatory Transaction Fee](concepts.md#regulatory-transaction-fee)** — A per-trade fee levied by a regulator or industry body, not by the venue or the CCP.
   - **[Fee Rebate](concepts.md#fee-rebate)** — Money a venue, CCP or broker pays back after volume or quoting conditions are met.
-  - **[Fee Adjustment](concepts.md#fee-adjustment)** — A later change to a fee already charged, such as a correction, a waiver or a write-off.
-  - **[Fee Invoice](concepts.md#fee-invoice)** — The bill that asks for payment of a set of fees.
 - **[Fee Schedule](concepts.md#fee-schedule)** — The price list and rules that say how much is charged, published by a venue or CCP or agreed with a client.
   - **[Published Fee Schedule](concepts.md#published-fee-schedule)** — The public price list of a venue or CCP, which changes by circular on a set date.
   - **[Client Pricing Terms](concepts.md#client-pricing-terms)** — The prices a broker has agreed with one client for its services.
@@ -46,12 +44,14 @@ This domain describes what is charged for executing and clearing listed and OTC 
   - **[Execution Revenue](concepts.md#execution-revenue)** — What the business earns from executing orders, per client and per handling channel.
   - **[Clearing Revenue](concepts.md#clearing-revenue)** — What the business earns from clearing trades, per client and per clearing service.
   - **[Collateral Revenue](concepts.md#collateral-revenue)** — What the business earns from holding clients' collateral, reported separately from clearing fees.
-  - **[Management Reporting Basis](concepts.md#management-reporting-basis)** — The agreed rules that say how revenue figures are put together.
 - **[Cost](concepts.md#cost)** — What the business spends to deliver its services, measured under stated management rules.
 - **[Contribution](concepts.md#contribution)** — What a client, service or venue brings in after deducting the costs an approved list includes.
-  - **[Cost Perimeter](concepts.md#cost-perimeter)** — The agreed list of costs that are deducted to get contribution.
+- **[Fee Adjustment](concepts.md#fee-adjustment)** — A later change to a fee already charged, such as a correction, a waiver or a write-off.
+- **[Fee Invoice](concepts.md#fee-invoice)** — The bill that asks for payment of a set of fees.
 - **[Fee Collector](concepts.md#fee-collector)** — A party that collects a fee for someone else.
 - **[Activity Volume](concepts.md#activity-volume)** — How much was traded or cleared, in a stated unit and counting rule.
+- **[Management Reporting Basis](concepts.md#management-reporting-basis)** — The agreed rules that say how revenue figures are put together.
+- **[Cost Perimeter](concepts.md#cost-perimeter)** — The agreed list of costs that are deducted to get contribution.
 - **[Attributed Capital Cost](concepts.md#attributed-capital-cost)** — The cost of the capital an activity ties up, charged to the client or service that causes it.
 
 Also relevant here, owned by another domain: [Client](../parties-and-roles/concepts.md#client), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering), [Order Handling Channel](../execution/concepts.md#order-handling-channel), [Cash Movement](../post-trade-operations/concepts.md#cash-movement), [Collateral](../margin-and-collateral/concepts.md#collateral), [Introducing Broker](../parties-and-roles/concepts.md#introducing-broker), [Prudential Capital Requirement](../risk/concepts.md#prudential-capital-requirement).

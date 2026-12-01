@@ -217,7 +217,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is created from* [Allocation Line](../execution/concepts.md#allocation-line)
+- [Allocation Line](../execution/concepts.md#allocation-line) *gives rise to* Give-up Line — When the allocation line is routed to another clearing member; exactly one give-up line per allocation line routed. Relabelled 2026-12-01 (decision 37; was gives_rise_to_when_routed_to_another_clearing_member).
 - *carries out part of* [Allocation Instruction](../execution/concepts.md#allocation-instruction)
 - *concerns a quantity of* [Trade](../execution/concepts.md#trade)
 - *names* [Receiving Clearing Member](#receiving-clearing-member)
@@ -356,7 +356,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Unaccepted Give-up Exposure](../risk/concepts.md#unaccepted-give-up-exposure) *observed by* Giving Clearing Member — The giving clearing member, which carries the quantities at the CCP; where the executing broker is not that member, it bears them under the give-up agreement (see the observed_by Executing Broker row).
 - [Give-up after First Registration](#give-up-after-first-registration) *is carried meanwhile by* Giving Clearing Member
-- *clears for* [Executing Broker](../execution/concepts.md#executing-broker)
+- *clears for* [Trading Venue Member](../execution/concepts.md#trading-venue-member) — The venue member that executed the trade. Corrected 2026-12-01 (decision 37; was Executing Broker).
 - *gives up in* [Give-up / Take-up Process](#give-up--take-up-process)
 - *holds the trade in until registration to the receiving member* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account) — Per quantity: the giving member keeps each quantity in its CCP account until the CCP records it in the receiving member's account; a take-up decision alone does not move it. Corrected 2026-11-09 (was until take-up).
 

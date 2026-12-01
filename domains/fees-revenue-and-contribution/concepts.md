@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Management Reporting Basis](#management-reporting-basis) · [Cost](#cost) · [Contribution](#contribution) · [Cost Perimeter](#cost-perimeter) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume) · [Attributed Capital Cost](#attributed-capital-cost)
+**Contents:** [Fee Charge](#fee-charge) · [Client Execution Fee](#client-execution-fee) · [CCP Fee Charge](#ccp-fee-charge) · [Pass-through Charge](#pass-through-charge) · [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) · [Regulatory Transaction Fee](#regulatory-transaction-fee) · [Fee Rebate](#fee-rebate) · [Fee Schedule](#fee-schedule) · [Published Fee Schedule](#published-fee-schedule) · [Client Pricing Terms](#client-pricing-terms) · [Fee Rate](#fee-rate) · [Fee Incentive Programme](#fee-incentive-programme) · [Client Clearing Fee](#client-clearing-fee) · [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) · [Exchange Fee Charge](#exchange-fee-charge) · [Commission](#commission) · [Revenue](#revenue) · [Execution Revenue](#execution-revenue) · [Clearing Revenue](#clearing-revenue) · [Collateral Revenue](#collateral-revenue) · [Cost](#cost) · [Contribution](#contribution) · [Fee Adjustment](#fee-adjustment) · [Fee Invoice](#fee-invoice) · [Fee Collector](#fee-collector) · [Activity Volume](#activity-volume) · [Management Reporting Basis](#management-reporting-basis) · [Cost Perimeter](#cost-perimeter) · [Attributed Capital Cost](#attributed-capital-cost)
 
 ### Fee Charge
 
@@ -16,7 +16,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Revenue: a charge is what is owed on one event; revenue is a management total built from many charges under a stated basis.
 
-**Breaks down into:** [Client Execution Fee](#client-execution-fee) (kind of), [CCP Fee Charge](#ccp-fee-charge) (kind of), [Pass-through Charge](#pass-through-charge) (kind of), [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) (kind of), [Regulatory Transaction Fee](#regulatory-transaction-fee) (kind of), [Fee Rebate](#fee-rebate) (kind of), [Fee Adjustment](#fee-adjustment) (step in), [Fee Invoice](#fee-invoice) (step in)
+**Breaks down into:** [Client Execution Fee](#client-execution-fee) (kind of), [CCP Fee Charge](#ccp-fee-charge) (kind of), [Pass-through Charge](#pass-through-charge) (kind of), [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) (kind of), [Regulatory Transaction Fee](#regulatory-transaction-fee) (kind of), [Fee Rebate](#fee-rebate) (kind of)
 
 **Note.** Facets: amount certainty (estimated, final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off). Proposed definitional cardinality: exactly one debtor and one creditor. [05, 08]
 
@@ -31,6 +31,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — When the fee is debited or invoiced for payment; the obligation is met by a Cash Movement.
 - [Position Transfer](../clearing-services-and-accounts/concepts.md#position-transfer) *may give rise to a transfer fee* Fee Charge
 - [Fee Rate](#fee-rate) *determines the amount of* Fee Charge
+- [Fee Adjustment](#fee-adjustment) *changes* Fee Charge — Relabelled 2026-12-01 (decision 37; was step_in).
+- [Fee Invoice](#fee-invoice) *bills* Fee Charge — Relabelled 2026-12-01 (decision 37; was step_in).
 - [Fee Collector](#fee-collector) *collects on behalf of the creditor* Fee Charge
 
 **Open questions on its meaning:** “Execution fee” (decided 2026-12-01 (ontology lead; decision 34)); “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -192,62 +194,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Obligation · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0182 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
-### Fee Adjustment
-
-*A later change to a fee already charged, such as a correction, a waiver or a write-off.*
-
-**Definition.** Event that changes a fee charge after it was accrued or invoiced, by correction, cancellation, waiver, credit, dispute outcome or write-off, referring to the original charge and stating its own effect, reason and approver; the original is never deleted.
-
-**Example.** Clearing Broker Y waives Client A's give-in fees for one month after a booking error and issues a credit against the original charges.
-
-**Not to be confused with.** Fee Rebate: a rebate rewards activity under a programme, not a change to one charge.
-
-**Step in:** [Fee Charge](#fee-charge)
-
-**Values (draft list):** kind: correction; cancellation; waiver; credit; dispute outcome; write-off
-
-**Words people use:** “credit note” (contextual, the document); “waiver” (contextual); “fee correction” (any)
-
-**Before using it, know:** Original charge, reason, approver, effective date, and whether the adjustment is in the same period as the original.
-
-**Connected to:**
-
-- *may be shown on* [Fee Invoice](#fee-invoice)
-- *may resolve* [Operational Exception](../post-trade-operations/concepts.md#operational-exception)
-
-**Open questions on its meaning:** “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0183 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
-### Fee Invoice
-
-*The bill that asks for payment of a set of fees.*
-
-**Definition.** Demand for payment issued by a creditor (or its collector) to a debtor for a set of fee charges and adjustments over a billing period, with a total per currency and a due date; one invoice can carry charges of several service natures and of several creditors when one organisation collects for others, so its lines must be decomposed before aggregation.
-
-**Example.** CCP Z's monthly bill to Clearing Broker Y lists CCP clearing fees and Venue V's trading fees it collects for Venue V.
-
-**Not to be confused with.** Cash Movement: a debit to the client's cash account in the broker's books settles the obligation; it is not a kind of invoice.
-
-**Step in:** [Fee Charge](#fee-charge)
-
-**Values (draft list):** form: invoice; client statement (periodic statement listing charges)
-
-**Words people use:** “bill” (any); “monthly statement” (client usage)
-
-**Before using it, know:** Issuer, debtor, billing period, currency, due date; the creditor of each line.
-
-**Connected to:**
-
-- [Fee Adjustment](#fee-adjustment) *may be shown on* Fee Invoice
-- *may be issued by* [Fee Collector](#fee-collector)
-- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation)
-- *is checked by a fee reconciliation* [Reconciliation](../post-trade-operations/concepts.md#reconciliation)
-
-**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0184 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
 ### Fee Schedule
 
 *The price list and rules that say how much is charged, published by a venue or CCP or agreed with a client.*
@@ -355,7 +301,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Service Component](../service-offering-and-market-access/concepts.md#service-component) *is priced by for the firm s own client charges* Fee Rate
 - *determines the amount of* [Fee Charge](#fee-charge)
 - *may be tiered by* [Activity Volume](#activity-volume)
-- *may be changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
+- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — Only for rates set by a published rule. Relabelled 2026-12-01 (decision 37; was may_be_changed_by).
 
 <sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0177 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
@@ -381,7 +327,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *gives rise to* [Fee Rebate](#fee-rebate)
 - *is joined by* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
-- *is introduced or changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change)
+- *is changed by* [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) — Including its introduction. Relabelled 2026-12-01 (decision 37; was is_introduced_or_changed_by).
 - [Activity Volume](#activity-volume) *may decide eligibility under* Fee Incentive Programme
 
 <sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0178 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
@@ -478,7 +424,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Cash received: revenue can be reported before or without the money arriving.
 
-**Breaks down into:** [Execution Revenue](#execution-revenue) (kind of), [Clearing Revenue](#clearing-revenue) (kind of), [Collateral Revenue](#collateral-revenue) (kind of), [Management Reporting Basis](#management-reporting-basis) (part of)
+**Breaks down into:** [Execution Revenue](#execution-revenue) (kind of), [Clearing Revenue](#clearing-revenue) (kind of), [Collateral Revenue](#collateral-revenue) (kind of)
 
 **Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
@@ -487,6 +433,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *attributed to* [Party Role](../parties-and-roles/concepts.md#party-role), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *can be the observing entity for* Revenue — Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37).
 - [Intra-group Client](../parties-and-roles/concepts.md#intra-group-client) *is flagged for elimination in* Revenue
+- [Management Reporting Basis](#management-reporting-basis) *scopes* Revenue — The basis on which revenue is measured and reported. Relabelled 2026-12-01 (decision 37; was part_of).
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -558,40 +505,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Measure · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0187 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
-### Management Reporting Basis
-
-*The agreed rules that say how revenue figures are put together.*
-
-**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
-
-**Example.** Revenue reported per contracting entity, by CCP clearing date, in euro, with exchange fees shown net and collateral income shown separately.
-
-**Not to be confused with.** Accounting policy: management reporting may differ from the accounts and is not a statement of accounting treatment.
-
-**Part of:** [Revenue](#revenue)
-
-**Values (draft list):** pass-through presentation: gross; net; rebate presentation: gross; netted
-
-**Words people use:** “management basis” (repository usage); “reporting rules” (any)
-
-**Before using it, know:** Version and owner; an answer always names the basis it uses.
-
-**Connected to:**
-
-- [Pass-through Charge](#pass-through-charge) *is shown gross or net according to* Management Reporting Basis
-- [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) *is split according to* Management Reporting Basis
-- [Fee Rebate](#fee-rebate) *is netted or shown gross according to* Management Reporting Basis
-- [Collateral Revenue](#collateral-revenue) *is defined by* Management Reporting Basis
-- [Cost](#cost) *is measured under* Management Reporting Basis — Corrected 2026-11-09 (direction was reversed).
-- [Contribution](#contribution) *is measured under* Management Reporting Basis — Corrected 2026-11-09 (direction was reversed).
-- *rolls revenue up to* [Commercial Group](../parties-and-roles/concepts.md#commercial-group)
-- *sets the date role of* [Business Date](../instruments-venues-and-calendars/concepts.md#business-date)
-- [Cost Perimeter](#cost-perimeter) *is versioned with* Management Reporting Basis
-
-**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
-
 ### Cost
 
 *What the business spends to deliver its services, measured under stated management rules.*
@@ -623,46 +536,71 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Revenue: before any cost. Which costs are deducted is set by the cost perimeter named with each contribution, never by the word contribution alone.
 
-**Breaks down into:** [Cost Perimeter](#cost-perimeter) (part of)
-
 **Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Connected to:**
 
 - *derived from* [Revenue](#revenue), [Cost](#cost) — Only under an approved Management Reporting Basis and cost perimeter; no formula approved.
 - *is measured under* [Management Reporting Basis](#management-reporting-basis) — Corrected 2026-11-09 (direction was reversed).
+- [Cost Perimeter](#cost-perimeter) *scopes* Contribution — The costs a contribution deducts. Relabelled 2026-12-01 (decision 37; was part_of).
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0074 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
-### Cost Perimeter
+### Fee Adjustment
 
-*The agreed list of costs that are deducted to get contribution.*
+*A later change to a fee already charged, such as a correction, a waiver or a write-off.*
 
-**Definition.** Approved, versioned list of cost categories, with their attribution rules, that a given contribution measure deducts from revenue; any cost outside the list is excluded from that measure. No default perimeter is approved.
+**Definition.** Event that changes a fee charge after it was accrued or invoiced, by correction, cancellation, waiver, credit, dispute outcome or write-off, referring to the original charge and stating its own effect, reason and approver; the original is never deleted.
 
-**Example.** A first perimeter limited to venue and CCP fees not recharged and third-party brokerage and clearing.
+**Example.** Clearing Broker Y waives Client A's give-in fees for one month after a booking error and issues a credit against the original charges.
 
-**Not to be confused with.** Cost: the perimeter selects which costs count; cost is the expense itself.
+**Not to be confused with.** Fee Rebate: a rebate rewards activity under a programme, not a change to one charge.
 
-**Part of:** [Contribution](#contribution)
+**Values (draft list):** kind: correction; cancellation; waiver; credit; dispute outcome; write-off
 
-**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees not recharged; third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
+**Words people use:** “credit note” (contextual, the document); “waiver” (contextual); “fee correction” (any)
 
-**Words people use:** “cost scope” (any); “contribution level” (finance usage, contextual)
-
-**Before using it, know:** Version, owner, approval date; categories included.
+**Before using it, know:** Original charge, reason, approver, effective date, and whether the adjustment is in the same period as the original.
 
 **Connected to:**
 
-- [Attributed Capital Cost](#attributed-capital-cost) *may be included in* Cost Perimeter — When contribution is stated after capital.
-- *selects categories of* [Cost](#cost)
-- *is versioned with* [Management Reporting Basis](#management-reporting-basis)
+- *changes* [Fee Charge](#fee-charge) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *may be shown on* [Fee Invoice](#fee-invoice)
+- *may resolve* [Operational Exception](../post-trade-operations/concepts.md#operational-exception)
 
-**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Fee Charge and Commission types” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0189 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0183 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Fee Invoice
+
+*The bill that asks for payment of a set of fees.*
+
+**Definition.** Demand for payment issued by a creditor (or its collector) to a debtor for a set of fee charges and adjustments over a billing period, with a total per currency and a due date; one invoice can carry charges of several service natures and of several creditors when one organisation collects for others, so its lines must be decomposed before aggregation.
+
+**Example.** CCP Z's monthly bill to Clearing Broker Y lists CCP clearing fees and Venue V's trading fees it collects for Venue V.
+
+**Not to be confused with.** Cash Movement: a debit to the client's cash account in the broker's books settles the obligation; it is not a kind of invoice.
+
+**Values (draft list):** form: invoice; client statement (periodic statement listing charges)
+
+**Words people use:** “bill” (any); “monthly statement” (client usage)
+
+**Before using it, know:** Issuer, debtor, billing period, currency, due date; the creditor of each line.
+
+**Connected to:**
+
+- [Fee Adjustment](#fee-adjustment) *may be shown on* Fee Invoice
+- *bills* [Fee Charge](#fee-charge) — Relabelled 2026-12-01 (decision 37; was step_in).
+- *may be issued by* [Fee Collector](#fee-collector)
+- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation)
+- *is checked by a fee reconciliation* [Reconciliation](../post-trade-operations/concepts.md#reconciliation)
+
+**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Instruction · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0184 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Fee Collector
 
@@ -715,6 +653,66 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0186 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Management Reporting Basis
+
+*The agreed rules that say how revenue figures are put together.*
+
+**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
+
+**Example.** Revenue reported per contracting entity, by CCP clearing date, in euro, with exchange fees shown net and collateral income shown separately.
+
+**Not to be confused with.** Accounting policy: management reporting may differ from the accounts and is not a statement of accounting treatment.
+
+**Values (draft list):** pass-through presentation: gross; net; rebate presentation: gross; netted
+
+**Words people use:** “management basis” (repository usage); “reporting rules” (any)
+
+**Before using it, know:** Version and owner; an answer always names the basis it uses.
+
+**Connected to:**
+
+- [Pass-through Charge](#pass-through-charge) *is shown gross or net according to* Management Reporting Basis
+- [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) *is split according to* Management Reporting Basis
+- [Fee Rebate](#fee-rebate) *is netted or shown gross according to* Management Reporting Basis
+- [Collateral Revenue](#collateral-revenue) *is defined by* Management Reporting Basis
+- *scopes* [Revenue](#revenue) — The basis on which revenue is measured and reported. Relabelled 2026-12-01 (decision 37; was part_of).
+- [Cost](#cost) *is measured under* Management Reporting Basis — Corrected 2026-11-09 (direction was reversed).
+- [Contribution](#contribution) *is measured under* Management Reporting Basis — Corrected 2026-11-09 (direction was reversed).
+- *rolls revenue up to* [Commercial Group](../parties-and-roles/concepts.md#commercial-group)
+- *sets the date role of* [Business Date](../instruments-venues-and-calendars/concepts.md#business-date)
+- [Cost Perimeter](#cost-perimeter) *is versioned with* Management Reporting Basis
+
+**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0188 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+
+### Cost Perimeter
+
+*The agreed list of costs that are deducted to get contribution.*
+
+**Definition.** Approved, versioned list of cost categories, with their attribution rules, that a given contribution measure deducts from revenue; any cost outside the list is excluded from that measure. No default perimeter is approved.
+
+**Example.** A first perimeter limited to venue and CCP fees not recharged and third-party brokerage and clearing.
+
+**Not to be confused with.** Cost: the perimeter selects which costs count; cost is the expense itself.
+
+**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees not recharged; third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
+
+**Words people use:** “cost scope” (any); “contribution level” (finance usage, contextual)
+
+**Before using it, know:** Version, owner, approval date; categories included.
+
+**Connected to:**
+
+- [Attributed Capital Cost](#attributed-capital-cost) *may be included in* Cost Perimeter — When contribution is stated after capital.
+- *scopes* [Contribution](#contribution) — The costs a contribution deducts. Relabelled 2026-12-01 (decision 37; was part_of).
+- *selects categories of* [Cost](#cost)
+- *is versioned with* [Management Reporting Basis](#management-reporting-basis)
+
+**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0189 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
 
 ### Attributed Capital Cost
 

@@ -27,7 +27,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *charged for* Service Offering — The service concerned; service nature is a mandatory facet.
 - *relies on* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — Through a market access arrangement; instances are internal-overlay facts.
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *provides* Service Offering
-- [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is relied on by never equal to* Service Offering
+- [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is relied on by* Service Offering — Never equal to the offering. Relabelled 2026-12-01 (decision 37; was is_relied_on_by_never_equal_to).
 - [Offering Eligibility Criterion](#offering-eligibility-criterion) *applies to* Service Offering
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *is agreed for* Service Offering
 - [Bundled Execution and Clearing Fee](../fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee) *is charged for with service kind execute and clear* Service Offering
@@ -114,13 +114,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *grants access to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue), [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Execution access to a venue or clearing access to a clearing service. Coverage is never inferred from memberships alone.
 - *confers* [Party Role](../parties-and-roles/concepts.md#party-role) — For example a Trading Venue Member, Clearing Member or Client role assignment; the arrangement and the resulting role are distinct.
 - *intermediated by* [Party Role](../parties-and-roles/concepts.md#party-role) — The intermediary's role assignment (venue member, clearing member or clearing broker); zero or one.
-- [Indirect Client](../parties-and-roles/concepts.md#indirect-client) *reaches clearing through* Market Access Arrangement
-- [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *is conferred by* Market Access Arrangement
 - [Offering Coverage Line](#offering-coverage-line) *relies on* Market Access Arrangement
 - [Access Agreement](#access-agreement) *documents* Market Access Arrangement
 - [Access Onboarding](#access-onboarding) *establishes* Market Access Arrangement — Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in).
 - [Access Requirement](#access-requirement) *must be met for* Market Access Arrangement
-- [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from an indirect clearing access arrangement* Market Access Arrangement
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -146,7 +143,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is granted by the client s* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
+- *is granted by* [Trading Venue Member](../execution/concepts.md#trading-venue-member) — The client's venue member, which provides the direct electronic access. Relabelled 2026-12-01 (decision 37; was is_granted_by_the_client_s).
 - *is the standing permission behind orders on the channels direct market access and sponsored access* [Order Handling Channel](../execution/concepts.md#order-handling-channel)
 - *is subject to controls set as* [Access Requirement](#access-requirement)
 - [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check) *requires for direct market access or sponsored access orders a live* Direct Electronic Access Arrangement
@@ -171,8 +168,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is intermediated by the venue member role of* [Trading Venue Member](../execution/concepts.md#trading-venue-member)
-- *lets the firm act as the client s executing broker while another party is the venue member so it never implies* [Executing Broker](../execution/concepts.md#executing-broker)
 - *gives rise to brokerage owed to the intermediary* [Executing Broker Brokerage Charge](../fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)
 - [Third-party Executing Member](../execution/concepts.md#third-party-executing-member) *is the intermediary of* Third-Party Execution Arrangement
 
@@ -227,7 +222,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *grants clearing access to* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *confers* [Sponsored Clearing Participant](../parties-and-roles/concepts.md#sponsored-clearing-participant)
 - *may open in the participant s name a* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
-- *is intermediated by the sponsoring* [Clearing Member](../clearing-services-and-accounts/concepts.md#clearing-member)
 - [Sponsoring Clearing Member](../clearing-services-and-accounts/concepts.md#sponsoring-clearing-member) *acts under* Sponsored Clearing Arrangement
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0115 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
@@ -254,6 +248,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *confers* [Indirect Client](../parties-and-roles/concepts.md#indirect-client)
 - *is documented at each link by a* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 - *offers account options governed by* [Segregation Model](../clearing-services-and-accounts/concepts.md#segregation-model)
+- [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from* Indirect Clearing Arrangement — Corrected 2026-12-01 (decision 37; was results_from_an_indirect_clearing_access_arrangement Market Access Arrangement).
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0116 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
