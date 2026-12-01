@@ -137,7 +137,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A change to, or early ending of, a trade that already exists, recorded as a new event that points to the original.*
 
-**Definition.** Lifecycle event that changes or ends a trade registered for clearing, made under the clearing service's rules or by agreement of the parties, referring to the original, which is kept: change of economic terms where allowed (mainly OTC), partial termination, full termination (unwind), or correction of a non-economic attribute that does not move the trade at the CCP (for example internal client account or client reference). For a CCP-facing trade, an economic change or termination ends or reduces the trade and creates a linked successor; only a non-economic correction is recorded against the same trade. A move of positions to another CCP account or clearing member is a Position Transfer or a give-up step, not an amendment; a correction from the venue's error-trade rules or the broker's client-facing correction is an Execution Correction.
+**Definition.** Lifecycle event that changes or ends a trade registered for clearing, made under the clearing service's rules or by agreement of the parties, referring to the original, which is kept: change of economic terms where allowed (mainly OTC), partial termination, full termination (unwind), or correction of a non-economic attribute that does not move the trade at the CCP (for example internal client account or client reference). For a CCP-facing trade, whether an economic change replaces, reduces or keeps the trade follows the clearing service's rules; a full termination has no successor; a non-economic correction is recorded against the same trade. A move of positions to another CCP account or clearing member is a Position Transfer or a give-up step, not an amendment; a correction from the venue's error-trade rules or the broker's client-facing correction is an Execution Correction.
 
 **Example.** Clearing Broker Y corrects the client reference on a registered trade at CCP Z; a cleared swap of Client A is partially terminated, reducing its notional.
 
@@ -670,7 +670,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The price paid for an option, by the buyer to the seller.*
 
-**Definition.** Amount the buyer of an option pays the seller for it: the trade price times quantity and contract multiplier. For premium-style listed options it is paid in full on the settlement of the trade, through the CCP and down each clearing tier, giving rise to settlement obligations; for futures-style options no premium is paid upfront and the option's value moves through variation margin instead. For OTC options the premium amount and payment date are terms of the trade. Premium paid or received is posted to the account's cash balance.
+**Definition.** Amount the buyer of an option pays the seller for it: the trade price times quantity and contract multiplier. For premium-style listed options it is paid in full on the settlement of the trade, through the CCP and down each clearing tier, giving rise to settlement obligations; for futures-style options no premium is paid on the settlement of the trade; the option's value moves through variation margin, and any premium settlement on exercise, assignment or expiry follows the CCP's rules. For OTC options the premium amount and payment date are terms of the trade. Premium paid or received is posted to the account's cash balance.
 
 **Example.** Client A buys options on Exchange X; the premium is paid the next day through CCP Z and debited from its cash balance.
 
@@ -701,7 +701,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “payment schedule, coupon schedule” (OTC)
 
-**Before using it, know:** Trade, leg, calendars and conventions, as-of date, source (CCP or party).
+**Before using it, know:** Trade, leg (payer and receiver, currency, notional, fixed rate or index), calendars and conventions, as-of date, source (CCP or party).
 
 **Connected to:**
 

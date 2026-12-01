@@ -195,7 +195,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “all-in commission” (Fees): ambiguous, Bundled Execution and Clearing Fee, or Client Execution Fee quoted in an all-in form; ask (the ambiguity “Commission”); “round-turn rate” (listed usage, contextual)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “all-in commission” (Fees): ambiguous, Bundled Execution and Clearing Fee, or Client Execution Fee quoted in an all-in form; ask (the ambiguity “Commission”); “round-turn rate” (listed usage): ambiguous, Fee Rate (charge basis per round turn), or Bundled Execution and Clearing Fee where execution and clearing are priced together; ask the service scope
 
 **Before using it, know:** The service offering, the split rule, the charge basis.
 
@@ -360,7 +360,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** scope: product family, contract specification or clearing contract; trading venue or venue segment; strategy versus leg; flexible versus standard series; block or negotiated trade versus on-book; account type or segregation level; service nature (for venue, CCP and regulatory fees) or service component (for the firm's own client charges); charge basis: per contract side; per round turn; per ticket or allocation; per notional; percentage of premium; periodic
 
-**Words people use:** “tariff line” (any); “price point” (any)
+**Words people use:** “tariff line” (any); “price point” (any); “round-turn rate” (listed usage): ambiguous, Fee Rate (charge basis per round turn), or Bundled Execution and Clearing Fee where execution and clearing are priced together; ask the service scope
 
 **Before using it, know:** Schedule version, scope qualifiers, charge basis, currency, tier.
 
@@ -516,7 +516,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *What the business spends to deliver its services, measured under stated management rules.*
 
-**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees not recharged, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
+**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees, recharged or not, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
 
 **Example.** Exchange fees the firm owed Venue V and did not pass on to clients last month.
 
@@ -666,7 +666,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The agreed rules that say how revenue figures are put together.*
 
-**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
+**Definition.** Approved, versioned set of rules under which management revenue, cost and contribution are reported: observing entity, attribution rule (per service to the contractual client, roll-up to commercial group, intra-group elimination), period and date role, reporting currency and conversion rule, gross or net presentation of pass-through charges and rebates, and of the matching costs, split rule for bundled fees, and the income streams included. Each economic component is counted once: where one measure includes another (for example clearing revenue including collateral revenue when the Collateral Manager so decides), the basis states it and the two are never added together for the same scope.
 
 **Example.** Revenue reported per contracting entity, by CCP clearing date, in euro, with exchange fees shown net and collateral income shown separately.
 
@@ -705,7 +705,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Cost: the perimeter selects which costs count; cost is the expense itself.
 
-**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees not recharged; third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
+**Values (draft list):** candidate cost categories (no default perimeter): venue and CCP fees (recharged or not); third-party brokerage; third-party clearing; connectivity and market data; funding and collateral; default fund funding; introducer or fee-sharing payments; attributed shared cost
 
 **Words people use:** “cost scope” (any); “contribution level” (finance usage, contextual)
 

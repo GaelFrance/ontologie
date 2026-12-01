@@ -200,7 +200,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
 
-**Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised).
+**Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised); the Branch through which each counterparty books the trade and the regime's territorial test, where the regime has one.
 
 **Connected to:**
 
@@ -526,7 +526,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The party a regulation names as responsible for a given report on a trade.*
 
-**Definition.** Role that a regime assigns to a party for one report type on an identified execution or trade: for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
+**Definition.** Role that a regime assigns to a party for one report type on the object that report covers (order, execution, trade, position or party): for example the executing entity of a transaction report, the reporting counterparty, or the entity responsible for reporting (to verify per regime). It is never inferred from the Executing Broker, Trading Venue Member or Giving Clearing Member roles. The report itself is a [Regulatory Report](#regulatory-report).
 
 **Example.** For Client A's execution on Venue V, Executing Broker X is the executing entity in the transaction report, while Member M entered the order and Clearing Broker Y cleared it.
 
@@ -534,15 +534,15 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](../parties-and-roles/concepts.md#party-role)
 
-**Values (draft list):** executing entity in a transaction report; reporting counterparty; entity responsible for reporting
+**Values (draft list):** executing entity in a transaction report; reporting counterparty; entity responsible for reporting; report submitting entity (to verify)
 
-**Before using it, know:** Regime, report type, execution or trade.
+**Before using it, know:** Regime, report type, the object the report covers (order, execution, trade, position or party).
 
 **Connected to:**
 
 - [Regulatory Report](#regulatory-report) *is produced by the holder of* Regulatory Reporting Role — Or by its delegate.
 - *is defined by* [Regulatory Obligation](#regulatory-obligation)
-- *is held on* [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade) — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
+- *is held on* [Order](../execution/concepts.md#order), [Execution](../execution/concepts.md#execution), [Trade](../execution/concepts.md#trade), [Position](../clearing-services-and-accounts/concepts.md#position) — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - *is relied on by delegated reporting* [Service Component](../service-offering-and-market-access/concepts.md#service-component)
 
 **Open questions on its meaning:** “Executing broker, firm, entity” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).

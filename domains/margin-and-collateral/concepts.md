@@ -193,9 +193,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Margin Excess or Shortfall
 
-*How much more, or less, collateral is held than is required.*
+*How much more, or less, recognised cover (collateral, or account equity where the agreement says so) there is than is required.*
 
-**Definition.** Difference, for the same margin provider and taker, tier, account, as-of time and currency basis, between collateral held at its value after haircuts and concentration limits and the margin requirement; an excess where collateral exceeds the requirement, a shortfall where it falls short. At the member-to-client tier the excess may be held at the CCP or retained by the clearing broker.
+**Definition.** Difference, for the same margin provider and taker, tier, account, as-of time and currency basis, between the cover recognised for that requirement (collateral at its value after haircuts and concentration limits or, where the agreement margins on it, Account Equity) and the margin requirement; an excess where the cover exceeds the requirement, a shortfall where it falls short. At the member-to-client tier the excess may be held at the CCP or retained by the clearing broker.
 
 **Example.** After the overnight run Client A has an excess at Clearing Broker Y, which Client A asks to be returned.
 
@@ -209,7 +209,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Note.** On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is [Account Equity](#account-equity).
 
-**Before using it, know:** Tier, account, as-of time, currency basis, where the excess is held.
+**Before using it, know:** Requirement kind, tier, account, as-of time, currency basis, where the excess is held.
 
 **Connected to:**
 
@@ -222,9 +222,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Margin Call
 
-*A demand to deliver margin by a deadline, for the part of the requirement not already covered.*
+*A demand to deliver margin by a deadline, for the part of the requirement not already covered by recognised cover.*
 
-**Definition.** Demand issued by a margin taker to a margin provider, from a scheduled end-of-day, scheduled intraday or ad hoc margin run, for an amount due by a stated deadline in a stated calendar and time zone, to cover the part of one or more margin requirements not covered by collateral already held after haircuts, subject to thresholds, minimum transfer amount and rounding. One call may combine several requirements and currencies, and a CCP may collect it by direct debit. Which collateral can cover a requirement depends on its type and on the agreement or CCP rules: variation margin is usually settled in cash, so securities eligible only for initial margin do not cover it.
+**Definition.** Demand issued by a margin taker to a margin provider, from a scheduled end-of-day, scheduled intraday or ad hoc margin run, for an amount due by a stated deadline in a stated calendar and time zone, to cover the part of one or more margin requirements not covered by recognised cover already held (collateral after haircuts, or Account Equity where the agreement margins on it), subject to thresholds, minimum transfer amount and rounding. One call may combine several requirements and currencies, and a CCP may collect it by direct debit. Which collateral can cover a requirement depends on its type and on the agreement or CCP rules: variation margin is usually settled in cash, so securities eligible only for initial margin do not cover it.
 
 **Example.** CCP Z calls Clearing Broker Y for cash by the morning deadline after the overnight run.
 
@@ -234,7 +234,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default; “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
-**Note.** A return of excess on request is a Collateral Movement, not a negative call; VM paid out by a CCP is a payment, not a call. [04]
+**Note.** A return of excess on request is a Collateral Movement, not a negative call; VM paid out by a CCP is a payment, not a call. Variation margin settled to market is a payment that settles the exposure; it is not then held as collateral. [04]
 
 **Connected to:**
 
@@ -778,7 +778,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *What a position is worth at a point in time, and who valued it with which price.*
 
-**Definition.** Value of a position of an identified account at an as-of time and in a currency, with its valuation party, price source and method: for listed contracts, the settlement price applied to quantity and contract multiplier; for cleared OTC trades, the net present value from the CCP's valuation, or from another stated party where the client agreement or the firm's own books use one. Its change between valuation times, and its difference from the value at the trade price, underlie variation margin requirements, open trade equity and account equity; for listed contracts the valuation itself is a market value of the position, never by itself a profit, loss or margin amount. A valuation is a measure derived from a position, not the position itself.
+**Definition.** Value of a position of an identified account at an as-of time and in a currency, with its valuation party, price source and method: for listed contracts, the settlement price applied to quantity and contract multiplier; for cleared OTC trades, the net present value from the CCP's valuation, or from another stated party where the client agreement or the firm's own books use one. Its change between valuation times, and its difference from the value at the trade price, underlie variation margin requirements, open trade equity and account equity; for futures and futures-style options it is a contract value, for premium-style options a market value, never by itself a profit, loss or margin amount. A valuation is a measure derived from a position, not the position itself.
 
 **Example.** Client A's futures are valued at tonight's settlement price; its cleared swap with CCP Z is valued at the CCP's net present value.
 
@@ -788,7 +788,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “unrealised P&L” (Any): ambiguous, Open Trade Equity or Position Valuation; ask whether futures on a statement or a valuation; “mark-to-market, MTM” (Any): ambiguous, Position Valuation (the value) or Variation Margin Requirement (the margin it drives); “NPV” (cleared OTC)
 
-**Before using it, know:** Account, as-of time, currency, valuation party, price source and method.
+**Before using it, know:** Account, as-of time, currency, valuation basis (contract value or market value), valuation party, price source and method.
 
 **Connected to:**
 

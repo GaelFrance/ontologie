@@ -174,7 +174,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0693 | LD-C0271 | includes | LD-C0252 | Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match LD-C0271. |
 | LD-R0694 | LD-C0271 | may_be_led_by | LD-C0203 | As resolution authority. |
 | LD-R0695 | LD-C0272 | is_measured_on | LD-C0026 | The firm's own positions only. |
-| LD-R0696 | LD-C0273 | arises_from | LD-C0141 | Until acceptance, resubmission or termination. |
+| LD-R0696 | LD-C0273 | arises_from | LD-C0141 | Until acceptance, voiding or termination; one exposure per underlying trade across submission attempts. Corrected 2026-12-01 (decision 38). |
 | LD-R0697 | LD-C0273 | is_distinct_from | LD-C0245 | OTC submission versus listed give-up. |
 | LD-R0698 | LD-C0172 | part_of | LD-C0274 | One member's share of the pool. Relabelled 2026-12-01 (decision 37; was is_part_of). |
 | LD-R0699 | LD-C0274 | is_used_in | LD-C0248 | The defaulter's contribution first, then the non-defaulting members' mutualised layer. |
@@ -376,7 +376,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0260 | LD-C0125 | refers_to_the_original | LD-C0017 | — |
 | LD-R0261 | LD-C0125 | is_governed_by_the_venue_s_error_trade_rules_in | LD-C0063 | — |
 | LD-R0262 | LD-C0125 | may_raise | LD-C0030 | — |
-| LD-R0263 | LD-C0126 | is_formed_by | LD-C0120 | — |
+| LD-R0263 | LD-C0126 | is_formed_by | LD-C0017 | A venue execution or, for an OTC trade, a bilateral execution; only where an executed trade exists (see LD-C0126). Corrected 2026-12-01 (decision 38; was LD-C0120). |
 | LD-R0264 | LD-C0126 | is_succeeded_by | LD-C0143 | — |
 | LD-R0265 | LD-C0126 | is_succeeded_by_under_the_principal_model | LD-C0144 | — |
 | LD-R0266 | LD-C0126 | may_be_given_up_through | LD-C0022 | — |
@@ -648,7 +648,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0532 | LD-C0203 | grants | LD-C0202 | — |
 | LD-R0533 | LD-C0203 | decides | LD-C0199 | — |
 | LD-R0534 | LD-C0204 | is_defined_by | LD-C0190 | — |
-| LD-R0535 | LD-C0204 | is_held_on | LD-C0017 / LD-C0018 | On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37). |
+| LD-R0535 | LD-C0204 | is_held_on | LD-C0016 / LD-C0017 / LD-C0018 / LD-C0026 | On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38). |
 | LD-R0536 | LD-C0204 | is_relied_on_by_delegated_reporting | LD-C0105 | — |
 | LD-R0537 | LD-C0205 | is_compared_in | LD-C0050 | — |
 | LD-R0538 | LD-C0205 | represents_for_example | LD-C0018 | — |

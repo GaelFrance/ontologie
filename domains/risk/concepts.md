@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared · risk area: clients we clear; execution; CCPs · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation · wrong-way risk: none stated; general (exposure and counterparty depend on the same market factors); specific (positions or collateral issued by or closely linked to the counterparty) · as-of time: end of day; intraday (state the time)
 
-**Words people use:** “stress test result, stress exposure” (Any): contextual, Risk Exposure (measure basis stress loss); “WWR, wrong-way risk” (Risk): contextual, Risk Exposure (value wrong-way risk: general or specific)
+**Words people use:** “stress test result, stress exposure” (Any): contextual, Risk Exposure (measure basis stress loss); “unallocated risk” (Execution): contextual, Risk Exposure (risk area execution; scope: quantity executed for a client and not yet allocated); not Unaccepted Give-up Exposure, not an Error Position (decision 38); “WWR, wrong-way risk” (Risk): contextual, Risk Exposure (value wrong-way risk: general or specific)
 
 **Before using it, know:** Observing entity, risk bearer where different, counterparty or scope, risk area, risk type where relevant, measure basis, as-of time, currency, whether collateral and credit support are counted, valuation basis of collateral counted.
 
@@ -133,9 +133,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The risk on a swap sent for clearing that the CCP has not accepted yet.*
 
-**Definition.** Kind of risk exposure carried by an executing party or a clearing broker on an OTC trade submitted for clearing and not yet accepted by the CCP, or rejected: the counterparty and market risk of a bilateral trade the parties expected to be cleared, until it is accepted or resubmitted or, if rejected, is void where the venue's rules or the regime so provide, or is terminated or kept bilateral as the execution agreement for cleared trades states. Each figure states its observing party. Distinct from Unaccepted Give-up Exposure, which covers listed quantities not yet registered to the receiving member.
+**Definition.** Kind of risk exposure carried by an executing party or a clearing broker on an OTC trade submitted for clearing and not yet accepted by the CCP, or rejected: the counterparty and market risk of a bilateral trade the parties expected to be cleared, until it is accepted (possibly after a resubmission, which does not end it) or, if rejected, is void where the venue's rules or the regime so provide, or is terminated or kept bilateral as the execution agreement for cleared trades states. Each figure states its observing party. Distinct from Unaccepted Give-up Exposure, which covers listed quantities not yet registered to the receiving member.
 
-**Example.** Client A's bilaterally agreed swap with Dealer D is submitted to CCP Z and rejected; until it is resubmitted or terminated under their execution agreement, Client A and Dealer D carry each other's counterparty risk.
+**Example.** Client A's bilaterally agreed swap with Dealer D is submitted to CCP Z and rejected; until a resubmission is accepted or the trade is terminated under their execution agreement, Client A and Dealer D carry each other's counterparty risk.
 
 **Not to be confused with.** Unaccepted Give-up Exposure: listed give-ups not yet registered.
 
@@ -149,7 +149,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *arises from* [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) — Until acceptance, resubmission or termination.
+- *arises from* [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) — Until acceptance, voiding or termination; one exposure per underlying trade across submission attempts. Corrected 2026-12-01 (decision 38).
 - *is distinct from* [Unaccepted Give-up Exposure](#unaccepted-give-up-exposure) — OTC submission versus listed give-up.
 
 **Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -205,7 +205,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: shared
 
-**Words people use:** “limit usage, headroom” (Any risk limit): contextual, Limit Utilisation (headroom is related, not the same: it is the unused part of the limit)
+**Words people use:** “limit usage” (Any risk limit); “headroom” (Any risk limit): contextual, Limit Utilisation (the unused part of the limit, same limit and as-of time)
 
 **Before using it, know:** Limit and version, as-of time, whether pending orders and unaccepted trades are counted.
 

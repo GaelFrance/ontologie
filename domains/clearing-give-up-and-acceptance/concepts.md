@@ -468,7 +468,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- [Unaccepted Clearing Submission Exposure](../risk/concepts.md#unaccepted-clearing-submission-exposure) *arises from* Clearing Submission — Until acceptance, resubmission or termination.
+- [Unaccepted Clearing Submission Exposure](../risk/concepts.md#unaccepted-clearing-submission-exposure) *arises from* Clearing Submission — Until acceptance, voiding or termination; one exposure per underlying trade across submission attempts. Corrected 2026-12-01 (decision 38).
 - *concerns* [Trade](../execution/concepts.md#trade)
 - *targets* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 - *is answered by* [Submission Acceptance](#submission-acceptance)

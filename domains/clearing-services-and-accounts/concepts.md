@@ -378,7 +378,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The contract between a client and its clearing broker that sets how the client is cleared: legal model, segregation, margin, collateral, limits, fees and what happens on default.*
 
-**Definition.** Agreement, made of one or more documents, under which a clearing broker clears an identified client's trades in one or more clearing services, setting the client clearing legal model (principal-to-principal or agency), the segregation election per clearing service, margin and collateral terms, the basis on which the clearing broker may set clearing limits, charges, whether the client may itself clear for indirect clients, and what happens on the default of either party, including porting and close-out, any third-party credit support given for the client, and how CCP loss allocation is passed on to the client. It also documents the non-clearing member model, where a general clearing member clears for a venue member.
+**Definition.** Agreement, made of one or more documents, under which a clearing broker clears an identified client's trades in one or more clearing services, setting the client clearing legal model (for example principal-to-principal or agency, or another model a CCP's rules define), the segregation election per clearing service, margin and collateral terms, the basis on which the clearing broker may set clearing limits, charges, whether the client may itself clear for indirect clients, and what happens on the default of either party, including porting and close-out, any third-party credit support given for the client, and how CCP loss allocation is passed on to the client. It also documents the non-clearing member model, where a general clearing member clears for a venue member.
 
 **Example.** Client A signs a client clearing agreement with Clearing Broker Y covering listed derivatives at CCP Z and interest rate swaps at CCP W, electing omnibus segregation at both.
 
@@ -467,6 +467,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Position Transfer](#position-transfer) *changes* Position
 - [Position Adjustment](#position-adjustment) *changes* Position
 - [Margin Portfolio](../margin-and-collateral/concepts.md#margin-portfolio) *contains* Position
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Position — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Position
 - [Position Reconciliation](../post-trade-operations/concepts.md#position-reconciliation) *compares* Position
 - [Expiry](../post-trade-operations/concepts.md#expiry) *closes* Position
@@ -538,7 +539,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The cleared trade that a member holds with the CCP after clearing, in its house account or in a client account.*
 
-**Definition.** Kind of Trade between a central counterparty and the clearing member, or the participant admitted in its own name under a sponsored or direct-client model, that holds the CCP account in which it is registered (house or client). It is created by CCP Interposition under a clearing service's rules and succeeds the executed trade on that side. A change of holding member or account (give-up registration, position transfer, porting), a change of economic terms, compression or close-out ends or reduces it and creates a linked successor trade; it is never changed in place. Only a non-economic correction (for example a client reference) is recorded as a Trade Amendment against the same trade.
+**Definition.** Kind of Trade between a central counterparty and the clearing member, or the participant admitted in its own name under a sponsored or direct-client model, that holds the CCP account in which it is registered (house or client). It is created by CCP Interposition under a clearing service's rules and succeeds the executed trade on that side where one exists. A change of holding member or account (give-up registration, position transfer, porting) ends or reduces it and creates a linked successor trade. An economic change, compression or termination is recorded as an event referring to it; whether the trade is replaced, reduced or kept follows the clearing service's rules. A full termination or close-out has no successor. A non-economic correction (for example a client reference) is recorded as a Trade Amendment against the same trade.
 
 **Example.** Executing Broker X's trade with Executing Broker Q is cleared at CCP Z; Clearing Broker Y now holds a trade with CCP Z in its client account for Client A.
 
@@ -579,7 +580,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “cleared trade” (Any): ambiguous, CCP-facing Trade or Client Back-to-Back Trade; ask; “member-client trade” (ambiguity register term); “client trade” (OTC client clearing); “mirror trade”
 
-**Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client).
+**Before using it, know:** Legal model of the client clearing agreement for that service and regime; tier (member to client, or client to indirect client). It exists only where the agreement creates it: not under agency, nor under a model whose rules exclude a member-client trade.
 
 **Connected to:**
 
@@ -826,7 +827,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement” (US, UK); “residual interest” (US): contextual, Not Client Funds Requirement itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately (Client Funds Requirement)
 
-**Before using it, know:** Regime, account class, legal entity, as-of time, currency.
+**Before using it, know:** Regime, account class, legal entity, as-of time, currency; client category (Client Regulatory Category) and collateral legal form (Collateral Arrangement) where the regime makes them conditions (for example title transfer under UK client money rules).
 
 **Connected to:**
 

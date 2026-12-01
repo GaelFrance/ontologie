@@ -10,7 +10,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A request to buy or sell a quantity of a listed contract, under conditions such as a price limit or how long it stays valid.*
 
-**Definition.** Instruction from one party to another, or to a trading venue, to buy or sell a specified quantity of an instrument under stated execution conditions (such as order type, price limit, time in force and handling instructions). An order given by a client to its broker and each order the broker derives from it to work it are separate orders, linked parent to child.
+**Definition.** Instruction from one party to another, or to a trading venue, to buy or sell a specified quantity of an instrument or, for an OTC trade, of stated economic terms, under stated execution conditions (such as order type, price limit, time in force and handling instructions). An order given by a client to its broker and each order the broker derives from it to work it are separate orders, linked parent to child.
 
 **Example.** Client A asks Executing Broker X to buy 300 lots of an index future on Venue V at no more than a stated price, valid for the day.
 
@@ -35,6 +35,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Child Order](#child-order) *is derived from* Order — From its parent order: a client order, or a child order that is itself worked in pieces; never from itself or its own descendants. Corrected 2026-12-01 to match Child Order (was Client Order only).
 - [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
 - [Venue Execution](#venue-execution) *fills* Order — The order entered on the venue: a child order or, under direct market access, the client order itself (Client Order required context). Corrected 2026-12-01 (was Child Order only).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Order — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -111,9 +112,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Execution
 
-*The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.*
+*The moment all or part of an order is filled at a price, by matching on the venue or by a privately negotiated trade then registered on the venue.*
 
-**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue, by the venue's registration of a privately negotiated trade under its rules (such as a block trade or an exchange for related position) or, for an OTC trade, by bilateral agreement off venue. An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
+**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue, by a privately negotiated trade registered on the venue under its rules (such as a block trade or an exchange for related position) or, for an OTC trade, by bilateral agreement off venue. An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
 
 **Example.** Executing Broker X's child order for 50 lots is filled in two pieces of 20 and 30 lots on Venue V: two executions.
 
@@ -127,7 +128,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “fill” (Order perspective)
 
-**Note.** Formed by matching on a venue or by registration of a privately negotiated trade under venue rules (execution method, a taxonomy axis). A broker's venue-facing and client-facing executions are separate and need not be one-to-one. Busts and corrections are lifecycle events referencing the original. [01]
+**Note.** Formed by matching on a venue, by a privately negotiated trade registered under venue rules (agreement and registration times kept distinct), or for an OTC trade bilaterally off venue (execution method, a taxonomy axis). A broker's venue-facing and client-facing executions are separate and need not be one-to-one. Busts and corrections are lifecycle events referencing the original. [01]
 
 **Connected to:**
 
@@ -143,8 +144,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Post-trade Control Check](#post-trade-control-check) *checks* Execution — After execution; it cannot stop the order.
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *is executed as one execution per leg* Execution
 - [Execution Correction](#execution-correction) *refers to the original* Execution
+- [Executed Trade](#executed-trade) *is formed by* Execution — A venue execution or, for an OTC trade, a bilateral execution; only where an executed trade exists. Corrected 2026-12-01 (decision 38; was Venue Execution).
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -154,7 +156,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A fill as the venue records it, against the order the member entered there.*
 
-**Definition.** Execution of an order entered on a trading venue by a venue member, formed by matching or by registration of a negotiated trade, as recorded by the venue with its own identifier and time.
+**Definition.** Execution of an order entered on a trading venue by a venue member, formed by matching or by a negotiated trade registered on the venue, as recorded by the venue with its own identifier and time.
 
 **Example.** Venue V reports that Member W's child order bought 20 lots at one price and 30 lots at another: two venue executions.
 
@@ -166,7 +168,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (Any): ambiguous, Venue Execution or Executed Trade; ask; “execution report” (Messages, not the event): ambiguous, the report of Venue Execution (from a venue) or of Client Execution (to a client); ask which side
 
-**Before using it, know:** Venue, entering member, venue identifiers (unique only per venue and session), execution timestamp and the trade date assigned by the venue calendar.
+**Before using it, know:** Venue, entering member, venue identifiers (unique only per venue and session), execution timestamp and the trade date assigned by the venue calendar; for a negotiated trade, agreement time and venue registration time kept distinct (the venue's rules say which is the execution time).
 
 **Connected to:**
 
@@ -174,7 +176,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *can give rise to* [Exchange Fee Charge](../fees-revenue-and-contribution/concepts.md#exchange-fee-charge)
 - [Client Execution](#client-execution) *reflects one or more* Venue Execution
-- [Executed Trade](#executed-trade) *is formed by* Venue Execution
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -303,7 +304,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “contract, OTC contract” (Any): ambiguous, Contract Specification, Instrument, Clearing Contract or Trade; ask (the ambiguity “Product, instrument and OTC contract”)
 
-**Note.** One pair of counterparties per trade; clearing, compression and porting create successor trades linked by a “succeeds” link, never mutating the predecessor. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06]
+**Note.** One pair of counterparties per trade; clearing, give-up registration and porting create successor trades linked by a “succeeds” link; for compression and economic amendment, the clearing service's rules say whether the trade is replaced or kept; every change is recorded as an event. How many trades one execution yields depends on the clearing legal model, allocation and averaging: record lineage, not counts. A bespoke OTC trade carries its own economic terms. UTIs are per regime. [01, 03, 06]
 
 **Before using it, know:** Clearing tier and counterparty view (the ambiguity “The trade (clearing tier)”)
 
@@ -326,7 +327,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) *concerns a quantity of* Trade
 - [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) *concerns* Trade
 - [Clearing Obligation](../regulation-and-rule-changes/concepts.md#clearing-obligation) *applies to* Trade
-- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the object the report type covers, as the reporting regime states. Widened 2026-12-01 (decisions 37 and 38).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Trade
 - [Trade Amendment](../post-trade-operations/concepts.md#trade-amendment) *changes or ends* Trade
 - [Option Premium](../post-trade-operations/concepts.md#option-premium) *is owed on* Trade — The option trade.
@@ -339,7 +340,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The trade as it exists right after execution, before the CCP steps in.*
 
-**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two executing parties, on a venue or, for an OTC trade submitted for clearing, bilaterally, or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Where the clearing service's rules provide for open offer, it exists only as the record of what was matched, and the CCP-facing trades arise at matching. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
+**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two executing parties, on a venue or, for an OTC trade submitted for clearing, bilaterally, or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Under open offer no executed trade arises between the executing members; the CCP-facing trades arise at matching from the execution. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
 
 **Example.** Client A's buy order is matched on Venue V against Member Q; at a CCP that novates at registration, the executed trade between Executing Broker X and Member Q exists until CCP Z registers it.
 
@@ -353,7 +354,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is formed by* [Venue Execution](#venue-execution)
+- *is formed by* [Execution](#execution) — A venue execution or, for an OTC trade, a bilateral execution; only where an executed trade exists. Corrected 2026-12-01 (decision 38; was Venue Execution).
 - *is succeeded by* [CCP-facing Trade](../clearing-services-and-accounts/concepts.md#ccp-facing-trade)
 - *is succeeded by under the principal model* [Client Back-to-Back Trade](../clearing-services-and-accounts/concepts.md#client-back-to-back-trade)
 - *may be given up through* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)

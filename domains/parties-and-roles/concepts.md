@@ -680,7 +680,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The regulatory status a company has in its own right, which decides rules such as whether it must clear.*
 
-**Definition.** Regulatory classification of a legal entity under a named regime that determines its own obligations as a counterparty (for example whether it is subject to a clearing obligation or margin rules), possibly per asset class, with basis (self-declaration, calculation, authority decision), evidence and period; it attaches to the legal entity, never to a client role or a commercial group.
+**Definition.** Regulatory classification of a legal entity under a named regime that determines its own obligations as a counterparty (for example whether it is subject to a clearing obligation or margin rules), possibly per asset class, with basis (self-declaration, calculation, not calculated (treated as above the threshold where the regime says so), authority decision), evidence and period; it attaches to the legal entity, or to the fund where the regime treats the fund as the counterparty; never to a client role or a commercial group.
 
 **Example.** Client A Ltd declares itself a non-financial counterparty above the clearing threshold for interest rate derivatives.
 
@@ -692,7 +692,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “EMIR classification” (EU, UK); “counterparty classification” (any)
 
-**Before using it, know:** Regime, asset class where relevant, basis, source, as-of date and period.
+**Before using it, know:** Regime (EU and UK kept separate), asset class where relevant, basis, calculation perimeter (group or fund), rule version, source, as-of date and period.
 
 **Connected to:**
 

@@ -130,7 +130,7 @@
 - **[Executed Trade](domains/execution/concepts.md#executed-trade)** — The trade as it exists right after execution, before the CCP steps in. *(Listed derivatives execution)*
 - **[Executing Broker](domains/execution/concepts.md#executing-broker)** — The firm that provides execution to the client and answers to the client for it, whether or not it is itself a member of the venue. *(Listed derivatives execution)*
 - **[Executing Broker Brokerage Charge](domains/fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge)** — What an executing broker is owed for executing trades that are cleared elsewhere, often paid by the clearing broker and recharged to the client. *(Fees, revenue and contribution)*
-- **[Execution](domains/execution/concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade. *(Listed derivatives execution)*
+- **[Execution](domains/execution/concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by a privately negotiated trade then registered on the venue. *(Listed derivatives execution)*
 - **[Execution Agreement for Cleared Trades](domains/clearing-give-up-and-acceptance/concepts.md#execution-agreement-for-cleared-trades)** — The OTC agreement that says what happens to a swap meant for clearing if the clearing broker or CCP refuses it. *(Clearing: give-up and acceptance)*
 - **[Execution Correction](domains/execution/concepts.md#execution-correction)** — A later fix or cancellation of a fill, recorded as a new event that points back to the original. *(Listed derivatives execution)*
 - **Execution Error** (retired) — Deprecated 2026-11-26 (decision 28), replaced by Execution Correction and Error Position: an execution error is now the cause value "execution error, with responsible party" on both.
@@ -201,9 +201,9 @@
 ## M
 
 - **[Management Reporting Basis](domains/fees-revenue-and-contribution/concepts.md#management-reporting-basis)** — The agreed rules that say how revenue figures are put together. *(Fees, revenue and contribution)*
-- **[Margin Call](domains/margin-and-collateral/concepts.md#margin-call)** — A demand to deliver margin by a deadline, for the part of the requirement not already covered. *(Margin and collateral)*
+- **[Margin Call](domains/margin-and-collateral/concepts.md#margin-call)** — A demand to deliver margin by a deadline, for the part of the requirement not already covered by recognised cover. *(Margin and collateral)*
 - **[Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms)** — The rules on when a margin call is made, how big it must be and how fast it must be paid. *(Margin and collateral)*
-- **[Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall)** — How much more, or less, collateral is held than is required. *(Margin and collateral)*
+- **[Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall)** — How much more, or less, recognised cover (collateral, or account equity where the agreement says so) there is than is required. *(Margin and collateral)*
 - **[Margin Methodology](domains/margin-and-collateral/concepts.md#margin-methodology)** — The rules and numbers a CCP or broker uses to work out how much margin is needed. *(Margin and collateral)*
 - **[Margin Parameter Set](domains/margin-and-collateral/concepts.md#margin-parameter-set)** — The current numbers a margin model runs on, updated more often than the model itself. *(Margin and collateral)*
 - **[Margin Portfolio](domains/margin-and-collateral/concepts.md#margin-portfolio)** — The group of positions whose risks are offset against each other when margin is calculated. *(Margin and collateral)*
@@ -537,6 +537,7 @@ Informal words and abbreviations, and the concept they point to.
 - “group of clients defined for risk purposes, risk group, connected clients” (Provider's risk function) → [Client Risk Group](domains/risk/concepts.md#client-risk-group)
 - “guarantee fund contribution” (contextual, some CCPs) → [Default Fund Contribution](domains/margin-and-collateral/concepts.md#default-fund-contribution)
 - “haircut” (any) → [Collateral Haircut](domains/margin-and-collateral/concepts.md#collateral-haircut)
+- “headroom” (Any risk limit) → contextual: [Limit Utilisation](domains/risk/concepts.md#limit-utilisation) (the unused part of the limit, same limit and as-of time)
 - “house margin” (Any; avoid) → ambiguous: [Client Margin Uplift](domains/margin-and-collateral/concepts.md#client-margin-uplift), or margin on [House Account](domains/clearing-services-and-accounts/concepts.md#house-account); ask
 - “house origin” (US) → [House Account](domains/clearing-services-and-accounts/concepts.md#house-account)
 - “identifier type” (any) → [Identifier Scheme](domains/instruments-venues-and-calendars/concepts.md#identifier-scheme)
@@ -567,7 +568,7 @@ Informal words and abbreviations, and the concept they point to.
 - “limit” (Any) → ambiguous: [Risk Limit](domains/risk/concepts.md#risk-limit) (including its pre-trade limit kind), [Clearing Limit](domains/clearing-give-up-and-acceptance/concepts.md#clearing-limit), [Rule Provision](domains/regulation-and-rule-changes/concepts.md#rule-provision) (a venue's order control published for all participants), [Position Limit](domains/regulation-and-rule-changes/concepts.md#position-limit) or [Concentration Limit](domains/margin-and-collateral/concepts.md#concentration-limit); ask who set it and on what (see the ambiguity “Limit”)
 - “limit check or credit check” (OTC, contextual) → [Submission Acceptance](domains/clearing-give-up-and-acceptance/concepts.md#submission-acceptance)
 - “limit excess, limit breach” (Firm risk limits) → [Limit Breach](domains/risk/concepts.md#limit-breach)
-- “limit usage, headroom” (Any risk limit) → contextual: [Limit Utilisation](domains/risk/concepts.md#limit-utilisation) (headroom is related, not the same: it is the unused part of the limit)
+- “limit usage” (Any risk limit) → [Limit Utilisation](domains/risk/concepts.md#limit-utilisation)
 - “lots” (listed usage, contextual) → [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume)
 - “LP programme” (venue usage) → [Fee Incentive Programme](domains/fees-revenue-and-contribution/concepts.md#fee-incentive-programme)
 - “LP rebate” (venue usage) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
@@ -686,7 +687,7 @@ Informal words and abbreviations, and the concept they point to.
 - “risk” (Any) → ambiguous: Ask which risk area (client clearing, execution, CCP) and which measure (see the ambiguity “Risk”)
 - “risk appetite” (Firm governance) → [Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)
 - “risk parameters” (contextual, CCP) → [Margin Parameter Set](domains/margin-and-collateral/concepts.md#margin-parameter-set)
-- “round-turn rate” (listed usage, contextual) → [Bundled Execution and Clearing Fee](domains/fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee)
+- “round-turn rate” (listed usage) → ambiguous: [Fee Rate](domains/fees-revenue-and-contribution/concepts.md#fee-rate) (charge basis per round turn), or [Bundled Execution and Clearing Fee](domains/fees-revenue-and-contribution/concepts.md#bundled-execution-and-clearing-fee) where execution and clearing are priced together; ask the service scope
 - “rounding residual” (any) → [Average Price Residual](domains/execution/concepts.md#average-price-residual)
 - “rule filing” (US usage, contextual) → [Rule Change Approval](domains/regulation-and-rule-changes/concepts.md#rule-change-approval)
 - “rules and procedures” (contextual) → [Rulebook](domains/regulation-and-rule-changes/concepts.md#rulebook)
@@ -749,7 +750,7 @@ Informal words and abbreviations, and the concept they point to.
 - “transfer” (Any) → ambiguous: [Give-up Registration](domains/clearing-give-up-and-acceptance/concepts.md#give-up-registration), [Position Transfer](domains/clearing-services-and-accounts/concepts.md#position-transfer), [Porting](domains/clearing-services-and-accounts/concepts.md#porting) or [Collateral Movement](domains/margin-and-collateral/concepts.md#collateral-movement); ask (the ambiguity “Give-up, transfer, porting”)
 - “transfer of client positions on default” (EMIR) → [Porting](domains/clearing-services-and-accounts/concepts.md#porting)
 - “transferee clearing member” (CCP rules) → [Back-up Clearing Member](domains/clearing-services-and-accounts/concepts.md#back-up-clearing-member)
-- “unallocated risk” (Execution) → ambiguous: pending: quantity executed for a client and not yet allocated is not covered by Unaccepted Give-up Exposure (decision 28); ask
+- “unallocated risk” (Execution) → contextual: [Risk Exposure](domains/risk/concepts.md#risk-exposure) (risk area execution; scope: quantity executed for a client and not yet allocated); not [Unaccepted Give-up Exposure](domains/risk/concepts.md#unaccepted-give-up-exposure), not an Error Position (decision 38)
 - “underlier” → [Underlying](domains/instruments-venues-and-calendars/concepts.md#underlying)
 - “underlying client” (omnibus usage) → [Economic Beneficiary](domains/parties-and-roles/concepts.md#economic-beneficiary)
 - “unmatched item” (contextual) → [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break)
