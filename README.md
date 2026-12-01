@@ -2,7 +2,7 @@
 
 The shared business vocabulary for **listed derivatives execution, ETD clearing and OTC client clearing**: what each business word means, how the ideas connect, and which questions are still open. People use it to agree on meanings; AI agents use it to answer questions without guessing.
 
-**Stage:** Phase 2 in progress. 252 concepts in eleven business domains (74 foundation concepts, 156 more detailed ones added in the November 2026 domain review and 22 in the risk domain opened on 2026-11-26). Every definition is **Draft** until its domain owner approves it.
+**Stage:** Phase 2 in progress. 276 concept IDs in eleven business domains, ten of them retired (74 foundation concepts, 156 added in the November 2026 domain review, 8 in the gap review, 24 in the risk domain and 22 from the domain backlogs on 2026-12-01). Every active concept is **Approved (interim)** by the Ontology Lead (decision 32) until its domain owner confirms or reopens it.
 
 ## Start here
 
@@ -44,7 +44,7 @@ glossary.md           every concept A to Z (generated)
 ontology/             the registers: foundation.md (catalogue, one row per concept)
                       and concept-annotations.md (aliases, summaries, context, values)
 relationships/        relationships.md: how concepts connect
-governance/           ambiguity register, review domains (owners, reviewers, backlog),
+governance/           ambiguity register, review domains (owners, reviewers, scope),
                       decision log, open questions, governance model proposal
 docs/                 architecture, scope and principles; modelling guidelines;
                       governance and contributing
@@ -64,7 +64,7 @@ The registers are the single source of truth, maintained by the Ontology Lead; r
 - **Business meanings only.** No firm-specific facts, client names, internal system names or data. How our firm works is captured through the questions for our firm, and the answers are recorded in each domain's expert workbook; definitions stay generic.
 - **Phase gates.** Phase 2 (concepts) is authorised. Metric formulas, detailed taxonomies, links to source systems and worked question-to-answer demonstrations come in later phases.
 - **Markdown is the reference.** Machine-readable exports are generated, never edited by hand. English only.
-- **Governance.** Domain owners approve meanings in their domain; the sponsor arbitrates across domains; the Ontology Lead maintains the registers. Nothing is approved yet: every definition is Draft.
+- **Governance.** Domain owners approve meanings in their domain; the sponsor arbitrates across domains; the Ontology Lead maintains the registers. On 2026-12-01 the Ontology Lead approved every active concept for now (decision 32); domain owners can confirm or reopen them, and new or changed concepts are Draft.
 
 ## More
 

@@ -10,7 +10,7 @@ Status: Draft
 | ETD Clearing | Client clearing; CCP/member/broker relationships; registration and take-up; accounts and segregation; positions, margin, collateral and relevant default-fund concepts; fees and brokerage; settlement, cash movements, expiry, exercise, assignment and transfers; reconciliation, exceptions and reporting |
 | OTC Clearing | Client clearing of IRS and other eligible OTC derivatives; submission, acceptance and legal transformations; accounts, positions, segregation, margin and collateral; settlement, compression and portability; fees, reconciliation, exceptions and reporting |
 
-Regulatory concepts are contextual and versioned by jurisdiction, regime and effective date; nothing here asserts that an obligation applies universally. The catalogue (230 concepts, all Draft) is a prioritised foundation, not a completeness claim. What each domain still lacks is listed in the "Not yet in the catalogue" column of [review domains](../governance/review-domains.md).
+Regulatory concepts are contextual and versioned by jurisdiction, regime and effective date; nothing here asserts that an obligation applies universally. The catalogue (276 concept IDs, ten of them retired; all Draft) is a foundation, not a completeness claim. A concept found missing within the scope is added when it is found (decision 31); items left outside the scope by a decision are listed in the "Not yet in the catalogue" column of [review domains](../governance/review-domains.md).
 
 ## Phases
 

@@ -132,7 +132,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 ### 16. Do you accept business through introducing brokers or other introducers? Are they recorded as parties, and does their remuneration depend on the clients they introduce?
 
-- **Why it matters:** Decides whether an Introducing Broker role must be promoted from a value to its own concept, and its link to fees.
+- **Why it matters:** Confirms whether the Introducing Broker role is used by the firm and gives its remuneration values and link to fees.
 - **How to answer:** Yes or no; recorded as party yes or no; remuneration basis in words.
 - **Concepts affected:** Authorised Representative, Broker, Client
 - **Who answers:** Listed Execution and ETD Clearing product owners

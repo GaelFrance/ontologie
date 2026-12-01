@@ -1,6 +1,6 @@
 # Concept annotations
 
-Status: Draft. Companion to the [concept catalogue](foundation.md), which stays the single index of IDs and definitions.
+Status: Approved (interim) for the annotations of the approved concepts (decision 32, see [approval status](#approval-status)); annotations added later are Draft. Companion to the [concept catalogue](foundation.md), which stays the single index of IDs and definitions.
 
 This page holds per-concept data that does not fit the catalogue's five-column table: specialisations, aliases, resolution flags, usage notes, required context, priorities and standard alignments. It is kept separate because downstream tools currently parse the catalogue table by cell position. When detailed concept fiches are written (template fields `parents`, `aliases`, `required_context`, `label_fr`, `alignments`, `resolution`), the content below moves into them and this page is retired.
 
@@ -122,6 +122,9 @@ Standard alignments are "map, do not import" proposals: none has been checked ag
 | LD-C0241 Pre-trade Limit | LD-C0232 | 2026-11 risk domain draft; deprecated 2026-11-26, now a kind value of LD-C0232 (decision 28) |
 | LD-C0138 Clearing Limit | LD-C0232 | Decision 27, 2026-11-26 |
 | LD-C0244 Error Position | LD-C0026 | 2026-11 risk domain draft |
+| LD-C0257 Introducing Broker | LD-C0003 Party Role | 2026-12-01 backlog promotion (decision 31) |
+| LD-C0261 Portfolio Compression | LD-C0025 Lifecycle Event | 2026-12-01 backlog promotion (decision 31) |
+| LD-C0273 Unaccepted Clearing Submission Exposure | LD-C0231 Risk Exposure | 2026-12-01 backlog promotion (decision 31) |
 
 Not asserted: a common "Service" parent for LD-C0051 and LD-C0052 (see LD-A0020); a parent for LD-C0038 Commission (deferred by the sponsor).
 
@@ -546,12 +549,27 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | VMGH, variation margin gains haircutting, tear-up | contextual | CCP recovery | LD-C0252 |
 | default | ambiguous | Any | LD-C0159, LD-C0154, LD-C0252, LD-C0210 or LD-C0046; ask who defaults toward whom (see LD-A0039) |
 | risk | ambiguous | Any | Ask which risk area (client clearing, execution, CCP) and which measure (see LD-A0036) |
-| position limit breach, position limit excess | contextual | regulator or venue limits | LD-C0229 (a Position Limit exceeded); never a Limit Breach |
+| position limit breach, position limit excess | contextual | regulator or venue limits | LD-C0275 (a level of LD-C0229 passed); never a Limit Breach |
 | concentration limit | contextual | collateral | LD-C0168; a firm cap on position concentration is LD-C0232; a CCP concentration add-on is LD-C0162 |
 | credit support annex, CSA | contextual | bilateral analogue | LD-C0071; never Third-party Credit Support |
 | credit support arrangement | exact | former name, until 2026-11-26 | LD-C0239 |
 | group of clients defined for risk purposes, risk group, connected clients | contextual | Provider's risk function | LD-C0253 |
 | funding need, liquidity need, intraday funding | contextual | Liquidity of a clearing member or broker | LD-C0254 |
+| general clearing member, GCM, direct clearing member, DCM, individual clearing member | contextual | CCP rulebooks | LD-C0255 (a category of LD-C0007) |
+| client onboarding, client review, client offboarding | contextual | Provider and client | LD-C0256 |
+| introducing broker, IB, introducer | contextual | Listed derivatives | LD-C0257 |
+| best execution review, best execution monitoring | contextual | EU and UK | LD-C0258 |
+| surveillance alert, market abuse alert | contextual | Execution | LD-C0259 |
+| STOR, suspicious transaction and order report | contextual | EU and UK | LD-C0260 (report type suspicious order report) |
+| trade compression, compression run | contextual | OTC clearing | LD-C0261 |
+| segregated funds requirement, secured amount, client money requirement, residual interest | contextual | US, UK | LD-C0262 |
+| default fund, guarantee fund, clearing fund | contextual | CCP | LD-C0274; one member's share is LD-C0172 |
+| risk appetite | contextual | Firm governance | LD-C0267 |
+| WWR | exact | Risk | LD-C0269 |
+| capital charge, own funds requirement | contextual | Prudential | LD-C0270 |
+| VaR, value at risk | contextual | Firm's own positions | LD-C0272 (kind value at risk); a CCP's VaR margin model is LD-C0070 |
+| outage, service incident | contextual | Operations | LD-C0266 |
+| payment schedule, coupon schedule | contextual | OTC | LD-C0265 |
 
 ## Required context
 
@@ -745,6 +763,28 @@ Agents must obtain or state these before answering; a missing item leads to a cl
 | LD-C0252 CCP Loss Allocation | CCP, clearing service, tool, triggering event, date. |
 | LD-C0253 Client Risk Group | Risk function that set it, member clients, reason the credit is connected, validity period. |
 | LD-C0254 Funding Requirement | Legal entity, currency, date and deadline or horizon, gross or after expected receipts, as-of time. |
+| LD-C0255 Membership Category | Venue or clearing service, rule version, effective date. |
+| LD-C0256 Client Relationship Lifecycle | Provider, client, services concerned, step, effective date. |
+| LD-C0257 Introducing Broker | Party, broker it introduces to, clients introduced, regime where registered, remuneration basis. |
+| LD-C0258 Execution Quality Assessment | Executing broker, period, instrument class, client category, execution policy version. |
+| LD-C0259 Market Conduct Alert | Party that raised it, orders or trades concerned, pattern, date, outcome. |
+| LD-C0260 Regulatory Report | Regime, report type, reporting party and any delegate, subject (execution, trade, position or party), version, submission date. |
+| LD-C0261 Portfolio Compression | Clearing service, run, participant and accounts, tolerances, effective date. |
+| LD-C0262 Client Funds Requirement | Regime, account class, legal entity, as-of time, currency. |
+| LD-C0263 Portability Assessment | Clearing service, account kind, segregation election, back-up member, date. |
+| LD-C0264 Attributed Capital Cost | Observing entity, target, period, currency, attribution basis, cost of capital, cost perimeter. |
+| LD-C0265 Cashflow Schedule | Trade, leg, calendars and conventions, as-of date, source (CCP or party). |
+| LD-C0266 Service Incident | Provider, service, start and end, scope, business date. |
+| LD-C0267 Risk Appetite Statement | Entity, scope, version, approval date. |
+| LD-C0268 Intraday Risk Monitoring | Risk function, scope, as-of time, trigger. |
+| LD-C0269 Wrong-way Risk | Exposure, counterparty, kind of link. |
+| LD-C0270 Prudential Capital Requirement | Legal entity, regime, exposure or activity, date, currency. |
+| LD-C0271 CCP Recovery and Resolution | CCP, clearing service, regime, authority, stage, date. |
+| LD-C0272 Market Risk Measure | Positions covered, measure kind, horizon, confidence or scenario, as-of time, currency. |
+| LD-C0273 Unaccepted Clearing Submission Exposure | Observing party, trade, clearing service, submission time, status. |
+| LD-C0274 Default Fund | CCP, clearing service, as-of date. |
+| LD-C0275 Position Limit Exceedance | Position Limit and level kind, holder or group, contract, date and time, response. |
+| LD-C0276 Post-trade Control Check | Party that applied it, executions or trades checked, control and its setter, outcome. |
 
 ## Usage notes on existing concepts
 
@@ -1008,6 +1048,28 @@ English names are the only labels (French labels removed by sponsor decision, 20
 | LD-C0252 CCP Loss Allocation | — | 2026-11 risk domain draft | Regulation (EU) 2021/23 (CCP recovery and resolution); UK CCP resolution regime; CFTC 17 CFR 39.39; CPMI-IOSCO recovery of financial market infrastructures; to verify. |
 | LD-C0253 Client Risk Group | — | 2026-11-26 risk domain peer review (decision 28) | — |
 | LD-C0254 Funding Requirement | — | 2026-12 external review follow-up | CFTC Rule 1.11 (FCM risk management, liquidity risk); BCBS monitoring tools for intraday liquidity management (2013); CPMI-IOSCO PFMI principle 7 (for FMIs); to verify. |
+| LD-C0255 Membership Category | — | 2026-12-01 backlog promotion (decision 31) | CCP and venue rulebooks (instances); to verify. |
+| LD-C0256 Client Relationship Lifecycle | — | 2026-12-01 backlog promotion (decision 31) | MiFID II client categorisation and know-your-client rules (to verify). |
+| LD-C0257 Introducing Broker | — | 2026-12-01 backlog promotion (decision 31) | US Commodity Exchange Act and CFTC regulations (introducing broker); to verify. |
+| LD-C0258 Execution Quality Assessment | — | 2026-12-01 backlog promotion (decision 31) | MiFID II Art. 27 (best execution); to verify. |
+| LD-C0259 Market Conduct Alert | — | 2026-12-01 backlog promotion (decision 31) | MAR Art. 16 (detection and reporting); to verify. |
+| LD-C0260 Regulatory Report | — | 2026-12-01 backlog promotion (decision 31) | MiFIR Art. 26; EMIR Art. 9; CFTC Parts 43 and 45; MAR Art. 16; to verify. |
+| LD-C0261 Portfolio Compression | — | 2026-12-01 backlog promotion (decision 31) | MiFIR Art. 31 (portfolio compression); to verify. |
+| LD-C0262 Client Funds Requirement | — | 2026-12-01 backlog promotion (decision 31) | CFTC Rules 1.20 to 1.32 and Part 22; FCA CASS 7; to verify. |
+| LD-C0263 Portability Assessment | — | 2026-12-01 backlog promotion (decision 31) | EMIR Art. 48; CPMI-IOSCO PFMI principle 14; to verify. |
+| LD-C0264 Attributed Capital Cost | — | 2026-12-01 backlog promotion (decision 31) | — |
+| LD-C0265 Cashflow Schedule | — | 2026-12-01 backlog promotion (decision 31) | ISDA definitions; CDM; to verify. |
+| LD-C0266 Service Incident | — | 2026-12-01 backlog promotion (decision 31) | DORA (Regulation (EU) 2022/2554) incident classification; to verify. |
+| LD-C0267 Risk Appetite Statement | — | 2026-12-01 backlog promotion (decision 31) | FSB principles for an effective risk appetite framework (2013); to verify. |
+| LD-C0268 Intraday Risk Monitoring | — | 2026-12-01 backlog promotion (decision 31) | CFTC Rule 1.73; to verify. |
+| LD-C0269 Wrong-way Risk | — | 2026-12-01 backlog promotion (decision 31) | Basel framework CRE53 (wrong-way risk); to verify. |
+| LD-C0270 Prudential Capital Requirement | — | 2026-12-01 backlog promotion (decision 31) | CRR Part Three Title II Chapter 6 Section 9; Basel framework CRE54; to verify. |
+| LD-C0271 CCP Recovery and Resolution | — | 2026-12-01 backlog promotion (decision 31) | Regulation (EU) 2021/23; UK CCP resolution regime; CFTC 17 CFR 39.39; to verify. |
+| LD-C0272 Market Risk Measure | — | 2026-12-01 backlog promotion (decision 31) | — |
+| LD-C0273 Unaccepted Clearing Submission Exposure | — | 2026-12-01 backlog promotion (decision 31) | CFTC Rule 1.74 and 39.12(b)(7) (prompt acceptance); to verify. |
+| LD-C0274 Default Fund | — | 2026-12-01 backlog promotion (decision 31) | EMIR Art. 42; CFTC 17 CFR 39.11; to verify. |
+| LD-C0275 Position Limit Exceedance | — | 2026-12-01 backlog promotion (decision 31) | MiFID II Art. 57; CFTC Part 150; to verify. |
+| LD-C0276 Post-trade Control Check | — | 2026-12-01 backlog promotion (decision 31) | MiFID II RTS 6, Delegated Regulation (EU) 2017/589, Art. 17; to verify. |
 
 ## Plain-language summaries
 
@@ -1268,6 +1330,28 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0252 CCP Loss Allocation | How a CCP passes on losses once its prefunded resources are used. | CCP Z haircuts variation margin gains owed to members for a period. | Default Waterfall: the ordered resources, not the allocation event. |
 | LD-C0253 Client Risk Group | The clients our risk function treats as one for risk, because their credit is connected. | Clearing Broker Y's risk function treats Client A and Client B, two funds run by the same fund manager, as one group under one limit. | Commercial Group: the provider's grouping for sales, pricing and revenue, which need not match. |
 | LD-C0254 Funding Requirement | Cash we must find to pay a CCP or other creditor before our clients pay us. | Clearing Broker Y pays CCP Z's intraday call at 9:00 and receives Client A's payment at 13:00: for four hours it must fund the call itself. | Client Clearing Exposure: a funding need is not a loss; it becomes exposure only if the client may not pay. |
+| LD-C0255 Membership Category | The kind of membership a venue or CCP grants, which says what business the member may do. | Clearing Broker Y is a general clearing member of CCP Z, so it may clear for clients and for non-clearing members; Bank B is a direct clearing member and clears only its own and its affiliates' trades. | Clearing Member: the role a party holds; the category is the rule-defined class of that role. |
+| LD-C0256 Client Relationship Lifecycle | How a client relationship is opened, reviewed, restricted and closed. | Clearing Broker Y admits Client A for listed clearing at CCP Z, reviews it yearly, puts it on close-only after a rating downgrade, then ends the relationship. | Client Credit Assessment: one step of the lifecycle, done by the risk function. |
+| LD-C0257 Introducing Broker | A firm that brings clients' orders to a broker without executing or clearing them itself. | Introducer I passes Client A's orders to Executing Broker X and receives part of the fees Client A pays X. | Authorised Representative: acts for the client; an introducing broker acts toward the broker. |
+| LD-C0258 Execution Quality Assessment | The periodic review of how well client orders were executed. | Executing Broker X reviews last quarter's care orders in index futures by venue and channel and changes its venue order for one contract. | Pre-trade Control Check: one check on one order before it reaches the venue. |
+| LD-C0259 Market Conduct Alert | A surveillance warning that some orders or trades may be abusive, to be investigated. | Executing Broker X's surveillance flags Client A's orders in Contract K as possible layering; after review the case is closed with no action. | Limit Breach: a firm limit exceeded, not suspected abuse. |
+| LD-C0260 Regulatory Report | A report a regulator requires, from submission to acceptance or correction. | Clearing Broker Y reports Client A's cleared future to a trade repository for Client A under delegated reporting; the repository rejects one field and Y resubmits a corrected version. | Regulatory Reporting Role: who must report; the report is what is sent. |
+| LD-C0261 Portfolio Compression | A run that cancels offsetting cleared trades to cut their number and size, leaving the risk about the same. | CCP Z's monthly run terminates fifty of Clearing Broker Y's offsetting swaps for Client A and replaces them with three new ones. | Position Adjustment: a listed close-out of long against short in one account. |
+| LD-C0262 Client Funds Requirement | What a broker must keep set aside for its clients under client money rules. | Clearing Broker Y's daily computation shows it holds more than required in its US futures customer accounts, part of it its own funds as a buffer. | Margin Requirement: what a client must post, not what the broker must keep aside. |
+| LD-C0263 Portability Assessment | A check of whether a client's positions could be moved to another member if its member failed. | Client A, cleared in an omnibus account at CCP Z, asks Clearing Broker Y whether a back-up member is named and how its positions would be ported. | Porting: the transfer itself after a default. |
+| LD-C0264 Attributed Capital Cost | The cost of the capital an activity ties up, charged to the client or service that causes it. | Last quarter's contribution of Client A's clearing at CCP Z, stated after the cost of the capital held for that exposure. | Prudential Capital Requirement: the capital amount; this is its cost over a period. |
+| LD-C0265 Cashflow Schedule | The dates and amounts a swap will pay over its life. | Client A's cleared interest rate swap at CCP Z fixes its floating rate each quarter and pays on the adjusted payment dates of its schedule. | Settlement Obligation: one amount due on one date. |
+| LD-C0266 Service Incident | An outage or failure that causes many problems at once. | CCP Z's end-of-day report arrives three hours late, so every give-up and position check of that night is held under one incident. | Exception Case: one item to act on; an incident groups many. |
+| LD-C0267 Risk Appetite Statement | The board-approved statement of how much risk the firm accepts. | The clearing business line's statement caps total client clearing exposure; client limits are set within it. | Risk Limit: one limit on one counterparty or scope. |
+| LD-C0268 Intraday Risk Monitoring | Watching risk during the day rather than only overnight. | After a sharp price move Clearing Broker Y recomputes Client A's exposure at 11:00 and calls extra margin before the close. | Margin Run: the CCP's or broker's margin calculation, which monitoring may use. |
+| LD-C0269 Wrong-way Risk | When what a client owes grows just as the client gets weaker. | Client A posts bonds issued by its own parent as collateral; if the parent fails, Client A is likely to fail and the collateral loses value at once. | Concentration Limit: caps one asset in collateral, whatever its link to the provider. |
+| LD-C0270 Prudential Capital Requirement | The capital a bank must keep for a risk it takes, under banking rules. | Clearing Broker Y holds capital for its exposure to CCP Z, including for its default fund contribution. | Default Fund Contribution: paid to the CCP; capital stays with the bank. |
+| LD-C0271 CCP Recovery and Resolution | What happens when a CCP itself is failing. | After its waterfall is used, CCP Z applies its recovery tools; the authority then transfers its clearing service to another CCP. | CCP Loss Allocation: the passing of a loss to members, one step of it. |
+| LD-C0272 Market Risk Measure | How much the firm could lose on its own positions if prices move. | Clearing Broker Y measures the loss it could take on Client A's positions it took over after a default, until it closes them. | Risk Exposure: what a counterparty may fail to pay us. |
+| LD-C0273 Unaccepted Clearing Submission Exposure | The risk on a swap sent for clearing that the CCP has not accepted yet. | Client A's swap with Dealer D is submitted to CCP Z at 10:00 and accepted at 10:20; for twenty minutes Clearing Broker Y carries the risk of its own acceptance. | Unaccepted Give-up Exposure: listed give-ups not yet registered. |
+| LD-C0274 Default Fund | The pool of members' money a CCP uses to absorb a member's default. | CCP Z's listed derivatives default fund holds its members' contributions, Clearing Broker Y's among them. | Default Fund Contribution: one member's share of the pool. |
+| LD-C0275 Position Limit Exceedance | A holder's positions pass a regulator's or venue's position level. | Fund F's spot-month position in a commodity future at Exchange X passes the limit; the venue requires it to reduce the position by the close. | Limit Breach: a firm's own limit exceeded. |
+| LD-C0276 Post-trade Control Check | A check on trades after they are done, which can raise an alert but not stop them. | Clearing Broker Y's check flags Client A's fills in Contract K as above the size it expected and asks Executing Broker X to confirm. | Pre-trade Control Check: before the order reaches the venue. |
 
 ## Values
 
@@ -1282,7 +1366,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 | LD-C0017 Execution | execution method: matching on a venue (order book or request for quote); registration on a venue of a privately negotiated trade (block trade, exchange for related position, other venue-defined types); bilateral off-venue; trading capacity: agency; principal; riskless principal |
 | LD-C0060 Allocation Instruction | form: standing (agreed in advance for a defined scope of activity and effective period, applied to every matching execution unless replaced); with the order before execution (clearing designation); after execution |
 | LD-C0077 Investment Fund | umbrella fund; sub-fund or compartment; standalone fund |
-| LD-C0078 Authorised Representative | investment manager; authorised trader; introducing broker or introducer (transmits orders); other agent under power of attorney |
+| LD-C0078 Authorised Representative | investment manager; authorised trader; other agent under power of attorney |
 | LD-C0082 Account Identifier | CCP account number; provider's internal account number; give-up reference or mnemonic; venue trading account code; client's own account reference |
 | LD-C0083 Parent Entity | direct parent; ultimate parent |
 | LD-C0088 Client Regulatory Category | retail client; professional client (per se); professional client (elective, on request); eligible counterparty; unknown; other regimes' customer categories (to verify per regime) |
@@ -1404,10 +1488,30 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 | LD-C0252 CCP Loss Allocation | area: CCPs · tool: assessment or cash call; variation margin gains haircutting; partial tear-up; full tear-up; resolution tool · trigger: member default; non-default loss |
 | LD-C0253 Client Risk Group | area: clients we clear |
 | LD-C0254 Funding Requirement | area: shared · horizon: intraday; end of day; longer · basis: gross; after expected receipts |
+| LD-C0255 Membership Category | clearing scope: own account; affiliates; clients; non-clearing members · kind: trading; clearing; sponsored |
+| LD-C0256 Client Relationship Lifecycle | step: admission; periodic review; event-driven review; restriction; reinstatement; exit · restriction: close-only; reduced services; suspended access |
+| LD-C0257 Introducing Broker | remuneration: fee share; fixed fee; none |
+| LD-C0258 Execution Quality Assessment | outcome: no change; policy change; venue selection change |
+| LD-C0259 Market Conduct Alert | outcome: closed, no action; escalated; reported to the authority |
+| LD-C0260 Regulatory Report | status: submitted; accepted; rejected; corrected; cancelled · delegation: none; delegated to a broker; delegated to a third party |
+| LD-C0261 Portfolio Compression | run by: CCP; compression service · kind: multilateral; bilateral |
+| LD-C0262 Client Funds Requirement | account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency |
+| LD-C0263 Portability Assessment | porting unit: one account; one client; one omnibus group · outcome: portable; portable with conditions; not portable |
+| LD-C0266 Service Incident | kind: unavailable; degraded; wrong output · provider: firm; venue; CCP; other |
+| LD-C0267 Risk Appetite Statement | area: shared |
+| LD-C0268 Intraday Risk Monitoring | area: shared · trigger: scheduled; price move; intraday margin call; unregistered give-ups |
+| LD-C0269 Wrong-way Risk | area: shared · kind: general; specific |
+| LD-C0270 Prudential Capital Requirement | area: shared · exposure: CCP trade exposure; default fund contribution; client exposure |
+| LD-C0271 CCP Recovery and Resolution | area: CCPs · stage: recovery; resolution |
+| LD-C0272 Market Risk Measure | area: shared · kind: value at risk; stress scenario; sensitivity |
+| LD-C0273 Unaccepted Clearing Submission Exposure | area: clients we clear · status: pending; rejected; resubmitted |
+| LD-C0274 Default Fund | area: CCPs |
+| LD-C0275 Position Limit Exceedance | level kind: limit; accountability level; reportable level · response: reduce position; provide information; report |
+| LD-C0276 Post-trade Control Check | outcome: pass; alert |
 
 ## Knowledge layers
 
-Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1450,3 +1554,33 @@ Draft, proposed 2026-11-26 (decision 29); each domain owner confirms the layers 
 | LD-C0252 CCP Loss Allocation | 3 | Rare; read from each CCP's rules. |
 | LD-C0253 Client Risk Group | 2 | Only when clients are grouped for risk. |
 | LD-C0254 Funding Requirement | 2 | Only for liquidity and payment deadline questions. |
+| LD-C0255 Membership Category | 2 | Only for access and onboarding questions. |
+| LD-C0256 Client Relationship Lifecycle | 2 | Only for client onboarding, review or exit questions. |
+| LD-C0257 Introducing Broker | 2 | Only when an introducer or fee sharing is involved. |
+| LD-C0258 Execution Quality Assessment | 2 | Only for best execution questions. |
+| LD-C0259 Market Conduct Alert | 2 | Only for surveillance and conduct questions. |
+| LD-C0260 Regulatory Report | 2 | Only for regulatory reporting questions. |
+| LD-C0261 Portfolio Compression | 2 | Only for OTC lifecycle questions. |
+| LD-C0262 Client Funds Requirement | 2 | Only for client money and segregation questions. |
+| LD-C0263 Portability Assessment | 2 | Only for porting and segregation questions. |
+| LD-C0264 Attributed Capital Cost | 2 | Only for profitability after capital questions. |
+| LD-C0265 Cashflow Schedule | 3 | Looked up for OTC payment questions. |
+| LD-C0266 Service Incident | 2 | Only for outage and mass-exception questions. |
+| LD-C0267 Risk Appetite Statement | 3 | Looked up when a limit's origin is asked. |
+| LD-C0268 Intraday Risk Monitoring | 2 | Only for intraday questions. |
+| LD-C0269 Wrong-way Risk | 2 | Only when collateral or positions are linked to the counterparty. |
+| LD-C0270 Prudential Capital Requirement | 2 | Only for capital questions. |
+| LD-C0271 CCP Recovery and Resolution | 3 | Rare; read from each CCP's rules and the regime. |
+| LD-C0272 Market Risk Measure | 3 | Looked up for the firm's own positions only. |
+| LD-C0273 Unaccepted Clearing Submission Exposure | 2 | Only for OTC trades pending clearing. |
+| LD-C0274 Default Fund | 2 | Only for member default questions. |
+| LD-C0275 Position Limit Exceedance | 2 | Only for position limit questions. |
+| LD-C0276 Post-trade Control Check | 2 | Only for post-trade control questions. |
+
+## Approval status
+
+Concepts not listed here are Draft; deprecated concepts are never approved. "Approved (interim)" means the Ontology Lead, as arbiter while the domain owners are not named, accepted the definition and its annotations (aliases, required context, summaries, values, knowledge layers) and relationships as they stood on that date. A domain owner may confirm it or reopen it with a meaning change. A concept added or changed later is Draft again until it is approved.
+
+| Concepts | Status | Approved by | Date | Evidence |
+|---|---|---|---|---|
+| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32 |

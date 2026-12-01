@@ -22,9 +22,10 @@ Merging a pull request accepts a Draft proposal into the ontology; it does not a
 
 ## Review status
 
-- **Draft:** proposal, including unresolved issues. Every concept is Draft today.
+- **Draft:** proposal, including unresolved issues. A concept added or whose meaning changes after 2026-12-01 starts as Draft.
 - **Reviewed:** designated reviewers have assessed it; findings and remaining conditions recorded.
 - **Approved:** the accountable owner explicitly accepts the definition and scope; approver, date and evidence recorded.
+- **Approved (interim):** the Ontology Lead, as arbiter while the domain owners are not named, accepted the definition and scope (decision 32, 2026-12-01, all active concepts LD-C0001 to LD-C0276). The domain owner may confirm it or reopen it with a meaning change. The status of each concept is in the Approval status section of the [concept annotations](../ontology/concept-annotations.md#approval-status).
 
 A passing check, a Git commit or AI review work never constitutes semantic approval. Deprecation is separate from review status and names the replacement where relevant.
 

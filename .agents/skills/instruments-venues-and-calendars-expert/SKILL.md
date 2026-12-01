@@ -29,10 +29,10 @@ Level 2 work in this domain covers: venue segments, listed strategies and legs, 
 | Who may trade on a venue, memberships | Execution (Trading Venue Member), Parties | Membership is a role, not a property of the venue |
 | Clearing Service, CCP Account, Position | Clearing: services and accounts | The CCP side of the contract is shown here for comment only |
 | Cut-off (deadline) | Post-trade operations | A cut-off is expressed against a calendar of this domain |
-| Expiry, exercise, assignment, delivery events | Post-trade operations (backlog) | This domain supplies the key dates and rules, not the events |
+| Expiry, exercise, assignment, delivery events | Post-trade operations (Expiry, Exercise, Assignment, Final Settlement) | This domain supplies the key dates and rules, not the events |
 | Venue type (regulated market, MTF, OTF, DCM, SEF) | Regulation (Regulatory Classification) | A venue's type is a time-bounded regulatory status |
-| Clearing obligation for a product class | Regulation (backlog Regulatory Obligation) | Eligibility at a CCP is not an obligation to clear |
-| Execution method (block, exchange for related position) | Execution (backlog) | How a trade is formed, not what is traded |
+| Clearing obligation for a product class | Regulation (Regulatory Obligation, Clearing Obligation) | Eligibility at a CCP is not an obligation to clear |
+| Execution method (block, exchange for related position) | Execution (Block Trade, Exchange for Related Position; execution method values) | How a trade is formed, not what is traded |
 | Bespoke OTC economic terms | Trade (Execution and clearing pages) | A bespoke swap is a Trade, not an Instrument |
 
 ## 3. Distinctions an expert never blurs

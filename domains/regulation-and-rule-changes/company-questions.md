@@ -225,7 +225,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 ### 28. Under which reporting regimes does the firm report listed and OTC derivatives activity, and does it offer delegated reporting to clients?
 
-- **Why it matters:** Decides when Regulatory Report should leave the backlog and which reporting obligations to seed.
+- **Why it matters:** Gives the report types and delegation values of Regulatory Report that the firm uses and which reporting obligations to seed.
 - **How to answer:** Tick list of regimes; yes or no on delegated reporting.
 - **Concepts affected:** Regulatory Obligation
 - **Who answers:** Compliance (regulatory reporting)

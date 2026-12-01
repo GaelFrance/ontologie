@@ -7,7 +7,7 @@ This domain describes what is charged for executing and clearing listed and OTC 
 | Read | What you will find |
 |---|---|
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
-| [Concepts](concepts.md) | 28 concepts, each with a definition, an example and what not to confuse it with |
+| [Concepts](concepts.md) | 29 concepts, each with a definition, an example and what not to confuse it with |
 | [Review sheet](review.md) | What each reviewer is asked, open questions on meaning, decisions already taken |
 | [Questions for our firm](company-questions.md) | 26 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
@@ -52,5 +52,6 @@ This domain describes what is charged for executing and clearing listed and OTC 
   - **[Cost Perimeter](concepts.md#cost-perimeter)** — The agreed list of costs that are deducted to get contribution.
 - **[Fee Collector](concepts.md#fee-collector)** — A party that collects a fee for someone else.
 - **[Activity Volume](concepts.md#activity-volume)** — How much was traded or cleared, in a stated unit and counting rule.
+- **[Attributed Capital Cost](concepts.md#attributed-capital-cost)** — The cost of the capital an activity ties up, charged to the client or service that causes it.
 
-Also relevant here, owned by another domain: [Client](../parties-and-roles/concepts.md#client), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering), [Order Handling Channel](../execution/concepts.md#order-handling-channel), [Cash Movement](../post-trade-operations/concepts.md#cash-movement), [Collateral](../margin-and-collateral/concepts.md#collateral).
+Also relevant here, owned by another domain: [Client](../parties-and-roles/concepts.md#client), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering), [Order Handling Channel](../execution/concepts.md#order-handling-channel), [Cash Movement](../post-trade-operations/concepts.md#cash-movement), [Collateral](../margin-and-collateral/concepts.md#collateral), [Introducing Broker](../parties-and-roles/concepts.md#introducing-broker), [Prudential Capital Requirement](../risk/concepts.md#prudential-capital-requirement).

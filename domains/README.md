@@ -6,16 +6,16 @@ The ontology is organised in eleven business domains. Each domain has a folder w
 
 | Domain | Owner | Review wave | Concepts |
 |---|---|---|---|
-| [Parties, roles, clients and accounts](parties-and-roles/README.md) | Reference & Client Data | 3 | 25 |
+| [Parties, roles, clients and accounts](parties-and-roles/README.md) | Reference & Client Data | 3 | 28 |
 | [Instruments, venues and calendars](instruments-venues-and-calendars/README.md) | Reference & Client Data | 3 | 18 |
 | [Service offering and market access](service-offering-and-market-access/README.md) | Product development lead (sponsor or delegate) | 2 | 14 |
-| [Listed derivatives execution](execution/README.md) | Listed Execution product owner | 2 | 23 |
+| [Listed derivatives execution](execution/README.md) | Listed Execution product owner | 2 | 26 |
 | [Clearing: give-up and acceptance](clearing-give-up-and-acceptance/README.md) | ETD Clearing product owner | 1 | 18 |
-| [Clearing: services, accounts and client clearing](clearing-services-and-accounts/README.md) | ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) | 1 | 26 |
+| [Clearing: services, accounts and client clearing](clearing-services-and-accounts/README.md) | ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) | 1 | 29 |
 | [Margin and collateral](margin-and-collateral/README.md) | Collateral Manager | 2 | 30 |
-| [Fees, revenue and contribution](fees-revenue-and-contribution/README.md) | Revenue domain owner | 2 | 28 |
-| [Regulation and rule changes](regulation-and-rule-changes/README.md) | Regulatory Affairs | 1 | 20 |
-| [Post-trade operations](post-trade-operations/README.md) | ETD post-trade operations lead | 1 | 26 |
-| [Risk: client clearing, execution and CCP risk](risk/README.md) | Head of clearing risk (risk function) or delegate | 2 | 16 |
+| [Fees, revenue and contribution](fees-revenue-and-contribution/README.md) | Revenue domain owner | 2 | 29 |
+| [Regulation and rule changes](regulation-and-rule-changes/README.md) | Regulatory Affairs | 1 | 22 |
+| [Post-trade operations](post-trade-operations/README.md) | ETD post-trade operations lead | 1 | 28 |
+| [Risk: client clearing, execution and CCP risk](risk/README.md) | Head of clearing risk (risk function) or delegate | 2 | 24 |
 
-Each of the 244 concepts in use belongs to exactly one domain, whose owner approves it. A concept can also appear on other domains' review sheets for comment. The [glossary](../glossary.md) lists every concept A to Z, with the 10 retired ones marked as such. Each concept card names its knowledge layer where one is set: 0 business core, 1 domain core, 2 specialist, 3 reference.
+Each of the 266 concepts in use belongs to exactly one domain, whose owner approves it. A concept can also appear on other domains' review sheets for comment. The [glossary](../glossary.md) lists every concept A to Z, with the 10 retired ones marked as such. Each concept card names its knowledge layer where one is set: 0 business core, 1 domain core, 2 specialist, 3 reference.
