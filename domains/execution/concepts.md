@@ -32,7 +32,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Risk Limit](../risk/concepts.md#risk-limit) *applies to* Order — Kind pre-trade limit: before the order reaches the venue, or on entry at the venue. Moved 2026-11 from Pre-trade Limit.
 - [Market Conduct Alert](#market-conduct-alert) *concerns* Order — The orders and executions the surveillance review flagged.
 - [Authorised Representative](../parties-and-roles/concepts.md#authorised-representative) *sends* Order
+- [Child Order](#child-order) *is derived from* Order — From its parent order: a client order, or a child order that is itself worked in pieces; never from itself or its own descendants. Corrected 2026-12-01 to match Child Order (was Client Order only).
 - [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
+- [Venue Execution](#venue-execution) *fills* Order — The order entered on the venue: a child order or, under direct market access, the client order itself (Client Order required context). Corrected 2026-12-01 (was Child Order only).
 
 **Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -58,7 +60,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *is given by* [Client](../parties-and-roles/concepts.md#client)
 - *is received by* [Executing Broker](#executing-broker)
-- [Child Order](#child-order) *is derived from* Client Order
 - [Client Execution](#client-execution) *fills* Client Order
 
 <sub>Instruction · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0117 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
@@ -81,11 +82,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *is derived from* [Client Order](#client-order)
+- *is derived from* [Order](#order) — From its parent order: a client order, or a child order that is itself worked in pieces; never from itself or its own descendants. Corrected 2026-12-01 to match Child Order (was Client Order only).
 - *is entered on the venue by* [Trading Venue Member](#trading-venue-member)
 - *is submitted to* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *may be routed through* [Third-party Executing Member](#third-party-executing-member)
-- [Venue Execution](#venue-execution) *fills* Child Order
 
 <sub>Instruction · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0118 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
@@ -170,7 +170,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *fills* [Child Order](#child-order)
+- *fills* [Order](#order) — The order entered on the venue: a child order or, under direct market access, the client order itself (Client Order required context). Corrected 2026-12-01 (was Child Order only).
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *can give rise to* [Exchange Fee Charge](../fees-revenue-and-contribution/concepts.md#exchange-fee-charge)
 - [Client Execution](#client-execution) *reflects one or more* Venue Execution

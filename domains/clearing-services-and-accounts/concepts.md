@@ -824,7 +824,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency
 
-**Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement, residual interest” (US, UK)
+**Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement” (US, UK); “residual interest” (US): contextual, Not Client Funds Requirement itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately (Client Funds Requirement)
 
 **Before using it, know:** Regime, account class, legal entity, as-of time, currency.
 

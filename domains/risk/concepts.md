@@ -444,7 +444,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *uses* [Default Fund Assessment](#default-fund-assessment) — Assessment is one loss allocation tool, where the clearing service's rules place it.
 - *follows* [Default Waterfall](#default-waterfall) — For losses from a member default only; non-default losses are allocated under the rules directly.
-- [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *follows* CCP Loss Allocation — Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability.
+- [CCP Recovery and Resolution](#ccp-recovery-and-resolution) *includes* CCP Loss Allocation — Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match CCP Recovery and Resolution.
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -538,7 +538,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *follows* [CCP Loss Allocation](#ccp-loss-allocation) — Loss allocation under the recovery plan is part of the recovery stage; the resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability.
+- *includes* [CCP Loss Allocation](#ccp-loss-allocation) — Where loss allocation tools are used: by the CCP under its recovery plan (recovery stage) or by a resolution authority (resolution stage); the event records the acting party and the stage. The resolution stage can follow when recovery tools are used up, cannot work or threaten financial stability. Relabelled 2026-12-01 (was follows) to match CCP Recovery and Resolution.
 - *may be led by* [Regulatory Authority](../regulation-and-rule-changes/concepts.md#regulatory-authority) — As resolution authority.
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).

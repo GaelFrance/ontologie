@@ -552,7 +552,8 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | surveillance alert, market abuse alert | contextual | Execution | LD-C0259 |
 | STOR, suspicious transaction and order report | contextual | EU and UK | LD-C0260 (report type suspicious order report) |
 | trade compression, compression run | contextual | OTC clearing | LD-C0261 |
-| segregated funds requirement, secured amount, client money requirement, residual interest | contextual | US, UK | LD-C0262 |
+| segregated funds requirement, secured amount, client money requirement | contextual | US, UK | LD-C0262 |
+| residual interest | contextual | US | Not LD-C0262 itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately (see LD-C0262) |
 | default fund, guarantee fund, guaranty fund, clearing fund | contextual | CCP | LD-C0274; one member's share is LD-C0172 |
 | risk appetite | contextual | Firm governance | LD-C0267 |
 | WWR, wrong-way risk | contextual | Risk | LD-C0231 (value wrong-way risk: general or specific) |
@@ -1389,7 +1390,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 | LD-C0123 Exchange for Related Position | exchange for physical; exchange for swap; exchange of options for options; other venue-defined related-position types |
 | LD-C0125 Execution Correction | cancellation (bust); price adjustment; quantity correction; correction of non-economic details · cause: execution error, with responsible party (executing broker; third-party executing member; client on direct electronic access; venue) |
 | LD-C0129 Allocation Line | route: internal; give-up; allocation status: pending; booked; amended; cancelled |
-| LD-C0131 Give-up Line | receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (no record, which is not pending) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break |
+| LD-C0131 Give-up Line | receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (value asserted by the source; a missing record is the knowledge state 'missing', not a status) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown (asserted by the CCP record) · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break |
 | LD-C0136 Take-up | outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness) |
 | LD-C0137 Submission Acceptance | outcome: accepted; rejected; non-acceptance reason (seed values for Phase 3): clearing limit exceeded; product not eligible; missing or invalid account; no execution agreement for cleared trades |
 | LD-C0141 Clearing Submission | new trade; after allocation of a block; backload of an existing bilateral trade; resubmission after rejection |
@@ -1706,7 +1707,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0032 Fee Schedule | 1 | Where fee rates are set. |
 | LD-C0033 Client Execution Fee | 1 | Main client fee for execution. |
 | LD-C0034 Client Clearing Fee | 1 | Main client fee for clearing. |
-| LD-C0035 Executing Broker Brokerage Charge | 2 | Only when another broker charges for execution. |
+| LD-C0035 Executing Broker Brokerage Charge | 2 | When brokerage for execution is received or paid. |
 | LD-C0036 Exchange Fee Charge | 1 | Main cost passed through or absorbed. |
 | LD-C0037 CCP Fee Charge | 1 | Main cost passed through or absorbed. |
 | LD-C0038 Commission | 3 | Ambiguous word; never resolved alone: list the fee candidates and ask. |
