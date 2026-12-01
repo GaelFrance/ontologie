@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Pre-trade Control Check](#pre-trade-control-check) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Client Execution](#client-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation) · [Execution Quality Assessment](#execution-quality-assessment) · [Market Conduct Alert](#market-conduct-alert) · [Post-trade Control Check](#post-trade-control-check)
+**Contents:** [Order](#order) · [Client Order](#client-order) · [Child Order](#child-order) · [Pre-trade Control Check](#pre-trade-control-check) · [Order Handling Channel](#order-handling-channel) · [Execution](#execution) · [Venue Execution](#venue-execution) · [Block Trade](#block-trade) · [Exchange for Related Position](#exchange-for-related-position) · [Strategy Leg Execution](#strategy-leg-execution) · [Client Execution](#client-execution) · [Trade](#trade) · [Executed Trade](#executed-trade) · [Average Price Group](#average-price-group) · [Average Price Residual](#average-price-residual) · [Allocation Instruction](#allocation-instruction) · [Allocation](#allocation) · [Allocation Line](#allocation-line) · [Executing Broker](#executing-broker) · [Trading Venue Member](#trading-venue-member) · [Third-party Executing Member](#third-party-executing-member) · [Execution Correction](#execution-correction) · [Trade Confirmation](#trade-confirmation) · [Execution Quality Assessment](#execution-quality-assessment) · [Market Conduct Alert](#market-conduct-alert) · [Post-trade Control Check](#post-trade-control-check)
 
 ### Order
 
@@ -144,7 +144,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.*
 
-**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue or by the venue's registration of a privately negotiated trade under its rules (such as a block trade or an exchange for related position). An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
+**Definition.** Event by which all or part of an order is filled at an agreed price and time, either by matching on a trading venue, by the venue's registration of a privately negotiated trade under its rules (such as a block trade or an exchange for related position) or, for an OTC trade, by bilateral agreement off venue. An execution is recorded per order concerned: a match on a venue yields an execution for each participating order, and a broker's venue-facing and client-facing executions are separate events. Corrections and cancellations are later events that refer to it.
 
 **Example.** Executing Broker X's child order for 50 lots is filled in two pieces of 20 and 30 lots on Venue V: two executions.
 
@@ -152,7 +152,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Lifecycle Event](../post-trade-operations/concepts.md#lifecycle-event)
 
-**Breaks down into:** [Venue Execution](#venue-execution) (kind of), [Client Execution](#client-execution) (kind of), [Block Trade](#block-trade) (kind of), [Exchange for Related Position](#exchange-for-related-position) (kind of), [Strategy Leg Execution](#strategy-leg-execution) (kind of)
+**Breaks down into:** [Venue Execution](#venue-execution) (kind of), [Client Execution](#client-execution) (kind of)
 
 **Values (draft list):** execution method: matching on a venue (order book or request for quote); registration on a venue of a privately negotiated trade (block trade, exchange for related position, other venue-defined types); bilateral off-venue; trading capacity: agency; principal; riskless principal
 
@@ -188,6 +188,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Execution](#execution)
 
+**Breaks down into:** [Block Trade](#block-trade) (kind of), [Exchange for Related Position](#exchange-for-related-position) (kind of), [Strategy Leg Execution](#strategy-leg-execution) (kind of)
+
 **Words people use:** “fill, market fill, street fill” (venue-facing usage); “exchange trade” (Any); “execution report” (Messages, not the event)
 
 **Before using it, know:** Venue, entering member, venue identifiers (unique only per venue and session), execution timestamp and the trade date assigned by the venue calendar.
@@ -199,11 +201,90 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *gives rise to* [Executed Trade](#executed-trade)
 - *can give rise to* [Exchange Fee Charge](../fees-revenue-and-contribution/concepts.md#exchange-fee-charge)
 - [Client Execution](#client-execution) *reflects one or more* Venue Execution
-- [Strategy Leg Execution](#strategy-leg-execution) *is produced with* Venue Execution
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0120 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+
+### Block Trade
+
+*A large trade agreed privately between two parties and then registered on the venue under special rules.*
+
+**Definition.** Venue Execution of a privately negotiated trade at or above a venue's minimum size for the contract, agreed away from the order book and registered on the venue under its block trade rules (price conditions, reporting window, eligible participants); it is then cleared like any other listed trade.
+
+**Example.** Executing Broker X arranges a 1,000-lot block in an index future between Client A and Client B and registers it on Venue V within the reporting window.
+
+**Not to be confused with.** Large-in-scale treatment, which is a transparency waiver or deferral under trading regulation, and a bunched order, which is an order placed for several accounts for later allocation.
+
+**Kind of:** [Venue Execution](#venue-execution)
+
+**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage)
+
+**Before using it, know:** Venue, contract and the venue's block rules in force at the trade date; trading capacity of the arranging broker.
+
+**Connected to:**
+
+- *is registered on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
+- *has minimum size set per* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
+- *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
+- *can be given up like any other execution* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
+
+**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0122 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+
+### Exchange for Related Position
+
+*A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.*
+
+**Definition.** Venue Execution of a privately negotiated exchange of a listed futures or options position for an opposite related position in another instrument (cash, OTC or physical), registered on the venue under its rules; the related position is a separate trade or holding outside the venue that must exist and be documented. Eligibility, minimum size and reporting window are set by the venue's rules for the contract.
+
+**Example.** Client A sells 200 lots of a bond future to Executing Broker X and at the same time buys the matching bonds from X; the futures leg is registered on Venue V as an exchange for physical.
+
+**Not to be confused with.** Block Trade: a block has no related position and needs a minimum size; an exchange for related position needs a genuine related position, usually without a minimum size.
+
+**Kind of:** [Venue Execution](#venue-execution)
+
+**Values (draft list):** exchange for physical; exchange for swap; exchange of options for options; other venue-defined related-position types
+
+**Words people use:** “off-book trade” (EU venue usage); “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (Desk usage)
+
+**Before using it, know:** Venue, contract, related-position type and the venue's rules in force at the trade date; who holds the related leg.
+
+**Connected to:**
+
+- *is registered on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
+- *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
+- *is linked to the trade in the related position which is not a listed trade* [Trade](#trade)
+
+**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0123 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+
+### Strategy Leg Execution
+
+*The fill in one leg contract that results when a spread or option combination is filled.*
+
+**Definition.** Venue Execution of one leg of a listed strategy, produced by the venue when a strategy order is filled, in the leg's own instrument with a leg price assigned under the venue's rules; allocation, give-up and clearing usually operate on leg executions, not on the strategy.
+
+**Example.** Client A's calendar spread fills for 100 lots on Venue V; the venue produces a buy of 100 March futures and a sale of 100 June futures, each with its own price.
+
+**Not to be confused with.** Venue Execution of a single instrument: a leg execution exists only because a strategy was filled, and its price is assigned by venue rules rather than matched alone.
+
+**Kind of:** [Venue Execution](#venue-execution)
+
+**Words people use:** “leg fill” (desk usage)
+
+**Before using it, know:** The strategy and its legs as defined by the venue; whether the firm allocates per leg or per strategy.
+
+**Connected to:**
+
+- *is in the leg* [Instrument](../instruments-venues-and-calendars/concepts.md#instrument)
+- *is usually allocated per leg by* [Allocation](#allocation)
+
+**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0124 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Client Execution
 
@@ -233,87 +314,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0121 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
-
-### Block Trade
-
-*A large trade agreed privately between two parties and then registered on the venue under special rules.*
-
-**Definition.** Execution of a privately negotiated trade at or above a venue's minimum size for the contract, agreed away from the order book and registered on the venue under its block trade rules (price conditions, reporting window, eligible participants); it is then cleared like any other listed trade.
-
-**Example.** Executing Broker X arranges a 1,000-lot block in an index future between Client A and Client B and registers it on Venue V within the reporting window.
-
-**Not to be confused with.** Large-in-scale treatment, which is a transparency waiver or deferral under trading regulation, and a bunched order, which is an order placed for several accounts for later allocation.
-
-**Kind of:** [Execution](#execution)
-
-**Words people use:** “block” (venue usage); “negotiated large trade” (any); “off-book trade” (EU venue usage)
-
-**Before using it, know:** Venue, contract and the venue's block rules in force at the trade date; trading capacity of the arranging broker.
-
-**Connected to:**
-
-- *is registered on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
-- *has minimum size set per* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
-- *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
-- *can be given up like any other execution* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
-
-**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0122 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
-
-### Exchange for Related Position
-
-*A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.*
-
-**Definition.** Execution of a privately negotiated exchange of a listed futures or options position for an opposite related position in another instrument (cash, OTC or physical), registered on the venue under its rules; the related position is a separate trade or holding outside the venue that must exist and be documented. Eligibility, minimum size and reporting window are set by the venue's rules for the contract.
-
-**Example.** Client A sells 200 lots of a bond future to Executing Broker X and at the same time buys the matching bonds from X; the futures leg is registered on Venue V as an exchange for physical.
-
-**Not to be confused with.** Block Trade: a block has no related position and needs a minimum size; an exchange for related position needs a genuine related position, usually without a minimum size.
-
-**Kind of:** [Execution](#execution)
-
-**Values (draft list):** exchange for physical; exchange for swap; exchange of options for options; other venue-defined related-position types
-
-**Words people use:** “off-book trade” (EU venue usage); “EFRP” (any); “EFP, EFS, EOO” (by related-position type); “basis trade” (Desk usage)
-
-**Before using it, know:** Venue, contract, related-position type and the venue's rules in force at the trade date; who holds the related leg.
-
-**Connected to:**
-
-- *is registered on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
-- *is governed by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision)
-- *is linked to the trade in the related position which is not a listed trade* [Trade](#trade)
-
-**Open questions on its meaning:** “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0123 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
-
-### Strategy Leg Execution
-
-*The fill in one leg contract that results when a spread or option combination is filled.*
-
-**Definition.** Execution of one leg of a listed strategy, produced by the venue when a strategy order is filled, in the leg's own instrument with a leg price assigned under the venue's rules; allocation, give-up and clearing usually operate on leg executions, not on the strategy.
-
-**Example.** Client A's calendar spread fills for 100 lots on Venue V; the venue produces a buy of 100 March futures and a sale of 100 June futures, each with its own price.
-
-**Not to be confused with.** Venue Execution of a single instrument: a leg execution exists only because a strategy was filled, and its price is assigned by venue rules rather than matched alone.
-
-**Kind of:** [Execution](#execution)
-
-**Words people use:** “leg fill” (desk usage)
-
-**Before using it, know:** The strategy and its legs as defined by the venue; whether the firm allocates per leg or per strategy.
-
-**Connected to:**
-
-- *is produced with* [Venue Execution](#venue-execution)
-- *is in the leg* [Instrument](../instruments-venues-and-calendars/concepts.md#instrument)
-- *is usually allocated per leg by* [Allocation](#allocation)
-
-**Open questions on its meaning:** “Fill” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
-
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0124 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Trade
 
@@ -359,7 +359,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The trade as it exists right after execution, before the CCP steps in.*
 
-**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two parties on the venue or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Where the clearing service's rules provide for open offer, it exists only as the record of what was matched, and the CCP-facing trades arise at matching. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
+**Definition.** Trade at the pre-clearing tier: the trade as agreed at execution between the two executing parties, on a venue or, for an OTC trade submitted for clearing, bilaterally, or, for the client-facing side, between the executing broker and the client where the broker acts as principal, before or at the moment of CCP interposition. Where the clearing service's rules provide for open offer, it exists only as the record of what was matched, and the CCP-facing trades arise at matching. It is succeeded by the CCP-facing trades and, under the principal model, the client back-to-back trades.
 
 **Example.** Client A's buy order is matched on Venue V against Member Q; at a CCP that novates at registration, the executed trade between Executing Broker X and Member Q exists until CCP Z registers it.
 

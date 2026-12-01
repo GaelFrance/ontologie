@@ -42,7 +42,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Position Transfer: a transfer moves open positions between accounts later, under transfer rules; a give-up attributes a newly executed trade.
 
-**Breaks down into:** [Clearing Member Acceptance](#clearing-member-acceptance) (part of), [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
+**Breaks down into:** [Clearing Member Acceptance](#clearing-member-acceptance) (part of), [Give-up Designated in Advance](#give-up-designated-in-advance) (kind of), [Give-up after First Registration](#give-up-after-first-registration) (kind of), [Take-up](#take-up) (part of), [Give-up Line](#give-up-line) (part of), [Give-up Registration](#give-up-registration) (step in)
 
 **Words people use:** “give-in” (Listed give-up, receiving side's view); “give-up (OTC or FX)” (OTC and FX prime brokerage)
 
@@ -97,13 +97,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).*
 
-**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member explicitly accepts (claims) all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
+**Definition.** Kind of Clearing Member Acceptance in which the receiving clearing member accepts (claims), explicitly or automatically under a standing rule within a clearing limit, all or part of the quantity of an identified give-up line for an identified account, in the CCP's system or a give-up facility, before the take-up deadline. Outcome: accepted in full, accepted in part or rejected, with a reason. Where it is made in the CCP's own system it may itself be the give-up registration.
 
 **Example.** Clearing Broker Y claims 60 of the 100 lots on Client A's give-up line and rejects 40 because the account is not set up.
 
 **Not to be confused with.** Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart.
 
-**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance)
+**Kind of:** [Clearing Member Acceptance](#clearing-member-acceptance) · **Part of:** [Give-up / Take-up Process](#give-up--take-up-process)
 
 **Values (draft list):** outcome: accepted in full; accepted in part; rejected; non-acceptance reason (seed values for Phase 3): unknown account or give-up reference; no give-up agreement; clearing limit exceeded; product not covered; price or quantity mismatch; submitted after the deadline (only when actively rejected for lateness)
 
@@ -233,7 +233,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The moment the CCP actually books the given-up quantity into the receiving member's account; this is what makes a give-up complete.*
 
-**Definition.** Step in a Give-up / Take-up Process: the CCP's recording of an accepted quantity of a give-up line in the receiving clearing member's CCP account. Under the CCP's rules it ends or reduces the giving member's CCP-facing trade and creates a linked successor CCP-facing trade for the receiving member. Completion is measured on it, per the CCP record. A reversal of an accepted give-up, or a late give-up, is a further step of the give-up process under the CCP's rules, not a Trade Amendment or a Position Transfer.
+**Definition.** Step in a Give-up / Take-up Process: the CCP's recording of an accepted quantity of a give-up line in the receiving clearing member's CCP account. For a give-up after first registration, under the CCP's rules it ends or reduces the giving member's CCP-facing trade and creates a linked successor CCP-facing trade for the receiving member; for a give-up designated in advance, the first registration to the receiving member is the give-up registration. Completion is measured on it, per the CCP record. A reversal of an accepted give-up, or a late give-up, is a further step of the give-up process under the CCP's rules, not a Trade Amendment or a Position Transfer.
 
 **Example.** After Clearing Broker Y's claim, CCP Z moves the 60 lots from Clearing Member M's account to Y's client account.
 

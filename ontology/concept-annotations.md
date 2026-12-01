@@ -57,9 +57,9 @@ Standard alignments are "map, do not import" proposals: none has been checked ag
 | LD-C0118 Child Order | LD-C0016 | 2026-11 domain review |
 | LD-C0120 Venue Execution | LD-C0017 | 2026-11 domain review |
 | LD-C0121 Client Execution | LD-C0017 | 2026-11 domain review |
-| LD-C0122 Block Trade | LD-C0017 | 2026-11 domain review |
-| LD-C0123 Exchange for Related Position | LD-C0017 | 2026-11 domain review |
-| LD-C0124 Strategy Leg Execution | LD-C0017 | 2026-11 domain review |
+| LD-C0122 Block Trade | LD-C0120 | 2026-11 domain review; parent Venue Execution since decision 37 |
+| LD-C0123 Exchange for Related Position | LD-C0120 | 2026-11 domain review; parent Venue Execution since decision 37 |
+| LD-C0124 Strategy Leg Execution | LD-C0120 | 2026-11 domain review; parent Venue Execution since decision 37 |
 | LD-C0125 Execution Correction | LD-C0025 | 2026-11 domain review |
 | LD-C0126 Executed Trade | LD-C0018 | 2026-11 domain review |
 | LD-C0130 Third-party Executing Member | LD-C0058 | 2026-11 domain review |

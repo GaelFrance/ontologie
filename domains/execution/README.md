@@ -31,10 +31,10 @@ This domain describes how a client's order to buy or sell listed futures and opt
 - **[Order Handling Channel](concepts.md#order-handling-channel)** — How one order was worked and reached the venue: by a person at the broker, by the broker's algorithm, by the client through the broker's systems, or by the client directly under the broker's membership.
 - **[Execution](concepts.md#execution)** — The moment all or part of an order is filled at a price, by matching on the venue or by the venue registering a privately negotiated trade.
   - **[Venue Execution](concepts.md#venue-execution)** — A fill as the venue records it, against the order the member entered there.
+    - **[Block Trade](concepts.md#block-trade)** — A large trade agreed privately between two parties and then registered on the venue under special rules.
+    - **[Exchange for Related Position](concepts.md#exchange-for-related-position)** — A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.
+    - **[Strategy Leg Execution](concepts.md#strategy-leg-execution)** — The fill in one leg contract that results when a spread or option combination is filled.
   - **[Client Execution](concepts.md#client-execution)** — A fill as the broker reports it to the client.
-  - **[Block Trade](concepts.md#block-trade)** — A large trade agreed privately between two parties and then registered on the venue under special rules.
-  - **[Exchange for Related Position](concepts.md#exchange-for-related-position)** — A swap of a futures position against a matching position in the underlying or in an OTC derivative, agreed privately and registered on the venue.
-  - **[Strategy Leg Execution](concepts.md#strategy-leg-execution)** — The fill in one leg contract that results when a spread or option combination is filled.
 - **[Trade](concepts.md#trade)** — The agreed deal between two counterparties on a derivative contract, with its terms; later steps such as clearing create new linked trades rather than changing it.
   - **[Executed Trade](concepts.md#executed-trade)** — The trade as it exists right after execution, before the CCP steps in.
 - **[Average Price Group](concepts.md#average-price-group)** — A set of fills combined so that the client gets one average price, calculated either by a venue or CCP facility or by the broker.

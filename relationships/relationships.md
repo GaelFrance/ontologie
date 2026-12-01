@@ -34,7 +34,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0026 | LD-C0007 | admitted_to | LD-C0051 | Qualify by membership category and effective period; the category sets the clearing scope (own, affiliates, clients, non-clearing members). |
 | LD-R0027 | LD-C0053 | decided_by | LD-C0007 | Record outcome (accepted, partially accepted, rejected), quantity and time. |
 | LD-R0028 | LD-C0053 | concerns | LD-C0018 | Or an allocated quantity of it; designation of a member is not its acceptance (LD-R0011). |
-| LD-R0029 | LD-C0053 | part_of | LD-C0022 | In listed give-up workflows; in OTC clearing it answers a Clearing Submission (LD-C0141). Precedes or coincides with CCP acceptance; the order is stated per clearing service. |
+| LD-R0029 | LD-C0053 | part_of | LD-C0022 | Deprecated 2026-12-01 (decision 37): replaced by LD-R0704 (Take-up part of Give-up / Take-up Process), which keeps Clearing Member Acceptance neutral for OTC clearing, where it answers a Clearing Submission (LD-C0141). |
 | LD-R0030 | LD-C0054 | concerns | LD-C0018 | Interposition creates the CCP-facing trades; under novation the predecessor is extinguished (LD-R0014). |
 | LD-R0031 | LD-C0054 | evidenced_by | LD-C0023 | Order and timing are set per clearing service; under open offer interposition can precede the acceptance message. |
 | LD-R0032 | LD-C0054 | effected_through | LD-C0024 | Only when the mechanism is novation; open offer replaces no prior bilateral contract. |
@@ -182,6 +182,7 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0701 | LD-C0275 | is_distinct_from | LD-C0234 | A regulator's or venue's limit versus a firm's own. |
 | LD-R0702 | LD-C0276 | checks | LD-C0017 / LD-C0018 | After execution; it cannot stop the order. |
 | LD-R0703 | LD-C0276 | is_distinct_from | LD-C0119 | After versus before execution. |
+| LD-R0704 | LD-C0136 | part_of | LD-C0022 | In listed give-up workflows; it precedes or coincides with the Give-up Registration (LD-C0139), as the CCP's rules state. |
 
 Collateral is linked to margin through Collateral Arrangement (LD-R0068), its asset (LD-R0069), its account (LD-R0070) and the requirement it covers (LD-R0071). The obligations an arrangement secures are stated in the arrangement; a standalone general Obligation concept is still not defined, so no relation targets one. Do not invent an unresolved target concept ID.
 
@@ -366,7 +367,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0254 | LD-C0123 | is_registered_on | LD-C0009 | — |
 | LD-R0255 | LD-C0123 | is_governed_by | LD-C0063 | — |
 | LD-R0256 | LD-C0123 | is_linked_to_the_trade_in_the_related_position_which_is_not_a_listed_trade | LD-C0018 | — |
-| LD-R0257 | LD-C0124 | is_produced_with | LD-C0120 | — |
+| LD-R0257 | LD-C0124 | is_produced_with | LD-C0120 | Deprecated 2026-12-01 (decision 37): Strategy Leg Execution is now a kind of Venue Execution, and LD-R0263 covers how the executed trade is formed. |
 | LD-R0258 | LD-C0124 | is_in_the_leg | LD-C0014 | — |
 | LD-R0259 | LD-C0124 | is_usually_allocated_per_leg_by | LD-C0020 | — |
 | LD-R0260 | LD-C0125 | refers_to_the_original | LD-C0017 | — |
