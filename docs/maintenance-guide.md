@@ -54,7 +54,9 @@ IDs are permanent and never reused, even when a concept is retired. `python3 too
 
 `python3 tools/build_domain_views.py` reads all the registers and writes, for each domain, `domains/<d>/README.md` (the domain page), `concepts.md` (one card per concept: definition, example, not to confuse with, relationships, aliases, status) and `review.md` (the review sheet), plus `domains/README.md` and `glossary.md`. With `--check` it rebuilds in memory and fails if a file on disk differs or a concept does not have exactly one primary domain.
 
-`python3 tools/build_question_workbooks.py` writes `domains/<d>/questions-for-experts.xlsx` from `company-questions.md`, the reviewer questions and the open ambiguities of the domain. It keeps everything experts typed (matched by question reference) and stops rather than lose an answer whose question disappeared.
+`python3 tools/build_question_workbooks.py` writes `domains/<d>/questions-for-experts.xlsx` from `company-questions.md`, the reviewer questions and the open ambiguities of the domain. It keeps everything experts typed (matched by question reference) and stops rather than lose an answer whose question disappeared. It also writes `questions-for-experts.md`, the same questions and fields as plain Markdown under stable IDs (domain prefix and question reference, for example `RSK-q01`); answers typed in either file are carried into both, and the script stops if the two hold different answers for the same field. A withdrawn question keeps its reference, listed under "Withdrawn questions" at the end of `company-questions.md`, and the reference is never reused.
+
+`python3 tools/build_owner_workbooks.py [OUTPUT_DIR]` writes the owner review pack of each domain (default `.review-notes/owner-review/`, not committed): a workbook and its Markdown twin in which the owner confirms, amends or rejects each concept approved for now (decision 32), each decided meaning, and the open questions for the business owner assigned to the domain, and checks who answers each question for our firm. Pack numbers are fixed in the script; a new domain takes the next one.
 
 ### Agent layer
 
@@ -121,7 +123,7 @@ Every change: on a branch, edit the hand-written sources only, rebuild, `--check
 | A page shows a raw ID instead of a name | The ID is not in the catalogue (typo, or a concept not yet added) |
 | Conflict on generated pages when merging the main branch | Take either side, then rebuild: generated pages are never merged by hand |
 | Conflict on a workbook | Run `python3 tools/setup_computer.py` once, then `git pull origin main` again; resolve cells marked `CONFLICT` in Excel |
-| `build_question_workbooks.py` stops | An answered question no longer exists. Copy the answer to the right question by hand, or use `--force` to drop it on purpose |
+| `build_question_workbooks.py` stops | An answered question no longer exists: copy the answer to the right question by hand, or use `--force` to drop it on purpose. Or the workbook and its Markdown twin hold different answers for the same field: keep one in both files (`--force` keeps the workbook's) |
 | `pr_scope.py` reports a duplicate ID | Two branches took the same new ID. Renumber the new IDs of the branch not yet merged |
 | The agent ignores a rule | Add one plain sentence to `AGENTS.md`; start a new session; keep tasks smaller |
 | The agent cannot read files or run commands | Tool calling is off on the model server, or the agent was started outside the repository folder |

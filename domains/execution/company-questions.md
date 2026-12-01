@@ -1,6 +1,6 @@
 # Listed derivatives execution: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -34,7 +34,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides which records carry the average price (CCP record or client-facing only) and therefore what the give-up agent and revenue agent see.
 - **How to answer:** Table: venue or CCP, averaging performer, client segments eligible.
-- **Concepts affected:** Average Price Group, Average Pricing Method, Client Execution
+- **Concepts affected:** Average Price Group, Client Execution
 - **Who answers:** ETD post-trade operations lead
 <sub>question q09</sub>
 
@@ -42,7 +42,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Confirms the proposed meaning change to include standing instructions and sets which kinds of allocation instruction are needed.
 - **How to answer:** Checklist of forms accepted, with the means used for each.
-- **Concepts affected:** Allocation Instruction (its form: standing, with the order, after execution), Clearing Designation
+- **Concepts affected:** Allocation Instruction, Give-up Designated in Advance
 - **Who answers:** ETD post-trade operations lead
 <sub>question q11</sub>
 
@@ -58,7 +58,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Fixes the boundary between this page and the give-up page and who an agent should name as owner of a lapsed trade.
 - **How to answer:** Name of the hand-over step and owning role for each outcome (rejected, lapsed, partially taken up).
-- **Concepts affected:** Allocation Line, Clearing Designation, Give-up / Take-up Process
+- **Concepts affected:** Allocation Line, Give-up Designated in Advance, Give-up / Take-up Process
 - **Who answers:** Listed Execution product owner with ETD Clearing product owner
 - **Joint question:** also covers what Clearing: give-up and acceptance needed to ask.
 <sub>question q15</sub>
@@ -69,7 +69,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets which execution method values and kinds are needed for the pilot and which venue rule changes the change-impact agent must watch.
 - **How to answer:** Table: venue, negotiated trade type, offered yes or no, negotiated by.
-- **Concepts affected:** Execution Method, Block Trade, Exchange for Related Position
+- **Concepts affected:** Execution, Block Trade, Exchange for Related Position
 - **Who answers:** Listed Execution product owner
 <sub>question q07</sub>
 
@@ -91,15 +91,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Joint question:** also covers what Clearing: give-up and acceptance needed to ask.
 <sub>question q16</sub>
 
-### 11. Which pre-trade controls apply to each channel, and who sets each limit (execution desk, clearing credit risk, Compliance)?
-
-- **Why it matters:** Sets who owns the pre-trade control check and links rule changes on direct electronic access to the right control.
-- **How to answer:** Table: channel, control kind, who sets the limit.
-- **Concepts affected:** Pre-trade Control Check, Order Handling Channel, Order Status
-- **Who answers:** Compliance with Listed Execution product owner
-<sub>question q17</sub>
-
-### 12. Is the handling channel recorded on each client order and child order in your records today, and is the client's own use of an algorithm recorded separately?
+### 11. Is the handling channel recorded on each client order and child order in your records today, and is the client's own use of an algorithm recorded separately?
 
 - **Why it matters:** Tells whether revenue per channel can be answered from records or needs a derivation rule later.
 - **How to answer:** Yes, partly or no for each of: channel on client order, channel on child order, client algorithm flag.
@@ -107,7 +99,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Listed Execution product owner
 <sub>question q21</sub>
 
-### 13. Which trade confirmations do you send clients for listed executions (per execution, per allocation, end-of-day summary), and under which regime's timing?
+### 12. Which trade confirmations do you send clients for listed executions (per execution, per allocation, end-of-day summary), and under which regime's timing?
 
 - **Why it matters:** Tells an agent what a client has already been told about an execution, and when.
 - **How to answer:** Confirmation types per client group; timing rule per regime.
@@ -117,7 +109,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 ## Priority 3: later
 
-### 14. For exchanges for related positions, does the firm also provide the related position (cash bond, OTC swap, OTC option), and from which business?
+### 13. For exchanges for related positions, does the firm also provide the related position (cash bond, OTC swap, OTC option), and from which business?
 
 - **Why it matters:** Decides whether the related leg must be linked to another domain's trade and which owner reviews it.
 - **How to answer:** Per related-position type: provided by the firm yes or no, business that provides it (generic).
@@ -125,18 +117,24 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Listed Execution product owner
 <sub>question q08</sub>
 
-### 15. Do you cross or match client orders against each other or against the firm on a venue (cross or committed orders), and how are those executions recorded?
+### 14. Do you cross or match client orders against each other or against the firm on a venue (cross or committed orders), and how are those executions recorded?
 
 - **Why it matters:** Decides whether the cross value of execution method is needed and how capacity is shown on each side.
 - **How to answer:** Yes or no per venue; capacity on each side; method name used.
-- **Concepts affected:** Execution Method, Venue Execution, Trading Capacity
+- **Concepts affected:** Execution, Venue Execution
 - **Who answers:** Listed Execution product owner with Compliance
 <sub>question q20</sub>
 
-### 16. Which order statuses must be shown to clients or operations, and do you use any status beyond working, partly filled, filled, cancelled, rejected and expired?
+### 15. Which order statuses must be shown to clients or operations, and do you use any status beyond working, partly filled, filled, cancelled, rejected and expired?
 
 - **Why it matters:** Sets the values of order status that the operations agent must recognise.
 - **How to answer:** List of status names with a one-line meaning each.
-- **Concepts affected:** Order Status
+- **Concepts affected:** Order
 - **Who answers:** ETD post-trade operations lead
 <sub>question q22</sub>
+
+## Withdrawn questions
+
+These references are not reused.
+
+- **q17:** merged into risk question q04 (pre-trade limits per channel and who sets them), answered in a joint session.

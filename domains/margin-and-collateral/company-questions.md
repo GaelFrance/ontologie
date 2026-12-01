@@ -1,10 +1,10 @@
 # Margin and collateral: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
-### 1. When someone asks 'what margin is required for this client?', which figure do your teams mean by default: what the CCP requires on the client's account, or what you require from the client? Does the answer differ by desk or product?
+### 1. When someone asks 'what margin is required for this client?', which figure do your teams mean by default: what the CCP requires on the client's account, or what you require from the client? Does the answer differ by desk or product? (Open question 11 for the business owner.)
 
 - **Why it matters:** Sets the default tier an agent may assume, or confirms that it must always ask.
 - **How to answer:** Default tier per team or product, or 'no default, always ask'.
@@ -20,11 +20,11 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Risk with Collateral Manager
 <sub>question q02</sub>
 
-### 3. When a CCP makes an intraday call on your client accounts, do you pass it on to clients? To all clients or some, on the same day or later, and with what deadline?
+### 3. When a CCP makes an intraday call on your client accounts, do you pass it on to clients? To all clients or some, on the same day or later, and with what deadline? (Open question 11 for the business owner.)
 
-- **Why it matters:** Decides whether Intraday Margin Call exists at the member-to-client tier in your firm.
+- **Why it matters:** Decides whether intraday margin calls exist at the member-to-client tier in your firm.
 - **How to answer:** Per clearing service: passed on yes or no; client scope; timing; deadline.
-- **Concepts affected:** Intraday Margin Call, Margin Call Terms
+- **Concepts affected:** Margin Call, Margin Call Terms
 - **Who answers:** Collateral Manager
 <sub>question q03</sub>
 
@@ -32,7 +32,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Gives the deadlines and consequences inside Margin Call Terms and the cut-offs operations track.
 - **How to answer:** Table: tier, clearing service or client group, deadline, calendar and time zone, consequence and escalation.
-- **Concepts affected:** Margin Call Terms, Margin Call, Margin Call Status
+- **Concepts affected:** Margin Call Terms, Margin Call
 - **Who answers:** ETD post-trade operations lead with Collateral Manager
 <sub>question q04</sub>
 
@@ -40,7 +40,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the harmonised values of Margin Call Status and whether 'disputed' applies.
 - **How to answer:** List of native statuses with meaning; yes or no on disputes; rule for partly met calls.
-- **Concepts affected:** Margin Call Status, Margin Call
+- **Concepts affected:** Margin Call
 - **Who answers:** ETD post-trade operations lead
 <sub>question q05</sub>
 
@@ -116,7 +116,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets the component values used at the client tier and keeps CCP add-ons apart from the broker uplift.
 - **How to answer:** List of components shown per statement type.
-- **Concepts affected:** Margin Requirement Component, Margin Add-on, Client Margin Uplift
+- **Concepts affected:** Margin Requirement Component, Client Margin Uplift
 - **Who answers:** Collateral Manager with Client service
 <sub>question q14</sub>
 
@@ -180,17 +180,9 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Collateral Manager
 <sub>question q28</sub>
 
-### 23. When we meet a CCP call before the client pays, is that figure followed by risk as exposure, by collateral management as a funding requirement, or both, and who owns it?
-
-- **Why it matters:** Tells whether the amount is part of Client Clearing Exposure, a funding need, or both, and who answers for it. Extends question 15.
-- **How to answer:** Risk, collateral management or both; owning role.
-- **Concepts affected:** Margin Call, Margin Excess or Shortfall, Client Clearing Exposure
-- **Who answers:** Collateral Manager with Risk
-<sub>question q29</sub>
-
 ## Priority 3: later
 
-### 24. Do you hold client and CCP collateral through custodians, settlement systems or triparty agents, by category, and is a pledge recorded as a movement between accounts?
+### 23. Do you hold client and CCP collateral through custodians, settlement systems or triparty agents, by category, and is a pledge recorded as a movement between accounts?
 
 - **Why it matters:** Decides how Collateral Movement and Collateral Instruction are recorded for pledged assets.
 - **How to answer:** Categories of holding location per tier (no provider names in the repository); pledge recorded as movement yes or no.
@@ -198,7 +190,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Collateral Manager with Operations
 <sub>question q21</sub>
 
-### 25. For physically delivered futures, do you call clients for delivery margin around expiry, and from when?
+### 24. For physically delivered futures, do you call clients for delivery margin around expiry, and from when?
 
 - **Why it matters:** Confirms whether delivery margin is a component used at the client tier.
 - **How to answer:** Yes or no per product family; start point relative to expiry.
@@ -206,10 +198,16 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** ETD Clearing product owner
 <sub>question q23</sub>
 
-### 26. For cleared OTC positions, which valuation do you show clients: the CCP's or your own, and how do you explain a difference?
+### 25. For cleared OTC positions, which valuation do you show clients: the CCP's or your own, and how do you explain a difference?
 
 - **Why it matters:** Tells an agent which valuation party to state when a client asks what a position is worth.
 - **How to answer:** Valuation party per product; how differences are reported.
 - **Concepts affected:** Position Valuation, Variation Margin Requirement
 - **Who answers:** OTC Clearing product owner with the Collateral Manager
 <sub>question q27</sub>
+
+## Withdrawn questions
+
+These references are not reused.
+
+- **q29:** answered by decision 30: an amount paid to the CCP before the client pays counts in Client Clearing Exposure only as an amount the client owes, and the need to fund it is a Funding Requirement; who follows the Funding Requirement is asked in risk question q31.

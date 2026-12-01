@@ -15,7 +15,7 @@
 - **Legal:** Are the legal model, the segregation level and the protection it gives kept as separate conclusions (the ambiguity “Client clearing model”)?
 - **Collateral Manager:** Does the CCP account type fix the margining basis (net or gross omnibus, individual)?
 - **Reference & Client Data:** Is the three-level account structure (CCP account, internal client account, give-up reference) and its mapping workable?
-- **All:** Do you need Porting or Position Transfer before the next release?
+- **All:** Do Porting and Position Transfer describe how client positions and collateral move between clearing brokers and accounts in your process?
 - **ETD Clearing product owner:** After a client default, is a move of the client's positions to the clearing broker's house account a Position Transfer (decision 28, Client Default)?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
 - **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?

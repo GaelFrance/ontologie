@@ -1,6 +1,6 @@
 # Service offering and market access: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -8,7 +8,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Sets what counts as one Service Offering, which is the key for revenue per service and for onboarding answers.
 - **How to answer:** Short description of the dimensions used, with one synthetic example of each offering level.
-- **Concepts affected:** Service Offering, Service Kind, Offering Coverage Line
+- **Concepts affected:** Service Offering, Offering Coverage Line
 - **Who answers:** Product development lead
 <sub>question q01</sub>
 
@@ -16,7 +16,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Gives the first internal instances of Market Access Arrangement, needed before any onboarding or coverage answer.
 - **How to answer:** Table: venue or clearing service, access model, membership category or intermediary type, status. Internal only.
-- **Concepts affected:** Market Access Arrangement, Access Status, Non-Clearing Member Arrangement, Third-Party Execution Arrangement
+- **Concepts affected:** Market Access Arrangement, Non-Clearing Member Arrangement, Third-Party Execution Arrangement
 - **Who answers:** ETD Clearing product owner and Listed Execution product owner
 - **Joint question:** also covers what Clearing: give-up and acceptance, Clearing: services, accounts and client clearing, Instruments, venues and calendars, Listed derivatives execution, Parties, roles, clients and accounts needed to ask.
 <sub>question q07</sub>
@@ -42,7 +42,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Gives the firm-specific steps of Access Onboarding beyond what the venue or CCP requires, used by the onboarding assistant.
 - **How to answer:** Ordered list of stages with the approving role for each.
-- **Concepts affected:** Access Onboarding, Access Status
+- **Concepts affected:** Access Onboarding, Market Access Arrangement
 - **Who answers:** Product development lead
 <sub>question q12</sub>
 
@@ -58,7 +58,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Fixes the firm's reading of 'covered' so agents never answer it from a membership list.
 - **How to answer:** Pick one or describe; give the condition that must hold.
-- **Concepts affected:** Offering Coverage Line, Access Status, Market Access Arrangement
+- **Concepts affected:** Offering Coverage Line, Market Access Arrangement
 - **Who answers:** Product development lead
 <sub>question q14</sub>
 
@@ -76,7 +76,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether a 'related post-trade service' is a Service Kind value or a Service Component, and whether it has its own revenue line.
 - **How to answer:** List of services, each marked: sold alone, bundled, or both; priced separately or not.
-- **Concepts affected:** Service Kind, Service Component
+- **Concepts affected:** Service Offering, Service Component
 - **Who answers:** Product development lead
 <sub>question q03</sub>
 
@@ -112,7 +112,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Product development lead
 <sub>question q23</sub>
 
-### 14. For OTC derivatives, do you clear trades your clients execute with other dealers or on OTC trading venues (MTFs, OTFs, swap execution facilities), and do you provide or arrange access to those venues?
+### 14. For OTC derivatives, do you clear trades your clients execute with other dealers or on OTC trading venues (MTFs, OTFs, swap execution facilities)? (OTC execution on those venues stays outside the scope, decisions 21 and 32.)
 
 <sub>question q24</sub>
 
@@ -126,7 +126,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Defines the transitions of Access Status and their effect on coverage lines, needed for change-impact answers.
 - **How to answer:** Short description per case: suspension, restriction, termination.
-- **Concepts affected:** Access Status, Offering Coverage Line, Market Access Arrangement
+- **Concepts affected:** Market Access Arrangement, Offering Coverage Line
 - **Who answers:** Product development lead with ETD post-trade operations lead
 <sub>question q20</sub>
 

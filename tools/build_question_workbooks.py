@@ -18,6 +18,13 @@ tools/merge_answers.py merges two versions answer by answer (see
 docs/contributor-guide.md), and tools/read_answers.py turns a workbook into a page
 that AI agents can read.
 
+Each workbook has a Markdown twin, domains/<page>/questions-for-experts.md, with
+the same questions under stable IDs (for example RSK-q01) and the same fields to
+fill in. It is for experts or AI agents that cannot use Excel or Python: they fill
+in or read the Markdown file as plain text. On rebuild, answers are read from both
+files and written to both; if the two files hold different answers for the same
+field, the script stops and writes nothing (--force keeps the workbook's answer).
+
 Usage: python3 tools/build_question_workbooks.py [--force]   (needs openpyxl)
 """
 import datetime
@@ -36,6 +43,23 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import build_domain_views as bdv  # noqa: E402
 
 FILE = "questions-for-experts.xlsx"
+MD_FILE = "questions-for-experts.md"
+# Stable prefix of the question IDs in each domain's Markdown file. Never change or reuse one.
+PREFIX = {
+    "parties-and-roles": "PAR", "instruments-venues-and-calendars": "INS",
+    "service-offering-and-market-access": "SOM", "execution": "EXE",
+    "clearing-give-up-and-acceptance": "GUA", "clearing-services-and-accounts": "CSA",
+    "margin-and-collateral": "MCO", "fees-revenue-and-contribution": "FRC",
+    "regulation-and-rule-changes": "REG", "post-trade-operations": "PTO", "risk": "RSK",
+}
+STATUSES = ["Not asked", "Answered", "Partly answered", "Follow-up needed", "Not applicable"]
+VIEWS = ["Agree", "Disagree", "Unsure"]
+# Markdown field label -> workbook column, per sheet.
+MD_FIELDS = {
+    "1 Questions for our firm": [("Answer", 9), ("Status", 10), ("Follow-up", 11), ("Answered by", 13)],
+    "2 Questions by role": [("Notes from the session", 4)],
+    "3 Meaning to confirm": [("Expert's view", 5), ("Rule in practice, or comment", 6), ("Expert", 8)],
+}
 NAVY, TEAL, INPUT, BORDER = "14213D", "1F6F8B", "FFF2CC", "D9D9D9"
 FONT = "Arial"
 STAMP = datetime.datetime(2026, 11, 1)  # fixed, so an unchanged workbook rebuilds identically
@@ -149,6 +173,148 @@ def carry_over(sheet, rows, old):
             vals[col - 1] = value
 
 
+def md_value(value):
+    if value in (None, ""):
+        return ""
+    if isinstance(value, datetime.datetime):
+        return value.strftime("%Y-%m-%d")
+    return str(value).strip()
+
+
+def norm(value):
+    return " ".join(md_value(value).split())
+
+
+def md_fields(lines, labels):
+    """Values of 'Label: text' lines; a value runs on over the following lines until the next label."""
+    found, current = {}, None
+    pattern = re.compile(r"^(" + "|".join(re.escape(lb) for lb in labels) + r"):[ \t]?(.*)$")
+    for line in lines:
+        m = pattern.match(line)
+        if m:
+            current = m.group(1)
+            found[current] = [m.group(2).rstrip()]
+        elif line.startswith(("#", "---", "- **", "**")):
+            current = None
+        elif current is not None:
+            found[current].append(line.rstrip())
+    return {k: "\n".join(v).strip() for k, v in found.items() if "\n".join(v).strip()}
+
+
+def markdown_entries(path):
+    """Values entered in a domain's Markdown file, in the shape of previous_entries()."""
+    found = {}
+    if not os.path.exists(path):
+        return found
+    text = open(path, encoding="utf-8").read()
+    for block in re.split(r"\n(?=## |### )", text):
+        lines = block.splitlines()
+        head = lines[0] if lines else ""
+        if head.startswith("## Session"):
+            cover = md_fields(lines[1:], START_INPUTS)
+            if cover:
+                found["Start here"] = cover
+            continue
+        m = re.match(r"### ([A-Z]{3})-(q\d+)\b", head)
+        if m:
+            sheet, key = "1 Questions for our firm", (m.group(2),)
+        elif re.match(r"### [A-Z]{3}-R\d+\b", head):
+            role = re.search(r"^- \*\*Role:\*\* (.*)$", block, re.M)
+            question = re.search(r"^\*\*Question:\*\* (.*)$", block, re.M)
+            if not (role and question):
+                continue
+            sheet, key = "2 Questions by role", (role.group(1).strip(), question.group(1).strip())
+        elif re.match(r"### LD-A\d{4}\b", head):
+            sheet, key = "3 Meaning to confirm", (re.match(r"### (LD-A\d{4})", head).group(1),)
+        else:
+            continue
+        values = md_fields(lines[1:], [label for label, _ in MD_FIELDS[sheet]])
+        entered = {col: values[label] for label, col in MD_FIELDS[sheet] if label in values}
+        if entered:
+            found.setdefault(sheet, {})[key] = entered
+    return found
+
+
+def merged_entries(xlsx, md, force=False):
+    """Entries from the workbook and from its Markdown twin. A field filled in only one of them is
+    taken from it; a field filled differently in the two stops the build (unless --force: the workbook wins)."""
+    old, new = previous_entries(xlsx), markdown_entries(md)
+    conflicts = []
+    for sheet, rows in new.items():
+        for key, entered in rows.items():
+            if sheet == "Start here":
+                key, entered = None, {key: entered}
+            target = old.setdefault(sheet, {}) if key is None else old.setdefault(sheet, {}).setdefault(key, {})
+            for col, value in entered.items():
+                have = target.get(col)
+                if have in (None, ""):
+                    target[col] = value
+                elif norm(have) != norm(value):
+                    conflicts.append((sheet, key or col, col))
+    if conflicts and not force:
+        for sheet, key, col in conflicts:
+            label = " / ".join(key) if isinstance(key, tuple) else key
+            print(f"{md}: '{sheet}' {label}: the Markdown file and the workbook differ (column {col})", file=sys.stderr)
+        raise SystemExit(f"Stopped: {os.path.relpath(xlsx, ROOT)} and its Markdown twin hold different answers "
+                         "(see above). Keep one, or pass --force to keep the workbook's.")
+    return old
+
+
+def write_markdown(dom, cover, fq, rq, mq):
+    """The workbook as one plain Markdown file, with stable IDs and the same fields to fill in."""
+    page, pfx = dom["Page"], PREFIX[dom["Page"]]
+    out = [f"# {dom['Domain']}: questions for the domain experts", "",
+           "Markdown version of the workbook [questions-for-experts.xlsx](questions-for-experts.xlsx), generated by "
+           "`tools/build_question_workbooks.py`. It holds the same questions and the same fields, for anyone who cannot "
+           "use Excel, and for AI agents that read plain text. Answers written here or in the workbook are carried "
+           "into both files at the next rebuild.", "",
+           "## How to answer", "",
+           "- Write only after the colon of a field line (`Answer:`, `Status:` and so on); an answer may continue "
+           "on the lines below. Leave every other line as it is, including the ID after `###`.",
+           f"- `Status:` is one of: {', '.join(STATUSES)}. `Expert's view:` is one of: {', '.join(VIEWS)}.",
+           "- Several experts share this file: write your initials in `Answered by:` or `Expert:`. If you disagree "
+           "with an answer already there, add yours after it, starting with your initials.",
+           "- You may also answer by e-mail, one line per question: `" + pfx + "-q01: Answered. <your answer>`.",
+           "- Question IDs never change and are never reused; a withdrawn question is listed at the end of "
+           "[company-questions.md](company-questions.md).", "",
+           f"Domain owner: {dom['Owner role']}. Reviewers: {dom['Reviewer roles']}. Review wave: {dom['Wave']}.", "",
+           "## Session", ""]
+    for label in START_INPUTS:
+        out.append(f"{label}: {md_value(cover.get(label))}".rstrip())
+    out += ["", f"## 1. Questions for our firm ({len(fq)})", ""]
+    prio = None
+    for q in fq:
+        if q[1] != prio:
+            prio = q[1]
+            label = {1: "needed for the pilot agents", 2: "needed before go-live", 3: "later"}.get(prio, "")
+            out += [f"## Priority {prio}: {label}", ""]
+        out += [f"### {pfx}-{q[11]} · priority {q[1]}", "", f"**Question:** {q[2]}", ""]
+        for name, i in (("Why it matters", 3), ("How to answer", 4), ("Concepts affected", 5),
+                        ("Who answers", 6), ("Shared with other domains", 7)):
+            if q[i]:
+                out.append(f"- **{name}:** {q[i]}")
+        out.append("")
+        for label, col in MD_FIELDS["1 Questions for our firm"]:
+            out.append(f"{label}: {md_value(q[col - 1])}".rstrip())
+        out += ["", "---", ""]
+    out += [f"## 2. Questions put to each role ({len(rq)})", ""]
+    for q in rq:
+        out += [f"### {pfx}-R{q[0]}", "", f"- **Role:** {q[1]}", "", f"**Question:** {q[2]}", "",
+                f"Notes from the session: {md_value(q[3])}".rstrip(), "", "---", ""]
+    out += [f"## 3. Words with several meanings to confirm ({len(mq)})", ""]
+    if not mq:
+        out += ["None: every entry of the ambiguity register that touches this domain is decided.", ""]
+    for q in mq:
+        out += [f"### {q[6]} · {q[1]}", "", f"- **To decide:** {q[2]}", f"- **Proposed answer:** {q[3]}", ""]
+        for label, col in MD_FIELDS["3 Meaning to confirm"]:
+            out.append(f"{label}: {md_value(q[col - 1])}".rstrip())
+        out += ["", "---", ""]
+    while out and out[-1] in ("", "---"):
+        out.pop()
+    with open(os.path.join(ROOT, "domains", page, MD_FILE), "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+
+
 def firm_questions(page):
     text = bdv.read(f"domains/{page}/company-questions.md")
     prio, out = None, []
@@ -161,7 +327,7 @@ def firm_questions(page):
         if not m:
             continue
         f = dict(re.findall(r"- \*\*([^:*]+):\*\* (.+)", block))
-        ref = re.search(r"question (q\d+)", block)
+        ref = re.search(r"<sub>question (q\d+)</sub>", block)
         out.append([int(m.group(1)), prio, plain(m.group(2)), plain(f.get("Why it matters")),
                     plain(f.get("How to answer")), plain(f.get("Concepts affected")),
                     plain(f.get("Who answers")), plain(f.get("Joint question")),
@@ -172,7 +338,7 @@ def firm_questions(page):
 def build(ctx, dom, force=False):
     page = dom["Page"]
     path = os.path.join(ROOT, "domains", page, FILE)
-    old = previous_entries(path)
+    old = merged_entries(path, os.path.join(ROOT, "domains", page, MD_FILE), force)
     cover = old.pop("Start here", {})
     pset = {i for i in dom["primary"] if i in ctx.c}
     wb = Workbook()
@@ -303,6 +469,7 @@ def build(ctx, dom, force=False):
     wb.active = 0
     wb.save(path)
     freeze(path)
+    write_markdown(dom, cover, fq, rq, mq)
     return path, len(fq), len(rq), len(mq)
 
 

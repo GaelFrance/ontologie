@@ -11,6 +11,7 @@ This domain describes **what is traded, where it is traded, and on which day it 
 | [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
 | [Questions for our firm](company-questions.md) | 16 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
+| [Questions for the experts (Markdown)](questions-for-experts.md) | The same workbook as plain text, for anyone who cannot use Excel and for AI agents; answers written here are carried into the workbook |
 
 **Owner:** Reference & Client Data  
 **Reviewers:** Listed Execution product owner; ETD post-trade operations lead; ETD Clearing product owner; OTC Clearing product owner  

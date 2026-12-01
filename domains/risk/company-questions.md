@@ -1,6 +1,6 @@
 # Risk: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session. Each question names its area: the clients we clear, execution, CCPs, or all areas.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session. Each question names its area: the clients we clear, execution, CCPs, or all areas.
 
 ## Priority 1: needed for the pilot agents
 
@@ -28,12 +28,12 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Risk with Collateral Manager
 <sub>question q03</sub>
 
-### 4. (Execution) Which pre-trade limits apply to each channel (care, broker algorithm, direct electronic access, sponsored access), who sets them (executing desk, clearing risk, Compliance, the venue) and who may activate a kill switch?
+### 4. (Execution) Which pre-trade limits apply to each channel (care, broker algorithm, direct electronic access, sponsored access), and who sets each of them (executing desk, clearing risk, Compliance, the venue)? (Kill switch authority is asked in question q22.)
 
-- **Why it matters:** Gives the values of Pre-trade Limit per channel and the parties allowed to trigger a Kill Switch Activation.
-- **How to answer:** Table: channel, limit kind, setting role, kill switch authority.
+- **Why it matters:** Gives the values of the pre-trade limit kind of Risk Limit per channel and the party that sets each one.
+- **How to answer:** Table: channel, limit kind, setting role.
 - **Concepts affected:** Risk Limit, Pre-trade Control Check
-- **Who answers:** Listed Execution product owner with Risk and Compliance
+- **Who answers:** Listed Execution product owner with Risk and Compliance (joint session with the execution domain)
 <sub>question q04</sub>
 
 ### 5. (CCPs) For each reference CCP, which resources of ours stand at risk (house margin, default fund contribution, assessment commitment, guarantees to clients), and how often does the risk function review the CCP?
@@ -76,10 +76,10 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Risk with the ETD Clearing product owner
 <sub>question q16</sub>
 
-### 10. (The clients we clear) Does the utilisation of our clearing limit count give-up lines pending take-up? Between acceptance on a give-up facility and registration at the CCP, do we treat the quantity as ours or as the giving member's, for limits and exposure?
+### 10. (The clients we clear) Does the utilisation of our clearing limit count give-up lines pending take-up, and lines accepted but not yet registered at the CCP? (Until registration the exposure stays with the giving side: decided in Unaccepted Give-up Exposure.)
 
-- **Why it matters:** Sets what Limit Utilisation counts at take-up and where Unaccepted Give-up Exposure ends for the firm.
-- **How to answer:** Yes or no for pending lines; ours or the giving member's between acceptance and registration, for limits and for exposure.
+- **Why it matters:** Sets what Limit Utilisation counts at take-up.
+- **How to answer:** Yes or no for lines pending take-up; yes or no for lines accepted but not yet registered.
 - **Concepts affected:** Limit Utilisation, Unaccepted Give-up Exposure
 - **Who answers:** Risk with the ETD post-trade operations lead
 <sub>question q17</sub>
@@ -150,19 +150,19 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Risk with ETD Clearing product owner and OTC Clearing product owner
 <sub>question q11</sub>
 
-### 19. (The clients we clear) Do you accept guarantees or letters of credit as margin cover counted in excess or shortfall, or only as credit support that reduces exposure or raises a limit?
+### 19. (The clients we clear) Do you accept guarantees or letters of credit as eligible collateral assets (they then count as collateral), or only as credit support that reduces exposure or raises a limit? (Credit support never counts as cover for a margin requirement: decided in Third-party Credit Support.)
 
 - **Why it matters:** Sets the boundary between Third-party Credit Support and collateral. Extends question q07.
-- **How to answer:** Per form of support: margin cover, credit support, or both; approving role.
+- **How to answer:** Per form of support: eligible collateral asset, credit support, or both; approving role.
 - **Concepts affected:** Third-party Credit Support
 - **Who answers:** Risk with Legal and the Collateral Manager
 <sub>question q18</sub>
 
-### 20. (The clients we clear) Does the firm act as sponsoring clearing member? If so, is its exposure to a sponsored participant treated as a client clearing exposure, and who bears assessments?
+### 20. (The clients we clear) Does the firm act as sponsoring clearing member, at which CCPs? If so, is its exposure to a sponsored participant treated as a client clearing exposure? (Assessments borne for a sponsored participant follow the CCP's rules: decided in Default Fund Assessment.)
 
-- **Why it matters:** Tells whether Client Clearing Exposure and Default Fund Assessment must cover sponsored participants.
-- **How to answer:** Yes or no per CCP; treatment of the exposure; who bears assessments.
-- **Concepts affected:** Client Clearing Exposure, Default Fund Assessment
+- **Why it matters:** Tells whether Client Clearing Exposure must cover sponsored participants.
+- **How to answer:** Yes or no per CCP; treatment of the exposure.
+- **Concepts affected:** Client Clearing Exposure
 - **Who answers:** Risk with the ETD Clearing and OTC Clearing product owners and Legal
 <sub>question q19</sub>
 
@@ -190,10 +190,10 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Listed Execution product owner with the ETD post-trade operations lead
 <sub>question q23</sub>
 
-### 24. (Execution) On which side does the firm carry unaccepted give-up exposure: as giving clearing member, as executing broker using another clearing member, or both? Who follows it until registration? Is it followed per client, per executing broker or per receiving member? Does it include quantity not yet allocated?
+### 24. (Execution) On which side does the firm carry unaccepted give-up exposure: as giving clearing member, as executing broker using another clearing member, or both? Who follows it until registration? Is it followed per client, per executing broker or per receiving member? (Quantity not yet allocated stays outside it: decision 28, M5.)
 
-- **Why it matters:** Gives the observing party of Unaccepted Give-up Exposure and informs whether unallocated quantity should be covered. Extends question q10.
-- **How to answer:** Side or sides; following role; level of follow-up; unallocated quantity included yes or no.
+- **Why it matters:** Gives the observing party of Unaccepted Give-up Exposure. Extends question q10.
+- **How to answer:** Side or sides; following role; level of follow-up.
 - **Concepts affected:** Unaccepted Give-up Exposure
 - **Who answers:** ETD post-trade operations lead with Risk
 <sub>question q24</sub>
@@ -256,18 +256,16 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Legal with Risk
 <sub>question q12</sub>
 
-### 32. (CCPs) Do you treat a replenishment of our default fund contribution after a default as an assessment, for exposure and for funding cost?
-
-- **Why it matters:** Keeps Default Fund Assessment apart from the replenishment of a Default Fund Contribution in the firm's figures.
-- **How to answer:** Yes or no for exposure; yes or no for funding cost.
-- **Concepts affected:** Default Fund Assessment, Default Fund Contribution
-- **Who answers:** Risk with the Collateral Manager
-<sub>question q27</sub>
-
-### 33. (CCPs) From each reference CCP's rulebook, with its version: which loss allocation tools can the CCP apply to client accounts (for example variation margin gains haircutting or tear-up)?
+### 32. (CCPs) From each reference CCP's rulebook, with its version: which loss allocation tools can the CCP apply to client accounts (for example variation margin gains haircutting or tear-up)?
 
 - **Why it matters:** Public part of question q12: which CCP Loss Allocation tools can reach client accounts, answered once.
 - **How to answer:** Per CCP and clearing service: tools that can reach client accounts, rulebook version.
 - **Concepts affected:** CCP Loss Allocation, Default Waterfall
 - **Who answers:** Legal, once from the rulebooks
 <sub>question q29</sub>
+
+## Withdrawn questions
+
+These references are not reused.
+
+- **q27:** answered: the replenishment of a Default Fund Contribution after use is not a Default Fund Assessment (definition of Default Fund Assessment, decision 28).

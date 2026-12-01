@@ -432,6 +432,9 @@ def render_readme(ctx, dom):
     if (ROOT / "domains" / page / "questions-for-experts.xlsx").exists():
         out.append("| [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; "
                    "answers are recorded in this file |")
+    if (ROOT / "domains" / page / "questions-for-experts.md").exists():
+        out.append("| [Questions for the experts (Markdown)](questions-for-experts.md) | The same workbook as plain text, "
+                   "for anyone who cannot use Excel and for AI agents; answers written here are carried into the workbook |")
     out += ["", f"**Owner:** {dom['Owner role']}  ", f"**Reviewers:** {dom['Reviewer roles']}  ",
             f"**Review wave:** {dom['Wave']}", ""]
     if content.get("Why it matters") not in EMPTY:

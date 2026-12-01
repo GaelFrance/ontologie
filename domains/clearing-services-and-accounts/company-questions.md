@@ -1,6 +1,6 @@
 # Clearing: services, accounts and client clearing: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -8,7 +8,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether a client back-to-back trade exists and how trade lineage and client positions are described (sponsor decision 11 keeps the answer internal).
 - **How to answer:** Table: regime, clearing service, listed or OTC, legal model, confirmed by Legal yes or no.
-- **Concepts affected:** Client Clearing Legal Model, Client Back-to-Back Trade, Client Clearing Agreement
+- **Concepts affected:** Client Clearing Agreement, Client Back-to-Back Trade
 - **Who answers:** Legal with ETD and OTC Clearing product owners
 <sub>question q03</sub>
 
@@ -131,10 +131,8 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** Clearing product owner with Legal
 <sub>question q25</sub>
 
-### 17. Is a client "in default" when an event of default occurs, or only once the firm declares it or designates early termination?
+## Withdrawn questions
 
-- **Why it matters:** Sets the date of Client Default. Extends question 13.
-- **How to answer:** Per client clearing agreement form and regime: the moment the client is in default.
-- **Concepts affected:** Client Default
-- **Who answers:** Legal
-<sub>question q26</sub>
+These references are not reused.
+
+- **q26:** answered: Client Default is the clearing broker's declaration that its client is in default, not the event of default (definition approved under decision 32).

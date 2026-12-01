@@ -11,6 +11,7 @@ This domain answers two questions that sit above every trade: **what do we sell*
 | [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
 | [Questions for our firm](company-questions.md) | 17 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
+| [Questions for the experts (Markdown)](questions-for-experts.md) | The same workbook as plain text, for anyone who cannot use Excel and for AI agents; answers written here are carried into the workbook |
 
 **Owner:** Product development lead (sponsor or delegate)  
 **Reviewers:** Listed Execution product owner; ETD Clearing product owner; Legal; Revenue domain owner  

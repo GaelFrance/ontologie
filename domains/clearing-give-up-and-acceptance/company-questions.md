@@ -1,6 +1,6 @@
 # Clearing: give-up and acceptance: questions for our firm
 
-These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
+These questions capture how **our firm** works in this domain, so the ontology can be tailored to it. Record the answers in this domain's [expert workbook](questions-for-experts.xlsx) or its [Markdown version](questions-for-experts.md) in this repository; the Ontology Lead turns them into changes, and definitions stay generic. Ask them in a meeting with the people named; several questions are shared with other domains and are best answered in a joint session.
 
 ## Priority 1: needed for the pilot agents
 
@@ -8,7 +8,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides which kind of give-up applies per market, and who holds the obligation between execution and acceptance.
 - **How to answer:** Per market: at registration, after registration, both.
-- **Concepts affected:** Give-up at Registration, Give-up after Registration
+- **Concepts affected:** Give-up Designated in Advance, Give-up after First Registration
 - **Who answers:** ETD post-trade operations lead
 <sub>question q03</sub>
 
@@ -41,15 +41,15 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Builds the mapping from native statuses to the harmonised values, kept in the internal layer.
 - **How to answer:** Two-column table: your status name, harmonised value (or 'no equivalent').
-- **Concepts affected:** Give-up Status
+- **Concepts affected:** Give-up Line
 - **Who answers:** ETD post-trade operations lead
 <sub>question q08</sub>
 
 ### 6. For each reference CCP, does Legal hold a confirmed view of the interposition mechanism and its legal moment, and which timestamp does your firm use as 'cleared' in client and internal reporting?
 
-- **Why it matters:** Separates the legal moment from the message time for each clearing service; agents must state which one they use.
+- **Why it matters:** Each service's rulebook sets the moment of interposition (decision 34); this records Legal's confirmed reading per CCP and separates the legal moment from the message time the firm reports.
 - **How to answer:** Per CCP: mechanism, moment, confirmed (yes or no); timestamp used.
-- **Concepts affected:** CCP Interposition, Clearing Novation, Clearing Acceptance
+- **Concepts affected:** CCP Interposition, Novation, Clearing Acceptance
 - **Who answers:** Legal
 <sub>question q20</sub>
 
@@ -83,7 +83,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether 'accepted in part' is a live value for the firm and how partial completion is reported.
 - **How to answer:** Yes or no per CCP; typical conditions.
-- **Concepts affected:** Give-up Status, Take-up
+- **Concepts affected:** Give-up Line, Take-up
 - **Who answers:** ETD post-trade operations lead
 <sub>question q09</sub>
 
@@ -91,7 +91,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Seeds the firm's mapping to the Give-up Rejection Reason values and supports failure analysis.
 - **How to answer:** List of reasons in use; whether one list or per market.
-- **Concepts affected:** Give-up Rejection Reason
+- **Concepts affected:** Give-up Line
 - **Who answers:** ETD post-trade operations lead
 <sub>question q10</sub>
 
@@ -99,7 +99,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Describes the firm's resolution paths after failure, which an evaluation question asks about, without putting firm practice in definitions.
 - **How to answer:** Ranked list of paths with the role that decides.
-- **Concepts affected:** Give-up after Registration, Give-up Status, Operational Exception
+- **Concepts affected:** Give-up after First Registration, Give-up Line, Operational Exception
 - **Who answers:** ETD Clearing product owner
 <sub>question q12</sub>
 
@@ -107,7 +107,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Tells agents whether a lapse at the firm is a choice or an accident, and how status should be read.
 - **How to answer:** Choice per situation (no agreement, limit breach, unknown account).
-- **Concepts affected:** Take-up, Give-up Status, Give-up Rejection Reason
+- **Concepts affected:** Take-up, Give-up Line
 - **Who answers:** ETD post-trade operations lead
 <sub>question q13</sub>
 
@@ -147,7 +147,7 @@ These questions capture how **our firm** works in this domain, so the ontology c
 
 - **Why it matters:** Decides whether agents can answer questions at the member-client tier or only at the CCP-facing tier.
 - **How to answer:** Yes or no per regime; how the two are linked.
-- **Concepts affected:** Member-Client Trade, CCP-facing Trade
+- **Concepts affected:** Client Back-to-Back Trade, CCP-facing Trade
 - **Who answers:** OTC Clearing product owner
 <sub>question q21</sub>
 
@@ -159,12 +159,8 @@ These questions capture how **our firm** works in this domain, so the ontology c
 - **Who answers:** ETD Clearing product owner
 <sub>question q22</sub>
 
-## Priority 3: later
+## Withdrawn questions
 
-### 20. Does your firm also perform OTC or FX prime-brokerage 'give-ups', and are they handled by the same teams or systems as listed give-ups?
+These references are not reused.
 
-- **Why it matters:** Prevents agents from mixing prime-brokerage give-up with the listed process; decides whether a separate concept is needed later.
-- **How to answer:** Yes or no; same team or different team.
-- **Concepts affected:** Give-up / Take-up Process
-- **Who answers:** OTC Clearing product owner
-<sub>question q19</sub>
+- **q19:** out of scope: prime-brokerage give-up is not added to the ontology (decision 32).

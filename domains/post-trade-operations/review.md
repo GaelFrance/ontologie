@@ -12,7 +12,7 @@
 - **ETD post-trade operations lead:** Which events, statuses and deadlines must an operations agent know for give-ups, margin and fee settlement, and reconciliations? Are a break, an exception, a reject and a settlement fail kept apart (the ambiguity “Break, exception, reject, fail”)? Is each cut-off expressed against a named calendar and time zone, with its consequence and the authority that sets it?
 - **ETD Clearing product owner:** For a give-up line and a CCP position, which states and timestamps (member acceptance, CCP registration) must an operator see? Is position reconciliation per CCP account and clearing date?
 - **Collateral Manager:** Which margin and collateral events must operations track?
-- **All:** Which of expiry, exercise and assignment, position transfer or OTC compression must an operations agent know now?
+- **All:** Do the lifecycle events in the catalogue (expiry, exercise and assignment, position transfer, OTC compression) match the events your teams handle, and is any missing?
 - **ETD post-trade operations lead:** Client Statement and Option Premium are new: do they describe the statements you send and how premiums are settled?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
 - **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?

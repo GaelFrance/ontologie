@@ -39,7 +39,8 @@ Each domain folder holds the same four pages: **overview** (plain words), **conc
 ```text
 domains/<domain>/     what people read: overview and questions for our firm (hand-written);
                       domain page, concept cards and review sheet (generated);
-                      questions-for-experts.xlsx (blank interview workbook, generated)
+                      questions-for-experts.xlsx (interview workbook, generated) and
+                      questions-for-experts.md (the same as plain text, generated)
 glossary.md           every concept A to Z (generated)
 ontology/             the registers: foundation.md (catalogue, one row per concept)
                       and concept-annotations.md (aliases, summaries, context, values)
@@ -48,7 +49,8 @@ governance/           ambiguity register, review domains (owners, reviewers, sco
                       decision log, open questions, governance model proposal
 docs/                 architecture, scope and principles; modelling guidelines;
                       governance and contributing
-tools/                build_domain_views.py, build_question_workbooks.py, read_answers.py,
+tools/                build_domain_views.py, build_question_workbooks.py,
+                      build_owner_workbooks.py, read_answers.py,
                       merge_answers.py, pr_scope.py, weekly_report.py,
                       setup_computer.py, next_ids.py
 reports/weekly/       weekly reports of the changes merged

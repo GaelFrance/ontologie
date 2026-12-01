@@ -48,7 +48,7 @@ python3 tools/setup_computer.py
 
 ### Answer the questions for our firm
 
-The workbook is `domains/<your domain>/questions-for-experts.xlsx`, **shared by the experts of your domain**.
+The workbook is `domains/<your domain>/questions-for-experts.xlsx`, **shared by the experts of your domain**. If you cannot use Excel, answer in `questions-for-experts.md` in the same folder instead: it holds the same questions under stable IDs (for example `RSK-q01`); write only after the colon of `Answer:`, `Status:`, `Follow-up:` and `Answered by:`. The next rebuild copies your answers into the workbook. You may also send answers by e-mail to the Ontology Lead, one line per question ID.
 
 1. Get the latest version just before you start (step 1 of the cycle; a branch like `answers-<initials>-<date>`).
 2. Open the workbook in Excel and fill in only the yellow cells. Sheet 1: answer, status, follow-up and **your initials in "Answered by"**. Sheet 3: your view and **your initials in "Expert"**. If you disagree with an answer already there, add yours after it, starting with your initials; do not replace it.
