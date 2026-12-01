@@ -22,6 +22,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Margin Methodology — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - [Margin Requirement](#margin-requirement) *determined under* Margin Methodology — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
 - [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) *is margined under* Margin Methodology
 - [Margin Run](#margin-run) *applies* Margin Methodology
@@ -105,6 +106,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *assessed for* [Margin Portfolio](#margin-portfolio), [Account](../parties-and-roles/concepts.md#account) — Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account. Corrected 2026-12-01 (decision 37; was Portfolio / Account).
 - [Margin Call](#margin-call) *requests satisfaction of* Margin Requirement — Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Margin Requirement — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - *determined under* [Margin Methodology](#margin-methodology) — One methodology version per calculation run; a member-client methodology may replicate the CCP's.
 - [Collateral](#collateral) *covers* Margin Requirement — Same provider-taker pair, account, as-of time and currency basis; the difference is the excess or shortfall.
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *is distinct from* Margin Requirement
@@ -239,6 +241,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *requests satisfaction of* [Margin Requirement](#margin-requirement) — Requirement, demand and remaining shortfall are different objects; the called amount derives from the requirement less collateral already held after haircut, adjusted for minimum transfer amount and rounding.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Margin Call — A step of the process or obligation concerned; versioned by supersession.
 - [Limit Breach](../risk/concepts.md#limit-breach) *may lead to* Margin Call — Through an ad hoc margin run or a raised client margin uplift whose resulting shortfall is called.
 - [Margin Run](#margin-run) *may lead to* Margin Call
 - [Margin Call Terms](#margin-call-terms) *governs* Margin Call
@@ -255,7 +258,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *Cash or securities actually held by one party from another to cover margin or a default fund contribution.*
 
-**Definition.** Quantity of a collateral asset provided by a collateral provider to a collateral taker at a stated tier, under an identified collateral arrangement, by title transfer or security interest, for an account as of a time, with its market value and its value after haircuts and concentration limits; distinct from assets that are merely eligible. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Quantity of a collateral asset provided by a collateral provider to a collateral taker at a stated tier, under an identified collateral arrangement, by title transfer or security interest, for an account as of a time, with its market value and its value after haircuts and concentration limits; distinct from assets that are merely eligible. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Clearing Broker Y holds government bonds from Client A under a security interest, valued after haircut.
 
@@ -266,6 +269,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Collateral Movement](#collateral-movement) *changes* Collateral — A movement transfers asset quantities and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because Collateral is now a State.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Collateral — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
 - *provided under* [Collateral Arrangement](#collateral-arrangement) — Legal form (title transfer or security interest) comes from the arrangement.
 - *of asset* [Collateral Asset](#collateral-asset) — Quantity of the asset, with market value and value after haircut as of a time.
 - *held for* [Account](../parties-and-roles/concepts.md#account) — Account or segregation unit for which the collateral is held.
@@ -321,6 +325,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Collateral Eligibility Schedule — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - *admits* [Collateral Asset](#collateral-asset) — Per schedule version, with haircut, limits and validity; eligibility is not commitment.
 - [Collateral Arrangement](#collateral-arrangement) *references* Collateral Eligibility Schedule — The eligibility schedule version applicable under the arrangement.
 

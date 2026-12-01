@@ -31,6 +31,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *has handling channel* [Order Handling Channel](#order-handling-channel) — Time-stamped; may change (a care order passed to an algorithm); child orders inherit it unless re-routed.
 - [Risk Limit](../risk/concepts.md#risk-limit) *applies to* Order — Kind pre-trade limit: before the order reaches the venue, or on entry at the venue. Moved 2026-11 from Pre-trade Limit.
 - Kill Switch Activation (retired) *cancels* Order — Kept for ID stability: Kill Switch Activation is deprecated (decision 28); kill switch practice is described in the risk-expert skill.
+- [Market Conduct Alert](#market-conduct-alert) *concerns* Order — The orders and executions the surveillance review flagged.
 - [Authorised Representative](../parties-and-roles/concepts.md#authorised-representative) *sends* Order
 - [Pre-trade Control Check](#pre-trade-control-check) *applies to* Order — One check per order or order event, before it reaches the venue. Relabelled 2026-12-01 (decision 37; was step_in).
 
@@ -134,11 +135,18 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Order](#order) *fulfilled by* Execution — An order can have zero or multiple fills, directly or through derived child orders; cancellations and partial execution matter.
 - *contributes to* [Trade](#trade) — Do not assume a universal one-to-one fill/trade representation.
 - *occurs on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — When applicable; qualify by execution method: for privately negotiated trades (block, exchange for related position) the venue registers rather than matches; distinguish execution from reporting.
+- [Allocation](#allocation) *allocates* Execution — State allocated quantity, source object and process scope.
+- [Average Price Group](#average-price-group) *groups* Execution — Eligibility, weighting, rounding and resulting records depend on context.
+- [Allocation Instruction](#allocation-instruction) *references* Execution — The executions or average-price group whose quantity is split.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Execution — The chargeable event; periodic charges arise from a period rather than an event.
 - Execution Error (retired) *concerns* Execution — Kept for ID stability: Execution Error is deprecated (decision 28); a “refers to the original” link links Execution Correction to the original execution.
 - [Execution Quality Assessment](#execution-quality-assessment) *reviews* Execution — Over a period, against the execution policy.
+- [Market Conduct Alert](#market-conduct-alert) *concerns* Execution — The orders and executions the surveillance review flagged.
+- [Post-trade Control Check](#post-trade-control-check) *checks* Execution — After execution; it cannot stop the order.
 - [Listed Strategy](../instruments-venues-and-calendars/concepts.md#listed-strategy) *is executed as one execution per leg* Execution
 - [Execution Correction](#execution-correction) *refers to the original* Execution
 - [Activity Volume](../fees-revenue-and-contribution/concepts.md#activity-volume) *counts* Execution
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Execution — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Fill” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -304,17 +312,23 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Execution](#execution) *contributes to* Trade — Do not assume a universal one-to-one fill/trade representation.
+- [Allocation](#allocation) *allocates* Trade — State allocated quantity, source object and process scope.
+- [Average Price Group](#average-price-group) *groups* Trade — Eligibility, weighting, rounding and resulting records depend on context.
 - [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) *concerns* Trade — Carry quantity, counterparties and lifecycle history.
 - [Clearing Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-acceptance) *concerns* Trade — Specify service, acceptance criteria and time.
 - [Novation](../clearing-give-up-and-acceptance/concepts.md#novation) *transforms* Trade — Preserve predecessor and successor obligations/trades with directional lineage.
 - [Clearing Member Acceptance](../clearing-give-up-and-acceptance/concepts.md#clearing-member-acceptance) *concerns* Trade — Or an allocated quantity of it; designation of a member is not its acceptance.
 - [CCP Interposition](../clearing-give-up-and-acceptance/concepts.md#ccp-interposition) *concerns* Trade — Interposition creates the CCP-facing trades; under novation the predecessor is extinguished.
 - *succeeds* [Trade](#trade) — Generic directional lineage qualified by the deriving event (interposition, allocation, compression, transfer, porting, bilateral novation); a “transforms” link remains the novation-specific case. No cardinality asserted.
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Trade — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Trade — The chargeable event; periodic charges arise from a period rather than an event.
 - [Cashflow Schedule](../post-trade-operations/concepts.md#cashflow-schedule) *is derived from* Trade — Its economic terms and the conventions they reference; OTC trades only.
+- [Post-trade Control Check](#post-trade-control-check) *checks* Trade — After execution; it cannot stop the order.
 - [Exchange for Related Position](#exchange-for-related-position) *is linked to the trade in the related position which is not a listed trade* Trade — Only where the related position is an OTC derivative trade; a cash or physical related position is not a Trade.
 - [Give-up Line](../clearing-give-up-and-acceptance/concepts.md#give-up-line) *concerns a quantity of* Trade
 - [Clearing Submission](../clearing-give-up-and-acceptance/concepts.md#clearing-submission) *concerns* Trade
 - [Clearing Obligation](../regulation-and-rule-changes/concepts.md#clearing-obligation) *applies to* Trade
+- [Regulatory Reporting Role](../regulation-and-rule-changes/concepts.md#regulatory-reporting-role) *is held on* Trade — On the execution or on the trade, as the reporting regime states. Widened 2026-12-01 (decision 37).
 - [Source Record](../post-trade-operations/concepts.md#source-record) *represents for example* Trade
 - [Trade Amendment](../post-trade-operations/concepts.md#trade-amendment) *changes or ends* Trade
 - [Option Premium](../post-trade-operations/concepts.md#option-premium) *is owed on* Trade — The option trade.
@@ -367,6 +381,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *groups* [Execution](#execution), [Trade](#trade) — Eligibility, weighting, rounding and resulting records depend on context.
+- [Allocation Instruction](#allocation-instruction) *references* Average Price Group — The executions or average-price group whose quantity is split.
 - [Client Execution](#client-execution) *may be priced through* Average Price Group
 
 <sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0021 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
@@ -445,6 +460,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *targets* [Account](../parties-and-roles/concepts.md#account) — Target account does not by itself establish legal ownership.
 - [Allocation Instruction](#allocation-instruction) *instructs* Allocation — Versions are kept; the deadline is a Cut-off.
 - *may initiate* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) — Only when the target account is carried by a clearing member other than the one to which the execution is registered; otherwise the allocation is internal.
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *applies to* Allocation — A step of the process or obligation concerned; versioned by supersession.
 - [Client Account](../parties-and-roles/concepts.md#client-account) *is targeted by* Allocation
 - [Client Execution](#client-execution) *is split by* Allocation
 - [Strategy Leg Execution](#strategy-leg-execution) *is usually allocated per leg by* Allocation
@@ -501,6 +517,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Error Position](../risk/concepts.md#error-position) *is held by* Executing Broker — Or by the third-party executing member responsible; not a client account.
 - [Unaccepted Give-up Exposure](../risk/concepts.md#unaccepted-give-up-exposure) *observed by* Executing Broker — Where it is not the giving clearing member.
+- [Introducing Broker](../parties-and-roles/concepts.md#introducing-broker) *transmits orders to* Executing Broker — Without executing or clearing them itself.
 - [Client Order](#client-order) *is received by* Executing Broker
 - [Third-party Executing Member](#third-party-executing-member) *acts for* Executing Broker
 
@@ -663,7 +680,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *reviews* [Execution](#execution) — Over a period, against the execution policy.
 
-<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0258 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0258 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Market Conduct Alert
 
@@ -686,7 +703,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Order](#order), [Execution](#execution) — The orders and executions the surveillance review flagged.
 - *may lead to* [Regulatory Report](../regulation-and-rule-changes/concepts.md#regulatory-report) — A suspicious order report to the authority, where the outcome is to report.
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0259 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0259 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
 
 ### Post-trade Control Check
 
@@ -707,4 +724,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *checks* [Execution](#execution), [Trade](#trade) — After execution; it cannot stop the order.
 - *is distinct from* [Pre-trade Control Check](#pre-trade-control-check) — After versus before execution.
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0276 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0276 · accountable owner: the Listed Execution product owner (may confirm or reopen)</sub>

@@ -20,6 +20,10 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Note.** Carries occurrence time, effective time and recording time, plus business dates by role. Corrections and cancellations reference the original; nothing is deleted. Event kinds are a taxonomy facet. [07, 03]
 
+**Connected to:**
+
+- [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *arises from* Lifecycle Event — The chargeable event; periodic charges arise from a period rather than an event.
+
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0025 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
@@ -282,6 +286,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Cash Movement](#cash-movement) *settles* Settlement Obligation — May be partial; net payment may cover several obligations.
+- [Cut-off](#cut-off) *applies to* Settlement Obligation — A step of the process or obligation concerned; versioned by supersession.
 - [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the ambiguity “Variation margin”).
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 - [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
@@ -707,7 +712,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is derived from* [Trade](../execution/concepts.md#trade) — Its economic terms and the conventions they reference; OTC trades only.
 - *gives rise to* [Settlement Obligation](#settlement-obligation) — Once a cashflow is fixed.
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0265 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Service Incident
 
@@ -731,4 +736,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>

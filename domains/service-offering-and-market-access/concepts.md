@@ -24,8 +24,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Revenue](../fees-revenue-and-contribution/concepts.md#revenue) *attributed to* Service Offering — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - [Fee Charge](../fees-revenue-and-contribution/concepts.md#fee-charge) *charged for* Service Offering — The service concerned; service nature is a mandatory facet.
+- [Party Role](../parties-and-roles/concepts.md#party-role) *within service* Service Offering — Zero or one; for example a Client role assignment within a Service Offering, a Clearing Member role within a Clearing Service.
 - *relies on* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue) — Through a market access arrangement; instances are internal-overlay facts.
+- [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule) *applies to* Service Offering — Versioned; issuer and effective period required; public tariffs and negotiated client terms are distinguished by issuer and scope.
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *provides* Service Offering
 - [Clearing Eligibility Schedule](../instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) *is relied on by* Service Offering — Never equal to the offering. Relabelled 2026-12-01 (decision 37; was is_relied_on_by_never_equal_to).
 - [Offering Eligibility Criterion](#offering-eligibility-criterion) *applies to* Service Offering

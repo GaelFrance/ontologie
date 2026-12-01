@@ -49,6 +49,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](#rule-change) *changes* Rule Provision — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - *supersedes* [Rule Provision](#rule-provision) — Temporal succession of versions; answers what changed and from which effective date.
 - *issued by* [Party](../parties-and-roles/concepts.md#party) — Regulator, CCP, venue operator or the firm.
 - [Pre-trade Control Check](../execution/concepts.md#pre-trade-control-check) *may apply* Rule Provision — A venue's order controls published for all participants (for example a price band or a maximum order quantity).
@@ -60,6 +61,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Regulated Product Class](#regulated-product-class) *is defined in* Rule Provision
 - [Regulatory Interpretation](#regulatory-interpretation) *is a reading of* Rule Provision
 - [Regulatory Authority](#regulatory-authority) *issues* Rule Provision
+- [Cut-off](../post-trade-operations/concepts.md#cut-off) *set by* Rule Provision — A cut-off is set by a rule provision or by a term of an agreement (sponsor decision 2026-11-01); only rule-set cut-offs follow the rule change lifecycle.
 - [Position Limit](#position-limit) *set by* Rule Provision — A regulator's or a venue's rule.
 
 **Open questions on its meaning:** “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -601,7 +603,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0260 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0260 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Position Limit Exceedance
 
@@ -626,4 +628,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0275 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0275 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>

@@ -48,6 +48,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Legal Entity — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - [Parent Entity](#parent-entity) *is held by and points to another* Legal Entity
 - [Counterparty Regulatory Status](#counterparty-regulatory-status) *classifies* Legal Entity
 - [Identifier Scheme](../instruments-venues-and-calendars/concepts.md#identifier-scheme) *identifies through lei* Legal Entity
@@ -131,7 +132,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *One party doing one job toward someone else, in a given service, for a given period.*
 
-**Definition.** The holding of one function, such as client, executing broker or clearing member, by one party toward identified other parties, within a service and, where one exists, under an agreement, for a stated period. Client, Broker, Clearing Member and the other role names are each a kind of Party Role. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** The holding of one function, such as client, executing broker or clearing member, by one party toward identified other parties, within a service and, where one exists, under an agreement, for a stated period. Client, Broker, Clearing Member and the other role names are each a kind of Party Role. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Bank B holds the clearing member role at CCP Z for listed futures and, separately, the client role toward Executing Broker X.
 
@@ -147,6 +148,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *governed by* [Agreement](../clearing-services-and-accounts/concepts.md#agreement) — Applicable to the role assignment where a governing agreement exists.
 - [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement) *confers* Party Role — For example a Trading Venue Member, Clearing Member or Client role assignment; the arrangement and the resulting role are distinct.
 - [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement) *intermediated by* Party Role — The intermediary's role assignment (venue member, clearing member or clearing broker); zero or one.
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Party Role — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- [Revenue](../fees-revenue-and-contribution/concepts.md#revenue) *attributed to* Party Role — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - *within service* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Zero or one; for example a Client role assignment within a Service Offering, a Clearing Member role within a Clearing Service.
 - [Risk Exposure](../risk/concepts.md#risk-exposure) *measured for* Party Role — The counterparty in its role (client, executing broker, central counterparty), or an account or clearing service; never an internal team.
 - [Regulatory Obligation](../regulation-and-rule-changes/concepts.md#regulatory-obligation) *is held by parties in* Party Role
@@ -531,7 +534,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *transmits orders to* [Executing Broker](../execution/concepts.md#executing-broker), [Clearing Broker](../clearing-services-and-accounts/concepts.md#clearing-broker) — Without executing or clearing them itself.
 - *is distinct from* [Authorised Representative](#authorised-representative) — An introducer acts toward the broker; a representative instructs for the client.
 
-<sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0257 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Role · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0257 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Commercial Group
 
@@ -546,6 +549,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Party](#party) *member of* Commercial Group — Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (the ambiguity “Group”).
+- [Revenue](../fees-revenue-and-contribution/concepts.md#revenue) *attributed to* Commercial Group — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - [Client Risk Group](../risk/concepts.md#client-risk-group) *is distinct from* Commercial Group — A risk grouping set by the risk function versus a commercial grouping.
 - [Investment Manager](#investment-manager) *often anchors* Commercial Group
 - [Parent Entity](#parent-entity) *may inform but never defines* Commercial Group
@@ -576,6 +580,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Allocation](../execution/concepts.md#allocation) *targets* Account — Target account does not by itself establish legal ownership.
 - [Position](../clearing-services-and-accounts/concepts.md#position) *recorded in* Account — Recording does not assert beneficial ownership.
+- [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement) *assessed for* Account — Include margin provider and taker role assignments (which give the tier), component, methodology version, run type and as-of time; not individual-position causality. At CCP tier the account is a CCP Account. Corrected 2026-12-01 (decision 37; was Portfolio / Account).
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Account — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - *mapped to* [Account](#account) — Explicit, time-bounded correspondence maintained by an identified party (for example internal client accounts to a CCP omnibus account); never by name equality; many-to-one is typical, not universal.
 - [Collateral](../margin-and-collateral/concepts.md#collateral) *held for* Account — Account or segregation unit for which the collateral is held.
 - [Economic Beneficiary](#economic-beneficiary) *bears the result of positions in* Account
@@ -720,7 +726,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0255 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0255 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
 
 ### Client Relationship Lifecycle
 
@@ -743,4 +749,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *concerns* [Client](#client) — One provider and one client, per service.
 - [Client Credit Assessment](../risk/concepts.md#client-credit-assessment) *is a step of* Client Relationship Lifecycle — At admission, at periodic review and on trigger events.
 
-<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0256 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0256 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>

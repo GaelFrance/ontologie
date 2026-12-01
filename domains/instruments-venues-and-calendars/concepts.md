@@ -10,7 +10,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A family of similar traded products, such as 'equity index futures' or 'fixed-to-floating interest rate swaps', described without reference to any exchange.*
 
-**Definition.** Classification grouping of contract specifications, instruments or trades that share economic and contractual characteristics (asset class, underlying type, contract form such as future, option, forward or swap, settlement form), independent of any venue and of any counterparty; it may be organised in levels from asset class down to the finest product level at which an OTC product identifier is assigned. Not a venue's contract specification and not a service offering; a classification code such as a CFI code is a value of the classification, not the family's identity. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Classification grouping of contract specifications, instruments or trades that share economic and contractual characteristics (asset class, underlying type, contract form such as future, option, forward or swap, settlement form), independent of any venue and of any counterparty; it may be organised in levels from asset class down to the finest product level at which an OTC product identifier is assigned. Not a venue's contract specification and not a service offering; a classification code such as a CFI code is a value of the classification, not the family's identity. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Index futures listed on Venue V and on Venue W both belong to the product family 'equity index future'.
 
@@ -18,13 +18,16 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “product” (Any)
 
-**Note.** Label changed from "Product" on 2026-11-01; meaning unchanged. OTC classification can align with the ISDA OTC taxonomy, CFI (ISO 10962) and UPI (ISO 4914), to verify. [03, 05, 07]
+**Note.** Label changed from "Product" on 2026-11-01 (decision 6); the definition was later sharpened to name its levels. OTC classification can align with the ISDA OTC taxonomy, CFI (ISO 10962) and UPI (ISO 4914), to verify. [03, 05, 07]
 
 **Connected to:**
 
 - [Contract Specification](#contract-specification) *classified as* Product Family — A classification code such as CFI is a classification value, not an identity.
+- *eligible in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (the ambiguity “Eligible, mandatory, offered, covered”).
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Product Family — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - [Underlying](#underlying) *drives the classification of* Product Family
 - [Clearing Eligibility Schedule](#clearing-eligibility-schedule) *lists as eligible with trade term ranges otc* Product Family
+- [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *states its product scope by* Product Family — Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37).
 - [Regulated Product Class](../regulation-and-rule-changes/concepts.md#regulated-product-class) *is mapped to never equal to* Product Family
 
 **Open questions on its meaning:** “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -50,10 +53,15 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Instrument](#instrument) *listed under* Contract Specification — Listed instruments only; one specification version effective at listing.
 - *classified as* [Product Family](#product-family) — A classification code such as CFI is a classification value, not an identity.
 - *defined by* [Trading Venue](#trading-venue) — The venue that lists the contract; time-bounded.
+- *eligible in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — Effective-dated; OTC eligibility is bounded by trade-term ranges. Eligibility is not a clearing obligation and not the firm's offering (the ambiguity “Eligible, mandatory, offered, covered”).
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Contract Specification — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Contract Specification — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule) *applies to* Contract Specification — Versioned; issuer and effective period required; public tariffs and negotiated client terms are distinguished by issuer and scope.
 - [Trading Venue Segment](#trading-venue-segment) *lists contracts of* Contract Specification
 - [Flexible Series](#flexible-series) *is created within the limits of* Contract Specification
 - [Clearing Contract](#clearing-contract) *maps one or more of* Contract Specification
 - [Clearing Eligibility Schedule](#clearing-eligibility-schedule) *lists as eligible* Contract Specification
+- [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *states its product scope by* Contract Specification — Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37).
 - [Block Trade](../execution/concepts.md#block-trade) *has minimum size set per* Contract Specification
 - [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule) *applies to* Contract Specification
 - [Delivery Notice](../post-trade-operations/concepts.md#delivery-notice) *is governed by* Contract Specification
@@ -120,7 +128,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *One specific thing you can buy or sell that is the same for everybody: for listed derivatives, a series such as the March future or the June 100 call.*
 
-**Definition.** Standardised derivative specification, identifiable independently of any counterparty pair and any single trade, at the level at which it is listed or assigned an instrument identifier: for listed derivatives the series (contract, expiry and, for options, strike and call or put), including a strategy listed by the venue, whose legs are other instruments, and a flexible series created on request; for OTC derivatives only where a standard instrument identifier is assigned, including OTC derivatives traded on a venue that carry one. A bespoke OTC contract is not an instrument and its terms belong to the Trade. The asset, index or rate a derivative refers to is its underlying; it is an instrument only when it is itself a listed derivative. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Standardised derivative specification, identifiable independently of any counterparty pair and any single trade, at the level at which it is listed or assigned an instrument identifier: for listed derivatives the series (contract, expiry and, for options, strike and call or put), including a strategy listed by the venue, whose legs are other instruments, and a flexible series created on request; for OTC derivatives only where a standard instrument identifier is assigned, including OTC derivatives traded on a venue that carry one. A bespoke OTC contract is not an instrument and its terms belong to the Trade. The asset, index or rate a derivative refers to is its underlying; it is an instrument only when it is itself a listed derivative. — *meaning changed in 2026-11, accepted by decision 6*
 
 **Example.** Contract K, June expiry, call, strike 100 on Venue V is one instrument; a spread buying June and selling September is another.
 
@@ -135,6 +143,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *listed under* [Contract Specification](#contract-specification) — Listed instruments only; one specification version effective at listing.
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Instrument — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
 - [Listed Strategy](#listed-strategy) *has leg* Instrument — Each leg states its instrument, ratio and side. Corrected 2026-11-09 (was a strategy made of strategies).
 - [Underlying](#underlying) *may itself be* Instrument — For example the future underlying an option on a future. Relabelled 2026-12-01 (decision 37; was can_itself_be_option_on_a_future).
 - [Key-Date Rule](#key-date-rule) *gives each series its key dates* Instrument
@@ -243,8 +252,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Execution](../execution/concepts.md#execution) *occurs on* Trading Venue — When applicable; qualify by execution method: for privately negotiated trades (block, exchange for related position) the venue registers rather than matches; distinguish execution from reporting.
+- [Market Access Arrangement](../service-offering-and-market-access/concepts.md#market-access-arrangement) *grants access to* Trading Venue — Execution access to a venue or clearing access to a clearing service. Coverage is never inferred from memberships alone.
 - [Trading Venue Member](../execution/concepts.md#trading-venue-member) *admitted to* Trading Venue — Qualify by membership category and effective period; venue membership does not imply clearing membership.
 - [Contract Specification](#contract-specification) *defined by* Trading Venue — The venue that lists the contract; time-bounded.
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *affects* Trading Venue — Instance-level impact target, declared as this explicit union; n-ary qualifiers: impact type, affected role, confidence, interpretation required. Tagging a notice with a concept ID is an annotation, not this relation.
+- [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification) *classifies* Trading Venue — Entity-level statuses attach to the legal entity, relationship-level statuses to the role assignment; never to a party's client status in general, without provider and service, or to a commercial group. A status the regime gives to a pair of counterparties (for example an intragroup exemption) attaches to both legal entities together, for the regime, product class and period, and is never read as a status of either one alone. Targets aligned with the definition 2026-11-09.
+- [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) *relies on* Trading Venue — Through a market access arrangement; instances are internal-overlay facts.
+- [Fee Schedule](../fees-revenue-and-contribution/concepts.md#fee-schedule) *applies to* Trading Venue — Versioned; issuer and effective period required; public tariffs and negotiated client terms are distinguished by issuer and scope.
 - [Market Operator](../parties-and-roles/concepts.md#market-operator) *operates* Trading Venue — The venue is distinct from its operator; identify the venue by ISO 10383 MIC (operating versus segment MIC, to verify per use).
 - [Trading Session](#trading-session) *is defined by* Trading Venue
 - [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *covers trading on* Trading Venue
@@ -324,6 +338,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Rule Change](../regulation-and-rule-changes/concepts.md#rule-change) *changes* Business Calendar — Change type new, amend or withdraw (a proposal is a lifecycle status of the Rule Change, not a change type); dates qualified by date role (the ambiguity “Dates of a rule change”). Fee Schedule corrected to Published Fee Schedule 2026-12-01 (decision 37).
 - [Cut-off](../post-trade-operations/concepts.md#cut-off) *relative to* Business Calendar — Deadline in local time against the named calendar's business date.
 - [Business Date](#business-date) *resolved against* Business Calendar — Together with a date-role value and time zone; both mandatory in operational queries.
 - [Trading Venue Segment](#trading-venue-segment) *can have its own calendar or sessions* Business Calendar
@@ -466,6 +481,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is margined under* [Margin Methodology](../margin-and-collateral/concepts.md#margin-methodology)
 - *is listed in* [Clearing Eligibility Schedule](#clearing-eligibility-schedule)
 - [Settlement Price](#settlement-price) *may be published per series of* Clearing Contract
+- [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *states its product scope by* Clearing Contract — Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37).
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)); “Product” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 

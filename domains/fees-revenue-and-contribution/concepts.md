@@ -10,7 +10,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *An amount one party owes another for a service, such as an exchange fee or a client clearing fee.*
 
-**Definition.** Obligation of exactly one debtor toward exactly one creditor to pay an amount for a service, arising from a chargeable event or a period under an applicable fee schedule or agreed terms; it carries its amount certainty (estimated or final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off), and may be paid by a party other than the debtor or collected by a party other than the creditor. Includes late and penalty charges arising from a missed cut-off or a settlement fail. Distinct from the revenue it may contribute to and from the cash movement that settles it. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Obligation of exactly one debtor toward exactly one creditor to pay an amount for a service, arising from a chargeable event or a period under an applicable fee schedule or agreed terms; it carries its amount certainty (estimated or final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off), and may be paid by a party other than the debtor or collected by a party other than the creditor. Includes late and penalty charges arising from a missed cut-off or a settlement fail. Distinct from the revenue it may contribute to and from the cash movement that settles it. — *meaning changed in 2026-11, accepted by decision 20*
 
 **Example.** Client A owes Clearing Broker Y a clearing fee for each lot registered at CCP Z today.
 
@@ -430,6 +430,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Contribution](#contribution) *derived from* Revenue — Only under an approved Management Reporting Basis and cost perimeter; no formula approved.
 - *attributed to* [Party Role](../parties-and-roles/concepts.md#party-role), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *can be the observing entity for* Revenue — Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37).
 - [Intra-group Client](../parties-and-roles/concepts.md#intra-group-client) *is flagged for elimination in* Revenue
@@ -519,6 +520,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
+- [Contribution](#contribution) *derived from* Cost — Only under an approved Management Reporting Basis and cost perimeter; no formula approved.
 - [Connectivity Route](../service-offering-and-market-access/concepts.md#connectivity-route) *generates cost of category connectivity and market data* Cost
 - [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) *gives rise to a funding cost in* Cost
 - *is measured under* [Management Reporting Basis](#management-reporting-basis) — Corrected 2026-11-09 (direction was reversed).
@@ -733,4 +735,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0264 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>
+<sub>Measure · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0264 · accountable owner: the Revenue domain owner (may confirm or reopen)</sub>

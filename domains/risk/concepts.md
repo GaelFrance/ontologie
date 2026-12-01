@@ -31,7 +31,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [Margin Requirement](../margin-and-collateral/concepts.md#margin-requirement)
 - [Risk Limit](#risk-limit) *caps* Risk Exposure — Or a quantity or activity, on the limit's stated basis.
 - *applies to* [Portfolio](../margin-and-collateral/concepts.md#portfolio) — For the stress loss basis: a portfolio, or an account, counterparty or clearing service. Moved 2026-11 from Stress Loss.
+- Intraday Risk Monitoring (retired) *measures* Risk Exposure — Kept for ID stability: Intraday Risk Monitoring is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time.
 - Wrong-way Risk (retired) *qualifies* Risk Exposure — Kept for ID stability: Wrong-way Risk is deprecated (decision 37); wrong-way risk is now a value of Risk Exposure.
+- [Prudential Capital Requirement](#prudential-capital-requirement) *is held for* Risk Exposure — Under the prudential regime of the entity.
 
 **Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -123,6 +125,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *includes* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution) — In all cases, since it can be used for another member's default.
 - *includes* [Default Fund Assessment](#default-fund-assessment) — As a committed further contribution, up to its cap.
 - *includes* [Collateral](../margin-and-collateral/concepts.md#collateral) — Posted to the CCP, as far as the collateral arrangement does not protect it from the CCP's insolvency.
+- [Prudential Capital Requirement](#prudential-capital-requirement) *is held for* CCP Exposure — Under the prudential regime of the entity.
 
 **Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -153,7 +156,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0273 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Measure · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0273 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Risk Limit
 
@@ -211,6 +214,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *measures use of* [Risk Limit](#risk-limit) — On the limit's own basis and version.
+- Intraday Risk Monitoring (retired) *measures* Limit Utilisation — Kept for ID stability: Intraday Risk Monitoring is deprecated (decision 37); intraday is a value of the as-of time of the exposure and of the limit's monitoring time.
 
 **Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -497,7 +501,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Risk Limit](#risk-limit) *is derived from* Risk Appetite Statement — Limits are set within the appetite.
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0267 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0267 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Prudential Capital Requirement
 
@@ -520,7 +524,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Attributed Capital Cost](../fees-revenue-and-contribution/concepts.md#attributed-capital-cost) *is the cost of* Prudential Capital Requirement — Over a period, at a stated cost of capital.
 - *is held for* [CCP Exposure](#ccp-exposure), [Risk Exposure](#risk-exposure) — Under the prudential regime of the entity.
 
-<sub>Measure · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0270 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Measure · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0270 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### CCP Recovery and Resolution
 
@@ -545,7 +549,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Process · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0271 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Process · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0271 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Market Risk Measure
 
@@ -569,7 +573,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Risk” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Measure · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0272 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Measure · layer 3 (reference) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0272 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
 
 ### Default Fund
 
@@ -594,4 +598,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is used in* [Default Waterfall](#default-waterfall) — The defaulter's contribution first, then the non-defaulting members' mutualised layer.
 - *covers* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service) — One clearing service or a group of them, as the CCP's rules state.
 
-<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0274 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added on 2026-12-01 (decision 31) · Approved (interim) · reference LD-C0274 · accountable owner: the Head of clearing risk (risk function) or delegate (may confirm or reopen)</sub>
