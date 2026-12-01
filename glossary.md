@@ -201,7 +201,7 @@
 ## M
 
 - **[Management Reporting Basis](domains/fees-revenue-and-contribution/concepts.md#management-reporting-basis)** — The agreed rules that say how revenue figures are put together. *(Fees, revenue and contribution)*
-- **[Margin Call](domains/margin-and-collateral/concepts.md#margin-call)** — A demand to deliver margin by a deadline, for the part of the requirement not already covered by recognised cover. *(Margin and collateral)*
+- **[Margin Call](domains/margin-and-collateral/concepts.md#margin-call)** — A demand to provide more cover, or to pay a margin-related cash settlement such as variation margin, by a deadline. *(Margin and collateral)*
 - **[Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms)** — The rules on when a margin call is made, how big it must be and how fast it must be paid. *(Margin and collateral)*
 - **[Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall)** — How much more, or less, recognised cover (collateral, or account equity where the agreement says so) there is than is required. *(Margin and collateral)*
 - **[Margin Methodology](domains/margin-and-collateral/concepts.md#margin-methodology)** — The rules and numbers a CCP or broker uses to work out how much margin is needed. *(Margin and collateral)*

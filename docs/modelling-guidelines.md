@@ -102,7 +102,7 @@ Draft seed values (vocabulary values, not concepts, no IDs); value lists carried
 | Clearing tier | pre-clearing; CCP–member house; CCP–member client account; member–client; client–indirect client; uncleared bilateral |
 | Interposition mechanism | novation; open offer; other |
 | Access model | direct membership (by category); through a third-party member; direct electronic access; client clearing; indirect clearing; sponsored or direct-client model |
-| Client clearing legal model | principal-to-principal; agency or guarantee; indirect chain; other model defined by CCP rules (for example trust-based; to verify) |
+| Client clearing legal model | principal-to-principal; agency or guarantee; indirect chain; other model defined by CCP rules (for example LCH SwapClear trust client clearing, Regulation 60D) |
 | Margin component | base initial margin; add-ons; premium or net liquidation value margin; variation margin |
 | Run type | scheduled end-of-day; scheduled intraday; ad hoc |
 | VM treatment | settled-to-market; collateralised-to-market; not applicable |

@@ -209,7 +209,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Note.** On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is [Account Equity](#account-equity).
 
-**Before using it, know:** Requirement kind, tier, account, as-of time, currency basis, where the excess is held.
+**Before using it, know:** Requirement kind, tier, account, as-of time, currency basis, where the excess is held; the Collateral Eligibility Schedule and Collateral Haircut that decide what counts as cover (consult them; the tables themselves are looked up).
 
 **Connected to:**
 
@@ -222,9 +222,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Margin Call
 
-*A demand to deliver margin by a deadline, for the part of the requirement not already covered by recognised cover.*
+*A demand to provide more cover, or to pay a margin-related cash settlement such as variation margin, by a deadline.*
 
-**Definition.** Demand issued by a margin taker to a margin provider, from a scheduled end-of-day, scheduled intraday or ad hoc margin run, for an amount due by a stated deadline in a stated calendar and time zone, to cover the part of one or more margin requirements not covered by recognised cover already held (collateral after haircuts, or Account Equity where the agreement margins on it), subject to thresholds, minimum transfer amount and rounding. One call may combine several requirements and currencies, and a CCP may collect it by direct debit. Which collateral can cover a requirement depends on its type and on the agreement or CCP rules: variation margin is usually settled in cash, so securities eligible only for initial margin do not cover it.
+**Definition.** Demand issued by a margin taker to a margin provider, from a scheduled end-of-day, scheduled intraday or ad hoc margin run, to provide additional recognised cover or make a margin-related cash settlement (for example variation margin settled to market) by a stated deadline in a stated calendar and time zone, under the applicable agreement or CCP rules, subject to thresholds, minimum transfer amount and rounding. Cover committed to another requirement does not discharge it unless the applicable rules permit its use or set-off. One call may combine several requirements and currencies, and a CCP may collect it by direct debit. Which collateral can cover a requirement depends on its type and on the agreement or CCP rules: variation margin is usually settled in cash, so securities eligible only for initial margin do not cover it.
 
 **Example.** CCP Z calls Clearing Broker Y for cash by the morning deadline after the overnight run.
 
@@ -234,7 +234,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “cash call” (Any): ambiguous, Margin Call, Netted Settlement Obligation, Default Fund Assessment, CCP Loss Allocation or CCP Recovery and Resolution; ask whether it follows a margin run or a default; “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
-**Note.** A return of excess on request is a Collateral Movement, not a negative call; VM paid out by a CCP is a payment, not a call. Variation margin settled to market is a payment that settles the exposure; it is not then held as collateral. [04]
+**Note.** A return of excess on request is a Collateral Movement, not a negative call; VM paid out by a CCP is a payment, not a call. Variation margin settled to market is a payment that settles the exposure; it is not then held as collateral. [04] To explain or check a call, consult its [Margin Call Terms](#margin-call-terms) and, for cover, the [Collateral Eligibility Schedule](#collateral-eligibility-schedule) and [Collateral Haircut](#collateral-haircut).
 
 **Connected to:**
 
