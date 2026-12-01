@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Note.** Carries occurrence time, effective time and recording time, plus business dates by role. Corrections and cancellations reference the original; nothing is deleted. Event kinds are a taxonomy facet. [07, 03]
 
-**Open questions on its meaning:** “Trade, transaction and execution” (open, answer proposed); “Current, as of, as known at” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Trade, transaction and execution” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0025 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -238,7 +238,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Delivery Notice](#delivery-notice) *must arrive before* Cut-off
 - *set by* [Rule Provision](../regulation-and-rule-changes/concepts.md#rule-provision), [Agreement](../clearing-services-and-accounts/concepts.md#agreement) — A cut-off is set by a rule provision or by a term of an agreement (sponsor decision 2026-11-01); only rule-set cut-offs follow the rule change lifecycle.
 
-**Open questions on its meaning:** “Business date” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Business date” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0065 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -310,7 +310,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - [Cash Movement](#cash-movement) *settles* Settlement Obligation — May be partial; net payment may cover several obligations.
-- [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the open question “Variation margin”).
+- [Variation Margin Requirement](../margin-and-collateral/concepts.md#variation-margin-requirement) *gives rise to* Settlement Obligation — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the ambiguity “Variation margin”).
 - [Default Fund Assessment](../risk/concepts.md#default-fund-assessment) *gives rise to* Settlement Obligation — When the CCP calls the assessment; the commitment itself is not a settlement obligation.
 - [Funding Requirement](../risk/concepts.md#funding-requirement) *arises from* Settlement Obligation — For example a CCP margin call settled before the matching client receipt.
 - [Cashflow Schedule](#cashflow-schedule) *gives rise to* Settlement Obligation — Once a cashflow is fixed.
@@ -323,7 +323,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Assignment](#assignment) *creates* Settlement Obligation
 - [Option Premium](#option-premium) *gives rise to* Settlement Obligation — Premium-style options; futures-style options carry no upfront premium.
 
-**Open questions on its meaning:** “Fee, revenue and cash received” (open, narrowed 2026-09-20, answer proposed); “Variation margin” (open, answer proposed); “Break, exception, reject, fail” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Obligation · added in review round 1 · Approved (interim) · reference LD-C0028 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -373,7 +373,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is assessed against* [Settlement Deadline](#settlement-deadline)
 - *may raise* [Operational Exception](#operational-exception)
 
-**Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0210 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -421,7 +421,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Netted Settlement Obligation](#netted-settlement-obligation) *is settled by* Cash Movement
 - [Settlement Account](#settlement-account) *is debited or credited by* Cash Movement
 
-**Open questions on its meaning:** “Fee, revenue and cash received” (open, narrowed 2026-09-20, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0029 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -435,7 +435,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Reconciliation Break: a break says two records differ; it becomes an exception only if someone must act on it.
 
-**Note.** Type State kept. Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the open question “Break, exception, reject, fail”). [07]
+**Note.** Type State kept. Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
 
 **Connected to:**
 
@@ -448,7 +448,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Settlement Fail](#settlement-fail) *may raise* Operational Exception
 - [Trade Amendment](#trade-amendment) *may raise* Operational Exception
 
-**Open questions on its meaning:** “Break, exception, reject, fail” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 1 · Approved (interim) · reference LD-C0030 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -471,8 +471,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Fee Invoice](../fees-revenue-and-contribution/concepts.md#fee-invoice) *is checked by a fee reconciliation* Reconciliation
 - [Source Record](#source-record) *is compared in* Reconciliation
 - [CCP Report](#ccp-report) *is the counterpart record in* Reconciliation
-
-**Open questions on its meaning:** “Break, exception, reject, fail” (open, answer proposed) — see the [review sheet](review.md).
 
 <sub>Process · added in review round 1 · Approved (interim) · reference LD-C0050 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -525,6 +523,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may raise* [Operational Exception](#operational-exception)
 - *may be handled in* [Exception Case](#exception-case)
 - [Position Reconciliation](#position-reconciliation) *produces* Reconciliation Break
+
+**Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 2 · Approved (interim) · reference LD-C0207 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -637,6 +637,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may concern* [Reconciliation Break](#reconciliation-break)
 - *may concern* [Give-up / Take-up Process](../clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Process · added in review round 2 · Approved (interim) · reference LD-C0209 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
 ### Settlement Account
@@ -663,6 +665,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is debited or credited by* [Cash Movement](#cash-movement)
 - *settles obligations of* [CCP Account](../clearing-services-and-accounts/concepts.md#ccp-account)
 - *is named in* [Payment Instruction](#payment-instruction)
+
+**Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0213 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>
 
@@ -729,5 +733,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Connected to:**
 
 - *causes* [Exception Case](#exception-case) — Exception cases are linked to the incident.
+
+**Open questions on its meaning:** “Break, exception, reject, fail” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0266 · accountable owner: the ETD post-trade operations lead (may confirm or reopen)</sub>

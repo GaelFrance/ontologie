@@ -421,7 +421,7 @@ Informal words and abbreviations, and the concept they point to.
 - “clearing requirement” (US usage) → [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation)
 - “clearing series” (for one series of the clearing contract) → [Clearing Contract](domains/instruments-venues-and-calendars/concepts.md#clearing-contract)
 - “client categorisation” (any) → [Client Regulatory Category](domains/parties-and-roles/concepts.md#client-regulatory-category)
-- “client clearing model” (Any) → Decompose (the open question “Client clearing model”)
+- “client clearing model” (Any) → Decompose (the ambiguity “Client clearing model”)
 - “client cut-off” → [Firm Cut-off](domains/post-trade-operations/concepts.md#firm-cut-off)
 - “client eligibility” (Any) → [Offering Eligibility Criterion](domains/service-offering-and-market-access/concepts.md#offering-eligibility-criterion)
 - “client margin multiplier” (contextual) → [Client Margin Uplift](domains/margin-and-collateral/concepts.md#client-margin-uplift)
@@ -630,7 +630,7 @@ Informal words and abbreviations, and the concept they point to.
 - “notice of intention” → [Delivery Notice](domains/post-trade-operations/concepts.md#delivery-notice)
 - “NPV” (cleared OTC) → [Position Valuation](domains/margin-and-collateral/concepts.md#position-valuation)
 - “off-book trade” (EU venue usage, ambiguous) → [Block Trade](domains/execution/concepts.md#block-trade)
-- “omnibus” (Any) → See the open question “Omnibus, house and client”
+- “omnibus” (Any) → See the ambiguity “Omnibus, house and client”
 - “omnibus” (ambiguous; see the open question on omnibus, house and client) → [Client Omnibus Account](domains/clearing-services-and-accounts/concepts.md#client-omnibus-account)
 - “onboarding criteria” (Any) → [Offering Eligibility Criterion](domains/service-offering-and-market-access/concepts.md#offering-eligibility-criterion)
 - “open offer” (Clearing) → [CCP Interposition](domains/clearing-give-up-and-acceptance/concepts.md#ccp-interposition)
@@ -690,7 +690,7 @@ Informal words and abbreviations, and the concept they point to.
 - “reporting rules” (any) → [Management Reporting Basis](domains/fees-revenue-and-contribution/concepts.md#management-reporting-basis)
 - “request for clearing” (OTC, contextual) → [Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)
 - “request for comment” (US usage) → [Consultation](domains/regulation-and-rule-changes/concepts.md#consultation)
-- “risk” (Any) → Ask which risk area (client clearing, execution, CCP) and which measure (see the open question “Risk”)
+- “risk” (Any) → Ask which risk area (client clearing, execution, CCP) and which measure (see the ambiguity “Risk”)
 - “risk appetite” (Firm governance) → [Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)
 - “risk parameters” (contextual, CCP) → [Margin Parameter Set](domains/margin-and-collateral/concepts.md#margin-parameter-set)
 - “roll convention” (OTC usage) → [Key-Date Rule](domains/instruments-venues-and-calendars/concepts.md#key-date-rule)
@@ -767,7 +767,7 @@ Informal words and abbreviations, and the concept they point to.
 - “VaR, value at risk” (Firm's own positions) → [Market Risk Measure](domains/risk/concepts.md#market-risk-measure), [Margin Methodology](domains/margin-and-collateral/concepts.md#margin-methodology)
 - “venue order, market order” (when sent to a venue; 'market order' is ambiguous with the order type) → [Child Order](domains/execution/concepts.md#child-order)
 - “VMGH, variation margin gains haircutting, tear-up” (CCP recovery) → [CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)
-- “volume” (Any) → See the open question “Volume”
+- “volume” (Any) → See the ambiguity “Volume”
 - “volume” (ambiguous) → [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume)
 - “volume rebate” (any) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
 - “waiver” (contextual) → [Fee Adjustment](domains/fees-revenue-and-contribution/concepts.md#fee-adjustment)

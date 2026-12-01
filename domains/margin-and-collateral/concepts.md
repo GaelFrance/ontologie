@@ -27,7 +27,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Margin Run](#margin-run) *applies* Margin Methodology
 - [Margin Taker](#margin-taker) *applies* Margin Methodology
 
-**Open questions on its meaning:** “Margin required” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0070 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -81,6 +81,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is agreed or notified under* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 - *applies to* [Client](../parties-and-roles/concepts.md#client)
 
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0163 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Margin Requirement
@@ -111,7 +113,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Margin Portfolio](#margin-portfolio) *is the scope of* Margin Requirement
 - [Margin Provider](#margin-provider) *owes* Margin Requirement
 
-**Open questions on its meaning:** “Margin required” (open, answer proposed); “Margin and initial margin” (open, answer proposed); “Exposure” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)); “Exposure” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0043 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -133,7 +135,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Margin Requirement Component](#margin-requirement-component) *breaks down* Initial Margin Requirement
 
-**Open questions on its meaning:** “Margin required” (open, answer proposed); “Margin and initial margin” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0044 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -155,12 +157,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Connected to:**
 
-- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the open question “Variation margin”).
+- *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation) — Under settled-to-market treatment; under collateralised-to-market treatment VM is demanded by a margin call and met with collateral. Treatment is a versioned fact per clearing service and account type (the ambiguity “Variation margin”).
 - [Settlement Price](../instruments-venues-and-calendars/concepts.md#settlement-price) *values listed positions for* Variation Margin Requirement
 - [Price Alignment Amount](#price-alignment-amount) *offsets funding effect of* Variation Margin Requirement — Never part of the variation margin amount; owed as a separate obligation even when paid together with it. Corrected 2026-11-09 (was part_of).
 - *is based on* [Position Valuation](#position-valuation)
 
-**Open questions on its meaning:** “Margin required” (open, answer proposed); “Variation margin” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · added in review round 1 · Approved (interim) · reference LD-C0045 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -186,7 +188,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *breaks down* [Initial Margin Requirement](#initial-margin-requirement)
 
-**Open questions on its meaning:** “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · added in review round 2 · Approved (interim) · reference LD-C0162 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -246,7 +248,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Margin Taker](#margin-taker) *issues* Margin Call
 - [Settlement Deadline](../post-trade-operations/concepts.md#settlement-deadline) *is set for the obligation created by* Margin Call
 
-**Open questions on its meaning:** “Default” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Instruction · added in review round 1 · Approved (interim) · reference LD-C0046 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -280,7 +282,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Cash Collateral Interest](#cash-collateral-interest) *accrues on* Collateral
 - [Default Fund Contribution](#default-fund-contribution) *is covered by* Collateral
 
-**Open questions on its meaning:** “Variation margin” (open, answer proposed); “Margin and initial margin” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)); “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>State · added in review round 1 · Approved (interim) · reference LD-C0047 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -322,6 +324,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - *admits* [Collateral Asset](#collateral-asset) — Per schedule version, with haircut, limits and validity; eligibility is not commitment.
 - [Collateral Arrangement](#collateral-arrangement) *references* Collateral Eligibility Schedule — The eligibility schedule version applicable under the arrangement.
+
+**Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0072 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -375,7 +379,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies to* [Collateral Asset](#collateral-asset)
 - *limits the value of* [Collateral](#collateral)
 
-**Open questions on its meaning:** “Limit” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Limit” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0168 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -404,7 +408,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Third-party Credit Support](../risk/concepts.md#third-party-credit-support) *is distinct from* Collateral Arrangement
 - [Collateral Instruction](#collateral-instruction) *is made under* Collateral Arrangement
 
-**Open questions on its meaning:** “Variation margin” (open, answer proposed) — see the [review sheet](review.md).
+**Open questions on its meaning:** “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0071 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -424,7 +428,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “call parameters” (contextual); “margin terms” (contextual, client agreements); “maintenance margin, maintenance level” (US futures)
 
-**Note.** 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (the open question “Margin and initial margin”).
+**Note.** 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (the ambiguity “Margin and initial margin”).
 
 **Before using it, know:** Tier, arrangement or rulebook version, clearing service, client or client group.
 
@@ -433,6 +437,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may be set in* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 - *names the deadline as* [Cut-off](../post-trade-operations/concepts.md#cut-off)
 - *governs* [Margin Call](#margin-call)
+
+**Open questions on its meaning:** “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Reference Concept · added in review round 2 · Approved (interim) · reference LD-C0165 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -479,6 +485,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *changes* [Collateral](#collateral) — A movement transfers asset quantities and thereby changes the collateral held; identify provider, taker, arrangement and quantity. Label changed from moves on 2026-11-01 because Collateral is now a State.
 - *transfers* [Collateral Asset](#collateral-asset) — Asset quantities moved; a “changes” link records the resulting change in collateral held.
 - [Settlement or Custody Agent](../parties-and-roles/concepts.md#settlement-or-custody-agent) *evidences* Collateral Movement
+
+**Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Event · added in review round 1 · Approved (interim) · reference LD-C0049 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -580,6 +588,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may lead to* [Margin Call](#margin-call)
 - *is calculated over* [Margin Portfolio](#margin-portfolio)
 
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Event · added in review round 2 · Approved (interim) · reference LD-C0161 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Price Alignment Amount
@@ -603,6 +613,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *offsets funding effect of* [Variation Margin Requirement](#variation-margin-requirement) — Never part of the variation margin amount; owed as a separate obligation even when paid together with it. Corrected 2026-11-09 (was part_of).
 - *gives rise to* [Settlement Obligation](../post-trade-operations/concepts.md#settlement-obligation)
 - *counts in only if the management reporting basis says so* [Collateral Revenue](../fees-revenue-and-contribution/concepts.md#collateral-revenue)
+
+**Open questions on its meaning:** “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Obligation · added in review round 2 · Approved (interim) · reference LD-C0170 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
@@ -661,6 +673,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *owes* [Margin Requirement](#margin-requirement)
 - *faces* [Margin Taker](#margin-taker)
 
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0173 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Margin Taker
@@ -687,6 +701,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *applies* [Margin Methodology](#margin-methodology)
 - *issues* [Margin Call](#margin-call)
 
+**Open questions on its meaning:** “Margin required” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
+
 <sub>Role · added in review round 2 · Approved (interim) · reference LD-C0174 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 
 ### Account Equity
@@ -711,6 +727,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 - [Margin Excess or Shortfall](#margin-excess-or-shortfall) *may be stated against* Account Equity — Where the client agreement margins on account equity (mainly US futures), account equity is the held side compared with the requirement.
 - [Client Statement](../post-trade-operations/concepts.md#client-statement) *states* Account Equity — Also states the cash balance, open trade equity, margin requirement and excess or shortfall.
+
+**Open questions on its meaning:** “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
 <sub>Measure · added in review round 2 · Approved (interim) · reference LD-C0225 · accountable owner: the Collateral Manager (may confirm or reopen)</sub>
 

@@ -8,7 +8,7 @@ This domain answers two questions that sit above every trade: **what do we sell*
 |---|---|
 | [Overview](overview.md) | The domain in plain words: what it covers, how it works, what to keep apart |
 | [Concepts](concepts.md) | 14 concepts, each with a definition, an example and what not to confuse it with |
-| [Review sheet](review.md) | What each reviewer is asked, open questions on meaning, decisions already taken |
+| [Review sheet](review.md) | What each reviewer is asked, words with several meanings, decisions already taken |
 | [Questions for our firm](company-questions.md) | 17 questions that capture how our firm works in this domain |
 | [Questions for the experts (Excel)](questions-for-experts.xlsx) | The same questions as an interview workbook; answers are recorded in this file |
 

@@ -9,13 +9,13 @@
 
 ## What you are asked to review
 
-- **ETD post-trade operations lead:** Which events, statuses and deadlines must an operations agent know for give-ups, margin and fee settlement, and reconciliations? Are a break, an exception, a reject and a settlement fail kept apart (the open question “Break, exception, reject, fail”)? Is each cut-off expressed against a named calendar and time zone, with its consequence and the authority that sets it?
+- **ETD post-trade operations lead:** Which events, statuses and deadlines must an operations agent know for give-ups, margin and fee settlement, and reconciliations? Are a break, an exception, a reject and a settlement fail kept apart (the ambiguity “Break, exception, reject, fail”)? Is each cut-off expressed against a named calendar and time zone, with its consequence and the authority that sets it?
 - **ETD Clearing product owner:** For a give-up line and a CCP position, which states and timestamps (member acceptance, CCP registration) must an operator see? Is position reconciliation per CCP account and clearing date?
 - **Collateral Manager:** Which margin and collateral events must operations track?
 - **All:** Which of expiry, exercise and assignment, position transfer or OTC compression must an operations agent know now?
 - **ETD post-trade operations lead:** Client Statement and Option Premium are new: do they describe the statements you send and how premiums are settled?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -71,96 +71,117 @@
 | **[Regulatory Report](../regulation-and-rule-changes/concepts.md#regulatory-report)** | [Regulation and rule changes](../regulation-and-rule-changes/review.md) | Report that a regime requires on an identified execution, trade, position or party (for example a transaction report, a derivatives trade report, a position report, a large-trader report, a suspicious order report), produced by or for the party holding the Regulatory Reporting Role for that report type and submitted to an authority or a trade repository; it is followed through submission, feedback (accepted or rejected), correction and cancellation, and each version refers to the one it corrects. Where reporting is delegated, the delegating party stays responsible unless the regime says otherwise. | |
 | **[Portfolio Compression](../clearing-services-and-accounts/concepts.md#portfolio-compression)** | [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md) | Lifecycle event, run by a central counterparty or a compression service under the clearing service's rules, that reduces the number or gross notional of a participant's cleared trades without changing its net market risk beyond stated tolerances, by terminating trades and, where needed, replacing them with new ones; each terminated and new trade is linked to the run. Closing long against short in one listed position account is a Position Adjustment, not compression. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Fee, revenue and cash received (Open, narrowed 2026-09-20, answer proposed)
+### Fee, revenue and cash received (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Separate charges, management revenue and cash settlement; define timing, gross/net, pass-through treatment and the boundary with contribution after costs.
+**Distinction:** Separate charges, management revenue and cash settlement; define timing, gross/net, pass-through treatment and the boundary with contribution after costs.
 
-**Proposed answer:** A charge accrues at its chargeable event, is then invoiced or debited and finally settled (Cash Movement); amount certainty (estimated or final) and billing stage are facets of Fee Charge. Collateral income is a separate stream whose inclusion in clearing revenue is undecided. Gross or net treatment of pass-through charges is a Finance decision; accounting principal-versus-agent guidance is only an analogue. Confidence high on stages, medium on treatment. [05, 04, 02]
+**Answer:** A charge accrues at its chargeable event, is invoiced in a Fee Invoice or debited, and gives a Settlement Obligation that a Cash Movement settles. "Cash received" names its evidence source (bank or CCP statement versus the firm's books). Amount certainty and billing stage are facets of Fee Charge. Collateral income is Collateral Revenue; its inclusion in clearing revenue and the gross or net treatment of pass-through charges are stated in the Management Reporting Basis, never implied. Contribution uses a Cost Perimeter. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0002</sub>
 
-### Trade, transaction and execution (Open, answer proposed)
+### Brokerage paid (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Establish identity and lineage; Transaction is provisional and must not collapse all lifecycle events.
+**Distinction:** Identify debtor, actual payer, beneficiary and recharge treatment.
 
-**Proposed answer:** Three identity levels linked by directional lineage, never by a fixed cardinality: the execution event, the trade, and successor trades after clearing. Each level carries its own identifiers (for example venue trade IDs, UTI ISO 23897). The MiFIR "transaction" (Art. 26) is a regulatory reporting unit and an ambiguous alias, never Transaction, which is retired (decision 29): the word stays ambiguous and always returns candidates. Confidence high. [01, 03, 06, 07, 08]
+**Answer:** Two senses. Under a give-up, the client usually owes executing brokerage and the clearing broker often pays it and recharges it as a Pass-through Charge, linked by a “recharges” link; the Give-up Agreement sets who pays. Under third-party execution, the firm owes brokerage to a Third-party Executing Member under a Third-Party Execution Arrangement and may recharge its client. The debtor sits on the charge; the actual payer is the payer of the Cash Movement. "We paid" needs the observing entity named by the Management Reporting Basis. Firm decision: which model applies per client or market. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0003</sub>
+
+### Account (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Specify function, maintaining party, holder, beneficiary and account-to-account relationships.
+
+**Answer:** Four levels: the CCP Account of a clearing service, with its CCP Position Accounts; the provider's Client Account; the Settlement Account for cash, delivery or collateral; and execution-side or give-up references, which are Account Identifiers, not accounts. Levels are related only by an explicit, time-bounded mapping, never by name. Ask the level, the maintaining party and the holder; the holder does not prove who bears the result. Segregation regime and regulatory statuses are separate, time-bounded dimensions. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0007</sub>
+
+### Trade, transaction and execution (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Establish identity and lineage; Transaction is deprecated (decision 29) and the word stays ambiguous.
+
+**Answer:** Three identity levels linked by directional lineage, never by a fixed cardinality: the execution (Venue Execution Venue Execution, Client Execution Client Execution), the Executed Trade and its successors after clearing (CCP-facing Trade, Client Back-to-Back Trade). Each level carries its own identifiers (venue trade ID, UTI ISO 23897). Transaction is deprecated (decision 29) and the word stays ambiguous: it returns candidates, an Execution, a Trade, a Lifecycle Event, a Cash Movement or a MiFIR Art. 26 transaction report, a Regulatory Report. Ask which. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0008</sub>
 
-### Variation margin (Open, answer proposed)
+### Variation margin (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Specify collateral versus settlement treatment under the governing arrangement.
+**Distinction:** Specify collateral versus settlement treatment under the governing arrangement.
 
-**Proposed answer:** Settled-to-market: the daily payment settles exposure and is accompanied by a price alignment amount. Collateralised-to-market: VM is collateral to be returned, with price alignment interest. The treatment is a versioned fact per clearing service and account type; some OTC CCPs converted some or all accounts to settled-to-market (dates per service to verify). Price alignment is never part of VM. Confidence high on concepts, medium on per-CCP facts. Legal/Finance decision per service for internal reporting. [04, 03, 06]
+**Answer:** Settled-to-market: the daily payment settles exposure. Collateralised-to-market: VM is collateral to be returned. The treatment is a versioned fact per clearing service and account type; some OTC CCPs converted some or all accounts to settled-to-market (dates per service to verify). The price alignment amount (settled-to-market) and price alignment interest (collateralised-to-market) are the two values of Price Alignment Amount, which is never part of VM; under settled-to-market the daily VM and Price Alignment Amount are separate obligations, usually netted into one CCP payment. Legal/Finance decision per service for internal reporting. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0012</sub>
 
-### Business date (Open, answer proposed)
+### Position (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Distinguish trade, clearing, value and accounting dates and calendars/time zones.
+**Distinction:** Specify gross/net, quantity/notional/exposure, account, instrument, CCP and as-of basis.
 
-**Proposed answer:** Every date has a role (trade date, CCP clearing date, value date, booking date, reporting date, contract key dates such as last trading day or expiry, as-of date), resolved against a named Business Calendar and time zone; event timestamps are kept in UTC. Evening or overnight sessions can carry the next day's trade date (venue-specific). Extended trading hours move cut-offs, margin runs and give-up deadlines relative to the clearing date. Confidence high. Firm decision: default role and time zone of "today". [01, 02, 07]
+**Answer:** "Position" is a Listed Position, held in a series of a Clearing Contract, or a Cleared OTC Position, measured by count or notional. Key: account (CCP Account, CCP Position Account CCP Position Account or Client Account Client Account) × instrument × clearing service × side or net basis, as of a clearing date (decision 10), with the asserting source. CCP-reported and internal positions are two records of one position; a difference is a Reconciliation Break. Sensitivities and exposures are measures of a position (Market Risk Measure, Risk Exposure), not the position. Firm decision: default basis and source, or return both labelled. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0013</sub>
+
+### Business date (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Distinguish trade, clearing, value and accounting dates and calendars/time zones.
+
+**Answer:** Every date has a role (trade date, CCP clearing date, value date, booking date, reporting date, contract key dates, as-of date), resolved against a named Business Calendar and time zone; event timestamps are kept in UTC. The Trading Session assigns the trade date, so evening sessions can carry the next day's date. Cut-offs, including the Take-up Deadline, are read against the CCP's Processing Window. Dates of a rule or notice follow the ambiguity “Dates of a rule change”. Default (decision 10): "today" is the clearing date of the relevant CCP, in its time zone, stated in every answer. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0015</sub>
 
-### Current, as of, as known at (Open, answer proposed)
+### Current, as of, as known at (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
+**Distinction:** Valid time versus record time: valid now and latest non-superseded record, valid at a business date, or known by a timestamp.
 
-**Proposed answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Confidence high. Firm decision: whether "as known at" history is needed. [07, 08, 06]
+**Answer:** Current = valid now and latest non-superseded record from the stated source; as of D = valid at business date D; as known at T = only records received by T. Default (decision 10): "today" and "current" mean the clearing date of the relevant CCP, in its time zone. For figures produced by runs (margin, exposure), "current" also names the run: latest intraday or last end-of-day. Every answer states source, as-of date and freshness. See the time convention in [modelling guidelines](../../docs/modelling-guidelines.md). Record time is kept (decision 10); still open: whether agents must answer "as known at" questions. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0023</sub>
 
-### Break, exception, reject, fail (Open, answer proposed)
+### Break, exception, reject, fail (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Reconciliation break versus operational exception versus rejected or lapsed give-up versus settlement fail versus technology incident.
+**Distinction:** Reconciliation break versus operational exception versus rejected or lapsed give-up versus settlement fail versus technology incident.
 
-**Proposed answer:** A reconciliation break says records disagree, not which is wrong; an Operational Exception is a situation requiring handling and may be raised by a break; a rejected or lapsed give-up is an event and may raise an exception but is not a trade failure; a settlement fail concerns Settlement Obligation; a technology incident is out of scope. Confidence high. [07, 02]
+**Answer:** Ask what the word refers to. A break is a Reconciliation Break: records disagree, not which is wrong. An exception is an Operational Exception, handled in an Exception Case; a break may raise one. A reject or lapse of a give-up is a status of a Give-up Line after a Take-up Deadline; an order reject is an order state or a Pre-trade Control Check outcome. A fail is a Settlement Fail. A breach of a firm limit is a Limit Breach; of a regulator's or venue's limit, a Position Limit Exceedance. A technology incident is a Service Incident. An unmet margin call is none of these. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0034</sub>
 
-### Default (Open, answer proposed)
+### Default (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
+**Distinction:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
 
-**Proposed answer:** Ask who defaults toward whom. A Client Default is declared by the clearing broker under the client clearing agreement and is followed by the steps listed on it (close-out, hedging, transfer, use of collateral and credit support). Where the client clears for indirect clients, say from which tier the default is seen; a clearing broker can also default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting of client positions and collateral, close-out or an auction of house positions and non-ported client positions, and use of the Default Waterfall. A sponsored clearing participant can be declared in default by the CCP; how that is modelled is pending a question for our firm. A CCP in recovery allocates losses (CCP Loss Allocation). A settlement fail or an unmet margin call can lead to a default but is not one. "Default" can also mean a default value or setting, which is not an event. Confidence high.
+**Answer:** Ask who defaults toward whom, seen from which tier. A Client Default is declared by the clearing broker under the client clearing agreement; a client that clears for Indirect Clients can default toward them, and a clearing broker can default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting, close-out or auction, and use of the Default Waterfall, Default Fund Assessments and CCP Loss Allocation. A Sponsored Clearing Participant can be declared in default by the CCP under its rulebook (per CCP, to verify). CCP failure is CCP Recovery and Resolution. A Settlement Fail or an unmet Margin Call can lead to a default but is not one. "Default" can also mean a default value or setting. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0039</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Account” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Cleared” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
+- “Cleared” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
 - “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md)
-- “Margin required” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
-- “Position” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Product, instrument and OTC contract” (open, answer proposed): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md)
-- “Novation and acceptance” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
-- “Dates of a rule change” (open, answer proposed): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
-- “Fill” (open, answer proposed): see [Listed derivatives execution](../execution/review.md)
-- “The trade (clearing tier)” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md)
-- “Give-up, transfer, porting” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md)
-- “Omnibus, house and client” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
-- “Client clearing model” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “OTC and listed” (open, answer proposed): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Margin required” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
+- “Product, instrument and OTC contract” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md)
+- “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md)
+- “Dates of a rule change” (decided 2026-12-01 (ontology lead; decision 34)): see [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
+- “Fill” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md)
+- “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Listed derivatives execution](../execution/review.md)
+- “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
+- “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md)
+- “OTC and listed” (decided 2026-12-01 (ontology lead; decision 34)): see [Listed derivatives execution](../execution/review.md), [Instruments, venues and calendars](../instruments-venues-and-calendars/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **5. Give-up completion and authoritative record** — A give-up is complete when the full allocated quantity is registered to the receiving clearing member's CCP account, per the CCP record. Partial take-ups are reported separately. Member acceptance and CCP registration times are both kept. When internal and CCP records disagree, the CCP record is authoritative for completion and the discrepancy is reported as a break, never silently resolved. | the open question “Successful give-up” decided for the default answer of the give-up and clearing acceptance agent; the definitions of Give-up / Take-up Process, Clearing Acceptance and Clearing Member Acceptance remain Draft. |
+| **5. Give-up completion and authoritative record** — A give-up is complete when the full allocated quantity is registered to the receiving clearing member's CCP account, per the CCP record. Partial take-ups are reported separately. Member acceptance and CCP registration times are both kept. When internal and CCP records disagree, the CCP record is authoritative for completion and the discrepancy is reported as a break, never silently resolved. | the ambiguity “Successful give-up” decided for the default answer of the give-up and clearing acceptance agent; the definitions of Give-up / Take-up Process, Clearing Acceptance and Clearing Member Acceptance remain Draft. |
 | **7. Reference clearing services for rulebook evidence** — Five public CCPs seed the evidence for the give-up and clearing acceptance agent: Eurex Clearing, ICE Clear Europe, LCH (SwapClear service), CME Clearing and Euronext Clearing. | These become the first Clearing Service instances whose public rulebooks are cited for interposition mechanism and moment, give-up deadlines and cut-offs. Instances and rulebook facts belong to an evidence layer outside the ontology, not to the concept catalogue; each fact must cite the public rule and its version. |
 | **10. Default meaning of "today" and "current"** — The clearing date of the relevant CCP, in that CCP's time zone, stated in every answer. | Date role "clearing date" is the default for operational questions; other date roles must be requested explicitly. Record time stays in the model for later audit needs. |
 | **15. Revenue domain** — Revenue is a governance domain with its own owner, who answers the revenue questions. Collateral revenue is a sub-domain owned by the Collateral Manager. | Open questions 9 and 10 are assigned to the Revenue owner (collateral income part of 9 to the Collateral Manager); question 11 to the Collateral Manager with Risk. Defaults stay proposals until they answer. |
 | **16. Meaning changes** — The 13 proposed meaning changes are accepted as Draft: Party, Broker, Trading Venue, Allocation, Position, Commission, Variation Margin Requirement, Market Access Arrangement, Allocation Instruction, Rule Change, Cut-off, Regulatory Classification, CCP Account. | Definitions replaced in the catalogue; Commission keeps its resolution flag. Settlement Deadline, Firm Cut-off, Take-up Deadline and Standing Allocation Instruction no longer depend on a pending decision. |
 | **17. Cut-off** — A cut-off is set by a rule provision or by a term of an agreement; it is no longer a kind of Rule Provision. Only rule-set cut-offs follow the rule change lifecycle. | Specialisation removed; new relationship "set by". |
-| **24. Other missing concepts** — Option Premium and Client Statement (post-trade), Trade Confirmation (execution) and Position Limit (regulation) are added. "Maintenance margin" stays a call trigger level in Margin Call Terms, as proposed for the open question “Margin and initial margin”; a client funds requirement stays in the backlog. | Concepts added as Draft; alias rows for maintenance margin and monthly statement; backlog item and firm question on client funds. |
+| **24. Other missing concepts** — Option Premium and Client Statement (post-trade), Trade Confirmation (execution) and Position Limit (regulation) are added. "Maintenance margin" stays a call trigger level in Margin Call Terms, as proposed for the ambiguity “Margin and initial margin”; a client funds requirement stays in the backlog. | Concepts added as Draft; alias rows for maintenance margin and monthly statement; backlog item and firm question on client funds. |
 | **28. M7 Default Fund Assessment** — Option A: a commitment; only its call gives rise to a Settlement Obligation. | Definition replaced; specialisation to Settlement Obligation removed; new row gives rise to Settlement Obligation. |
-| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the open question “Default” extended. |
+| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the ambiguity “Default” extended. |
 | **30. Funding requirement** — New concept Funding Requirement: the cash or acceptable assets a legal entity must have by a deadline to meet its settlement obligations ahead of matching receipts, a liquidity need and not a loss. | New level-2 concept, primary in risk and shown on margin; relationships a “arises from” link (arises from Settlement Obligation) and a “is distinct from” link (distinct from Client Clearing Exposure). The funding item leaves the margin backlog and the liquidity item leaves the risk backlog and the risk-expert out-of-scope list. |
 | **31. Concepts named in the sponsor question** — Identifier Scheme, Source Record, Activity Volume, Clearing Submission, Change Notice, Regulatory Obligation and Cash Collateral Interest were already promoted by decision 19, and Clearing Limit was already in the catalogue; nothing further is held for them. | No change. |
 | **31. Backlog items already covered** — Removed from the backlog without a new concept: trading capacity, execution method, order parent and child (values and concepts of decision 29 and level 2); sponsored execution access versus sponsored clearing (Direct Electronic Access Arrangement and Sponsored Clearing Arrangement); CCP default management steps (decision 28); porting as a default step (Porting); margin components (Margin Requirement Component); rebate, discount and waiver (Fee Rebate, Fee Adjustment, Client Pricing Terms); unwind, termination and amendment (Trade Amendment); trade identifiers (Identifier Scheme); fact versus interpretation (Regulatory Interpretation); profitability after funding and shared costs (Contribution and Cost Perimeter). | Backlog entries removed. |

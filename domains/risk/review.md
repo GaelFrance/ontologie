@@ -20,7 +20,7 @@
 - **Legal:** Are the default waterfall, assessment powers, auction obligations and loss allocation tools described in a way that fits the rulebooks of the reference CCPs? Is Third-party Credit Support distinct from a collateral arrangement in your documentation, including a guarantee accepted as eligible collateral?
 - **Compliance:** Are firm risk limits and limit breaches kept apart from regulatory position limits and their breaches?
 - **Everyone:** for each concept in section 1, is the definition **correct**, **complete** and **worded the way your teams use it**? Write *OK*, *Change* (say what) or *Unsure*. Is a concept your area relies on **missing**, or one **unnecessary**? The [concept cards](concepts.md) give examples.
-- **Everyone:** for each open question in section 3, do you **agree with the proposed answer**? If not, what is the rule in practice?
+- **Everyone:** for each word in section 3, do you **agree with the answer**? If not, what is the rule in practice?
 - How *our* firm works goes in the [questions for our firm](company-questions.md), never in the definitions. Internal terms and system names go in your answers, never in the definitions.
 
 ## 1. Concepts you approve
@@ -82,60 +82,86 @@
 | **[Position Limit Exceedance](../regulation-and-rule-changes/concepts.md#position-limit-exceedance)** | [Regulation and rule changes](../regulation-and-rule-changes/review.md) | Event in which the positions held or controlled by a person or group pass a level of a Position Limit, recorded with the limit and its level kind, the contract, the amount and time, and the response the rule requires (reduce the position, provide information, report). Passing an accountability or reportable level is not a breach of the rule. Distinct from a Limit Breach of a Risk Limit set by the firm. | |
 | **[Post-trade Control Check](../execution/concepts.md#post-trade-control-check)** | [Listed derivatives execution](../execution/review.md) | Check applied after execution, by the executing broker, the clearing broker or a venue, to executions or trades against stated controls (for example price and size reasonableness, cumulative exposure, unusual activity), with the outcome pass or alert, recording who applied it and who set each control. Distinct from a Pre-trade Control Check, which can stop an order, and from a Market Conduct Alert, which follows a surveillance review. | |
 
-## 3. Open questions on meaning
+## 3. Words with several meanings
 
-A proposed answer comes from the expert review; it is **not a decision** until the owner confirms it.
+Each answer tells an AI agent which concepts a word can mean and what to ask. An answer marked Open is a proposal, not a decision; a decided answer can still be reopened by the owner.
 
-### Risk (Open, answer proposed)
+### Client (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Risk area (client clearing, execution, CCP) versus risk type (credit, market, liquidity, operational, legal) versus risk measure (exposure, stress loss, limit utilisation) versus the risk function, which is an internal team and not a party.
+**Distinction:** Separate contractual role, legal entity, commercial group and beneficial owner.
 
-**Proposed answer:** Never answer a question about "risk" without fixing three things: the risk area (the client we clear, execution, or the CCP), the observing party (who could lose) and the measure (exposure, stress loss, limit utilisation, breach). The risk function sets limits and assessments but is not a party and holds no role. Risk types (credit, market, liquidity) describe the cause and are values, not concepts, at this phase. Confidence medium.
+**Answer:** "Client" resolves to the contractual Client role once the provider entity, service, regime and period are known; otherwise ask. It never resolves to a Legal Entity, a Commercial Group, an Economic Beneficiary or an Investment Manager. A client of a client is an Indirect Client. Relationship-level status is a Client Regulatory Category; entity-level status is a Counterparty Regulatory Status. Revenue rolls up to the Commercial Group; risk groups clients in a Client Risk Group. Regulatory texts differ: EMIR Art. 2(15), MiFID II Art. 4(1)(9), the US "customer" of an FCM. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0006</sub>
+
+### Group (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Regulatory consolidation group versus commercial group versus CCP affiliate versus legal parent in public entity-relationship data.
+
+**Answer:** Ask the purpose (revenue, risk, regulatory threshold, CCP rule) and the source. Candidates: a Commercial Group for revenue; a Client Risk Group for risk; a legal parent, the Parent Entity role, on a stated basis (accounting or regulatory consolidation); a CCP's "affiliate" under its rules. Regulatory statuses never attach to a commercial group; an intragroup exemption is a classification of the counterparty pair (Regulatory Classification), not the Intra-group Client role. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0031</sub>
+
+### Break, exception, reject, fail (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Reconciliation break versus operational exception versus rejected or lapsed give-up versus settlement fail versus technology incident.
+
+**Answer:** Ask what the word refers to. A break is a Reconciliation Break: records disagree, not which is wrong. An exception is an Operational Exception, handled in an Exception Case; a break may raise one. A reject or lapse of a give-up is a status of a Give-up Line after a Take-up Deadline; an order reject is an order state or a Pre-trade Control Check outcome. A fail is a Settlement Fail. A breach of a firm limit is a Limit Breach; of a regulator's or venue's limit, a Position Limit Exceedance. A technology incident is a Service Incident. An unmet margin call is none of these. **Decided 2026-12-01 (decision 34).**
+
+<sub>reference LD-A0034</sub>
+
+### Risk (Decided 2026-12-01 (Ontology Lead; decision 34))
+
+**Distinction:** Risk area (client clearing, execution, CCP) versus risk type (credit, market, liquidity, operational, legal) versus risk measure (exposure, stress loss, limit utilisation) versus the risk function, which is an internal team and not a party.
+
+**Answer:** Never answer a question about "risk" without fixing three things: the risk area (the clients we clear, execution, or CCPs), the observing party and, where different, the risk bearer (decision 30), and the measure: Risk Exposure with its measure basis (including stress loss), Market Risk Measure, Funding Requirement, Limit Utilisation or Limit Breach. Risk types (credit, market, liquidity, operational, legal) are values on Risk Exposure. The risk function sets limits but is not a party. A Margin Requirement mitigates risk and is not a risk measure. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0036</sub>
 
-### Limit (Open, answer proposed)
+### Limit (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Firm risk limit (clearing limit, pre-trade limit, client credit limit, CCP exposure limit) versus position limit set by a regulator or venue versus concentration limit on collateral.
+**Distinction:** Firm risk limit (clearing limit, pre-trade limit, client credit limit, CCP exposure limit) versus position limit set by a regulator or venue versus concentration limit on collateral.
 
-**Proposed answer:** A Risk Limit is a decision of the party that sets it for one counterparty or scope. Its kinds include the Clearing Limit, which decides whether a trade is accepted for clearing, the client credit limit, which caps the clearing broker's exposure to the client (where one limit does both, it is a clearing limit), and the pre-trade limit, which screens orders. One limit can be applied in both places. A parameter that a venue publishes for all participants (price band, maximum order quantity) is a Rule Provision. A Position Limit is a regulator's or venue's rule on positions held. "Concentration limit" alone means Concentration Limit in a collateral context; a firm cap on position concentration is a Risk Limit, and a CCP concentration add-on is a Margin Requirement Component. Ask who set the limit, on what, under what authority, and who applies it. Confidence high.
+**Answer:** Ask who set the limit, on what, under what authority, and who applies it. A Risk Limit is set by a firm for one counterparty or scope; its kinds are the Clearing Limit, which decides automatic acceptance for clearing (beyond it the trade is referred or rejected), the pre-trade limit applied in a Pre-trade Control Check, the client credit limit and the CCP exposure limit. Exceeding one is a Limit Breach. A parameter a venue publishes for all participants is a Rule Provision. A Position Limit is a regulator's or venue's rule; passing it is a Position Limit Exceedance. A limit a CCP sets on its members is the CCP's control. In a collateral context "concentration limit" is Concentration Limit; a CCP concentration add-on is a Margin Requirement Component. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0037</sub>
 
-### Exposure (Open, answer proposed)
+### Exposure (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Clearing broker's exposure to a client versus the giving side's exposure on quantities not yet registered to the receiving member versus a clearing member's exposure to a CCP versus the CCP's exposure to the member; gross or net of collateral; current or stressed.
+**Distinction:** Clearing broker's exposure to a client versus the giving side's exposure on quantities not yet registered to the receiving member versus a clearing member's exposure to a CCP versus the CCP's exposure to the member; gross or net of collateral; current or stressed.
 
-**Proposed answer:** An exposure always has one observing party and one counterparty: the clearing broker toward its client (Client Clearing Exposure); the giving clearing member, or the executing broker where it is not that member, toward the client on quantities not yet registered to the receiving member (Unaccepted Give-up Exposure); the clearing member toward a CCP (CCP Exposure). The CCP's exposure to the member is what the CCP sizes the member's Initial Margin Requirement against and covers first with the collateral the member provides, then with the member's Default Fund Contribution and the mutualised layers of the Default Waterfall; it has no concept of its own. State the basis, whether collateral is counted and at which valuation. Confidence high.
+**Answer:** An exposure has one observing legal entity and one counterparty in its role: the clearing broker toward its client (Client Clearing Exposure); the giving clearing member, or the executing broker where it is not that member, toward the client on quantities not yet registered (Unaccepted Give-up Exposure); an executing party or clearing broker on an OTC trade submitted and not yet accepted (Unaccepted Clearing Submission Exposure); the clearing member toward a CCP (CCP Exposure). The CCP's exposure to the member has no concept: see Initial Margin Requirement and Default Waterfall. State the measure basis and whether collateral is counted. Not an exposure: a Funding Requirement or a Margin Requirement. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0038</sub>
 
-### Default (Open, answer proposed)
+### Default (Decided 2026-12-01 (Ontology Lead; decision 34))
 
-**To decide:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
+**Distinction:** Client default toward its clearing broker versus a client that clears for indirect clients, seen from each tier, versus a clearing broker defaulting toward its client versus clearing member default declared by a CCP versus a sponsored clearing participant declared in default by the CCP versus CCP failure, recovery or resolution versus a settlement fail or an unmet margin call versus a default value or setting.
 
-**Proposed answer:** Ask who defaults toward whom. A Client Default is declared by the clearing broker under the client clearing agreement and is followed by the steps listed on it (close-out, hedging, transfer, use of collateral and credit support). Where the client clears for indirect clients, say from which tier the default is seen; a clearing broker can also default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting of client positions and collateral, close-out or an auction of house positions and non-ported client positions, and use of the Default Waterfall. A sponsored clearing participant can be declared in default by the CCP; how that is modelled is pending a question for our firm. A CCP in recovery allocates losses (CCP Loss Allocation). A settlement fail or an unmet margin call can lead to a default but is not one. "Default" can also mean a default value or setting, which is not an event. Confidence high.
+**Answer:** Ask who defaults toward whom, seen from which tier. A Client Default is declared by the clearing broker under the client clearing agreement; a client that clears for Indirect Clients can default toward them, and a clearing broker can default toward its client. A Clearing Member Default is declared by the CCP and may lead to Porting, close-out or auction, and use of the Default Waterfall, Default Fund Assessments and CCP Loss Allocation. A Sponsored Clearing Participant can be declared in default by the CCP under its rulebook (per CCP, to verify). CCP failure is CCP Recovery and Resolution. A Settlement Fail or an unmet Margin Call can lead to a default but is not one. "Default" can also mean a default value or setting. **Decided 2026-12-01 (decision 34).**
 
 <sub>reference LD-A0039</sub>
 
 Also touching this domain, answered elsewhere:
 
-- “Fee, revenue and cash received” (open, narrowed 2026-09-20, answer proposed): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Post-trade operations](../post-trade-operations/review.md)
-- “Cleared” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
+- “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Cleared” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Regulation and rule changes](../regulation-and-rule-changes/review.md)
 - “Successful give-up” (decided 2026-11-01 (sponsor; see decision log)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Listed derivatives execution](../execution/review.md)
-- “Margin required” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
-- “Variation margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
-- “Novation and acceptance” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md)
-- “Give-up, transfer, porting” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md)
-- “Margin and initial margin” (open, answer proposed): see [Margin and collateral](../margin-and-collateral/review.md)
-- “Client clearing model” (open, answer proposed): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
-- “Break, exception, reject, fail” (open, answer proposed): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Margin required” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
+- “Variation margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md), [Post-trade operations](../post-trade-operations/review.md)
+- “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)): see [Fees, revenue and contribution](../fees-revenue-and-contribution/review.md), [Parties, roles, clients and accounts](../parties-and-roles/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
+- “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md)
+- “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Listed derivatives execution](../execution/review.md)
+- “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: give-up and acceptance](../clearing-give-up-and-acceptance/review.md), [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Margin and collateral](../margin-and-collateral/review.md)
+- “Margin and initial margin” (decided 2026-12-01 (ontology lead; decision 34)): see [Margin and collateral](../margin-and-collateral/review.md)
+- “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)): see [Clearing: services, accounts and client clearing](../clearing-services-and-accounts/review.md), [Service offering and market access](../service-offering-and-market-access/review.md)
 
 ## 4. Decisions already taken
 
 | Decision | What it means for the ontology |
 |---|---|
-| **25. Risk domain** — An eleventh domain, Risk, is opened with three areas kept apart: the risk we take on the clients we clear, execution risk, and CCP risk. | New domain page `risk` with 22 Draft concepts, four ambiguity entries (the open question “Risk” to the open question “Default”) and questions for our firm; existing limit, default and default-resource concepts keep their primary domain and are shown on the risk page. Owner and classification settled by decisions 26 and 27. |
+| **5. Give-up completion and authoritative record** — A give-up is complete when the full allocated quantity is registered to the receiving clearing member's CCP account, per the CCP record. Partial take-ups are reported separately. Member acceptance and CCP registration times are both kept. When internal and CCP records disagree, the CCP record is authoritative for completion and the discrepancy is reported as a break, never silently resolved. | the ambiguity “Successful give-up” decided for the default answer of the give-up and clearing acceptance agent; the definitions of Give-up / Take-up Process, Clearing Acceptance and Clearing Member Acceptance remain Draft. |
+| **25. Risk domain** — An eleventh domain, Risk, is opened with three areas kept apart: the risk we take on the clients we clear, execution risk, and CCP risk. | New domain page `risk` with 22 Draft concepts, four ambiguity entries (the ambiguity “Risk” to the ambiguity “Default”) and questions for our firm; existing limit, default and default-resource concepts keep their primary domain and are shown on the risk page. Owner and classification settled by decisions 26 and 27. |
 | **26. Risk domain owner** — The risk domain is owned by a role in the risk function: the head of clearing risk or a delegate. Existing concepts on limits, defaults and default resources keep their primary domain and are shown on the risk page. | Owner role set in the review domains; no concept moves. |
 | **27. Clearing Limit** — Clearing Limit is a kind of Risk Limit. | Specialisation kept; the Clearing Limit definition says so instead of "without a level-1 parent" (clarification). |
 | **28. Risk domain peer review** — All recommendations of the review are applied: eight concepts retired into values of the concepts they belong to, sixteen meaning changes with the recommended option, one new concept, clarifications, aliases, relationship corrections and questions for our firm. | The risk domain keeps 15 active concepts (14 kept, 1 new) and 8 deprecated rows whose IDs stay. Relationship corrections and new rows a “observed by” link to a “is distinct from” link; a “ends with” link now ends with Give-up Registration. |
@@ -149,7 +175,7 @@ Also touching this domain, answered elsewhere:
 | **28. M8 Waterfall layer links** — Option A: layers are linked by is_used_in instead of part_of. | a “is used in” link, a “is used in” link and a “is used in” link corrected in place. |
 | **28. M9 CCP Loss Allocation** — Option A: the CCP or a resolution authority acts; non-default losses included. | Definition and values replaced; Regulatory Authority gains recovery and resolution powers and the value "resolution authority". |
 | **28. M10 Error Position holder** — Option A: the executing broker or a third-party executing member responsible. | Definition replaced; a “is held by” link note corrected. |
-| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the open question “Default” extended. |
+| **28. M12 Sponsored participant default** — Option A: no change now; a candidate is added to the default ambiguity. | the ambiguity “Default” extended. |
 | **28. M13 Rule Change affects** — Option A: the union of a “affects” link is not widened; Default Waterfall is changed by Rule Change instead. | New row a “is changed by” link. |
 | **28. M14 Risk Exposure scope** — Option A: no change. | — |
 | **28. N1 Client Risk Group** — A new concept for the group of clients a risk function treats as one. | New concept, primary in risk and shown on parties-and-roles. |
