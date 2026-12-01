@@ -762,7 +762,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The cash recorded in an account: deposits, withdrawals, realised results, premiums, fees and interest.*
 
-**Definition.** Cash recorded in an identified account, by currency, as of a stated time, on the books of the account's maintaining party (clearing broker, CCP or the observing firm): deposits and withdrawals, realised gains and losses, option premiums paid or received, fees, commissions, interest and other posted cash amounts. Also called ledger balance. It excludes the unrealised value of open positions (Open Trade Equity, option market value). The cash itself, where it secures a requirement, is [Collateral](#collateral); the balance is the account's record of it.
+**Definition.** Cash recorded in an identified account, by currency, as of a stated time, on the books of the account's maintaining party (clearing broker, CCP or the observing firm): deposits and withdrawals, realised gains and losses, option premiums paid or received, fee charges, interest and other posted cash amounts. Also called ledger balance. It excludes the unrealised value of open positions (Open Trade Equity, option market value). The cash itself, where it secures a requirement, is [Collateral](#collateral); the balance is the account's record of it.
 
 **Example.** Client A's cash balance at Clearing Broker Y falls when it pays an option premium and rises when it closes a futures position at a gain.
 

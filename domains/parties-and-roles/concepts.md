@@ -430,7 +430,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is the provider toward* [Client](#client)
 - *is party to* [Agreement](../clearing-services-and-accounts/concepts.md#agreement)
 - *provides* [Service Offering](../service-offering-and-market-access/concepts.md#service-offering)
-- *is the observing entity for* [Revenue](../fees-revenue-and-contribution/concepts.md#revenue)
+- *can be the observing entity for* [Revenue](../fees-revenue-and-contribution/concepts.md#revenue) — Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37).
 - [Client Regulatory Category](#client-regulatory-category) *is assigned by* Contracting Entity
 
 <sub>Role · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0084 · accountable owner: the Reference & Client Data (may confirm or reopen)</sub>
@@ -731,7 +731,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *How a client relationship is opened, reviewed, restricted and closed.*
 
-**Definition.** Process by which a provider admits a party as a client for one or more services, reviews the relationship periodically or on a trigger event, restricts it (for example close-only, reduced services, suspended access) and ends it, each step dated and approved and stating the service entitlements it grants or removes. Admission checks (client identification, regulatory classification, credit assessment, signed agreements) are steps of it recorded in their own concepts. Distinct from Access Onboarding, by which the firm itself joins a venue or clearing service.
+**Definition.** Process by which a provider admits a party as a client for one or more services, reviews the relationship periodically or on a trigger event, restricts it (for example close-only, reduced services, suspended access) and ends it, each step dated and approved and stating the service entitlements it grants or removes. Admission checks (client identification, regulatory classification, credit assessment, signed agreements) are steps of it recorded in their own concepts. Distinct from Access Onboarding, by which a party (the firm, or a client for its own direct electronic access or sponsored clearing route) obtains access to a venue or clearing service.
 
 **Example.** Clearing Broker Y admits Client A for listed clearing at CCP Z, reviews it yearly, puts it on close-only after a rating downgrade, then ends the relationship.
 

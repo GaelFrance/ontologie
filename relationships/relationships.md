@@ -81,8 +81,8 @@ These are logical relation proposals, not database foreign keys. Source/target a
 | LD-R0073 | LD-C0071 | references | LD-C0072 | The eligibility schedule version applicable under the arrangement. |
 | LD-R0074 | LD-C0049 | transfers | LD-C0048 | Asset quantities moved; LD-R0019 records the resulting change in collateral held. |
 | LD-R0075 | LD-C0001 | member_of | LD-C0073 | Time-bound commercial grouping; never used for regulatory threshold or consolidation calculations (LD-A0031). |
-| LD-R0076 | LD-C0074 | derived_from | LD-C0039 / LD-C0040 | Only under an approved semantic contract and cost perimeter; no formula approved. |
-| LD-R0077 | LD-C0039 | attributed_to | LD-C0003 / LD-C0073 / LD-C0052 | Only under a semantic contract; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01). |
+| LD-R0076 | LD-C0074 | derived_from | LD-C0039 / LD-C0040 | Only under an approved Management Reporting Basis (LD-C0188) and cost perimeter; no formula approved. |
+| LD-R0077 | LD-C0039 | attributed_to | LD-C0003 / LD-C0073 / LD-C0052 | Only under a Management Reporting Basis (LD-C0188); observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01). |
 | LD-R0078 | LD-C0031 | arises_from | LD-C0017 / LD-C0018 / LD-C0023 / LD-C0025 | The chargeable event; periodic charges arise from a period rather than an event. |
 | LD-R0079 | LD-C0031 | charged_for | LD-C0052 | The service concerned; service nature is a mandatory facet. |
 | LD-R0080 | LD-C0031 | recharges | LD-C0031 | A charge passed on to another debtor, for example executing brokerage paid by the clearing broker and recharged to the client; zero or more. |
@@ -222,7 +222,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0107 | LD-C0084 | is_the_provider_toward | LD-C0004 | — |
 | LD-R0108 | LD-C0084 | is_party_to | LD-C0012 | — |
 | LD-R0109 | LD-C0084 | provides | LD-C0052 | — |
-| LD-R0110 | LD-C0084 | is_the_observing_entity_for | LD-C0039 | — |
+| LD-R0110 | LD-C0084 | can_be_the_observing_entity_for | LD-C0039 | Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37). |
 | LD-R0111 | LD-C0085 | is_determined_through | LD-C0083 | — |
 | LD-R0112 | LD-C0085 | may_be_recorded_in_house_or_client_accounts_of | LD-C0069 | — |
 | LD-R0113 | LD-C0085 | is_flagged_for_elimination_in | LD-C0039 | — |
@@ -306,7 +306,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0191 | LD-C0106 | relies_on | LD-C0059 | — |
 | LD-R0192 | LD-C0106 | covers_trading_on | LD-C0009 | — |
 | LD-R0193 | LD-C0106 | covers_clearing_in | LD-C0051 | — |
-| LD-R0194 | LD-C0106 | states_its_product_scope_by | LD-C0062 | — |
+| LD-R0194 | LD-C0106 | states_its_product_scope_by | LD-C0013 / LD-C0062 / LD-C0100 | Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37). |
 | LD-R0195 | LD-C0106 | is_available_through | LD-C0061 | — |
 | LD-R0196 | LD-C0107 | applies_to | LD-C0052 | — |
 | LD-R0197 | LD-C0107 | is_tested_against | LD-C0004 | — |
@@ -314,7 +314,7 @@ Structure links (part of, step in, state of) and plain connections proposed by t
 | LD-R0199 | LD-C0108 | documents | LD-C0059 | — |
 | LD-R0200 | LD-C0108 | is_distinct_from | LD-C0055 | — |
 | LD-R0201 | LD-C0108 | is_distinct_from | LD-C0056 | — |
-| LD-R0202 | LD-C0109 | step_in | LD-C0059 | Level-2 structure (2026-11 domain review). |
+| LD-R0202 | LD-C0109 | establishes | LD-C0059 | Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in). |
 | LD-R0203 | LD-C0109 | must_satisfy | LD-C0110 | — |
 | LD-R0204 | LD-C0109 | sets_up | LD-C0111 | — |
 | LD-R0205 | LD-C0110 | must_be_met_for | LD-C0059 | — |

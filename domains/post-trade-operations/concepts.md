@@ -590,7 +590,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The daily or monthly report a broker sends a client on its accounts.*
 
-**Definition.** Source record issued by a clearing broker or executing broker to a client for one or more of the client's accounts and a business date or period (daily, monthly), stating as the broker has recorded them the trades and executions, positions, cash balance, open trade equity and account equity, margin requirement and excess or shortfall, fees, commissions and cash movements. Its minimum content and frequency are set partly by regulation (to verify per regime) and by the client agreement. It is the broker's record toward the client, not the CCP's record (CCP Report), and not a demand for payment (Fee Invoice).
+**Definition.** Source record issued by a clearing broker or executing broker to a client for one or more of the client's accounts and a business date or period (daily, monthly), stating as the broker has recorded them the trades and executions, positions, cash balance, open trade equity and account equity, margin requirement and excess or shortfall, fee charges and cash movements. Its minimum content and frequency are set partly by regulation (to verify per regime) and by the client agreement. It is the broker's record toward the client, not the CCP's record (CCP Report), and not a demand for payment (Fee Invoice).
 
 **Example.** Each morning Client A receives from Clearing Broker Y a statement of yesterday's trades, positions, cash, equity and margin excess.
 

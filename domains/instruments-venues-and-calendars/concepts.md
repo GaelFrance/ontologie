@@ -54,7 +54,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Flexible Series](#flexible-series) *is created within the limits of* Contract Specification
 - [Clearing Contract](#clearing-contract) *maps one or more of* Contract Specification
 - [Clearing Eligibility Schedule](#clearing-eligibility-schedule) *lists as eligible* Contract Specification
-- [Offering Coverage Line](../service-offering-and-market-access/concepts.md#offering-coverage-line) *states its product scope by* Contract Specification
 - [Block Trade](../execution/concepts.md#block-trade) *has minimum size set per* Contract Specification
 - [Published Fee Schedule](../fees-revenue-and-contribution/concepts.md#published-fee-schedule) *applies to* Contract Specification
 - [Delivery Notice](../post-trade-operations/concepts.md#delivery-notice) *is governed by* Contract Specification

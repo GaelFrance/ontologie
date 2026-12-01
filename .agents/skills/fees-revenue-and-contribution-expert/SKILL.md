@@ -41,7 +41,7 @@ Also primary here (decision 31): Attributed Capital Cost.
 6. **Execution versus clearing versus bundled.** Revenue is attributed per service to that service's contractual client (sponsor decision). A bundled execute-and-clear charge must be split by a stated rule before it feeds execution or clearing revenue.
 7. **Rebate, discount, waiver, adjustment.** A discount is a lower rate in the schedule. A rebate is an amount credited back after conditions over a period are met. A waiver is a decision not to charge. An adjustment changes a charge already accrued or invoiced and refers to the original.
 8. **Revenue, contribution, profitability.** Contribution is revenue less the costs inside an approved cost perimeter. Profitability after shared costs, funding and capital is a further step not modelled yet. No formula and no default perimeter is approved.
-9. **Clearing fee income versus collateral income.** Interest earned on client cash and fees on non-cash collateral are a separate stream owned by the Collateral Manager. Price alignment amounts are a margin flow, not revenue.
+9. **Clearing fee income versus collateral income.** Interest earned on client cash and fees on non-cash collateral are a separate stream owned by the Collateral Manager. Price alignment amounts passed on are a margin flow, not revenue; amounts kept count as Collateral Revenue only if the Management Reporting Basis says so.
 10. **Volume units.** Contract side versus round turn versus ticket versus notional; single versus double counting; executed versus cleared; published versus firm data. Never mix units in one figure.
 
 ## 3. How reference venues, CCPs and regimes differ where it matters
@@ -76,7 +76,7 @@ All alignments are "to verify"; never cite a section number or URL you have not 
 - Including collateral income in clearing revenue by default, or excluding it silently.
 - Reporting contribution with an unstated cost perimeter, or calling contribution "profit".
 - Mixing currencies or periods; using cash receipts as revenue.
-- Treating average price residuals, price alignment amounts or default fund contributions as fees.
+- Treating average price residuals, price alignment amounts or default fund contributions as fees, or price alignment amounts passed on as revenue.
 
 ## 6. Review checklist for a definition in this domain
 

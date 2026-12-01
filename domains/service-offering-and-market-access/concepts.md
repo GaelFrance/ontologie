@@ -4,7 +4,7 @@
 
 Concepts are grouped by family: a broad concept first, then the kinds or parts it breaks down into.
 
-**Contents:** [Service Offering](#service-offering) · [Service Component](#service-component) · [Offering Coverage Line](#offering-coverage-line) · [Market Access Arrangement](#market-access-arrangement) · [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) · [Third-Party Execution Arrangement](#third-party-execution-arrangement) · [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) · [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) · [Indirect Clearing Arrangement](#indirect-clearing-arrangement) · [Access Onboarding](#access-onboarding) · [Connectivity Route](#connectivity-route) · [Offering Eligibility Criterion](#offering-eligibility-criterion) · [Access Agreement](#access-agreement) · [Access Requirement](#access-requirement)
+**Contents:** [Service Offering](#service-offering) · [Service Component](#service-component) · [Offering Coverage Line](#offering-coverage-line) · [Market Access Arrangement](#market-access-arrangement) · [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) · [Third-Party Execution Arrangement](#third-party-execution-arrangement) · [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) · [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) · [Indirect Clearing Arrangement](#indirect-clearing-arrangement) · [Connectivity Route](#connectivity-route) · [Offering Eligibility Criterion](#offering-eligibility-criterion) · [Access Agreement](#access-agreement) · [Access Onboarding](#access-onboarding) · [Access Requirement](#access-requirement)
 
 ### Service Offering
 
@@ -17,6 +17,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Not to be confused with.** Clearing Service: that is a clearing house's own rulebook-defined service; the firm's offering may rely on it but is not it.
 
 **Breaks down into:** [Service Component](#service-component) (part of), [Offering Coverage Line](#offering-coverage-line) (part of)
+
+**Values (draft list):** service kind: execution-only; clearing-only; execute-and-clear; related post-trade service (for example average pricing, handling of trades given in)
 
 **Words people use:** “product” (Any); “service” (Any)
 
@@ -82,7 +84,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *relies on* [Market Access Arrangement](#market-access-arrangement)
 - *covers trading on* [Trading Venue](../instruments-venues-and-calendars/concepts.md#trading-venue)
 - *covers clearing in* [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
-- *states its product scope by* [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification)
+- *states its product scope by* [Product Family](../instruments-venues-and-calendars/concepts.md#product-family), [Contract Specification](../instruments-venues-and-calendars/concepts.md#contract-specification), [Clearing Contract](../instruments-venues-and-calendars/concepts.md#clearing-contract) — Product family, contract specification or clearing contract, as the definition says. Widened 2026-12-01 (decision 37).
 - *is available through* [Order Handling Channel](../execution/concepts.md#order-handling-channel)
 
 **Open questions on its meaning:** “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -101,7 +103,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Agreement](../clearing-services-and-accounts/concepts.md#agreement)
 
-**Breaks down into:** [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) (kind of), [Third-Party Execution Arrangement](#third-party-execution-arrangement) (kind of), [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) (kind of), [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) (kind of), [Indirect Clearing Arrangement](#indirect-clearing-arrangement) (kind of), [Access Onboarding](#access-onboarding) (step in), [Connectivity Route](#connectivity-route) (part of)
+**Breaks down into:** [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) (kind of), [Third-Party Execution Arrangement](#third-party-execution-arrangement) (kind of), [Non-Clearing Member Arrangement](#non-clearing-member-arrangement) (kind of), [Sponsored Clearing Arrangement](#sponsored-clearing-arrangement) (kind of), [Indirect Clearing Arrangement](#indirect-clearing-arrangement) (kind of), [Connectivity Route](#connectivity-route) (part of)
+
+**Values (draft list):** access model for execution: own venue membership by category; through a third-party executing member; direct electronic access (direct market access; sponsored access) · access model for clearing: own clearing membership by category; non-clearing member through a general clearing member; client clearing; indirect clearing; sponsored clearing or direct-client model · status: live; not live (only a live arrangement can be relied on)
 
 **Words people use:** “coverage” (Service offering)
 
@@ -114,6 +118,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Non-Clearing Member](../parties-and-roles/concepts.md#non-clearing-member) *is conferred by* Market Access Arrangement
 - [Offering Coverage Line](#offering-coverage-line) *relies on* Market Access Arrangement
 - [Access Agreement](#access-agreement) *documents* Market Access Arrangement
+- [Access Onboarding](#access-onboarding) *establishes* Market Access Arrangement — Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in).
 - [Access Requirement](#access-requirement) *must be met for* Market Access Arrangement
 - [Indirect Client Account](../clearing-services-and-accounts/concepts.md#indirect-client-account) *results from an indirect clearing access arrangement* Market Access Arrangement
 
@@ -252,31 +257,6 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0116 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
-### Access Onboarding
-
-*The steps the firm, or a client, goes through to get a new route into a venue or clearing house.*
-
-**Definition.** Process by which a party obtains a market access arrangement: choice of access model and category, application, the venue's, CCP's or intermediary's due diligence, legal documentation, meeting access requirements, connectivity set-up and conformance testing, static data and account set-up, and go-live; it ends when the arrangement is live or the application is withdrawn. Its steps are reported as events with dates.
-
-**Example.** To clear for clients at CCP Z, Broker B applies as a general clearing member, signs the admission documents, completes testing and goes live.
-
-**Not to be confused with.** Client onboarding: answered from the Client role a client holds toward the contracting entity for an offering, with its status, agreements and mapped accounts; access onboarding sets up a route into a venue or CCP.
-
-**Step in:** [Market Access Arrangement](#market-access-arrangement)
-
-**Values (draft list):** application; due diligence; legal documentation; requirements met; connectivity and conformance testing; static and account set-up; go-live; withdrawn
-
-**Words people use:** “membership application” (Any); “market onboarding” (market-onboarding usage)
-
-**Before using it, know:** Holder, target venue or clearing service, access model and category.
-
-**Connected to:**
-
-- *must satisfy* [Access Requirement](#access-requirement)
-- *sets up* [Connectivity Route](#connectivity-route)
-
-<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
-
 ### Connectivity Route
 
 *The technical line used to reach a venue or clearing house.*
@@ -330,7 +310,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A signed document that sets up or governs a route into a venue or clearing house.*
 
-**Definition.** Agreement that documents a market access arrangement and is not already a give-up agreement or a client clearing agreement: admission to a venue or clearing service under its rules, a direct electronic access agreement between a venue member and its client, an order-routing agreement with a third-party venue member, a non-clearing member clearing agreement, or a sponsorship or clearing agent agreement under a CCP sponsored model. One agreement may document several arrangements, and one arrangement may need several agreements.
+**Definition.** Agreement that documents a market access arrangement and is not already a give-up agreement or a client clearing agreement: admission to a venue or clearing service under its rules, a direct electronic access agreement between a venue member and its client, an order-routing agreement with a third-party venue member, or a sponsorship or clearing agent agreement under a CCP sponsored model. One agreement may document several arrangements, and one arrangement may need several agreements.
 
 **Example.** Client A signs a direct electronic access agreement with Broker B before sending orders to Venue V under Broker B's membership.
 
@@ -351,6 +331,30 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is distinct from* [Client Clearing Agreement](../clearing-services-and-accounts/concepts.md#client-clearing-agreement)
 
 <sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0108 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+
+### Access Onboarding
+
+*The steps the firm, or a client, goes through to get a new route into a venue or clearing house.*
+
+**Definition.** Process by which a party obtains a market access arrangement: choice of access model and category, application, the venue's, CCP's or intermediary's due diligence, legal documentation, meeting access requirements, connectivity set-up and conformance testing, static data and account set-up, and go-live; it ends when the arrangement is live or the application is withdrawn. Its steps are reported as events with dates.
+
+**Example.** To clear for clients at CCP Z, Broker B applies as a general clearing member, signs the admission documents, completes testing and goes live.
+
+**Not to be confused with.** [Client Relationship Lifecycle](../parties-and-roles/concepts.md#client-relationship-lifecycle): client onboarding, answered from the Client role a client holds toward the contracting entity for an offering, with its status, agreements and mapped accounts; access onboarding sets up a route into a venue or CCP.
+
+**Values (draft list):** application; due diligence; legal documentation; requirements met; connectivity and conformance testing; static and account set-up; go-live; withdrawn
+
+**Words people use:** “membership application” (Any); “market onboarding” (market-onboarding usage)
+
+**Before using it, know:** Holder, target venue or clearing service, access model and category.
+
+**Connected to:**
+
+- *establishes* [Market Access Arrangement](#market-access-arrangement) — Onboarding ends when the arrangement is live. Relabelled 2026-12-01 (decision 37; was step_in).
+- *must satisfy* [Access Requirement](#access-requirement)
+- *sets up* [Connectivity Route](#connectivity-route)
+
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0109 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Requirement
 

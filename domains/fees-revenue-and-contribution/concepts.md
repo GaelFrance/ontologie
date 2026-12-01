@@ -143,7 +143,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A per-trade fee levied by a regulator or industry body, not by the venue or the CCP.*
 
-**Definition.** Fee charge whose creditor is a regulator or self-regulatory organisation, levied per trade, per contract or on traded value under a published rule of that body and owed by a member, broker or clearing member, often collected through a venue, CCP or clearing broker and passed on to the client. Neither a venue fee nor a CCP fee. The name is the industry's; 'transaction' here does not resolve to the blocked concept Transaction.
+**Definition.** Fee charge whose creditor is a regulator or self-regulatory organisation, levied per trade, per contract or on traded value under a published rule of that body and owed by a member, broker or clearing member, often collected through a venue, CCP or clearing broker and passed on to the client. Neither a venue fee nor a CCP fee. The name is the industry's; 'transaction' here does not resolve to Transaction, which is deprecated (decision 29).
 
 **Example.** In a US regime, a per-round-turn assessment levied by a self-regulatory body on futures trades, collected by the clearing broker and passed on to Client A.
 
@@ -480,12 +480,12 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Execution Revenue](#execution-revenue) (kind of), [Clearing Revenue](#clearing-revenue) (kind of), [Collateral Revenue](#collateral-revenue) (kind of), [Management Reporting Basis](#management-reporting-basis) (part of)
 
-**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01)
+**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Connected to:**
 
-- *attributed to* [Party Role](../parties-and-roles/concepts.md#party-role), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Only under a semantic contract; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
-- [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *is the observing entity for* Revenue
+- *attributed to* [Party Role](../parties-and-roles/concepts.md#party-role), [Commercial Group](../parties-and-roles/concepts.md#commercial-group), [Service Offering](../service-offering-and-market-access/concepts.md#service-offering) — Only under a Management Reporting Basis; observing entity, period and currency are mandatory. Revenue is attributed per service to that service's contractual client (sponsor decision 2026-11-01).
+- [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *can be the observing entity for* Revenue — Only when the Management Reporting Basis names it. Relabelled 2026-12-01 (decision 37).
 - [Intra-group Client](../parties-and-roles/concepts.md#intra-group-client) *is flagged for elimination in* Revenue
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)); “Volume” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -504,7 +504,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Revenue](#revenue)
 
-**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01)
+**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -522,9 +522,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Revenue](#revenue)
 
-**Note.** Inclusion of collateral income (interest on client cash, price alignment pass-through) is undecided and never implicit. [04, 05]
+**Note.** Inclusion of collateral income is decided by the Collateral Manager and never implicit. Price alignment amounts passed on are not revenue; amounts kept count, as [Collateral Revenue](#collateral-revenue), only if the Management Reporting Basis says so. [04, 05]
 
-**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01)
+**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Open questions on its meaning:** “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
@@ -596,13 +596,13 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *What the business spends to deliver its services, measured under stated management rules.*
 
-**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees not recharged, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
+**Definition.** Management measure of expense that an observing entity incurs for its business over a period, in a stated currency and under a stated management reporting basis, classified by cost category (venue and CCP fees not recharged, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, default fund funding, introducer or fee-sharing payments, attributed shared cost) and attributable to a target only under a stated attribution rule; which costs a contribution measure deducts is set by an approved cost perimeter.
 
 **Example.** Exchange fees the firm owed Venue V and did not pass on to clients last month.
 
 **Not to be confused with.** Pass-through Charge: a third-party fee recharged to the client is not a cost to the firm in the same way.
 
-**Note.** Cost-category facet: non-recharged venue and CCP fees, third-party brokerage, third-party clearing, connectivity and market data, funding and collateral, allocated shared cost. [05]
+**Note.** Cost categories are listed in the definition (one list). [05]
 
 **Connected to:**
 
@@ -625,11 +625,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Cost Perimeter](#cost-perimeter) (part of)
 
-**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01)
+**Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Connected to:**
 
-- *derived from* [Revenue](#revenue), [Cost](#cost) — Only under an approved semantic contract and cost perimeter; no formula approved.
+- *derived from* [Revenue](#revenue), [Cost](#cost) — Only under an approved Management Reporting Basis and cost perimeter; no formula approved.
 - *is measured under* [Management Reporting Basis](#management-reporting-basis) — Corrected 2026-11-09 (direction was reversed).
 
 **Open questions on its meaning:** “Fee, revenue and cash received” (decided 2026-12-01 (ontology lead; decision 34)); “Revenue by client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
@@ -693,7 +693,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *How much was traded or cleared, in a stated unit and counting rule.*
 
-**Definition.** Measure of business activity for a stated scope and period, counted in a stated unit (contract sides, round turns, tickets or trades, notional), on a stated counting basis (single or double), at a stated stage (executed, cleared, open) and from a stated source (published by a venue or CCP, or the firm's own records).
+**Definition.** Measure of business activity for a stated scope and period, counted in a stated unit (contract sides, round turns, tickets or trades, notional), on a stated counting basis (single or double), at a stated stage (executed or cleared; open quantities are a Position) and from a stated source (published by a venue or CCP, or the firm's own records).
 
 **Example.** Client A's cleared volume at CCP Z last month in contract sides, single-counted, from the firm's records.
 

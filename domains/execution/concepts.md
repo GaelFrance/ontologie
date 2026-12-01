@@ -629,9 +629,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The message that confirms to a client what was executed for it, at what price and cost.*
 
-**Definition.** Notice sent by an executing broker, or by a clearing broker for trades it clears, to a client confirming the details of one client execution, or of the allocations made from it: contract, side, quantity, price or average price, trade date, account, venue where required, and the fees and commissions charged, within the time and with the content that the applicable rules and the client agreement require (to verify per regime). It confirms what has been executed; it does not register the trade for clearing. Confirmation between the parties of a cleared OTC trade is outside this concept.
+**Definition.** Notice sent by an executing broker, or by a clearing broker for trades it clears, to a client confirming the details of one client execution, or of the allocations made from it: contract, side, quantity, price or average price, trade date, account, venue where required, and the fee charges, within the time and with the content that the applicable rules and the client agreement require (to verify per regime). It confirms what has been executed; it does not register the trade for clearing. Confirmation between the parties of a cleared OTC trade is outside this concept.
 
-**Example.** After Client A's order is filled on Exchange X, Broker B sends it a confirmation with quantity, average price and commission.
+**Example.** After Client A's order is filled on Venue V, Executing Broker X sends it a confirmation with quantity, average price and the client execution fee.
 
 **Not to be confused with.** Client Statement: the confirmation covers one execution or allocation; the statement covers the account for a day or a month.
 
