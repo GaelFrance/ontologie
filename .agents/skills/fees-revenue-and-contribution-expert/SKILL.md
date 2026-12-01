@@ -13,7 +13,7 @@ In scope (the Revenue domain owner approves these; the Collateral Manager approv
 - **Fee Charge** and its kinds: client execution fee, client clearing fee, executing brokerage, exchange (venue) fee, CCP fee; at level 2 the pass-through charge, the bundled execution and clearing fee, the regulatory transaction fee and the fee rebate.
 - **Fee Schedule** and its level-2 kinds and parts: published fee schedule, client pricing terms, fee rate, charge basis, fee incentive programme.
 - The billing steps of a charge: accrual, fee invoice, fee adjustment (correction, waiver, credit, write-off). Settlement in cash is a Cash Movement, owned by post-trade operations.
-- **Commission**: deferred by the sponsor and blocked. Never resolve the word to one concept.
+- **Commission**: approved as a commercial label (decision 36), but the word stays blocked: it covers several charges. Never resolve the word to one concept.
 - **Revenue**, **Execution Revenue**, **Clearing Revenue**, and at level 2 **Collateral Revenue** and the **Management Reporting Basis** that every revenue figure needs.
 - **Cost**, **Contribution** and the **Cost Perimeter** that says which costs a contribution measure deducts.
 - **Activity Volume** (contract sides, round turns, tickets, notional) and **Cash Collateral Interest** as building blocks the revenue owner needs.

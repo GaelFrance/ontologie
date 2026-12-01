@@ -135,7 +135,7 @@ Not asserted: a common "Service" parent for LD-C0051 and LD-C0052 (see LD-A0020)
 | LD-C0019 Transaction | blocked-pending-decision | Never resolve "transaction" to this ID alone; return candidates LD-C0017, LD-C0018, LD-C0025, LD-C0029 and the MiFIR reporting "transaction", and ask. |
 | LD-C0038 Commission | blocked-pending-decision | Never resolve "commission" to this ID alone; return candidates LD-C0033, LD-C0034 and a bundled execute-and-clear charge, and ask. |
 
-Both concepts stay Draft and deferred by sponsor decision of 2026-09-20; the flag does not define them.
+Transaction (LD-C0019) is deprecated (decision 29). Commission (LD-C0038) is approved as a commercial label (decision 36), which ends the 2026-09-20 deferral; the flag stays because the word still covers several charges (LD-A0004). The flag does not define either concept.
 
 ## Aliases
 
