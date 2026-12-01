@@ -52,7 +52,7 @@ When a derivatives trade is cleared, the central counterparty (CCP) guarantees i
 - **[Margin Provider](concepts.md#margin-provider)** — The party that has to give margin.
 - **[Margin Taker](concepts.md#margin-taker)** — The party that requires margin and calls for it.
 - **[Account Equity](concepts.md#account-equity)** — What an account is worth on a statement: its cash plus the value of its open positions.
-  - **[Open Trade Equity](concepts.md#open-trade-equity)** — The paper gain or loss on open futures: what the positions are worth today against the price they were traded at.
+  - **[Open Trade Equity](concepts.md#open-trade-equity)** *(With the cash balance, gives total equity.)* — The paper gain or loss on open futures: what the positions are worth today against the price they were traded at.
   - **[Account Cash Balance](concepts.md#account-cash-balance)** — The cash recorded in an account: deposits, withdrawals, realised results, premiums, fees and interest.
 - **[Position Valuation](concepts.md#position-valuation)** — What a position is worth at a point in time, and who valued it with which price.
 

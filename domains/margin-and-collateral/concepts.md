@@ -717,7 +717,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Margin Excess or Shortfall: the equity is what the account holds; the excess or shortfall compares it with what is required.
 
-**Breaks down into:** [Open Trade Equity](#open-trade-equity) (part of), [Account Cash Balance](#account-cash-balance) (part of)
+**Breaks down into:** [Open Trade Equity](#open-trade-equity) (part of; With the cash balance, gives total equity.), [Account Cash Balance](#account-cash-balance) (part of)
 
 **Values (draft list):** total equity; net liquidating value; with or without securities collateral
 

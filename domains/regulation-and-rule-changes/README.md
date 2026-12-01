@@ -26,7 +26,7 @@ Derivatives execution and clearing run on rules written by others: regulators wr
 ## Concepts at a glance
 
 - **[Regulatory Regime](concepts.md#regulatory-regime)** — A body of law and regulation of one jurisdiction, such as EU EMIR or the US Commodity Exchange Act with the CFTC's rules.
-  - **[Rule Provision](concepts.md#rule-provision)** — One citable rule, in one version: an article of a regulation, a paragraph of a CCP rulebook, a staff relief letter or a firm procedure.
+  - **[Rule Provision](concepts.md#rule-provision)** *(For regulatory provisions; rulebook provisions belong to their issuing CCP or venue, not to a regime.)* — One citable rule, in one version: an article of a regulation, a paragraph of a CCP rulebook, a staff relief letter or a firm procedure.
     - **[Rulebook](concepts.md#rulebook)** — The full set of rules a CCP or exchange publishes for its members.
     - **[Regulatory Relief](concepts.md#regulatory-relief)** — An official statement that a rule will not be enforced, or does not apply, for some firms or products, usually for a time and on conditions.
     - **[Equivalence Decision](concepts.md#equivalence-decision)** — A formal decision that another country's rules are good enough for a stated purpose, which often lets its CCPs or venues be used.
