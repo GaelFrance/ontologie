@@ -1510,7 +1510,7 @@ Draft value lists carried by a concept (detailed taxonomies remain Phase 3 work)
 
 ## Knowledge layers
 
-Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers are set for the execution domain first, and for the risk domain on 2026-12-01; concepts without a row have no layer yet.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer: proposed on 2026-12-01 and awaiting the Ontology Lead's decision, they are not covered by decision 32. Layer 0 is kept to the main roles and objects every task shares.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1575,6 +1575,211 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0274 Default Fund | 2 | Only for member default questions. |
 | LD-C0275 Position Limit Exceedance | 2 | Only for position limit questions. |
 | LD-C0276 Post-trade Control Check | 2 | Only for post-trade control questions. |
+| LD-C0001 Party | 1 | Parent of every party; needed to say who acts. |
+| LD-C0002 Legal Entity | 1 | Who signs agreements and holds accounts. |
+| LD-C0003 Party Role | 1 | Keeps the party apart from the function it holds. |
+| LD-C0004 Client | 0 | Every service, fee and position is for a client. |
+| LD-C0005 Broker | 1 | Parent of executing and clearing broker; the word alone is ambiguous. |
+| LD-C0073 Commercial Group | 2 | Only for coverage, pricing or revenue by client group. |
+| LD-C0010 Account | 1 | Every position, balance and charge is booked to an account. |
+| LD-C0075 Natural Person | 3 | A kind of party; looked up when the client is an individual. |
+| LD-C0076 Branch | 2 | Only when the branch, not the entity, matters. |
+| LD-C0077 Investment Fund | 2 | Only for fund clients and sub-funds. |
+| LD-C0078 Authorised Representative | 2 | Only when someone else instructs for the client. |
+| LD-C0079 Investment Manager | 2 | Only when a manager instructs for funds or mandates. |
+| LD-C0080 Economic Beneficiary | 2 | Only for beneficial ownership questions. |
+| LD-C0081 Indirect Client | 2 | Only for indirect clearing. |
+| LD-C0082 Account Identifier | 3 | Looked up to match records. |
+| LD-C0083 Parent Entity | 2 | Only for group exposure or group pricing. |
+| LD-C0084 Contracting Entity | 1 | Says which of the provider's entities is bound. |
+| LD-C0085 Intra-group Client | 2 | Only for clients within the same group. |
+| LD-C0086 Non-Clearing Member | 2 | Only for venue members clearing through another member. |
+| LD-C0087 Sponsored Clearing Participant | 2 | Only for sponsored clearing. |
+| LD-C0088 Client Regulatory Category | 2 | Only for client protection and conduct questions. |
+| LD-C0089 Counterparty Regulatory Status | 2 | Only for regulatory status of a counterparty. |
+| LD-C0090 Client Account | 1 | Where a client's business is booked. |
+| LD-C0091 Market Operator | 2 | Only when the operator, not the venue, matters. |
+| LD-C0092 Settlement or Custody Agent | 2 | Only for settlement and custody questions. |
+| LD-C0013 Product Family | 1 | How activity and revenue are grouped by product. |
+| LD-C0062 Contract Specification | 1 | The terms behind every listed instrument. |
+| LD-C0014 Instrument | 0 | Every order, trade and position is in an instrument. |
+| LD-C0009 Trading Venue | 0 | Where execution happens; revenue is read by venue. |
+| LD-C0015 Business Date | 0 | Every count and amount is for a business date. |
+| LD-C0066 Business Calendar | 3 | Looked up for holidays and dates. |
+| LD-C0093 Identifier Scheme | 3 | Looked up to read an identifier. |
+| LD-C0094 Trading Venue Segment | 2 | Only when a venue segment has its own rules. |
+| LD-C0095 Listed Strategy | 2 | Only for spreads and combinations. |
+| LD-C0096 Flexible Series | 2 | Only for flexible series. |
+| LD-C0097 Underlying | 2 | Only for underlying, adjustment or delivery questions. |
+| LD-C0098 Key-Date Rule | 3 | Looked up for a contract's dates. |
+| LD-C0099 Contract Adjustment | 2 | Only for corporate actions on contracts. |
+| LD-C0100 Clearing Contract | 1 | Positions are held in the CCP's contract. |
+| LD-C0101 Clearing Eligibility Schedule | 3 | Looked up to check what a CCP clears. |
+| LD-C0102 Trading Session | 3 | Looked up for session-specific rules. |
+| LD-C0103 Settlement Price | 1 | Values every listed position each day. |
+| LD-C0104 Processing Window | 3 | Looked up for processing times. |
+| LD-C0052 Service Offering | 1 | Execution only, clearing only or both: the base of revenue by service. |
+| LD-C0059 Market Access Arrangement | 1 | How a client reaches a venue or a CCP. |
+| LD-C0105 Service Component | 2 | Only when an offering is split into parts. |
+| LD-C0106 Offering Coverage Line | 2 | Only for what an offering covers by venue and product. |
+| LD-C0107 Offering Eligibility Criterion | 3 | Looked up when eligibility for an offering is asked. |
+| LD-C0108 Access Agreement | 2 | Only when the access document is asked. |
+| LD-C0109 Access Onboarding | 2 | Only for access onboarding questions. |
+| LD-C0110 Access Requirement | 3 | Looked up per venue, CCP or regime. |
+| LD-C0111 Connectivity Route | 3 | Technical detail; looked up. |
+| LD-C0112 Direct Electronic Access Arrangement | 2 | Only for direct electronic access. |
+| LD-C0113 Third-Party Execution Arrangement | 2 | Only for third-party execution. |
+| LD-C0114 Non-Clearing Member Arrangement | 2 | Only for non-clearing member access. |
+| LD-C0115 Sponsored Clearing Arrangement | 2 | Only for sponsored clearing. |
+| LD-C0116 Indirect Clearing Arrangement | 2 | Only for indirect clearing. |
+| LD-C0055 Give-up Agreement | 1 | Sets who may give up to whom. |
+| LD-C0022 Give-up / Take-up Process | 0 | Decides which clearer holds the trade; core of the offer. |
+| LD-C0053 Clearing Member Acceptance | 1 | The clearing member's yes or no. |
+| LD-C0023 Clearing Acceptance | 1 | The CCP's acceptance; clearing starts here. |
+| LD-C0054 CCP Interposition | 2 | Only when the legal moment of clearing matters. |
+| LD-C0024 Novation | 2 | Only when the legal moment of clearing matters. |
+| LD-C0131 Give-up Line | 1 | The unit counted and tracked in a give-up. |
+| LD-C0132 Give-up Designated in Advance | 2 | Only when the give-up mechanism matters. |
+| LD-C0133 Give-up after First Registration | 2 | Only when the give-up mechanism matters. |
+| LD-C0134 Giving Clearing Member | 1 | One side of every give-up. |
+| LD-C0135 Receiving Clearing Member | 1 | One side of every give-up. |
+| LD-C0136 Take-up | 1 | The receiver's acceptance of a give-up. |
+| LD-C0137 Submission Acceptance | 1 | The clearing member's acceptance of a submitted OTC trade. |
+| LD-C0138 Clearing Limit | 2 | Only when acceptance depends on a limit. |
+| LD-C0139 Give-up Registration | 1 | The CCP record that completes a give-up. |
+| LD-C0140 Take-up Deadline | 3 | Looked up per CCP or venue. |
+| LD-C0141 Clearing Submission | 1 | How an OTC trade reaches clearing. |
+| LD-C0142 Execution Agreement for Cleared Trades | 2 | Only for the execution terms of cleared OTC trades. |
+| LD-C0051 Clearing Service | 1 | Every account, position and margin belongs to one clearing service. |
+| LD-C0007 Clearing Member | 0 | Main clearing role toward the CCP. |
+| LD-C0057 Clearing Broker | 0 | Main clearing role toward the client. |
+| LD-C0008 Central Counterparty | 0 | Every cleared trade ends at a CCP. |
+| LD-C0069 CCP Account | 1 | Where the CCP records positions and collateral. |
+| LD-C0011 Segregation Model | 1 | Decides how client positions and collateral are protected. |
+| LD-C0012 Agreement | 1 | Parent of every agreement. |
+| LD-C0056 Client Clearing Agreement | 1 | Governs the clearing service to a client. |
+| LD-C0026 Position | 0 | Shared by clearing, margin, risk and operations. |
+| LD-C0143 CCP-facing Trade | 2 | Only for the principal model's two legs. |
+| LD-C0144 Client Back-to-Back Trade | 2 | Only for the principal model's two legs. |
+| LD-C0145 House Account | 1 | Kept apart from client accounts. |
+| LD-C0146 Client Omnibus Account | 1 | Main kind of client account at a CCP. |
+| LD-C0147 Individually Segregated Client Account | 1 | Main kind of client account at a CCP. |
+| LD-C0148 Indirect Client Account | 2 | Only for indirect clearing. |
+| LD-C0149 CCP Position Account | 2 | Only when a CCP account is subdivided. |
+| LD-C0150 Segregation Election | 2 | Only for segregation and porting questions. |
+| LD-C0151 Listed Position | 1 | The listed form of a position. |
+| LD-C0152 Cleared OTC Position | 1 | The OTC form of a position. |
+| LD-C0153 Position Transfer | 2 | Only for position moves between accounts or members. |
+| LD-C0154 Clearing Member Default | 2 | Only for member default questions. |
+| LD-C0155 Porting | 2 | Only for porting after a default. |
+| LD-C0156 Back-up Clearing Member | 2 | Only for porting after a default. |
+| LD-C0157 Sponsoring Clearing Member | 2 | Only for sponsored clearing. |
+| LD-C0158 Position Adjustment | 2 | Only for position adjustments. |
+| LD-C0159 Client Default | 2 | Only for client default questions. |
+| LD-C0070 Margin Methodology | 2 | Only when how margin is computed is asked. |
+| LD-C0043 Margin Requirement | 1 | Core of every margin question. |
+| LD-C0044 Initial Margin Requirement | 1 | Main kind of margin requirement. |
+| LD-C0045 Variation Margin Requirement | 1 | Main kind of margin requirement. |
+| LD-C0046 Margin Call | 1 | The demand that moves collateral. |
+| LD-C0047 Collateral | 1 | What is held against requirements. |
+| LD-C0048 Collateral Asset | 1 | Cash or securities given as collateral. |
+| LD-C0072 Collateral Eligibility Schedule | 3 | Looked up per CCP or agreement. |
+| LD-C0071 Collateral Arrangement | 2 | Only when collateral terms are asked. |
+| LD-C0049 Collateral Movement | 1 | Every transfer of collateral. |
+| LD-C0027 Portfolio | 2 | Only when positions are grouped other than by account. |
+| LD-C0160 Margin Parameter Set | 3 | Looked up per methodology version. |
+| LD-C0161 Margin Run | 2 | Only when a calculation run is asked. |
+| LD-C0162 Margin Requirement Component | 2 | Only when a requirement is split. |
+| LD-C0163 Client Margin Uplift | 2 | Only for margin charged above the CCP. |
+| LD-C0164 Margin Portfolio | 2 | Only when the margined set differs from the account. |
+| LD-C0165 Margin Call Terms | 3 | Looked up per agreement or CCP. |
+| LD-C0166 Margin Excess or Shortfall | 1 | Says whether a call is due. |
+| LD-C0167 Collateral Haircut | 3 | Looked up per eligibility schedule. |
+| LD-C0168 Concentration Limit | 3 | Looked up per eligibility schedule. |
+| LD-C0169 Collateral Instruction | 2 | Only for collateral instructions. |
+| LD-C0170 Price Alignment Amount | 2 | Only for OTC variation margin. |
+| LD-C0171 Cash Collateral Interest | 2 | Only for interest on cash collateral. |
+| LD-C0172 Default Fund Contribution | 2 | Only for member default questions. |
+| LD-C0173 Margin Provider | 1 | One side of every margin requirement. |
+| LD-C0174 Margin Taker | 1 | One side of every margin requirement. |
+| LD-C0223 Open Trade Equity | 2 | Only for account statement values. |
+| LD-C0224 Account Cash Balance | 2 | Only for account statement values. |
+| LD-C0225 Account Equity | 2 | Only for account statement values. |
+| LD-C0230 Position Valuation | 2 | Only for valuation questions. |
+| LD-C0031 Fee Charge | 1 | Parent of every fee. |
+| LD-C0032 Fee Schedule | 1 | Where fee rates are set. |
+| LD-C0033 Client Execution Fee | 1 | Main client fee for execution. |
+| LD-C0034 Client Clearing Fee | 1 | Main client fee for clearing. |
+| LD-C0035 Executing Broker Brokerage Charge | 2 | Only when another broker charges for execution. |
+| LD-C0036 Exchange Fee Charge | 1 | Main cost passed through or absorbed. |
+| LD-C0037 CCP Fee Charge | 1 | Main cost passed through or absorbed. |
+| LD-C0038 Commission | 3 | Ambiguous word; always resolved to a fee concept. |
+| LD-C0039 Revenue | 1 | Core of every revenue question. |
+| LD-C0040 Cost | 1 | Needed for contribution. |
+| LD-C0041 Execution Revenue | 1 | Revenue by service. |
+| LD-C0042 Clearing Revenue | 1 | Revenue by service. |
+| LD-C0074 Contribution | 1 | The management view of what a client or service earns. |
+| LD-C0175 Published Fee Schedule | 2 | Only for venue and CCP tariffs. |
+| LD-C0176 Client Pricing Terms | 1 | What a client agreed to pay. |
+| LD-C0177 Fee Rate | 3 | Looked up in a fee schedule. |
+| LD-C0178 Fee Incentive Programme | 2 | Only for incentive programmes. |
+| LD-C0179 Pass-through Charge | 2 | Only for passed-through charges. |
+| LD-C0180 Bundled Execution and Clearing Fee | 2 | Only for bundled pricing. |
+| LD-C0181 Regulatory Transaction Fee | 2 | Only for regulatory fees. |
+| LD-C0182 Fee Rebate | 2 | Only for rebates. |
+| LD-C0183 Fee Adjustment | 2 | Only for changes after accrual. |
+| LD-C0184 Fee Invoice | 2 | Only for billing questions. |
+| LD-C0185 Fee Collector | 2 | Only when a third party collects a fee. |
+| LD-C0186 Activity Volume | 1 | Volumes behind fees and revenue. |
+| LD-C0187 Collateral Revenue | 1 | Revenue by service: collateral. |
+| LD-C0188 Management Reporting Basis | 3 | Looked up for the rules behind a figure. |
+| LD-C0189 Cost Perimeter | 3 | Looked up for what a cost covers. |
+| LD-C0067 Regulatory Regime | 1 | Every regulatory question names a regime. |
+| LD-C0063 Rule Provision | 1 | The citable unit of any rule. |
+| LD-C0064 Rule Change | 1 | Core of every rule change question. |
+| LD-C0068 Regulatory Classification | 1 | Parent of every regulatory status. |
+| LD-C0190 Regulatory Obligation | 1 | What a regime requires. |
+| LD-C0191 Clearing Obligation | 2 | Only for the clearing obligation. |
+| LD-C0192 Regulated Product Class | 2 | Only when a regime's product class matters. |
+| LD-C0193 Phase-in Step | 3 | Looked up per obligation. |
+| LD-C0194 Rulebook | 2 | Only when the whole rulebook is cited. |
+| LD-C0195 Regulatory Relief | 2 | Only for relief questions. |
+| LD-C0196 Equivalence Decision | 2 | Only for cross-border recognition. |
+| LD-C0197 Change Notice | 1 | How a rule change reaches the firm. |
+| LD-C0198 Consultation | 2 | Only for consultations. |
+| LD-C0199 Rule Change Approval | 2 | Only for supervisory approval. |
+| LD-C0200 Change Impact Assessment | 1 | The firm's own view of a change. |
+| LD-C0201 Regulatory Interpretation | 2 | Only when a reading of a rule is asked. |
+| LD-C0202 Regulatory Authorisation | 2 | Only for licences and registrations. |
+| LD-C0203 Regulatory Authority | 1 | Who issues and supervises rules. |
+| LD-C0204 Regulatory Reporting Role | 2 | Only for reporting duties. |
+| LD-C0229 Position Limit | 2 | Only for position limit questions. |
+| LD-C0025 Lifecycle Event | 1 | Parent of every post-trade event. |
+| LD-C0065 Cut-off | 1 | Decides what is late. |
+| LD-C0028 Settlement Obligation | 1 | What must be paid or delivered. |
+| LD-C0029 Cash Movement | 1 | Every movement of cash. |
+| LD-C0030 Operational Exception | 1 | Every operational problem. |
+| LD-C0050 Reconciliation | 1 | How records are checked. |
+| LD-C0205 Source Record | 1 | Says which record states what. |
+| LD-C0206 CCP Report | 1 | The CCP record is the reference. |
+| LD-C0207 Reconciliation Break | 1 | The difference a reconciliation finds. |
+| LD-C0208 Position Reconciliation | 2 | Only for position reconciliation. |
+| LD-C0209 Exception Case | 2 | Only for exception handling. |
+| LD-C0210 Settlement Fail | 2 | Only for settlement fails. |
+| LD-C0211 Netted Settlement Obligation | 2 | Only for netted settlement. |
+| LD-C0212 Payment Instruction | 2 | Only for payment instructions. |
+| LD-C0213 Settlement Account | 2 | Only for settlement accounts. |
+| LD-C0214 Settlement Deadline | 3 | Looked up per obligation. |
+| LD-C0215 Firm Cut-off | 3 | Looked up per process. |
+| LD-C0216 Expiry | 2 | Only for expiry questions. |
+| LD-C0217 Exercise | 2 | Only for option exercise. |
+| LD-C0218 Exercise Instruction | 2 | Only for option exercise. |
+| LD-C0219 Assignment | 2 | Only for option assignment. |
+| LD-C0220 Final Settlement | 2 | Only for final settlement. |
+| LD-C0221 Delivery Notice | 2 | Only for physical delivery. |
+| LD-C0222 Trade Amendment | 1 | Changes registered trades after the event. |
+| LD-C0226 Option Premium | 2 | Only for option premium. |
+| LD-C0227 Client Statement | 2 | Only for client statements. |
 
 ## Approval status
 

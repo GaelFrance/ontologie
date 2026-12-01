@@ -49,7 +49,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Service” (decided 2026-12-01 (ontology lead; decision 34)); “Eligible, mandatory, offered, covered” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0051 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0051 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Clearing Member
 
@@ -89,7 +89,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Role · added in review round 1 · Approved (interim) · reference LD-C0007 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Role · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0007 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Clearing Broker
 
@@ -114,7 +114,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Brokerage paid” (decided 2026-12-01 (ontology lead; decision 34)); “Clearing broker, clearing member, FCM” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Role · added in review round 1 · Approved (interim) · reference LD-C0057 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Role · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0057 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Central Counterparty
 
@@ -138,7 +138,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Clearing Service](#clearing-service) *operated by* Central Counterparty — Exactly one CCP per clearing service (definitional); a CCP operates one or more services.
 - [CCP Exposure](../risk/concepts.md#ccp-exposure) *concerns* Central Counterparty
 
-<sub>Role · added in review round 1 · Approved (interim) · reference LD-C0008 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Role · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0008 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### CCP Account
 
@@ -180,7 +180,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Margin required” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 1 · Approved (interim) · reference LD-C0069 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0069 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### House Account
 
@@ -206,7 +206,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0145 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0145 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Omnibus Account
 
@@ -235,7 +235,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0146 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0146 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Individually Segregated Client Account
 
@@ -261,7 +261,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0147 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0147 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Indirect Client Account
 
@@ -288,7 +288,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0148 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0148 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### CCP Position Account
 
@@ -317,7 +317,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Entity · added in review round 2 · Approved (interim) · reference LD-C0149 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Entity · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0149 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Segregation Model
 
@@ -342,7 +342,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Account” (decided 2026-12-01 (ontology lead; decision 34)); “Omnibus, house and client” (decided 2026-12-01 (ontology lead; decision 34)); “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Reference Concept · added in review round 1 · Approved (interim) · reference LD-C0011 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0011 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Agreement
 
@@ -364,7 +364,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - [Contracting Entity](../parties-and-roles/concepts.md#contracting-entity) *is party to* Agreement
 - [Client Pricing Terms](../fees-revenue-and-contribution/concepts.md#client-pricing-terms) *is documented in or under* Agreement
 
-<sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0012 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Agreement · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0012 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Clearing Agreement
 
@@ -397,7 +397,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · added in review round 1 · Approved (interim) · reference LD-C0056 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Agreement · layer 1 (domain core) · added in review round 1 · Approved (interim) · reference LD-C0056 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Segregation Election
 
@@ -427,7 +427,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Client clearing model” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0150 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>State · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0150 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Position
 
@@ -470,7 +470,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)); “Current, as of, as known at” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 1 · Approved (interim) · reference LD-C0026 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>State · layer 0 (business core) · added in review round 1 · Approved (interim) · reference LD-C0026 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Listed Position
 
@@ -498,7 +498,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0151 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>State · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0151 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Cleared OTC Position
 
@@ -524,7 +524,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Position” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>State · added in review round 2 · Approved (interim) · reference LD-C0152 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>State · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0152 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### CCP-facing Trade
 
@@ -555,7 +555,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0143 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0143 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Back-to-Back Trade
 
@@ -584,7 +584,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Novation and acceptance” (decided 2026-12-01 (ontology lead; decision 34)); “The trade (clearing tier)” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Agreement · added in review round 2 · Approved (interim) · reference LD-C0144 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Agreement · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0144 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Position Transfer
 
@@ -613,7 +613,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0153 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0153 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Clearing Member Default
 
@@ -641,7 +641,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0154 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0154 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Porting
 
@@ -671,7 +671,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Process · added in review round 2 · Approved (interim) · reference LD-C0155 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Process · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0155 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Back-up Clearing Member
 
@@ -700,7 +700,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Role · added in review round 2 · Approved (interim) · reference LD-C0156 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0156 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Sponsoring Clearing Member
 
@@ -724,7 +724,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *acts under* [Sponsored Clearing Arrangement](../service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
 - *may pay for the participant* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution)
 
-<sub>Role · added in review round 2 · Approved (interim) · reference LD-C0157 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Role · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0157 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Position Adjustment
 
@@ -752,7 +752,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0158 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0158 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Client Default
 
@@ -781,7 +781,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Give-up, transfer, porting” (decided 2026-12-01 (ontology lead; decision 34)); “Default” (decided 2026-12-01 (ontology lead; decision 34)) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 2 · Approved (interim) · reference LD-C0159 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
+<sub>Event · layer 2 (specialist) · added in review round 2 · Approved (interim) · reference LD-C0159 · accountable owner: the ETD Clearing product owner (OTC Clearing product owner once the OTC module opens) (may confirm or reopen)</sub>
 
 ### Portfolio Compression
 
