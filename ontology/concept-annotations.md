@@ -819,6 +819,8 @@ Notes clarify use; they do not change the meanings in the catalogue. Review numb
 | LD-C0048 Collateral Asset | Cash in a given currency is a collateral asset. Eligibility holds only against a version of a Collateral Eligibility Schedule (LD-R0072). [04] |
 | LD-C0166 Margin Excess or Shortfall | On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is Account Equity (LD-C0225). |
 | LD-C0165 Margin Call Terms | 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (LD-A0027). |
+| LD-C0229 Position Limit | Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition. |
+| LD-C0232 Risk Limit | The requirement to have such limits is a Regulatory Obligation. A venue parameter published for all participants (for example a price band or a maximum order quantity) is applied in the same check as a pre-trade limit, and a change to it is a Rule Change; a limit a participant sets in the venue's risk tools is a Risk Limit. |
 | LD-C0244 Error Position | Closing out an error position is dealing on own account, which matters for regulatory trade reporting of the close-out (to verify per regime). |
 
 ## Priority and alignment
@@ -1033,7 +1035,7 @@ English names are the only labels (French labels removed by sponsor decision, 20
 | LD-C0245 Unaccepted Give-up Exposure | — | 2026-11 risk domain draft | FIA give-up guidance; to verify. |
 | LD-C0246 CCP Exposure | — | 2026-11 risk domain draft | Regulation (EU) No 575/2013 (CRR) Part Three Title II Chapter 6 Section 9 and Basel framework CRE54 (exposures to CCPs); to verify. |
 | LD-C0247 CCP Risk Assessment | — | 2026-11 risk domain draft | CRR Art. 300 to 311 (to verify); CPMI-IOSCO PFMI disclosure framework (to verify). |
-| LD-C0248 Default Waterfall | — | 2026-11 risk domain draft | EMIR Art. 45 (default waterfall); UK EMIR; CFTC 17 CFR 39.11 and 39.16; to verify. |
+| LD-C0248 Default Waterfall | — | 2026-11 risk domain draft | EU EMIR order: the defaulter's house margin collateral, the defaulter's default fund contribution, the CCP's dedicated own resources, the non-defaulting members' default fund contributions, then other resources such as assessments (to verify). EMIR Art. 45 (default waterfall); UK EMIR; CFTC 17 CFR 39.11 and 39.16; to verify. |
 | LD-C0249 CCP Dedicated Own Resources | — | 2026-11 risk domain draft | EMIR Art. 45(4) and Delegated Regulation (EU) No 153/2013 Art. 35; CCPRRR second skin in the game; to verify. |
 | LD-C0250 Default Fund Assessment | — | 2026-11 risk domain draft | EMIR Art. 43; CFTC 17 CFR 39.11; CCP rulebooks (instances); CPMI-IOSCO recovery guidance; to verify. |
 | LD-C0251 Default Management Auction | — | 2026-11 risk domain draft | CPMI-IOSCO PFMI principle 13; FIA and CCP12 default management auction papers; to verify. |
@@ -1353,6 +1355,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 |---|---|
 | LD-C0010 Account | function (example value): error account |
 | LD-C0046 Margin Call | status: met; partly met; not met |
+| LD-C0064 Rule Change | status: proposed or in consultation; adopted; approved or self-certified (where the issuer's supervisor must act); in force; applicable; superseded; withdrawn · date role: publication; consultation close; adoption; entry into force; application; phase-in; end of transition; date the firm recorded it · change type: new; amend; replace; withdraw |
 | LD-C0071 Collateral Arrangement | protection from the collateral taker's insolvency: protected; not protected; as assessed (to verify) |
 | LD-C0016 Order | order state: received; rejected; working; partly filled; filled; cancelled; expired (a cancel request is not a cancellation until the venue confirms it; when our record and the venue's differ, the venue's record prevails, see Source Record LD-C0205); trading capacity: agency; principal; riskless principal (vocabulary in the modelling guidelines) |
 | LD-C0017 Execution | execution method: matching on a venue (order book or request for quote); registration on a venue of a privately negotiated trade (block trade, exchange for related position, other venue-defined types); bilateral off-venue; trading capacity: agency; principal; riskless principal |
@@ -1462,7 +1465,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 | LD-C0229 Position Limit | level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined |
 | LD-C0230 Position Valuation | settlement price; CCP net present value; other stated valuation |
 | LD-C0231 Risk Exposure | area: shared · risk area: clients we clear; execution; CCPs · risk type: credit; market; liquidity; operational; legal · basis: current exposure; potential future exposure; stress loss (named scenario, version); contingent obligation · wrong-way risk: none stated; general (exposure and counterparty depend on the same market factors); specific (positions or collateral issued by or closely linked to the counterparty) · as-of time: end of day; intraday (state the time) |
-| LD-C0232 Risk Limit | area: shared · kind: clearing limit; pre-trade limit; client credit limit; CCP exposure limit · monitoring time: intraday; end of day · action: warn; refer; reject; block; reduce · access: direct electronic access; sponsored access |
+| LD-C0232 Risk Limit | area: shared · kind: clearing limit; pre-trade limit; client credit limit; CCP exposure limit · monitoring time: intraday; end of day · action: warn; refer; reject; block; reduce · access: direct electronic access; sponsored access · basis: quantity; notional; margin; credit exposure; stress loss |
 | LD-C0233 Limit Utilisation | area: shared |
 | LD-C0234 Limit Breach | area: shared · action: referral; temporary increase; margin call through an ad hoc run or raised uplift; block of new orders or trades; reduction |
 | LD-C0235 Stress Loss | scenario kind: historical; hypothetical |
@@ -1474,7 +1477,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 | LD-C0243 Execution Error | wrong instrument; wrong side; wrong quantity; wrong price; wrong account; duplicate order; order outside limits |
 | LD-C0244 Error Position | area: execution · cause: execution error, with responsible party (executing broker; third-party executing member) |
 | LD-C0245 Unaccepted Give-up Exposure | area: execution |
-| LD-C0246 CCP Exposure | area: CCPs |
+| LD-C0246 CCP Exposure | area: CCPs · component: replacement of house positions; amounts due from the CCP not yet received; collateral posted for margin, including any excess and, under collateralised-to-market treatment, variation margin collateral; default fund contribution; committed assessments up to their cap; client trades and client collateral where the member stays liable to its clients (principal-to-principal model or a guarantee it has given) |
 | LD-C0247 CCP Risk Assessment | area: CCPs |
 | LD-C0248 Default Waterfall | area: CCPs · layer: defaulter's house margin collateral; defaulter's default fund contribution; CCP dedicated own resources (skin in the game: junior layer; second layer, as the rules or regime place it); non-defaulters' default fund contributions; assessments (where the rules place them here); further CCP resources |
 | LD-C0249 CCP Dedicated Own Resources | first-loss layer (before mutualised resources); second layer (after members' contributions); other |

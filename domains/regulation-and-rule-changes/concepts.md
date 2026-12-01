@@ -272,13 +272,15 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A change to a rule or to a published specification, followed from proposal or consultation until it applies, with its status and its dates.*
 
-**Definition.** Proposed or adopted change to one rule provision, or to another published, versioned specification (fee schedule, contract specification, business calendar, cut-off set by a rule, margin methodology, margin parameter set announced by notice, collateral eligibility schedule, clearing eligibility schedule, access requirement), by which it is created, amended, replaced or withdrawn. It is followed from proposal to application, with a lifecycle status (proposed or in consultation, adopted, approved or self-certified where the issuer's supervisor must act, in force, applicable, superseded, withdrawn) and dates qualified by their role (publication, consultation close, adoption, entry into force, application, phase-in, end of transition, and the date the firm recorded it). Contract terms agreed with a client, routine parameter publications under an unchanged method (including a periodic recalculation of default fund size or of a CCP's dedicated own resources), changes to limits a firm sets, and new series listed under an unchanged contract specification are not rule changes; nor is a change of one party's regulatory classification. One published notice can announce several rule changes, and one rule change can be announced in several notices. — *meaning changed in 2026-11, accepted by decision 16*
+**Definition.** Proposed or adopted change to one rule provision, or to another published, versioned specification (fee schedule, contract specification, business calendar, cut-off set by a rule, margin methodology, margin parameter set announced by notice, collateral eligibility schedule, clearing eligibility schedule, access requirement), by which it is created, amended, replaced or withdrawn. It is followed from proposal to application, with a lifecycle status and dates qualified by their role (both listed in its values). Contract terms agreed with a client, routine parameter publications under an unchanged method (including a periodic recalculation of default fund size or of a CCP's dedicated own resources), changes to limits a firm sets, and new series listed under an unchanged contract specification are not rule changes; nor is a change of one party's regulatory classification. One published notice can announce several rule changes, and one rule change can be announced in several notices. — *meaning changed in 2026-11, accepted by decision 16*
 
 **Example.** CCP Z proposes to move its give-up take-up deadline thirty minutes earlier; the change is adopted, approved by its supervisor and applies from a stated clearing date.
 
 **Not to be confused with.** Change Notice: the circular or publication that announces one or more changes; and a change in a client's or CCP's regulatory status, which is a new classification, not a rule change.
 
 **Breaks down into:** [Consultation](#consultation) (step in), [Rule Change Approval](#rule-change-approval) (step in), [Change Impact Assessment](#change-impact-assessment) (step in)
+
+**Values (draft list):** status: proposed or in consultation; adopted; approved or self-certified (where the issuer's supervisor must act); in force; applicable; superseded; withdrawn · date role: publication; consultation close; adoption; entry into force; application; phase-in; end of transition; date the firm recorded it · change type: new; amend; replace; withdraw
 
 **Connected to:**
 
@@ -549,7 +551,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *A cap, set by a regulator or a venue, on how many contracts one holder may hold, or a level above which it is watched or reported.*
 
-**Definition.** Maximum position, or a position level that triggers scrutiny (accountability level) or reporting (reportable level), in a commodity derivative or other listed contract, set by a regulator or by a trading venue under its rules for the positions held or controlled by one person or group, aggregated across accounts and firms as the rule states, for a stated period (spot month, single month or all months) and net or by side, with the exemptions the rule allows (for example bona fide hedging). Each level states its kind: a limit (exceeding it is a breach), an accountability level (exceeding it lets the venue ask for information or require action, but is not in itself a breach) or a reportable level (reaching it triggers reporting); the consequence follows the kind and the rule, never the amount alone. It applies to the holder of the positions; monitoring it for clients is a firm duty recorded in the internal layer. Distinct from a Risk Limit (for example a Clearing Limit or a pre-trade position cap), which a firm sets for its own risk control, even when it is set to keep a holder within a Position Limit.
+**Definition.** Maximum position, or a position level that triggers scrutiny (accountability level) or reporting (reportable level), in a commodity derivative or other listed contract, set by a regulator or by a trading venue under its rules for the positions held or controlled by one person or group, aggregated across accounts and firms as the rule states, for a stated period and net or by side, with the exemptions the rule allows (for example bona fide hedging). Each level states its kind: a limit (exceeding it is a breach), an accountability level (exceeding it lets the venue ask for information or require action, but is not in itself a breach) or a reportable level (reaching it triggers reporting); the consequence follows the kind and the rule, never the amount alone. It applies to the holder of the positions. Distinct from a Risk Limit (for example a Clearing Limit or a pre-trade position cap), which a firm sets for its own risk control, even when it is set to keep a holder within a Position Limit.
 
 **Example.** Fund F approaches the spot-month limit on a commodity future at Exchange X and must reduce its position before expiry.
 
@@ -558,6 +560,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Values (draft list):** level kind: limit; accountability level; reportable level · period: spot month; single month; all months combined
 
 **Words people use:** “accountability level, reportable level” (US exchanges and regulators); “limit” (Any); “position limit breach, position limit excess” (regulator or venue limits)
+
+**Note.** Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition.
 
 **Before using it, know:** Regime or venue, contract, limit kind (limit, accountability or reportable level), period, aggregation basis, exemptions.
 
