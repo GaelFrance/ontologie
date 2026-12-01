@@ -292,7 +292,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Open questions on its meaning:** “Dates of a rule change” (open, answer proposed) — see the [review sheet](review.md).
 
-<sub>Event · added in review round 1 · Approved (interim) · reference LD-C0064 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
+<sub>Process · added in review round 1 · Approved (interim) · reference LD-C0064 · accountable owner: the Regulatory Affairs (may confirm or reopen)</sub>
 
 ### Consultation
 

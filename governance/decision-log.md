@@ -214,3 +214,11 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-01 ("for now
 | 32. Calls in decision 31 | OTC execution on MTFs, OTFs and swap execution facilities stays outside the scope (decision 21); prime-brokerage give-up is not added. | No change. | — |
 
 This decision does not answer the open questions for the owner or the ambiguity register: their proposed answers stay proposals.
+
+## Ontology Lead decision — 2026-12-01 (type of Rule Change)
+
+Evidence: Ontology Lead instruction in the project conversation, 2026-12-01 ("check with all expert what it should be event or process. accordingly keep it as an event or change it to process"), after approving all level-2 definitions proposed to the sponsor. The eleven domain expert skills were asked: eight voted Process, including regulation and rule changes, the concept's primary domain (clearing give-up and acceptance, clearing services and accounts, fees revenue and contribution, instruments venues and calendars, margin and collateral, parties and roles, regulation and rule changes, service offering and market access); two voted Event (post-trade operations, risk); execution had no preference.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 33. Type of Rule Change | Rule Change is a Process, as the level-2 review proposed (M11): it is followed from proposal to application with a lifecycle status and several dated roles, and Consultation, Rule Change Approval and Change Impact Assessment are steps in it. The single dated moments (adoption, approval, entry into force, application) stay date roles or the Rule Change Approval event. The objection that the steps would be counted twice does not hold: they are parts of the process, not a second copy of it. | Type column changed from Event to Process; definition, relationships and values unchanged. The concept stays Approved (interim) under decision 32, since the Ontology Lead decided the change. | LD-C0064 |
