@@ -1510,7 +1510,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 
 ## Knowledge layers
 
-Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). A concept whose meaning an agent needs to reason is never layer 3 only because its values (tables, dates, rates) are looked up; layer 3 is for concepts that are themselves reference data (decision 39). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1563,7 +1563,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0262 Client Funds Requirement | 2 | Only for client money and segregation questions. |
 | LD-C0263 Portability Assessment | 2 | Only for porting and segregation questions. |
 | LD-C0264 Attributed Capital Cost | 2 | Only for profitability after capital questions. |
-| LD-C0265 Cashflow Schedule | 3 | Looked up for OTC payment questions. |
+| LD-C0265 Cashflow Schedule | 2 | For OTC payment questions; the schedules themselves are looked up. |
 | LD-C0266 Service Incident | 2 | Only for outage and mass-exception questions. |
 | LD-C0267 Risk Appetite Statement | 3 | Looked up when a limit's origin is asked. |
 | LD-C0270 Prudential Capital Requirement | 2 | Only for capital questions. |
@@ -1612,7 +1612,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0098 Key-Date Rule | 3 | Looked up for a contract's dates. |
 | LD-C0099 Contract Adjustment | 2 | Only for corporate actions on contracts. |
 | LD-C0100 Clearing Contract | 1 | Positions are held in the CCP's contract. |
-| LD-C0101 Clearing Eligibility Schedule | 3 | Looked up to check what a CCP clears. |
+| LD-C0101 Clearing Eligibility Schedule | 2 | When CCP eligibility is asked; the product lists themselves are looked up. |
 | LD-C0102 Trading Session | 3 | Looked up for session-specific rules. |
 | LD-C0103 Settlement Price | 1 | Values every listed position each day. |
 | LD-C0104 Processing Window | 3 | Looked up for processing times. |
@@ -1620,10 +1620,10 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0059 Market Access Arrangement | 1 | How a party (the firm or a client) reaches a venue or a CCP. |
 | LD-C0105 Service Component | 2 | Only when an offering is split into parts. |
 | LD-C0106 Offering Coverage Line | 1 | Answers whether an offering covers a venue, CCP or product (LD-A0029). |
-| LD-C0107 Offering Eligibility Criterion | 3 | Looked up when eligibility for an offering is asked. |
+| LD-C0107 Offering Eligibility Criterion | 1 | A prerequisite of every onboarding answer; the criteria themselves are looked up. |
 | LD-C0108 Access Agreement | 2 | Only when the access document is asked. |
 | LD-C0109 Access Onboarding | 2 | Only for access onboarding questions. |
-| LD-C0110 Access Requirement | 3 | Looked up per venue, CCP or regime. |
+| LD-C0110 Access Requirement | 1 | A prerequisite of every access answer; the requirements themselves are looked up per venue, CCP or regime. |
 | LD-C0111 Connectivity Route | 3 | Technical detail; looked up. |
 | LD-C0112 Direct Electronic Access Arrangement | 2 | Only for direct electronic access. |
 | LD-C0113 Third-Party Execution Arrangement | 2 | Only for third-party execution. |
@@ -1643,9 +1643,9 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0135 Receiving Clearing Member | 1 | One side of every give-up. |
 | LD-C0136 Take-up | 1 | The receiver's acceptance of a give-up. |
 | LD-C0137 Submission Acceptance | 1 | The clearing member's acceptance of a submitted OTC trade. |
-| LD-C0138 Clearing Limit | 2 | Only when acceptance depends on a limit. |
+| LD-C0138 Clearing Limit | 1 | A prerequisite of every acceptance: take-up can be automatic within it. |
 | LD-C0139 Give-up Registration | 1 | The CCP record that completes a give-up. |
-| LD-C0140 Take-up Deadline | 3 | Looked up per CCP or venue. |
+| LD-C0140 Take-up Deadline | 1 | A prerequisite of every give-up status: a line not taken up by it lapses; the deadline values are looked up. |
 | LD-C0141 Clearing Submission | 1 | How an OTC trade reaches clearing. |
 | LD-C0142 Execution Agreement for Cleared Trades | 2 | Only for the execution terms of cleared OTC trades. |
 | LD-C0051 Clearing Service | 1 | Every account, position and margin belongs to one clearing service. |
@@ -1681,7 +1681,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0046 Margin Call | 1 | The demand that moves collateral. |
 | LD-C0047 Collateral | 1 | What is held against requirements. |
 | LD-C0048 Collateral Asset | 1 | Cash or securities given as collateral. |
-| LD-C0072 Collateral Eligibility Schedule | 3 | Looked up per CCP or agreement. |
+| LD-C0072 Collateral Eligibility Schedule | 2 | When eligible collateral is asked; the schedules themselves are looked up. |
 | LD-C0071 Collateral Arrangement | 2 | Only when collateral terms are asked. |
 | LD-C0049 Collateral Movement | 1 | Every transfer of collateral. |
 | LD-C0027 Portfolio | 2 | Only when positions are grouped other than by account. |
@@ -1690,9 +1690,9 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0162 Margin Requirement Component | 2 | Only when a requirement is split. |
 | LD-C0163 Client Margin Uplift | 2 | Only for margin charged above the CCP. |
 | LD-C0164 Margin Portfolio | 2 | Only when the margined set differs from the account. |
-| LD-C0165 Margin Call Terms | 3 | Looked up per agreement or CCP. |
+| LD-C0165 Margin Call Terms | 1 | A margin call cannot be read without its terms; the terms themselves are looked up. |
 | LD-C0166 Margin Excess or Shortfall | 1 | Says whether a call is due. |
-| LD-C0167 Collateral Haircut | 3 | Looked up per eligibility schedule. |
+| LD-C0167 Collateral Haircut | 2 | When collateral value or cover is asked; haircut tables are looked up. |
 | LD-C0168 Concentration Limit | 3 | Looked up per eligibility schedule. |
 | LD-C0169 Collateral Instruction | 2 | Only for collateral instructions. |
 | LD-C0170 Price Alignment Amount | 2 | Only for OTC variation margin. |
@@ -1708,7 +1708,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0032 Fee Schedule | 1 | Where fee rates are set. |
 | LD-C0033 Client Execution Fee | 1 | Main client fee for execution. |
 | LD-C0034 Client Clearing Fee | 1 | Main client fee for clearing. |
-| LD-C0035 Executing Broker Brokerage Charge | 2 | When brokerage for execution is received or paid. |
+| LD-C0035 Executing Broker Brokerage Charge | 1 | Brokerage received or paid is part of every execution or give-up revenue answer. |
 | LD-C0036 Exchange Fee Charge | 1 | Main cost passed through or absorbed. |
 | LD-C0037 CCP Fee Charge | 1 | Main cost passed through or absorbed. |
 | LD-C0038 Commission | 3 | Ambiguous word; never resolved alone: list the fee candidates and ask. |
@@ -1722,7 +1722,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0177 Fee Rate | 3 | Looked up in a fee schedule. |
 | LD-C0178 Fee Incentive Programme | 2 | Only for incentive programmes. |
 | LD-C0179 Pass-through Charge | 2 | Only for passed-through charges. |
-| LD-C0180 Bundled Execution and Clearing Fee | 2 | Only for bundled pricing. |
+| LD-C0180 Bundled Execution and Clearing Fee | 1 | Execute-and-clear revenue depends on how a bundled fee is split. |
 | LD-C0181 Regulatory Transaction Fee | 2 | Only for regulatory fees. |
 | LD-C0182 Fee Rebate | 2 | Only for rebates. |
 | LD-C0183 Fee Adjustment | 2 | Only for changes after accrual. |
@@ -1731,7 +1731,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0186 Activity Volume | 1 | Volumes behind fees and revenue. |
 | LD-C0187 Collateral Revenue | 1 | Revenue by service: collateral. |
 | LD-C0188 Management Reporting Basis | 1 | Every revenue or contribution answer must name the basis (LD-A0014). |
-| LD-C0189 Cost Perimeter | 3 | Looked up for what a cost covers. |
+| LD-C0189 Cost Perimeter | 1 | Every contribution answer names the perimeter it deducts. |
 | LD-C0067 Regulatory Regime | 1 | Every regulatory question names a regime. |
 | LD-C0063 Rule Provision | 1 | The citable unit of any rule. |
 | LD-C0064 Rule Change | 1 | Core of every rule change question. |
@@ -1767,7 +1767,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0211 Netted Settlement Obligation | 2 | Only for netted settlement. |
 | LD-C0212 Payment Instruction | 2 | Only for payment instructions. |
 | LD-C0213 Settlement Account | 2 | Only for settlement accounts. |
-| LD-C0214 Settlement Deadline | 3 | Looked up per obligation. |
+| LD-C0214 Settlement Deadline | 2 | When a payment or delivery deadline matters; the times themselves are looked up. |
 | LD-C0215 Firm Cut-off | 3 | Looked up per process. |
 | LD-C0216 Expiry | 2 | Only for expiry questions. |
 | LD-C0217 Exercise | 2 | Only for option exercise. |

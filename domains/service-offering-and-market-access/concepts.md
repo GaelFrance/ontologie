@@ -302,7 +302,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *is tested against* [Client](../parties-and-roles/concepts.md#client)
 - *may require a stated value of* [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0107 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0107 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
 
 ### Access Agreement
 
@@ -381,4 +381,4 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 - *may require* [Default Fund Contribution](../margin-and-collateral/concepts.md#default-fund-contribution)
 - [Direct Electronic Access Arrangement](#direct-electronic-access-arrangement) *is subject to controls set as* Access Requirement
 
-<sub>Reference Concept · layer 3 (reference) · added in review round 2 · Approved (interim) · reference LD-C0110 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
+<sub>Reference Concept · layer 1 (domain core) · added in review round 2 · Approved (interim) · reference LD-C0110 · accountable owner: the Product development lead (sponsor or delegate) (may confirm or reopen)</sub>
