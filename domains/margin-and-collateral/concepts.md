@@ -36,7 +36,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The current numbers a margin model runs on, updated more often than the model itself.*
 
-**Definition.** Versioned set of values that a margin methodology applies at a given time, published by the margin taker for a clearing service, clearing contract or product family: margin rates per clearing contract, scenarios, risk parameter files, offsets and add-on parameters. A routine scheduled publication under an unchanged method creates a new version, not a Rule Change; a new parameter set announced by notice or circular, or one that needs supervisory validation, is a Rule Change.
+**Definition.** Versioned set of values that a margin methodology applies at a given time, published by the margin taker for a clearing service, clearing contract or product family: margin rates per clearing contract, scenarios, risk parameter files, offsets and add-on parameters. A routine recalibration under an unchanged method creates a new version, not a Rule Change, whatever channel publishes it (scheduled file, notice, circular or advisory); a change to which parameters exist or to how their values are set (a new parameter or add-on, a new calibration rule), or one that needs supervisory validation, is a Rule Change. The classification follows what changes, not how it is announced, and one item can change both the methodology and the values.
 
 **Example.** CCP Z publishes new margin rates for its equity index futures, effective next business day, without changing its model.
 
