@@ -786,7 +786,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** settlement price; CCP net present value; other stated valuation
 
-**Words people use:** “unrealised P&L” (Any): ambiguous, Open Trade Equity or Position Valuation; ask whether futures on a statement or a valuation; “mark-to-market, MTM” (Any): ambiguous, Position Valuation (the value) or Variation Margin Requirement (the margin it drives); “NPV” (cleared OTC)
+**Words people use:** “contract value” (Listed positions and statements): contextual, Position Valuation (valuation basis contract value): never by itself a profit, loss, asset or margin amount; “unrealised P&L” (Any): ambiguous, Open Trade Equity or Position Valuation; ask whether futures on a statement or a valuation; “mark-to-market, MTM” (Any): ambiguous, Position Valuation (the value) or Variation Margin Requirement (the margin it drives); “NPV” (cleared OTC)
 
 **Before using it, know:** Account, as-of time, currency, valuation basis (contract value or market value), valuation party, price source and method.
 

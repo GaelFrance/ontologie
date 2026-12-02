@@ -469,7 +469,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** firm books (by function: front office, middle office, clearing back office); CCP report; venue report; executing broker statement; clearing broker statement; settlement bank or payment system statement; client record or instruction
 
-**Words people use:** “book of record” (when a rule makes the record authoritative); “statement” (broker, bank or CCP); “report” (CCP or venue)
+**Words people use:** “registration message, CCP registration record” (Give-up): contextual, Give-up Registration as stated by a CCP Source Record; “book of record” (when a rule makes the record authoritative); “statement” (broker, bank or CCP); “report” (CCP or venue)
 
 **Before using it, know:** The source, its record time and version, and whether a rule makes it authoritative for the question asked.
 

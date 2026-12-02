@@ -333,3 +333,16 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-02 (option "
 | 42. Second pass | Approved by the Ontology Lead on 2026-12-02 (answers "yes they should" on the fixes found by the re-test, and "fold them" on four consistency warnings from a separate synthetic test). Aliases: brokerage also points to brokerage paid (LD-A0003); can we clear; swap and prime broker give-up; exchange fee resolves to LD-C0036 before the ambiguous word exchange; give-up still pending. Load with rows added for Exercise, Position Limit, Third-party Executing Member and Give-up Registration, and extended for Give-up Agreement, Market Access Arrangement and Trading Session. Resolution flags read "blocked" and name each candidate; LD-A0031 names its concepts. Wording: the Initial Margin Requirement summary says margin required, not held; the Give-up Registration summary and layer note say a give-up is complete only when its full quantity is registered; the parties skill and the Client Regulatory Category summary keep the fund exception of LD-C0089; the service offering skill answers "covered" with an Offering Coverage Line and uses the access status values of the Values section. | Concept annotations (Aliases, Resolution flags, Plain-language summaries, Knowledge layers, Load with), ambiguity register, parties and service offering skills | LD-C0019, LD-C0038, LD-C0036, LD-C0044, LD-C0055, LD-C0059, LD-C0088, LD-C0102, LD-C0106, LD-C0130, LD-C0139, LD-C0217, LD-C0229, LD-A0003, LD-A0031 |
 
 No definition changed meaning and no concept was added. The changed annotations are approved by this decision with the wording applied and stay Approved (interim).
+
+## Ontology Lead decision — 2026-12-02 (robustness run)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-02 ("yes apply"), on the eight fixes found by the robustness run (18 regression questions, each original, reworded and with one fact changed; 54 synthetic answers graded).
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 43. Aliases | Add `required to clear, must clear, subject to clearing, mandatory clearing` (LD-C0191), `contract value` (LD-C0230), `registration message, CCP registration record` (LD-C0139); extend the `can clear` row with `execute and clear, trade and clear`. | Aliases | LD-C0191, LD-C0230, LD-C0139, LD-A0029 |
+| 43. Load with | Clearing Obligation also loads Regulated Product Class; Give-up Registration also loads Give-up Line; new rows Counterparty Regulatory Status → Regulatory Classification and CCP-facing Trade → CCP Interposition. | Load with | LD-C0191, LD-C0192, LD-C0139, LD-C0131, LD-C0089, LD-C0068, LD-C0143, LD-C0054 |
+| 43. Usage and skills | Usage note on Regulatory Obligation: with supplied facts the agent gives a conditional conclusion; the internal-layer rule covers where a firm's conclusion about a real party is kept. Skill pitfalls: regulation (do not refuse on complete facts), give-up ("first registered to the giving member" settles the kind), fees (a broker's report is a source record, not a CCP Report). | Usage notes; regulation, give-up and fees skills | LD-C0190, LD-C0133, LD-C0205, LD-C0206 |
+
+No definition changed meaning and no concept was added.
+

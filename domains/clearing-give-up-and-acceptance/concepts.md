@@ -190,7 +190,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Step in:** [Give-up / Take-up Process](#give-up--take-up-process)
 
-**Words people use:** “transfer” (Any): ambiguous, Give-up Registration, Position Transfer, Porting or Collateral Movement; ask (the ambiguity “Give-up, transfer, porting”); “claim processed” (contextual)
+**Words people use:** “registration message, CCP registration record” (Give-up): contextual, Give-up Registration as stated by a CCP Source Record; “transfer” (Any): ambiguous, Give-up Registration, Position Transfer, Porting or Collateral Movement; ask (the ambiguity “Give-up, transfer, porting”); “claim processed” (contextual)
 
 **Before using it, know:** Clearing service; clearing date; CCP record as the authoritative source.
 

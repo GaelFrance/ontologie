@@ -242,7 +242,10 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | ancillary service | contextual | Any | LD-C0105 |
 | service feature | contextual | product usage | LD-C0105 |
 | coverage, cover, covered | ambiguous | Service offering | LD-C0106 (offering), LD-C0255 (membership) or LD-C0059 (access route) (LD-A0029); ask |
-| can clear, can we clear, clearable | ambiguous | Any | LD-C0101 (CCP eligibility), LD-C0191 (an obligation to clear) or LD-C0052 (the firm's offering) (LD-A0029); ask |
+| can clear, can we clear, clearable, execute and clear, trade and clear | ambiguous | Any | LD-C0101 (CCP eligibility), LD-C0191 (an obligation to clear) or LD-C0052 (the firm's offering) (LD-A0029); ask |
+| required to clear, must clear, subject to clearing, mandatory clearing | contextual | Regulation | LD-C0191 |
+| contract value | contextual | Listed positions and statements | LD-C0230 (valuation basis contract value): never by itself a profit, loss, asset or margin amount |
+| registration message, CCP registration record | contextual | Give-up | LD-C0139 as stated by a CCP source record (LD-C0205) |
 | market coverage | contextual | Any | LD-C0106 |
 | client eligibility | contextual | Any | LD-C0107 |
 | onboarding criteria | contextual | Any | LD-C0107 |
@@ -795,6 +798,7 @@ Notes clarify use; they do not change the meanings in the catalogue. Review numb
 
 | Concept | Note |
 |---|---|
+| LD-C0190 Regulatory Obligation | "Recorded only in the internal layer" governs where a firm's conclusion about a real named party is kept. When the question supplies the facts (regime, classifications, product, dates, exemptions), the agent states the conditional conclusion those facts lead to, and names the facts it depends on. [agent validation, decision 43] |
 | LD-C0002 Legal Entity | Identified by LEI (ISO 17442); certain international branches can also hold an LEI (to verify). An LEI never identifies an account, desk or commercial group, and public parent data describe accounting consolidation, not a commercial group. Holder of entity-level regulatory classifications. [06, 07] |
 | LD-C0003 Party Role | Read as the role assignment (party-in-role); there is no separate role-assignment concept. Regulatory relationship statuses attach here. Alignment to verify: FIBO party-in-role pattern, CDM party role. [08, 06] |
 | LD-C0004 Client | Linked to a Service Offering or Clearing Service through LD-R0081. Client segment is the provider's commercial classification of a client, not a party type; its values are a question for the firm. [05, 06] |
@@ -1806,7 +1810,7 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0064 Rule Change | LD-C0197 Change Notice, LD-C0193 Phase-in Step, LD-C0199 Rule Change Approval | How a change is announced, applied in steps and approved. |
 | LD-C0067 Regulatory Regime | LD-C0196 Equivalence Decision | How one regime recognises another. |
 | LD-C0190 Regulatory Obligation | LD-C0201 Regulatory Interpretation | A reading marked interpretation required. |
-| LD-C0191 Clearing Obligation | LD-C0089 Counterparty Regulatory Status | The obligation depends on both counterparties' status. |
+| LD-C0191 Clearing Obligation | LD-C0089 Counterparty Regulatory Status, LD-C0192 Regulated Product Class | The obligation depends on both counterparties' status and on the product class. |
 | LD-C0011 Segregation Model | LD-C0150 Segregation Election, LD-C0262 Client Funds Requirement | The client's choice, and the US and UK client funds rules that sit beside segregation at the CCP. |
 | LD-C0146 Client Omnibus Account, LD-C0147 Individually Segregated Client Account | LD-C0263 Portability Assessment, LD-C0067 Regulatory Regime | Protection and portability depend on the regime. |
 | LD-C0056 Client Clearing Agreement | LD-C0144 Client Back-to-Back Trade | The trade the agreement creates under the principal-to-principal model. |
@@ -1824,7 +1828,9 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0217 Exercise | LD-C0218 Exercise Instruction, LD-C0219 Assignment, LD-C0220 Final Settlement | Who instructs, who is assigned, and how the exercise settles. |
 | LD-C0229 Position Limit | LD-C0275 Position Limit Exceedance | What happens when the limit is breached. |
 | LD-C0130 Third-party Executing Member | LD-C0113 Third-Party Execution Arrangement | The arrangement under which it executes for a non-member. |
-| LD-C0139 Give-up Registration | LD-C0245 Unaccepted Give-up Exposure | What the giving member still carries for any quantity not yet registered. |
+| LD-C0139 Give-up Registration | LD-C0245 Unaccepted Give-up Exposure, LD-C0131 Give-up Line | What the giving member still carries for any quantity not yet registered, and the line whose values distinguish a missing record from a stated status. |
+| LD-C0089 Counterparty Regulatory Status | LD-C0068 Regulatory Classification | The general kind it is one case of. |
+| LD-C0143 CCP-facing Trade | LD-C0054 CCP Interposition | The event that creates it, where the legal model has one. |
 
 ## Approval status
 

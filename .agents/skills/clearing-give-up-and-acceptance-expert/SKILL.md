@@ -105,6 +105,7 @@ State facts per clearing service and date, cite the public rulebook and version,
 - Inferring one CCP's deadline, mechanism or partial-acceptance rule from another's.
 - Merging give-up after the deadline with position transfer; resolution paths are CCP-specific and often charged.
 - Writing firm practice ("we always auto-claim", "our deadline is…") into a definition. It belongs in the company questions and the internal layer.
+- Asking which kind of give-up it is when the facts already say: quantity "first registered to the giving member" is a Give-up after First Registration (LD-C0133).
 
 ## 8. Review checklist for a definition in this domain
 
