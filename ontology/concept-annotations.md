@@ -132,10 +132,10 @@ Not asserted: a common "Service" parent for LD-C0051 and LD-C0052 (see LD-A0020)
 
 | Concept | Flag | Behaviour expected from agents |
 |---|---|---|
-| LD-C0019 Transaction | blocked-pending-decision | Never resolve "transaction" to this ID alone; return candidates LD-C0017, LD-C0018, LD-C0025, LD-C0029 and a Regulatory Report (LD-C0260), and ask. |
-| LD-C0038 Commission | blocked-pending-decision | Never resolve "commission" to this ID alone; return candidates LD-C0033, LD-C0034 and LD-C0180, and ask. |
+| LD-C0019 Transaction | blocked | Never resolve "transaction" to this ID alone; return candidates LD-C0017 Execution, LD-C0018 Trade, LD-C0025 Lifecycle Event, LD-C0029 Cash Movement and LD-C0260 Regulatory Report, and ask. |
+| LD-C0038 Commission | blocked | Never resolve "commission" to this ID alone; return candidates LD-C0033 Client Execution Fee, LD-C0034 Client Clearing Fee and LD-C0180 Bundled Execution and Clearing Fee, and ask. |
 
-Transaction (LD-C0019) is deprecated (decision 29). Commission (LD-C0038) is approved as a commercial label (decision 36), which ends the 2026-09-20 deferral; the flag stays because the word still covers several charges (LD-A0004). The flag does not define either concept.
+Transaction (LD-C0019) is deprecated (decision 29). Commission (LD-C0038) is approved as a commercial label (decision 36), which ends the 2026-09-20 deferral; the flag stays because the word still covers several charges (LD-A0004). The flag value is "blocked" (it read "blocked-pending-decision" until decision 42). The flag does not define either concept.
 
 ## Aliases
 
@@ -147,8 +147,8 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | registration | contextual | CCP side of clearing | LD-C0023 |
 | take-up, claim | contextual | Listed give-up, receiving member | LD-C0136 |
 | give-in | contextual | Listed give-up, receiving side's view | LD-C0022 |
-| OTC give-up, FX give-up | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
-| pending give-up, unaccepted give-up | contextual | Giving clearing member before registration to the receiving member | LD-C0245 for the exposure; the line itself is a LD-C0131 with status pending |
+| OTC give-up, FX give-up, swap give-up, prime broker give-up | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
+| pending give-up, unaccepted give-up, give-up still pending, pending give-ups | contextual | Giving clearing member before registration to the receiving member | LD-C0245 for the exposure; the line itself is a LD-C0131 with status pending |
 | successful give-up, successfully given up, failed give-up | ambiguous | Listed give-up | Statuses of LD-C0131 against completion as decided in LD-A0010; ask which status is meant |
 | give-up acceptance deadline, acceptance deadline | contextual | Listed give-up | LD-C0140 |
 | cleared | derived status | Any clearing service | State resulting from LD-C0054 |
@@ -174,7 +174,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | venue operator, exchange operator | contextual | Any | LD-C0091 |
 | client margin segregation, customer segregation, customer funds | ambiguous | Any | LD-C0011 (segregation at the CCP) or LD-C0262 (client funds rules in the firm's books); ask the regime |
 | execution fee | ambiguous | Any | LD-C0033, LD-C0035, LD-C0036, LD-C0180, LD-C0181 (LD-A0001) |
-| brokerage | ambiguous | UK/EU usage | LD-C0035 or client remuneration (LD-A0004) |
+| brokerage | ambiguous | UK/EU usage | LD-C0035 Executing Broker Brokerage Charge (brokerage paid, LD-A0003) or client remuneration (LD-A0004); ask who pays whom |
 | margin held, margin posted | ambiguous | Any | LD-C0047, or LD-C0225 on a US statement; never LD-C0043 (LD-A0027) |
 | collateral balance | contextual | Any | Aggregation of LD-C0047, not a separate concept |
 | omnibus | ambiguous | Any | See LD-A0028 |
@@ -242,7 +242,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | ancillary service | contextual | Any | LD-C0105 |
 | service feature | contextual | product usage | LD-C0105 |
 | coverage, cover, covered | ambiguous | Service offering | LD-C0106 (offering), LD-C0255 (membership) or LD-C0059 (access route) (LD-A0029); ask |
-| can clear, clearable | ambiguous | Any | LD-C0101 (CCP eligibility), LD-C0191 (an obligation to clear) or LD-C0052 (the firm's offering) (LD-A0029); ask |
+| can clear, can we clear, clearable | ambiguous | Any | LD-C0101 (CCP eligibility), LD-C0191 (an obligation to clear) or LD-C0052 (the firm's offering) (LD-A0029); ask |
 | market coverage | contextual | Any | LD-C0106 |
 | client eligibility | contextual | Any | LD-C0107 |
 | onboarding criteria | contextual | Any | LD-C0107 |
@@ -399,6 +399,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | LP programme | contextual | venue usage | LD-C0178 |
 | market-making scheme | contextual | MiFID II usage, to verify | LD-C0178 |
 | recharge | contextual | any | LD-C0179 |
+| exchange fee, exchange fees | exact | Any (matched before the ambiguous word "exchange") | LD-C0036 |
 | exchange and clearing fees | contextual | client statement usage, contextual | LD-C0179 |
 | give-up payment | contextual | contextual, executing brokerage paid on the client's behalf | LD-C0179 |
 | all-in commission | ambiguous | Fees | LD-C0180, or LD-C0033 quoted in an all-in form; ask (LD-A0004) |
@@ -1126,7 +1127,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0041 Execution Revenue | What the business earns from executing orders, per client and per handling channel. | Execution revenue from Client A's care orders and from its direct market access orders, shown separately. | Clearing Revenue: earned from clearing the trades, possibly for a different client relationship. |
 | LD-C0042 Clearing Revenue | What the business earns from clearing trades, per client and per clearing service. | Clearing revenue from Client A at CCP Z's listed derivatives service, excluding interest on its cash collateral. | Collateral Revenue: income from client collateral, a separate stream with its own owner. |
 | LD-C0043 Margin Requirement | How much margin one party must provide to another, for an account, at a given time. | At end of day CCP Z requires Clearing Broker Y to hold an amount of initial margin on its client omnibus account. | Collateral: the requirement is what is owed; collateral is what is actually held. |
-| LD-C0044 Initial Margin Requirement | Margin held to cover the loss of closing out a defaulter's positions over a few days. | Client A's futures portfolio at Clearing Broker Y needs initial margin for a two-day close-out under CCP Z's model. | US maintenance margin: a call-trigger level of the same requirement, not a separate one. |
+| LD-C0044 Initial Margin Requirement | Margin required to cover the loss of closing out a defaulter's positions over a few days, under the applicable methodology; not the collateral or equity held against it. | Client A's futures portfolio at Clearing Broker Y needs initial margin for a two-day close-out under CCP Z's model. | US maintenance margin: a call-trigger level of the same requirement, not a separate one. |
 | LD-C0045 Variation Margin Requirement | Margin that reflects the change in value of positions at current prices, settled daily or held as collateral. | Client A's long futures lost value today, so Client A owes variation margin, which Clearing Broker Y pays on to CCP Z. | Price Alignment Amount: a small interest adjustment paid alongside variation margin, never part of it. |
 | LD-C0046 Margin Call | A demand to provide more cover, or to pay a margin-related cash settlement such as variation margin, by a deadline. | CCP Z calls Clearing Broker Y for cash by the morning deadline after the overnight run. | Margin Requirement: the requirement is the amount owed in principle; the call demands additional recognised cover or a margin-related cash settlement, and permitted offsets and call terms determine the amount due. |
 | LD-C0047 Collateral | Cash or securities actually held by one party from another to cover margin or a default fund contribution. | Clearing Broker Y holds government bonds from Client A under a security interest, valued after haircut. | Collateral Asset: an asset that could be used is not collateral until it is delivered. |
@@ -1170,7 +1171,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0085 Intra-group Client | A client that belongs to the same ownership group as the provider. | Broker B's asset management subsidiary clears through Broker B's clearing entity and is flagged as an intra-group client. | Commercial Group: the provider's own grouping. And eligibility for a regulatory intragroup exemption, which is a Regulatory Relief with its own group test and conditions. |
 | LD-C0086 Non-Clearing Member | A venue member that trades on the exchange but has another firm clear its trades. | Firm N is a member of Venue V and clears all its trades at CCP Z through General Clearing Member Y. | A party that reaches a venue through a Third-party Executing Member under a Third-Party Execution Arrangement is not a venue member; a non-clearing member is a venue member whose trades are cleared by a general clearing member. |
 | LD-C0087 Sponsored Clearing Participant | A client that becomes a direct participant at a CCP with a clearing member as its sponsor. | Pension Fund P is admitted to CCP Z's sponsored model, with Clearing Member Y as sponsor. | Sponsored access (execution): that is a way to send orders to a venue; this is a status at a CCP. |
-| LD-C0088 Client Regulatory Category | How a provider has categorised a client under conduct rules, for example professional client or eligible counterparty. | Client A is categorised as a professional client by Broker B's European entity and as an eligible counterparty for a different service. | Counterparty Regulatory Status: that belongs to the legal entity and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection. |
+| LD-C0088 Client Regulatory Category | How a provider has categorised a client under conduct rules, for example professional client or eligible counterparty. | Client A is categorised as a professional client by Broker B's European entity and as an eligible counterparty for a different service. | Counterparty Regulatory Status: that belongs to the legal entity (or to the fund where the regime treats the fund as the counterparty) and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection. |
 | LD-C0089 Counterparty Regulatory Status | The regulatory status a counterparty (a company, or a fund where the regime treats it as the counterparty) has in its own right, which decides rules such as whether it must clear. | Client A Ltd declares itself a non-financial counterparty above the clearing threshold for interest rate derivatives. | Regulatory Authorisation: licences and registrations (for example swap dealer, futures commission merchant) are authorisations, not counterparty statuses. |
 | LD-C0090 Client Account | The account a broker keeps in its own books for one client. | Clearing Broker Y keeps client account 'F2-futures' for Sub-fund F2, mapped to its omnibus client account at CCP Z. | CCP Account: the CCP keeps that one in the clearing member's name; several client accounts often map to one CCP account. |
 | LD-C0091 Market Operator | The company that runs a trading venue. | Operator O runs Venue V and its negotiated-trade segment; Operator O belongs to Exchange Group E. | Trading Venue: the venue is the trading system; the operator is the company that runs it. 'The exchange' can mean either, or the group. |
@@ -1220,7 +1221,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0136 Take-up | The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no). | Clearing Broker Y claims 60 of the 100 lots on Client A's give-up line and rejects 40 because the account is not set up. | Lapse: a line nobody takes up by the deadline lapses; a lapse is not a rejection and is counted apart. |
 | LD-C0137 Submission Acceptance | The OTC clearing broker's yes or no to clearing a swap that has been sent for clearing. | Client A's swap with Dealer D is sent to CCP Z; Clearing Broker Y's limit check passes and Y consents automatically. | Take-up: take-up answers a listed give-up line; submission acceptance answers an OTC clearing submission. |
 | LD-C0138 Clearing Limit | The pre-agreed ceiling up to which a clearing broker accepts a client's trades without a manual check. | Clearing Broker Y lets Executing Broker X give up Client A's trades in one futures contract up to a set number of lots per day. | Margin Requirement: the amount of margin owed on positions already held; a clearing limit caps what is accepted for clearing. |
-| LD-C0139 Give-up Registration | The moment the CCP actually books the given-up quantity into the receiving member's account; this is what makes a give-up complete. | After Clearing Broker Y's claim, CCP Z moves the 60 lots from Clearing Member M's account to Y's client account. | Clearing Acceptance: clearing acceptance is the first registration of the trade into the service; give-up registration re-books an already registered (or designated) quantity to another member. |
+| LD-C0139 Give-up Registration | The moment the CCP actually books given-up quantity into the receiving member's account; the give-up is complete only when its full quantity is registered. | After Clearing Broker Y's claim, CCP Z moves the 60 lots from Clearing Member M's account to Y's client account. | Clearing Acceptance: clearing acceptance is the first registration of the trade into the service; give-up registration re-books an already registered (or designated) quantity to another member. |
 | LD-C0140 Take-up Deadline | The CCP's latest time on a clearing date for sending and accepting a give-up, and what happens if it is missed. | Under CCP Z's rules a give-up not claimed by the evening deadline of the clearing date lapses and stays with the giving member. | Allocation instruction deadline: that is the time by which the client must give its split; the take-up deadline governs the clearing members. |
 | LD-C0141 Clearing Submission | The request sent to a CCP, usually for an OTC trade, asking it to clear the trade through named clearing brokers. | A swap between Client A and Dealer D is affirmed on a platform and submitted to CCP Z naming Clearing Broker Y for Client A. | Give-up / Take-up Process: a listed give-up hands an already registered trade to another member; a clearing submission asks for clearing in the first place. |
 | LD-C0142 Execution Agreement for Cleared Trades | The OTC agreement that says what happens to a swap meant for clearing if the clearing broker or CCP refuses it. | Client A and Dealer D sign it before trading swaps that will be cleared at CCP Z through Clearing Broker Y. | Give-up Agreement: used for listed futures and options, and it governs a hand-over between clearing members that does not exist in OTC clearing. |
@@ -1654,7 +1655,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0136 Take-up | 1 | The receiver's acceptance of a give-up. |
 | LD-C0137 Submission Acceptance | 1 | The clearing member's acceptance of a submitted OTC trade. |
 | LD-C0138 Clearing Limit | 1 | A prerequisite of every acceptance: take-up can be automatic within it. |
-| LD-C0139 Give-up Registration | 1 | The CCP record that completes a give-up. |
+| LD-C0139 Give-up Registration | 1 | The CCP record that completes a give-up once the full quantity is registered. |
 | LD-C0140 Take-up Deadline | 1 | A prerequisite of every give-up status: a line not taken up by it lapses; the deadline values are looked up. |
 | LD-C0141 Clearing Submission | 1 | How an OTC trade reaches clearing. |
 | LD-C0142 Execution Agreement for Cleared Trades | 2 | Only for the execution terms of cleared OTC trades. |
@@ -1798,8 +1799,8 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0134 Giving Clearing Member | LD-C0245 Unaccepted Give-up Exposure | What the giving member carries until give-up registration. |
 | LD-C0022 Give-up / Take-up Process | LD-C0132 Give-up Designated in Advance, LD-C0133 Give-up after First Registration | Which kind decides who holds the trade first. |
 | LD-C0140 Take-up Deadline | LD-C0064 Rule Change, LD-C0030 Operational Exception, LD-C0153 Position Transfer, LD-C0055 Give-up Agreement, LD-C0131 Give-up Line | How a deadline changes, what follows when it is missed, and what relies on it. |
-| LD-C0055 Give-up Agreement | LD-C0035 Executing Broker Brokerage Charge, LD-C0179 Pass-through Charge | Who bears and who pays the charges of a give-up. |
-| LD-C0059 Market Access Arrangement | LD-C0108 Access Agreement, LD-C0112 Direct Electronic Access Arrangement, LD-C0113 Third-Party Execution Arrangement, LD-C0114 Non-Clearing Member Arrangement, LD-C0115 Sponsored Clearing Arrangement, LD-C0116 Indirect Clearing Arrangement | The documents and the access models a question about access chooses between. |
+| LD-C0055 Give-up Agreement | LD-C0035 Executing Broker Brokerage Charge, LD-C0179 Pass-through Charge, LD-C0056 Client Clearing Agreement, LD-C0108 Access Agreement | Who bears and who pays the charges of a give-up, and the other agreements it is often confused with. |
+| LD-C0059 Market Access Arrangement | LD-C0108 Access Agreement, LD-C0112 Direct Electronic Access Arrangement, LD-C0113 Third-Party Execution Arrangement, LD-C0114 Non-Clearing Member Arrangement, LD-C0115 Sponsored Clearing Arrangement, LD-C0116 Indirect Clearing Arrangement, LD-C0086 Non-Clearing Member, LD-C0087 Sponsored Clearing Participant | The documents and the access models a question about access chooses between. |
 | LD-C0021 Average Price Group | LD-C0127 Average Price Residual | The leftover a rounded average price creates. |
 | LD-C0065 Cut-off | LD-C0215 Firm Cut-off, LD-C0104 Processing Window | Whose cut-off, and the window it closes. |
 | LD-C0064 Rule Change | LD-C0197 Change Notice, LD-C0193 Phase-in Step, LD-C0199 Rule Change Approval | How a change is announced, applied in steps and approved. |
@@ -1811,7 +1812,7 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0056 Client Clearing Agreement | LD-C0144 Client Back-to-Back Trade | The trade the agreement creates under the principal-to-principal model. |
 | LD-C0154 Clearing Member Default | LD-C0155 Porting, LD-C0156 Back-up Clearing Member | What happens to the clients of a defaulting member. |
 | LD-C0100 Clearing Contract | LD-C0101 Clearing Eligibility Schedule | Whether a CCP accepts the contract, and from when. |
-| LD-C0102 Trading Session | LD-C0104 Processing Window | The clearing window a session's activity feeds. |
+| LD-C0102 Trading Session | LD-C0104 Processing Window, LD-C0023 Clearing Acceptance, LD-C0161 Margin Run | The clearing window a session's activity feeds, when its trades are accepted, and the margin run that covers them. |
 | LD-C0043 Margin Requirement | LD-C0161 Margin Run | The run that produced the figure. |
 | LD-C0046 Margin Call | LD-C0214 Settlement Deadline | When the call must be met. |
 | LD-C0160 Margin Parameter Set | LD-C0163 Client Margin Uplift | How a CCP parameter change reaches clients. |
@@ -1820,6 +1821,10 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0052 Service Offering | LD-C0105 Service Component | The parts of a service the client buys. |
 | LD-C0079 Investment Manager | LD-C0078 Authorised Representative | The authority under which it instructs for each fund. |
 | LD-C0207 Reconciliation Break | LD-C0208 Position Reconciliation, LD-C0030 Operational Exception | The reconciliation that found the break, and the exception it may raise. |
+| LD-C0217 Exercise | LD-C0218 Exercise Instruction, LD-C0219 Assignment, LD-C0220 Final Settlement | Who instructs, who is assigned, and how the exercise settles. |
+| LD-C0229 Position Limit | LD-C0275 Position Limit Exceedance | What happens when the limit is breached. |
+| LD-C0130 Third-party Executing Member | LD-C0113 Third-Party Execution Arrangement | The arrangement under which it executes for a non-member. |
+| LD-C0139 Give-up Registration | LD-C0245 Unaccepted Give-up Exposure | What the giving member still carries for any quantity not yet registered. |
 
 ## Approval status
 

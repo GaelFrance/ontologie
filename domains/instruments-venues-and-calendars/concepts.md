@@ -499,7 +499,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 
-**Words people use:** “clearing eligibility list” (contextual); “can clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
+**Words people use:** “clearing eligibility list” (contextual); “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 
 **Before using it, know:** Clearing service, version and effective date; for OTC, the trade-term ranges.
 

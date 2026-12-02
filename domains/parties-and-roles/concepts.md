@@ -659,7 +659,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Client A is categorised as a professional client by Broker B's European entity and as an eligible counterparty for a different service.
 
-**Not to be confused with.** Counterparty Regulatory Status: that belongs to the legal entity and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection.
+**Not to be confused with.** Counterparty Regulatory Status: that belongs to the legal entity (or to the fund where the regime treats the fund as the counterparty) and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection.
 
 **Kind of:** [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 

@@ -118,7 +118,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Initial Margin Requirement
 
-*Margin held to cover the loss of closing out a defaulter's positions over a few days.*
+*Margin required to cover the loss of closing out a defaulter's positions over a few days, under the applicable methodology; not the collateral or equity held against it.*
 
 **Definition.** Margin requirement intended to cover the loss the margin taker could suffer in closing out or hedging the provider's positions after its default, over an assumed close-out period at a stated confidence level under the applicable margin methodology, including the add-ons that methodology applies. Where a CCP reports the current liquidation value of premium-style options inside its initial margin total, that amount is recorded as a separate component.
 

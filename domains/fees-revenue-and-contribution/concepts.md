@@ -93,7 +93,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “brokerage” (UK/EU usage): ambiguous, Executing Broker Brokerage Charge or client remuneration (the ambiguity “Commission”)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “brokerage” (UK/EU usage): ambiguous, Executing Broker Brokerage Charge Executing Broker Brokerage Charge (brokerage paid, the ambiguity “Brokerage paid”) or client remuneration (the ambiguity “Commission”); ask who pays whom
 
 **Note.** Viewpoint matters: received as executing broker, paid and recharged as clearing broker; debtor, payer and recharge explicit. Label unchanged. [01, 05]
 
@@ -119,7 +119,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “exchange fee, exchange fees” (Any (matched before the ambiguous word "exchange"))
 
 **Note.** Creditor is the venue operator; record the collector separately; service-nature facet mandatory. [05, 02]
 
@@ -412,7 +412,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Client Execution Fee: one possible meaning of commission among several.
 
-**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee, Client Clearing Fee and Bundled Execution and Clearing Fee, and ask.
+**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee Client Execution Fee, Client Clearing Fee Client Clearing Fee and Bundled Execution and Clearing Fee Bundled Execution and Clearing Fee, and ask.
 
 **Connected to:**
 

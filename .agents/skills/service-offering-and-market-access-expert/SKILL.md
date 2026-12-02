@@ -29,7 +29,7 @@ Boundary rule: this domain says *what is offered* and *by which route it is reac
 ## 2. Distinctions an expert never blurs
 
 1. **Service Offering versus Clearing Service.** The firm's commercial offering versus a CCP's rulebook-defined service. Different providers, owners, identities and change triggers. "Service" alone is ambiguous; return both candidates.
-2. **Offered, eligible, mandatory, covered.** Offered = the firm's offering includes it. Eligible = the CCP accepts the contract in a clearing service. Mandatory = a regulation obliges a counterparty pair to clear a product class from a date. Covered = the firm has a live access route. Never infer one from another.
+2. **Offered, eligible, mandatory, covered.** Offered = the firm's offering includes it. Eligible = the CCP accepts the contract in a clearing service. Mandatory = a regulation obliges a counterparty pair to clear a product class from a date. Covered = the offering has an Offering Coverage Line (LD-C0106) for that product and venue or clearing service, relying on a live access route. Never infer one from another.
 3. **Membership versus access arrangement.** A membership is a role assignment (Trading Venue Member or Clearing Member, under a category). The arrangement is the relationship and paperwork that confers it. Being a venue member never implies clearing membership, and the reverse.
 4. **Execution access versus clearing access.** Separate arrangements, separate counterparties, separate requirements. A firm can be a venue member and clear through another firm, or clear at a CCP for a venue it does not trade on.
 5. **Sponsored access versus sponsored clearing.** Sponsored access is an execution route: a client sends orders to a venue under a member's identity without passing through the member's trading infrastructure (one form of direct electronic access). Sponsored clearing is a CCP model: a client is admitted directly to a clearing service while a sponsoring clearing member takes on defined obligations. Same word, unrelated objects.
@@ -115,7 +115,7 @@ Under Service Offering:
 
 Under Market Access Arrangement:
 - **Access Agreement**: a document behind a route (admission, direct electronic access agreement, order-routing agreement, non-clearing member agreement, sponsorship or clearing agent agreement). Give-up and client clearing agreements keep their own concepts.
-- **Access status** (an attribute of Market Access Arrangement, not a concept): planned, applied, approved not yet live, live, restricted, suspended, termination notified, terminated, unknown.
+- **Access status** (an attribute of Market Access Arrangement, not a concept): the values are those in the Values section of `ontology/concept-annotations.md` (live; not live). A source's own detail (planned, applied, approved not yet live, restricted, suspended, termination notified, terminated) is kept as received beside that value; it is not a second list of values. A missing status is a knowledge state, not a value.
 - **Access Onboarding**: the steps from choosing a route to go-live.
 - **Access Requirement**: what a venue, CCP, regulator or intermediary demands before granting or keeping a route (a kind of rule provision).
 - **Connectivity Route**: the technical line used to reach the venue or CCP.

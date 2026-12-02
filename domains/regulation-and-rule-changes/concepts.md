@@ -198,7 +198,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Regulatory Obligation](#regulatory-obligation)
 
-**Words people use:** “can clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
+**Words people use:** “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
 
 **Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised); the Branch through which each counterparty books the trade and the regime's territorial test, where the regime has one.
 

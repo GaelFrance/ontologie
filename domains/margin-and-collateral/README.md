@@ -29,7 +29,7 @@ When a derivatives trade is cleared, the central counterparty (CCP) guarantees i
   - **[Margin Parameter Set](concepts.md#margin-parameter-set)** — The current numbers a margin model runs on, updated more often than the model itself.
   - **[Client Margin Uplift](concepts.md#client-margin-uplift)** — The extra margin a clearing broker asks from a client on top of what the CCP requires.
 - **[Margin Requirement](concepts.md#margin-requirement)** — How much margin one party must provide to another, for an account, at a given time.
-  - **[Initial Margin Requirement](concepts.md#initial-margin-requirement)** — Margin held to cover the loss of closing out a defaulter's positions over a few days.
+  - **[Initial Margin Requirement](concepts.md#initial-margin-requirement)** — Margin required to cover the loss of closing out a defaulter's positions over a few days, under the applicable methodology; not the collateral or equity held against it.
   - **[Variation Margin Requirement](concepts.md#variation-margin-requirement)** — Margin that reflects the change in value of positions at current prices, settled daily or held as collateral.
   - **[Margin Requirement Component](concepts.md#margin-requirement-component)** — One of the pieces a margin requirement is broken into on a CCP or client statement.
   - **[Margin Excess or Shortfall](concepts.md#margin-excess-or-shortfall)** — How much more, or less, recognised cover (collateral, or account equity where the agreement says so) there is than is required.
