@@ -346,3 +346,11 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-02 ("yes app
 
 No definition changed meaning and no concept was added.
 
+## Ontology Lead decision — 2026-12-02 (margin parameter changes)
+
+Evidence: Ontology Lead answer in the project conversation, 2026-12-02 (option "Decide on what changes, not the notice"), after a second review noted that CCPs also publish routine margin recalibrations by notice or advisory, so the channel does not separate a routine update from a rule change.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 44. Margin parameter changes | Whether a margin parameter change is a Rule Change depends on what changes, not on how it is announced. A routine recalibration under an unchanged method is a new version of the Margin Parameter Set, whatever the channel; a change to which parameters exist or how their values are set, or one needing supervisory validation, is a Rule Change. | Meaning change: definitions of LD-C0064 (list of specifications) and LD-C0160 (last sentence) reworded; margin skill aligned. Both stay Approved (interim) by this decision. | LD-C0064, LD-C0160 |
+

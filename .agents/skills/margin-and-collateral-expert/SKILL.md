@@ -27,7 +27,7 @@ Boundaries with neighbouring domains:
 - **Clearing services and accounts** owns the clearing service, the CCP account and its type, the segregation model, the client clearing agreement, positions, position transfer and porting. This domain says how much margin is required and what collateral is held for an account; it never defines the account.
 - **Post-trade operations** owns settlement obligations, cash movements, cut-offs as operational facts, reconciliations and exceptions. A cash collateral transfer is both a collateral movement and a cash movement, counted once.
 - **Fees, revenue and contribution** reviews collateral income as revenue (interest spread, price alignment pass-through, collateral holding fees) and funding cost. This domain defines the underlying amounts; it never decides whether they count as clearing revenue.
-- **Regulation and rule changes** owns regimes, rule provisions and rule changes. A CCP circular that changes a methodology, a parameter set or an eligibility schedule is a rule change there; the changed object lives here.
+- **Regulation and rule changes** owns regimes, rule provisions and rule changes. A change to a methodology or an eligibility schedule, or a parameter change that is more than a routine recalibration, is a rule change there, whatever channel announces it; the changed object lives here.
 - **Instruments, venues and calendars** owns contract specifications (premium-style or futures-style option settlement drives variation margin) and business calendars (call deadlines are expressed against them).
 - Margin under the uncleared bilateral margin rules is **out of scope** and must never resolve to a concept here.
 
