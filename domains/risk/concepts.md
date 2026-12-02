@@ -81,7 +81,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** area: execution
 
-**Words people use:** “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”); “give-up risk” (Giving clearing member before registration to the receiving member)
+**Words people use:** “pending give-up, unaccepted give-up” (Giving clearing member before registration to the receiving member): contextual, Unaccepted Give-up Exposure for the exposure; the line itself is a Give-up Line with status pending; “exposure” (Any): ambiguous, Client Clearing Exposure, Unaccepted Give-up Exposure, CCP Exposure or Unaccepted Clearing Submission Exposure; ask which risk area and observing party (see the ambiguity “Exposure”); “give-up risk” (Giving clearing member before registration to the receiving member)
 
 **Before using it, know:** Observing party (giving clearing member or executing broker), client, receiving member, trades or quantities pending, rejected or lapsed, as-of time.
 

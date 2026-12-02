@@ -20,7 +20,7 @@ In scope (the ETD Clearing product owner approves these; the OTC Clearing produc
 - **Position**, with its listed and cleared OTC kinds, position adjustments and **Position Transfer**.
 - **Clearing Member Default**, **Porting** and the **Back-up Clearing Member**; the **Sponsoring Clearing Member**.
 - The clearing tier (a qualifier stated for every answer) and the trades that clearing creates: the **CCP-Facing Trade** and the **Client Back-to-Back Trade**.
-- Knowledge layers: load layer 0 and 1 concepts for any clearing services and accounts question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+- Knowledge layers: load layer 0 and 1 concepts for any clearing services and accounts question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Parties and roles** owns Party, Client, Account, the internal Client Account, Account Identifier (give-up reference), Membership Category, Indirect Client, Non-Clearing Member and Sponsored Clearing Participant.

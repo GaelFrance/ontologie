@@ -430,7 +430,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “call parameters” (contextual); “margin terms” (contextual, client agreements); “maintenance margin, maintenance level” (US futures): contextual, Call trigger level in Margin Call Terms, not a requirement type (the ambiguity “Margin and initial margin”)
 
-**Note.** 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (the ambiguity “Margin and initial margin”).
+**Note.** 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (the ambiguity “Margin and initial margin”). The US 'initial' level is the higher trigger level of the same requirement; neither level is by itself the [Initial Margin Requirement](#initial-margin-requirement) of another regime.
 
 **Before using it, know:** Tier, arrangement or rulebook version, clearing service, client or client group.
 

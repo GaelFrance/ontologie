@@ -1,6 +1,6 @@
 ---
 name: execution-expert
-description: Use when reviewing, drafting or answering questions about listed derivatives execution in the derivatives business ontology - orders and child orders, handling channels (care, broker algorithm, DMA, sponsored access), fills and executions, block trades and EFRPs, executed trades, average pricing, allocation instructions and allocations, executing brokers and venue members, up to the hand-off to give-up.
+description: Use when reviewing, drafting or answering questions about listed derivatives execution in the derivatives business ontology - orders and child orders, handling channels (care, broker algorithm, DMA, sponsored access), fills and executions, block trades and EFRPs, executed trades, average pricing, allocation instructions and allocations, executing brokers and venue members, order counting for execution revenue by handling channel, up to the hand-off to give-up.
 ---
 
 # Listed derivatives execution: expert skill
@@ -19,7 +19,7 @@ In scope (the Listed Execution product owner approves these):
 - **Executing Broker** (client-facing service role) and **Trading Venue Member** (admitted to enter orders on the venue).
 - The concepts added in the 2026-11 domain review: client order, child order, pre-trade control check, venue execution, client execution, block trade, exchange for related position, strategy leg execution, execution correction, executed trade, average price residual, allocation line, third-party executing member, trade confirmation.
 - Values carried by these concepts (not concepts themselves): order state and trading capacity on Order; execution method and trading capacity on Execution; the form of an Allocation Instruction (standing, with the order as a clearing designation, after execution). Standing Allocation Instruction is retired into that form (decision 29).
-- Knowledge layers: load layer 0 and 1 concepts for any execution question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+- Knowledge layers: load layer 0 and 1 concepts for any execution question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Clearing: give-up and acceptance** takes over at the receiving member's take-up. This page reviews only the giving side of a give-up and the give-up agreement terms that bind the executing broker.
@@ -74,7 +74,7 @@ All alignments are "to verify"; never cite a section number or URL you have not 
 - Assuming a care order stays care: channel is time-stamped and can change (care passed to an algorithm).
 - Reading "executing firm" as the executing broker: it is ambiguous (executing broker or venue member).
 - Assuming the firm is a venue member because it executes there: third-party execution is in scope; memberships are never inferred.
-- Treating a block or EFRP as off-exchange or OTC: it is registered on the venue under its rules, cleared like any other listed trade. Regulatory "OTC" is a separate label.
+- Treating a block or EFRP as off-exchange or OTC: it is registered on the venue under its rules, cleared like any other listed trade. Regulatory "OTC" is a separate label: whether a regime calls it OTC is a Regulatory Classification (LD-C0068), so when someone asks whether a block trade is OTC, say which sense of "OTC" you answer or ask (LD-A0032).
 - Assuming the average price is on the CCP record: with broker-side averaging only the client-facing booking carries it.
 - Thinking the executing side is finished at allocation: it still holds a trade that is rejected or lapses at the receiving member.
 - Resolving "transaction" or "commission" to one concept: both are blocked; list candidates and ask.

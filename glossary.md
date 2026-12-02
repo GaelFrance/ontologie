@@ -381,9 +381,10 @@ Informal words and abbreviations, and the concept they point to.
 - “book of record” (when a rule makes the record authoritative) → [Source Record](domains/post-trade-operations/concepts.md#source-record)
 - “booking entity” (Any) → ambiguous: [Contracting Entity](domains/parties-and-roles/concepts.md#contracting-entity), or the entity that records the trade in its books; ask
 - “booking line” (middle office usage) → [Allocation Line](domains/execution/concepts.md#allocation-line)
-- “break” → [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break)
+- “break” (Operations) → ambiguous: [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break), [Operational Exception](domains/post-trade-operations/concepts.md#operational-exception), a rejected or lapsed [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line), or [Settlement Fail](domains/post-trade-operations/concepts.md#settlement-fail) (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed
 - “brokerage” (UK/EU usage) → ambiguous: [Executing Broker Brokerage Charge](domains/fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge) or client remuneration (the ambiguity “Commission”)
 - “call parameters” (contextual) → [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms)
+- “can clear, clearable” (Any) → ambiguous: [Clearing Eligibility Schedule](domains/instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (CCP eligibility), [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation) (an obligation to clear) or [Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering) (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 - “cancel and correct” (desk usage) → [Execution Correction](domains/execution/concepts.md#execution-correction)
 - “capital charge, own funds requirement” (Prudential) → [Prudential Capital Requirement](domains/risk/concepts.md#prudential-capital-requirement)
 - “carrying broker” (US, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
@@ -423,6 +424,7 @@ Informal words and abbreviations, and the concept they point to.
 - “client cut-off” → [Firm Cut-off](domains/post-trade-operations/concepts.md#firm-cut-off)
 - “client eligibility” (Any) → [Offering Eligibility Criterion](domains/service-offering-and-market-access/concepts.md#offering-eligibility-criterion)
 - “client margin multiplier” (contextual) → [Client Margin Uplift](domains/margin-and-collateral/concepts.md#client-margin-uplift)
+- “client margin segregation, customer segregation, customer funds” (Any) → ambiguous: [Segregation Model](domains/clearing-services-and-accounts/concepts.md#segregation-model) (segregation at the CCP) or [Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement) (client funds rules in the firm's books); ask the regime
 - “client onboarding, client review, client offboarding” (Provider and client) → [Client Relationship Lifecycle](domains/parties-and-roles/concepts.md#client-relationship-lifecycle)
 - “client trade” (OTC client clearing) → [Client Back-to-Back Trade](domains/clearing-services-and-accounts/concepts.md#client-back-to-back-trade)
 - “client-facing order” (execution) → [Client Order](domains/execution/concepts.md#client-order)
@@ -452,7 +454,7 @@ Informal words and abbreviations, and the concept they point to.
 - “corporate family” (sales usage) → [Parent Entity](domains/parties-and-roles/concepts.md#parent-entity)
 - “cost scope” (any) → [Cost Perimeter](domains/fees-revenue-and-contribution/concepts.md#cost-perimeter)
 - “counterparty classification” (any) → [Counterparty Regulatory Status](domains/parties-and-roles/concepts.md#counterparty-regulatory-status)
-- “coverage” (Service offering) → ambiguous: [Offering Coverage Line](domains/service-offering-and-market-access/concepts.md#offering-coverage-line) (offering), [Membership Category](domains/parties-and-roles/concepts.md#membership-category) (membership) or [Market Access Arrangement](domains/service-offering-and-market-access/concepts.md#market-access-arrangement) (access route); ask
+- “coverage, cover, covered” (Service offering) → ambiguous: [Offering Coverage Line](domains/service-offering-and-market-access/concepts.md#offering-coverage-line) (offering), [Membership Category](domains/parties-and-roles/concepts.md#membership-category) (membership) or [Market Access Arrangement](domains/service-offering-and-market-access/concepts.md#market-access-arrangement) (access route) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 - “credit exposure, counterparty exposure” (clearing broker toward a client) → [Client Clearing Exposure](domains/risk/concepts.md#client-clearing-exposure)
 - “credit limit, client credit limit” (clearing broker toward a client) → contextual: [Risk Limit](domains/risk/concepts.md#risk-limit) (kind client credit limit); [Clearing Limit](domains/clearing-give-up-and-acceptance/concepts.md#clearing-limit) where it governs acceptance for clearing
 - “credit note” (contextual, the document) → [Fee Adjustment](domains/fees-revenue-and-contribution/concepts.md#fee-adjustment)
@@ -475,11 +477,11 @@ Informal words and abbreviations, and the concept they point to.
 - “default fund, guarantee fund, guaranty fund, clearing fund” (CCP) → contextual: [Default Fund](domains/risk/concepts.md#default-fund); one member's share is [Default Fund Contribution](domains/margin-and-collateral/concepts.md#default-fund-contribution)
 - “deficit” (contextual, US futures) → [Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall)
 - “delivery” (physical, contextual) → [Final Settlement](domains/post-trade-operations/concepts.md#final-settlement)
-- “difference” → [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break)
+- “difference” (Reconciliation usage only ("a difference between two records")) → [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break)
 - “direct client participant” (CCP usage) → [Sponsored Clearing Participant](domains/parties-and-roles/concepts.md#sponsored-clearing-participant)
 - “direct debit” (CCP) → [Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)
 - “direct-client model” (CCP usage) → [Sponsored Clearing Arrangement](domains/service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
-- “DMA” (Execution) → ambiguous: [Direct Electronic Access Arrangement](domains/service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement), or the direct market access value of [Order Handling Channel](domains/execution/concepts.md#order-handling-channel); ask
+- “DMA” (Execution) → contextual: The direct market access value of [Order Handling Channel](domains/execution/concepts.md#order-handling-channel) when said of an order or a channel; [Direct Electronic Access Arrangement](domains/service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) when said of the permission to access the venue
 - “EDSP” (exchange delivery settlement price, final kind) → [Settlement Price](domains/instruments-venues-and-calendars/concepts.md#settlement-price)
 - “EFP, EFS, EOO” (by related-position type) → [Exchange for Related Position](domains/execution/concepts.md#exchange-for-related-position)
 - “EFRP” (any) → [Exchange for Related Position](domains/execution/concepts.md#exchange-for-related-position)
@@ -490,6 +492,7 @@ Informal words and abbreviations, and the concept they point to.
 - “error account” (Execution) → [Error Position](domains/risk/concepts.md#error-position)
 - “error trade” (Execution) → ambiguous: [Execution Correction](domains/execution/concepts.md#execution-correction) (the venue's or broker's cancellation or adjustment) or [Error Position](domains/risk/concepts.md#error-position) (the position kept); ask
 - “establishment” (regulatory usage) → [Branch](domains/parties-and-roles/concepts.md#branch)
+- “evening session, overnight session, trading session” (Venue calendars) → [Trading Session](domains/instruments-venues-and-calendars/concepts.md#trading-session)
 - “excess” (margin statements and calls) → contextual: [Margin Excess or Shortfall](domains/margin-and-collateral/concepts.md#margin-excess-or-shortfall) (client funds: [Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement); a limit excess: [Limit Breach](domains/risk/concepts.md#limit-breach))
 - “exchange” (Any) → ambiguous: [Trading Venue](domains/instruments-venues-and-calendars/concepts.md#trading-venue), its Market Operator [Market Operator](domains/parties-and-roles/concepts.md#market-operator), or the exchange group
 - “exchange and clearing fees” (client statement usage, contextual) → [Pass-through Charge](domains/fees-revenue-and-contribution/concepts.md#pass-through-charge)
@@ -523,10 +526,11 @@ Informal words and abbreviations, and the concept they point to.
 - “fund” (any) → [Investment Fund](domains/parties-and-roles/concepts.md#investment-fund)
 - “fund manager” (any) → [Investment Manager](domains/parties-and-roles/concepts.md#investment-manager)
 - “funding need, liquidity need, intraday funding” (Liquidity of a clearing member or broker) → [Funding Requirement](domains/risk/concepts.md#funding-requirement)
+- “gateway” (venue usage, contextual) → [Connectivity Route](domains/service-offering-and-market-access/concepts.md#connectivity-route)
 - “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks) → contextual: [Membership Category](domains/parties-and-roles/concepts.md#membership-category) (a category of [Clearing Member](domains/clearing-services-and-accounts/concepts.md#clearing-member))
 - “give-in” (Listed give-up, receiving side's view) → [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process)
 - “give-in side” (firm's view, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
-- “give-up (OTC or FX)” (OTC and FX prime brokerage) → ambiguous: Not [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) by default (the ambiguity “Give-up, transfer, porting”)
+- “give-up acceptance deadline, acceptance deadline” (Listed give-up) → [Take-up Deadline](domains/clearing-give-up-and-acceptance/concepts.md#take-up-deadline)
 - “give-up after registration” (former working name) → [Give-up after First Registration](domains/clearing-give-up-and-acceptance/concepts.md#give-up-after-first-registration)
 - “give-up at registration” (former working name) → [Give-up Designated in Advance](domains/clearing-give-up-and-acceptance/concepts.md#give-up-designated-in-advance)
 - “give-up deadline” (contextual) → [Take-up Deadline](domains/clearing-give-up-and-acceptance/concepts.md#take-up-deadline)
@@ -569,7 +573,7 @@ Informal words and abbreviations, and the concept they point to.
 - “limit check or credit check” (OTC, contextual) → [Submission Acceptance](domains/clearing-give-up-and-acceptance/concepts.md#submission-acceptance)
 - “limit excess, limit breach” (Firm risk limits) → [Limit Breach](domains/risk/concepts.md#limit-breach)
 - “limit usage” (Any risk limit) → [Limit Utilisation](domains/risk/concepts.md#limit-utilisation)
-- “lots” (listed usage, contextual) → [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume)
+- “lots” (Listed usage) → ambiguous: [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume) (a count of activity) or the quantity of a [Listed Position](domains/clearing-services-and-accounts/concepts.md#listed-position) (open lots); ask
 - “LP programme” (venue usage) → [Fee Incentive Programme](domains/fees-revenue-and-contribution/concepts.md#fee-incentive-programme)
 - “LP rebate” (venue usage) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
 - “maintenance margin, maintenance level” (US futures) → contextual: Call trigger level in [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms), not a requirement type (the ambiguity “Margin and initial margin”)
@@ -632,6 +636,8 @@ Informal words and abbreviations, and the concept they point to.
 - “order originator” (Execution) → ambiguous: [Authorised Representative](domains/parties-and-roles/concepts.md#authorised-representative) (the person or system that instructs) or [Client](domains/parties-and-roles/concepts.md#client) (the client for whom the order is placed); ask
 - “order routing to another broker” (Any) → [Third-Party Execution Arrangement](domains/service-offering-and-market-access/concepts.md#third-party-execution-arrangement)
 - “OSA, omnibus segregated account” (EU usage) → [Client Omnibus Account](domains/clearing-services-and-accounts/concepts.md#client-omnibus-account)
+- “OTC” (Any) → ambiguous: Regulatory OTC (a [Regulatory Classification](domains/regulation-and-rule-changes/concepts.md#regulatory-classification)), off-venue, or not exchange-listed (the ambiguity “OTC and listed”); cleared is a separate dimension; ask
+- “OTC give-up, FX give-up” (OTC and FX prime brokerage) → ambiguous: Not [Give-up / Take-up Process](domains/clearing-give-up-and-acceptance/concepts.md#give-up--take-up-process) by default (the ambiguity “Give-up, transfer, porting”)
 - “OTE” → [Open Trade Equity](domains/margin-and-collateral/concepts.md#open-trade-equity)
 - “outage, service incident” (Operations) → [Service Incident](domains/post-trade-operations/concepts.md#service-incident)
 - “own account” (EU) → [House Account](domains/clearing-services-and-accounts/concepts.md#house-account)
@@ -644,6 +650,7 @@ Informal words and abbreviations, and the concept they point to.
 - “payment deadline” → [Settlement Deadline](domains/post-trade-operations/concepts.md#settlement-deadline)
 - “payment order” → [Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)
 - “payment schedule, coupon schedule” (OTC) → [Cashflow Schedule](domains/post-trade-operations/concepts.md#cashflow-schedule)
+- “pending give-up, unaccepted give-up” (Giving clearing member before registration to the receiving member) → contextual: [Unaccepted Give-up Exposure](domains/risk/concepts.md#unaccepted-give-up-exposure) for the exposure; the line itself is a [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line) with status pending
 - “phase-in” → [Phase-in Step](domains/regulation-and-rule-changes/concepts.md#phase-in-step)
 - “portability” (regulatory, the property of being portable) → [Portability Assessment](domains/clearing-services-and-accounts/concepts.md#portability-assessment)
 - “position change” → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
@@ -700,7 +707,7 @@ Informal words and abbreviations, and the concept they point to.
 - “series” (Listed markets) → contextual: [Instrument](domains/instruments-venues-and-calendars/concepts.md#instrument) ([Clearing Contract](domains/instruments-venues-and-calendars/concepts.md#clearing-contract) for the clearing series)
 - “service” (Any) → ambiguous: [Clearing Service](domains/clearing-services-and-accounts/concepts.md#clearing-service), [Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering) (the ambiguity “Service”)
 - “service feature” (product usage) → [Service Component](domains/service-offering-and-market-access/concepts.md#service-component)
-- “session, gateway” (venue usage, contextual) → [Connectivity Route](domains/service-offering-and-market-access/concepts.md#connectivity-route)
+- “session” (Venue usage) → ambiguous: [Trading Session](domains/instruments-venues-and-calendars/concepts.md#trading-session) (a trading session) or [Connectivity Route](domains/service-offering-and-market-access/concepts.md#connectivity-route) (a technical connection session); ask
 - “settlement bank account” → [Settlement Account](domains/post-trade-operations/concepts.md#settlement-account)
 - “settlement cut-off” → [Settlement Deadline](domains/post-trade-operations/concepts.md#settlement-deadline)
 - “skin in the game, SITG” (CCP default resources) → contextual: [Default Waterfall](domains/risk/concepts.md#default-waterfall) (layer CCP dedicated own resources)
@@ -725,6 +732,7 @@ Informal words and abbreviations, and the concept they point to.
 - “submission” (contextual) → [Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)
 - “substituted compliance” (US usage, contextual) → [Equivalence Decision](domains/regulation-and-rule-changes/concepts.md#equivalence-decision)
 - “substitution request” (contextual) → [Collateral Instruction](domains/margin-and-collateral/concepts.md#collateral-instruction)
+- “successful give-up, successfully given up, failed give-up” (Listed give-up) → ambiguous: Statuses of [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line) against completion as decided in the ambiguity “Successful give-up”; ask which status is meant
 - “supervisor” → [Regulatory Authority](domains/regulation-and-rule-changes/concepts.md#regulatory-authority)
 - “surveillance alert, market abuse alert” (Execution) → [Market Conduct Alert](domains/execution/concepts.md#market-conduct-alert)
 - “symbology” (market data) → [Identifier Scheme](domains/instruments-venues-and-calendars/concepts.md#identifier-scheme)
@@ -734,7 +742,7 @@ Informal words and abbreviations, and the concept they point to.
 - “temporary relief” → [Regulatory Relief](domains/regulation-and-rule-changes/concepts.md#regulatory-relief)
 - “tender” (contextual) → [Delivery Notice](domains/post-trade-operations/concepts.md#delivery-notice)
 - “termination” (OTC) → [Trade Amendment](domains/post-trade-operations/concepts.md#trade-amendment)
-- “third-party broker, executing agent” (desk usage) → [Third-party Executing Member](domains/execution/concepts.md#third-party-executing-member)
+- “third-party broker, executing agent, third-party member” (desk usage) → [Third-party Executing Member](domains/execution/concepts.md#third-party-executing-member)
 - “third-party execution” (sponsor usage) → [Third-Party Execution Arrangement](domains/service-offering-and-market-access/concepts.md#third-party-execution-arrangement)
 - “ticket” → [Exception Case](domains/post-trade-operations/concepts.md#exception-case)
 - “tickets” (OTC usage, contextual) → [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume)
@@ -746,6 +754,7 @@ Informal words and abbreviations, and the concept they point to.
 - “trading member without clearing rights” (venue usage) → [Non-Clearing Member](domains/parties-and-roles/concepts.md#non-clearing-member)
 - “trading phase” → [Trading Session](domains/instruments-venues-and-calendars/concepts.md#trading-session)
 - “trading platform” (Venue usage) → ambiguous: [Trading Venue Segment](domains/instruments-venues-and-calendars/concepts.md#trading-venue-segment) or [Trading Venue](domains/instruments-venues-and-calendars/concepts.md#trading-venue); ask
+- “transaction fee” (Any) → ambiguous: [Regulatory Transaction Fee](domains/fees-revenue-and-contribution/concepts.md#regulatory-transaction-fee) (a regulatory transaction fee) or another [Fee Charge](domains/fees-revenue-and-contribution/concepts.md#fee-charge) charged per trade; ask
 - “transaction, MiFIR transaction” (Any; MiFIR Art. 26 reporting) → ambiguous, blocked: See resolution flags
 - “transfer” (Any) → ambiguous: [Give-up Registration](domains/clearing-give-up-and-acceptance/concepts.md#give-up-registration), [Position Transfer](domains/clearing-services-and-accounts/concepts.md#position-transfer), [Porting](domains/clearing-services-and-accounts/concepts.md#porting) or [Collateral Movement](domains/margin-and-collateral/concepts.md#collateral-movement); ask (the ambiguity “Give-up, transfer, porting”)
 - “transfer of client positions on default” (EMIR) → [Porting](domains/clearing-services-and-accounts/concepts.md#porting)
@@ -758,6 +767,7 @@ Informal words and abbreviations, and the concept they point to.
 - “unwind” (OTC) → [Trade Amendment](domains/post-trade-operations/concepts.md#trade-amendment)
 - “valuation percentage” (contextual, bilateral documentation) → [Collateral Haircut](domains/margin-and-collateral/concepts.md#collateral-haircut)
 - “VaR, value at risk” (Firm's own positions) → contextual: [Market Risk Measure](domains/risk/concepts.md#market-risk-measure) (kind value at risk); a CCP's VaR margin model is [Margin Methodology](domains/margin-and-collateral/concepts.md#margin-methodology)
+- “venue operator, exchange operator” (Any) → [Market Operator](domains/parties-and-roles/concepts.md#market-operator)
 - “venue order” (when sent to a venue) → [Child Order](domains/execution/concepts.md#child-order)
 - “VMGH, variation margin gains haircutting, tear-up” (CCP recovery) → [CCP Loss Allocation](domains/risk/concepts.md#ccp-loss-allocation)
 - “volume” (Any) → ambiguous: See the ambiguity “Volume”

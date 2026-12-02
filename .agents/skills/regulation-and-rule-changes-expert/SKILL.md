@@ -13,7 +13,7 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 
 **In this domain (approved by Regulatory Affairs):** Regulatory Regime, Rule Provision, Rule Change, Regulatory Classification, and the level-2 concepts under them (Regulatory Obligation and Clearing Obligation, Regulated Product Class, Phase-in Step, Rulebook, Regulatory Relief, Equivalence Decision, Change Notice, Consultation, Rule Change Approval, Change Impact Assessment, Regulatory Interpretation, Regulatory Authorisation, Regulatory Authority).
 
-**Knowledge layers:** load layer 0 and 1 concepts for any regulation or rule change question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+**Knowledge layers:** load layer 0 and 1 concepts for any regulation or rule change question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 **Shown here, approved elsewhere** - comment, do not redefine:
 
@@ -23,7 +23,7 @@ You know the public frameworks. You never know, and never guess, how the sponsor
 | Post-trade operations | Cut-off (a kind of rule provision, owned by operations because it drives deadlines). |
 | Margin and collateral | Margin methodology, collateral eligibility schedule. CCP circulars change them most often. |
 | Fees, revenue and contribution | Fee schedule (published tariffs change by notice), regulatory transaction fees. |
-| Clearing services and accounts | Clearing service, CCP account, segregation model, client clearing legal model. Regulation requires segregation offers; the account and model meanings are theirs. |
+| Clearing services and accounts | Clearing service, CCP account, segregation model, client clearing legal model. The effect of a rule change on client clearing models is answered there, decomposed as LD-A0030 says. Regulation requires segregation offers; the account and model meanings are theirs. |
 | Clearing give-up and acceptance | CCP interposition, novation, member acceptance timing rules. |
 | Parties and roles | Legal entity, party role, client regulatory category, counterparty regulatory status (kinds of Regulatory Classification), branch, group. |
 | Service offering and market access | Access requirement (a kind of rule provision), market access arrangement. |

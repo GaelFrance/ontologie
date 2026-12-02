@@ -25,7 +25,7 @@ Read before your first change: `README.md`, `docs/maintenance-guide.md`, `docs/m
 | Path | What it holds | Edit? |
 |---|---|---|
 | `ontology/foundation.md` | Concept catalogue: one row per concept ID (LD-C) with name, module, type, definition (and level and domain for level-2 rows) | Yes, by hand |
-| `ontology/concept-annotations.md` | Specialisations, resolution flags, aliases, required context, usage notes, priority and alignment, plain-language summaries, values, knowledge layers | Yes, by hand |
+| `ontology/concept-annotations.md` | Specialisations, resolution flags, aliases, required context, usage notes, priority and alignment, plain-language summaries, values, knowledge layers, load with (dependencies) | Yes, by hand |
 | `relationships/relationships.md` | Relationships between concepts (LD-R) | Yes, by hand |
 | `governance/ambiguity-register.md` | Ambiguous words and open meaning questions (LD-A) | Yes, by hand |
 | `governance/review-domains.md` | The eleven domains, owners, reviewers, primary and "also shown" concepts, items outside the scope | Yes, by hand |
@@ -73,7 +73,7 @@ Work on **one domain at a time** and read only the files you need. The registers
 
 ### Answer a business question
 1. Load the skill of the domain the question belongs to.
-2. Find the concepts by name and alias (`glossary.md`, then the Aliases section of `ontology/concept-annotations.md`).
+2. Find the concepts by name and alias (`glossary.md`, then the Aliases section of `ontology/concept-annotations.md`). For each concept your answer relies on, also read the short meaning of the concepts listed for it in the Load with section and named in its required context; when a word matches an ambiguous alias, read the short meaning of each candidate.
 3. If a word is ambiguous (see the skill's "Words people use" section and the ambiguity register), list the candidate meanings and ask which one is meant.
 4. Answer in plain words, naming concepts first and giving the ID in brackets. Say which context you assumed (venue, CCP, regime, date role; default date role is the CCP clearing date).
 

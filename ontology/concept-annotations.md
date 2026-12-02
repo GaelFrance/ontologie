@@ -147,7 +147,10 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | registration | contextual | CCP side of clearing | LD-C0023 |
 | take-up, claim | contextual | Listed give-up, receiving member | LD-C0136 |
 | give-in | contextual | Listed give-up, receiving side's view | LD-C0022 |
-| give-up (OTC or FX) | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
+| OTC give-up, FX give-up | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
+| pending give-up, unaccepted give-up | contextual | Giving clearing member before registration to the receiving member | LD-C0245 for the exposure; the line itself is a LD-C0131 with status pending |
+| successful give-up, successfully given up, failed give-up | ambiguous | Listed give-up | Statuses of LD-C0131 against completion as decided in LD-A0010; ask which status is meant |
+| give-up acceptance deadline, acceptance deadline | contextual | Listed give-up | LD-C0140 |
 | cleared | derived status | Any clearing service | State resulting from LD-C0054 |
 | open offer | mechanism value | Clearing | Value of the mechanism of LD-C0054, not a concept |
 | clearing broker | exact | Client clearing | LD-C0057 |
@@ -166,6 +169,10 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | CFTC customer | contextual | US | LD-C0004 toward an FCM |
 | commission | ambiguous, blocked | Any | See resolution flags |
 | transaction, MiFIR transaction | ambiguous, blocked | Any; MiFIR Art. 26 reporting | See resolution flags |
+| transaction fee | ambiguous | Any | LD-C0181 (a regulatory transaction fee) or another LD-C0031 charged per trade; ask |
+| OTC | ambiguous | Any | Regulatory OTC (a LD-C0068), off-venue, or not exchange-listed (LD-A0032); cleared is a separate dimension; ask |
+| venue operator, exchange operator | contextual | Any | LD-C0091 |
+| client margin segregation, customer segregation, customer funds | ambiguous | Any | LD-C0011 (segregation at the CCP) or LD-C0262 (client funds rules in the firm's books); ask the regime |
 | execution fee | ambiguous | Any | LD-C0033, LD-C0035, LD-C0036, LD-C0180, LD-C0181 (LD-A0001) |
 | brokerage | ambiguous | UK/EU usage | LD-C0035 or client remuneration (LD-A0004) |
 | margin held, margin posted | ambiguous | Any | LD-C0047, or LD-C0225 on a US statement; never LD-C0043 (LD-A0027) |
@@ -234,7 +241,8 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | EDSP | contextual | exchange delivery settlement price, final kind | LD-C0103 |
 | ancillary service | contextual | Any | LD-C0105 |
 | service feature | contextual | product usage | LD-C0105 |
-| coverage | ambiguous | Service offering | LD-C0106 (offering), LD-C0255 (membership) or LD-C0059 (access route); ask |
+| coverage, cover, covered | ambiguous | Service offering | LD-C0106 (offering), LD-C0255 (membership) or LD-C0059 (access route) (LD-A0029); ask |
+| can clear, clearable | ambiguous | Any | LD-C0101 (CCP eligibility), LD-C0191 (an obligation to clear) or LD-C0052 (the firm's offering) (LD-A0029); ask |
 | market coverage | contextual | Any | LD-C0106 |
 | client eligibility | contextual | Any | LD-C0107 |
 | onboarding criteria | contextual | Any | LD-C0107 |
@@ -247,9 +255,11 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | membership requirements | contextual | Any | LD-C0110 |
 | participation requirements | contextual | PFMI | LD-C0110 |
 | connectivity | contextual | Any | LD-C0111 |
-| session, gateway | contextual | venue usage, contextual | LD-C0111 |
+| session | ambiguous | Venue usage | LD-C0102 (a trading session) or LD-C0111 (a technical connection session); ask |
+| gateway | contextual | venue usage, contextual | LD-C0111 |
+| evening session, overnight session, trading session | contextual | Venue calendars | LD-C0102 |
 | DEA | contextual | EU | LD-C0112 |
-| DMA | ambiguous | Execution | LD-C0112, or the direct market access value of LD-C0061; ask |
+| DMA | contextual | Execution | The direct market access value of LD-C0061 when said of an order or a channel; LD-C0112 when said of the permission to access the venue |
 | sponsored access | ambiguous | Any | LD-C0112 (sponsored access to a venue) or LD-C0115 (if sponsored clearing is meant); ask |
 | naked access | contextual | informal, avoid | LD-C0112 |
 | third-party execution | contextual | sponsor usage | LD-C0113 |
@@ -290,7 +300,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | default allocation | contextual | any | LD-C0060 (form: standing) |
 | alloc | contextual | desk usage | LD-C0129 |
 | booking line | contextual | middle office usage | LD-C0129 |
-| third-party broker, executing agent | contextual | desk usage | LD-C0130 |
+| third-party broker, executing agent, third-party member | contextual | desk usage | LD-C0130 |
 | sub-broker | ambiguous | Any | LD-C0130 or LD-C0257; ask |
 | give-up instruction | contextual | listed, giving side | LD-C0131 |
 | allocation | ambiguous | Any | LD-C0020, LD-C0129 or LD-C0131; ask (LD-A0024) |
@@ -405,7 +415,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | monthly statement | ambiguous | client usage | LD-C0227 (account statement) or LD-C0184 (fee invoice) |
 | billing agent | contextual | any | LD-C0185 |
 | collecting organisation | contextual | repository usage | LD-C0185 |
-| lots | contextual | listed usage, contextual | LD-C0186 |
+| lots | ambiguous | Listed usage | LD-C0186 (a count of activity) or the quantity of a LD-C0151 (open lots); ask |
 | tickets | contextual | OTC usage, contextual | LD-C0186 |
 | collateral income | contextual | any | LD-C0187 |
 | NII on client cash | contextual | finance usage, contextual | LD-C0187 |
@@ -459,10 +469,10 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | CCP statement | contextual | — | LD-C0206 |
 | clearing report | contextual | — | LD-C0206 |
 | end-of-day report | contextual | CCP | LD-C0206 |
-| break | contextual | — | LD-C0207 |
+| break | ambiguous | Operations | LD-C0207, LD-C0030, a rejected or lapsed LD-C0131, or LD-C0210 (LD-A0034); ask what disagrees or failed |
 | mismatch | contextual | — | LD-C0207 |
 | unmatched item | contextual | contextual | LD-C0207 |
-| difference | contextual | — | LD-C0207 |
+| difference | contextual | Reconciliation usage only ("a difference between two records") | LD-C0207 |
 | position rec | contextual | — | LD-C0208 |
 | open position reconciliation | contextual | — | LD-C0208 |
 | case | contextual | — | LD-C0209 |
@@ -820,7 +830,7 @@ Notes clarify use; they do not change the meanings in the catalogue. Review numb
 | LD-C0046 Margin Call | A return of excess on request is a Collateral Movement, not a negative call; VM paid out by a CCP is a payment, not a call. Variation margin settled to market is a payment that settles the exposure; it is not then held as collateral. [04] To explain or check a call, consult its Margin Call Terms (LD-C0165) and, for cover, the Collateral Eligibility Schedule (LD-C0072) and Collateral Haircut (LD-C0167). |
 | LD-C0048 Collateral Asset | Cash in a given currency is a collateral asset. Eligibility holds only against a version of a Collateral Eligibility Schedule (LD-R0072). [04] |
 | LD-C0166 Margin Excess or Shortfall | On US futures statements it is called margin excess or deficit (MED); where the agreement margins on account equity, the held side is Account Equity (LD-C0225). |
-| LD-C0165 Margin Call Terms | 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (LD-A0027). |
+| LD-C0165 Margin Call Terms | 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (LD-A0027). The US 'initial' level is the higher trigger level of the same requirement; neither level is by itself the Initial Margin Requirement (LD-C0044) of another regime. |
 | LD-C0229 Position Limit | Monitoring position limits for clients is a firm duty recorded in the internal layer, not in this definition. |
 | LD-C0232 Risk Limit | The requirement to have such limits is a Regulatory Obligation. A venue parameter published for all participants (for example a price band or a maximum order quantity) is applied in the same check as a pre-trade limit, and a change to it is a Rule Change; a limit a participant sets in the venue's risk tools is a Risk Limit. |
 | LD-C0244 Error Position | Closing out an error position is dealing on own account, which matters for regulatory trade reporting of the close-out (to verify per regime). |
@@ -1510,7 +1520,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 
 ## Knowledge layers
 
-Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). A concept whose meaning an agent needs to reason is never layer 3 only because its values (tables, dates, rates) are looked up; layer 3 is for concepts that are themselves reference data (decision 39). Concepts named in a concept's required context are its dependencies: when a task relies on the concept, the agent loads their short meaning too and looks up their values as needed. Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
+Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). A concept whose meaning an agent needs to reason is never layer 3 only because its values (tables, dates, rates) are looked up; layer 3 is for concepts that are themselves reference data (decision 39). A concept's dependencies are the concepts listed for it in the Load with section and the concepts named in its required context: when a task relies on the concept, the agent loads their short meaning too and looks up their values as needed (decisions 40 and 42). When a word in a question matches an ambiguous alias, the agent also loads the short meaning of each candidate concept before asking which one is meant (decision 42). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
 
 | Concept | Knowledge layer | Why |
 |---|---|---|
@@ -1779,10 +1789,42 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0226 Option Premium | 2 | Only for option premium. |
 | LD-C0227 Client Statement | 2 | Only for client statements. |
 
+## Load with
+
+Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent validation run of 2026-12-01. Each row lists the concepts an agent loads (short meaning) together with the concept when a task relies on it; required context still lists what the agent must ask for or state. A missing row means no dependency beyond the required context. The rows give no meaning; they tell an agent what to read.
+
+| Concept | Load with | Why |
+|---|---|---|
+| LD-C0134 Giving Clearing Member | LD-C0245 Unaccepted Give-up Exposure | What the giving member carries until give-up registration. |
+| LD-C0022 Give-up / Take-up Process | LD-C0132 Give-up Designated in Advance, LD-C0133 Give-up after First Registration | Which kind decides who holds the trade first. |
+| LD-C0140 Take-up Deadline | LD-C0064 Rule Change, LD-C0030 Operational Exception, LD-C0153 Position Transfer, LD-C0055 Give-up Agreement, LD-C0131 Give-up Line | How a deadline changes, what follows when it is missed, and what relies on it. |
+| LD-C0055 Give-up Agreement | LD-C0035 Executing Broker Brokerage Charge, LD-C0179 Pass-through Charge | Who bears and who pays the charges of a give-up. |
+| LD-C0059 Market Access Arrangement | LD-C0108 Access Agreement, LD-C0112 Direct Electronic Access Arrangement, LD-C0113 Third-Party Execution Arrangement, LD-C0114 Non-Clearing Member Arrangement, LD-C0115 Sponsored Clearing Arrangement, LD-C0116 Indirect Clearing Arrangement | The documents and the access models a question about access chooses between. |
+| LD-C0021 Average Price Group | LD-C0127 Average Price Residual | The leftover a rounded average price creates. |
+| LD-C0065 Cut-off | LD-C0215 Firm Cut-off, LD-C0104 Processing Window | Whose cut-off, and the window it closes. |
+| LD-C0064 Rule Change | LD-C0197 Change Notice, LD-C0193 Phase-in Step, LD-C0199 Rule Change Approval | How a change is announced, applied in steps and approved. |
+| LD-C0067 Regulatory Regime | LD-C0196 Equivalence Decision | How one regime recognises another. |
+| LD-C0190 Regulatory Obligation | LD-C0201 Regulatory Interpretation | A reading marked interpretation required. |
+| LD-C0191 Clearing Obligation | LD-C0089 Counterparty Regulatory Status | The obligation depends on both counterparties' status. |
+| LD-C0011 Segregation Model | LD-C0150 Segregation Election, LD-C0262 Client Funds Requirement | The client's choice, and the US and UK client funds rules that sit beside segregation at the CCP. |
+| LD-C0146 Client Omnibus Account, LD-C0147 Individually Segregated Client Account | LD-C0263 Portability Assessment, LD-C0067 Regulatory Regime | Protection and portability depend on the regime. |
+| LD-C0056 Client Clearing Agreement | LD-C0144 Client Back-to-Back Trade | The trade the agreement creates under the principal-to-principal model. |
+| LD-C0154 Clearing Member Default | LD-C0155 Porting, LD-C0156 Back-up Clearing Member | What happens to the clients of a defaulting member. |
+| LD-C0100 Clearing Contract | LD-C0101 Clearing Eligibility Schedule | Whether a CCP accepts the contract, and from when. |
+| LD-C0102 Trading Session | LD-C0104 Processing Window | The clearing window a session's activity feeds. |
+| LD-C0043 Margin Requirement | LD-C0161 Margin Run | The run that produced the figure. |
+| LD-C0046 Margin Call | LD-C0214 Settlement Deadline | When the call must be met. |
+| LD-C0160 Margin Parameter Set | LD-C0163 Client Margin Uplift | How a CCP parameter change reaches clients. |
+| LD-C0187 Collateral Revenue | LD-C0171 Cash Collateral Interest | The interest received and paid on cash collateral. |
+| LD-C0035 Executing Broker Brokerage Charge, LD-C0036 Exchange Fee Charge | LD-C0179 Pass-through Charge, LD-C0188 Management Reporting Basis | Who pays on whose behalf, and whether revenue counts it gross or net. |
+| LD-C0052 Service Offering | LD-C0105 Service Component | The parts of a service the client buys. |
+| LD-C0079 Investment Manager | LD-C0078 Authorised Representative | The authority under which it instructs for each fund. |
+| LD-C0207 Reconciliation Break | LD-C0208 Position Reconciliation, LD-C0030 Operational Exception | The reconciliation that found the break, and the exception it may raise. |
+
 ## Approval status
 
 Concepts not listed here are Draft; deprecated concepts are never approved. "Approved (interim)" means the Ontology Lead, as arbiter while the domain owners are not named, accepted the definition and its annotations (aliases, required context, summaries, values, knowledge layers) and relationships as they stood on that date. A domain owner may confirm it or reopen it with a meaning change. A concept added or changed later is Draft again until it is approved.
 
 | Concepts | Status | Approved by | Date | Evidence |
 |---|---|---|---|---|
-| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32; the changes of decisions 37, 38, 40 and 41 approved the same day |
+| LD-C0001 to LD-C0276 | Approved (interim) | Ontology Lead, as arbiter | 2026-12-01 | Decision 32; the changes of decisions 37, 38, 40 and 41 approved the same day, and those of decision 42 on 2026-12-02 |

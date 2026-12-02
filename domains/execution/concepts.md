@@ -100,7 +100,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Market Access Arrangement: that says what the client is allowed to do (for example use direct electronic access); the channel says how this particular order was actually handled.
 
-**Words people use:** “DMA” (Execution): ambiguous, Direct Electronic Access Arrangement, or the direct market access value of Order Handling Channel; ask
+**Words people use:** “DMA” (Execution): contextual, The direct market access value of Order Handling Channel when said of an order or a channel; Direct Electronic Access Arrangement when said of the permission to access the venue
 
 **Connected to:**
 
@@ -565,7 +565,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Trading Venue Member](#trading-venue-member)
 
-**Words people use:** “third-party broker, executing agent” (desk usage); “sub-broker” (Any): ambiguous, Third-party Executing Member or Introducing Broker; ask
+**Words people use:** “third-party broker, executing agent, third-party member” (desk usage); “sub-broker” (Any): ambiguous, Third-party Executing Member or Introducing Broker; ask
 
 **Before using it, know:** Venue, membership category and effective period; never inferred from execution activity.
 
