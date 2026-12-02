@@ -88,6 +88,7 @@ Never invent an article number, paragraph, date, threshold or URL. If unsure, na
 - Forgetting phase-in by counterparty category or product class.
 - Forgetting that relief expires.
 - Writing the firm's applicability conclusions, internal tracking or system names into the repository.
+- Refusing to conclude when the question supplies every fact the obligation depends on. Give the conditional conclusion ("on these facts, the clearing obligation (LD-C0191) applies") and list the facts it rests on; ask only for facts that are actually missing.
 
 ## 6. Concepts of this domain at a glance
 

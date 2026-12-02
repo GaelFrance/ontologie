@@ -384,7 +384,7 @@ Informal words and abbreviations, and the concept they point to.
 - “break” (Operations) → ambiguous: [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break), [Operational Exception](domains/post-trade-operations/concepts.md#operational-exception), a rejected or lapsed [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line), or [Settlement Fail](domains/post-trade-operations/concepts.md#settlement-fail) (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed
 - “brokerage” (UK/EU usage) → ambiguous: [Executing Broker Brokerage Charge](domains/fees-revenue-and-contribution/concepts.md#executing-broker-brokerage-charge) Executing Broker Brokerage Charge (brokerage paid, the ambiguity “Brokerage paid”) or client remuneration (the ambiguity “Commission”); ask who pays whom
 - “call parameters” (contextual) → [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms)
-- “can clear, can we clear, clearable” (Any) → ambiguous: [Clearing Eligibility Schedule](domains/instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (CCP eligibility), [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation) (an obligation to clear) or [Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering) (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
+- “can clear, can we clear, clearable, execute and clear, trade and clear” (Any) → ambiguous: [Clearing Eligibility Schedule](domains/instruments-venues-and-calendars/concepts.md#clearing-eligibility-schedule) (CCP eligibility), [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation) (an obligation to clear) or [Service Offering](domains/service-offering-and-market-access/concepts.md#service-offering) (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 - “cancel and correct” (desk usage) → [Execution Correction](domains/execution/concepts.md#execution-correction)
 - “capital charge, own funds requirement” (Prudential) → [Prudential Capital Requirement](domains/risk/concepts.md#prudential-capital-requirement)
 - “carrying broker” (US, contextual) → [Receiving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#receiving-clearing-member)
@@ -447,6 +447,7 @@ Informal words and abbreviations, and the concept they point to.
 - “connectivity” (Any) → [Connectivity Route](domains/service-offering-and-market-access/concepts.md#connectivity-route)
 - “consent” (OTC clearing, contextual) → [Submission Acceptance](domains/clearing-give-up-and-acceptance/concepts.md#submission-acceptance)
 - “consultation paper” (the document) → [Consultation](domains/regulation-and-rule-changes/concepts.md#consultation)
+- “contract value” (Listed positions and statements) → contextual: [Position Valuation](domains/margin-and-collateral/concepts.md#position-valuation) (valuation basis contract value): never by itself a profit, loss, asset or margin amount
 - “contract, OTC contract” (Any) → ambiguous: [Contract Specification](domains/instruments-venues-and-calendars/concepts.md#contract-specification), [Instrument](domains/instruments-venues-and-calendars/concepts.md#instrument), [Clearing Contract](domains/instruments-venues-and-calendars/concepts.md#clearing-contract) or [Trade](domains/execution/concepts.md#trade); ask (the ambiguity “Product, instrument and OTC contract”)
 - “contrary instruction” → [Exercise Instruction](domains/post-trade-operations/concepts.md#exercise-instruction)
 - “contribution level” (finance usage, contextual) → [Cost Perimeter](domains/fees-revenue-and-contribution/concepts.md#cost-perimeter)
@@ -681,6 +682,7 @@ Informal words and abbreviations, and the concept they point to.
 - “reference entity” (credit) → [Underlying](domains/instruments-venues-and-calendars/concepts.md#underlying)
 - “registration” (CCP side of clearing) → [Clearing Acceptance](domains/clearing-give-up-and-acceptance/concepts.md#clearing-acceptance)
 - “registration” (regulatory usage) → [Regulatory Authorisation](domains/regulation-and-rule-changes/concepts.md#regulatory-authorisation)
+- “registration message, CCP registration record” (Give-up) → contextual: [Give-up Registration](domains/clearing-give-up-and-acceptance/concepts.md#give-up-registration) as stated by a CCP [Source Record](domains/post-trade-operations/concepts.md#source-record)
 - “regulated derivative class” → [Regulated Product Class](domains/regulation-and-rule-changes/concepts.md#regulated-product-class)
 - “regulator” → [Regulatory Authority](domains/regulation-and-rule-changes/concepts.md#regulatory-authority)
 - “regulatory approval” (contextual) → [Rule Change Approval](domains/regulation-and-rule-changes/concepts.md#rule-change-approval)
@@ -691,6 +693,7 @@ Informal words and abbreviations, and the concept they point to.
 - “reporting rules” (any) → [Management Reporting Basis](domains/fees-revenue-and-contribution/concepts.md#management-reporting-basis)
 - “request for clearing” (OTC, contextual) → [Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)
 - “request for comment” (US usage) → [Consultation](domains/regulation-and-rule-changes/concepts.md#consultation)
+- “required to clear, must clear, subject to clearing, mandatory clearing” (Regulation) → [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation)
 - “residual interest” (US) → contextual: Not [Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement) itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately ([Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement))
 - “risk” (Any) → ambiguous: Ask which risk area (client clearing, execution, CCP) and which measure (see the ambiguity “Risk”)
 - “risk appetite” (Firm governance) → [Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)

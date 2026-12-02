@@ -77,6 +77,7 @@ All alignments are "to verify"; never cite a section number or URL you have not 
 - Reporting contribution with an unstated cost perimeter, or calling contribution "profit".
 - Mixing currencies or periods; using cash receipts as revenue.
 - Treating average price residuals, price alignment amounts or default fund contributions as fees, or price alignment amounts passed on as revenue.
+- Calling a broker's own execution, clearing or fee report a CCP Report (LD-C0206). It is a source record (LD-C0205) of the firm; a CCP report is authoritative only for what the CCP's rules make it authoritative for.
 
 ## 6. Review checklist for a definition in this domain
 

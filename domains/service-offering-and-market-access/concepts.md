@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** service kind: execution-only; clearing-only; execute-and-clear; related post-trade service (for example average pricing, handling of trades given in)
 
-**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “service” (Any): ambiguous, Clearing Service, Service Offering (the ambiguity “Service”); “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
+**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “service” (Any): ambiguous, Clearing Service, Service Offering (the ambiguity “Service”); “can clear, can we clear, clearable, execute and clear, trade and clear” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 
 **Connected to:**
 

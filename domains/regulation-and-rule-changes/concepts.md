@@ -170,6 +170,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Words people use:** “regulatory requirement” (generic); “mandate” (US usage, contextual)
 
+**Note.** "Recorded only in the internal layer" governs where a firm's conclusion about a real named party is kept. When the question supplies the facts (regime, classifications, product, dates, exemptions), the agent states the conditional conclusion those facts lead to, and names the facts it depends on. [agent validation, decision 43]
+
 **Before using it, know:** Regime, holder classification or role, product scope, conditions and exemptions, application and phase-in dates, defining provisions and their versions. Applicability to a named party is never stated from the public layer.
 
 **Connected to:**
@@ -198,7 +200,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Regulatory Obligation](#regulatory-obligation)
 
-**Words people use:** “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
+**Words people use:** “can clear, can we clear, clearable, execute and clear, trade and clear” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “required to clear, must clear, subject to clearing, mandatory clearing” (Regulation); “mandatory clearing” (contextual); “clearing mandate” (contextual); “clearing requirement” (US usage)
 
 **Before using it, know:** Regime, both counterparties' classifications and their dates, product class with trade-term ranges, trade date and application date, exemptions claimed, CCP status (authorised or recognised); the Branch through which each counterparty books the trade and the regime's territorial test, where the regime has one.
 
