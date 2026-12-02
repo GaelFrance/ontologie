@@ -18,6 +18,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Client Execution Fee](#client-execution-fee) (kind of), [Client Clearing Fee](#client-clearing-fee) (kind of), [Executing Broker Brokerage Charge](#executing-broker-brokerage-charge) (kind of), [Exchange Fee Charge](#exchange-fee-charge) (kind of), [CCP Fee Charge](#ccp-fee-charge) (kind of), [Pass-through Charge](#pass-through-charge) (kind of), [Bundled Execution and Clearing Fee](#bundled-execution-and-clearing-fee) (kind of), [Regulatory Transaction Fee](#regulatory-transaction-fee) (kind of), [Fee Rebate](#fee-rebate) (kind of)
 
+**Words people use:** “transaction fee” (Any): ambiguous, Regulatory Transaction Fee (a regulatory transaction fee) or another Fee Charge charged per trade; ask
+
 **Note.** Facets: amount certainty (estimated, final) and billing stage (accrued, invoiced, disputed, adjusted, settled, written off). Proposed definitional cardinality: exactly one debtor and one creditor. [05, 08]
 
 **Connected to:**
@@ -91,7 +93,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “brokerage” (UK/EU usage): ambiguous, Executing Broker Brokerage Charge or client remuneration (the ambiguity “Commission”)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “brokerage” (UK/EU usage): ambiguous, Executing Broker Brokerage Charge Executing Broker Brokerage Charge (brokerage paid, the ambiguity “Brokerage paid”) or client remuneration (the ambiguity “Commission”); ask who pays whom
 
 **Note.** Viewpoint matters: received as executing broker, paid and recharged as clearing broker; debtor, payer and recharge explicit. Label unchanged. [01, 05]
 
@@ -117,7 +119,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”)
+**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “exchange fee, exchange fees” (Any (matched before the ambiguous word "exchange"))
 
 **Note.** Creditor is the venue operator; record the collector separately; service-nature facet mandatory. [05, 02]
 
@@ -221,7 +223,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Fee Charge](#fee-charge)
 
-**Words people use:** “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “regulatory fee” (any); “assessment fee” (US usage, to verify)
+**Words people use:** “transaction fee” (Any): ambiguous, Regulatory Transaction Fee (a regulatory transaction fee) or another Fee Charge charged per trade; ask; “execution fee” (Any): ambiguous, Client Execution Fee, Executing Broker Brokerage Charge, Exchange Fee Charge, Bundled Execution and Clearing Fee, Regulatory Transaction Fee (the ambiguity “Execution fee”); “regulatory fee” (any); “assessment fee” (US usage, to verify)
 
 **Before using it, know:** Regime, levying body, rule and version, collector.
 
@@ -410,7 +412,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Client Execution Fee: one possible meaning of commission among several.
 
-**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee, Client Clearing Fee and Bundled Execution and Clearing Fee, and ask.
+**Caution.** Never resolve "commission" to this ID alone; return candidates Client Execution Fee Client Execution Fee, Client Clearing Fee Client Clearing Fee and Bundled Execution and Clearing Fee Bundled Execution and Clearing Fee, and ask.
 
 **Connected to:**
 
@@ -647,7 +649,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** unit: contract sides; round turns; tickets or trades; notional; counting basis: single; double; stage: executed; cleared (open quantities are a Position, not activity); executed side: venue-facing; client-facing; strategy counting: per strategy; per leg; execution method scope: on-book only; including negotiated trades; source: published by a venue or CCP; the observing firm's records
 
-**Words people use:** “lots” (listed usage, contextual); “tickets” (OTC usage, contextual)
+**Words people use:** “lots” (Listed usage): ambiguous, Activity Volume (a count of activity) or the quantity of a Listed Position (open lots); ask; “tickets” (OTC usage, contextual)
 
 **Before using it, know:** Unit, counting basis, stage, source, scope, period.
 

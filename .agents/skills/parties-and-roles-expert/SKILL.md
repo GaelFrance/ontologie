@@ -18,7 +18,7 @@ In scope (this domain's owner, Reference & Client Data, approves these):
 - **Commercial Group**: how a provider groups parties into one commercial relationship.
 - **Account**: a record-keeping unit with a function, a maintaining party and a holder.
 - The level-2 layer below them: natural persons, branches, funds, LEIs, parent entities, contracting entity, authorised representatives and investment managers, economic beneficiary, indirect, intra-group and non-clearing-member clients, sponsored clearing participants, membership category, client regulatory categories, counterparty statuses, client relationship lifecycle, introducing broker, client accounts and account identifiers.
-- Knowledge layers: load layer 0 and 1 concepts for any parties and roles question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+- Knowledge layers: load layer 0 and 1 concepts for any parties and roles question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** owns Executing Broker and Trading Venue Member, and the order-to-allocation flow.
@@ -41,7 +41,7 @@ Market Operator (LD-C0091) and Settlement or Custody Agent are also primary here
 7. **Account versus account identifier.** A give-up reference, a venue account code or a CCP account number *points to* an account; it is not one. Identifiers are unique only within the scheme of the party that issues them.
 8. **CCP account versus client account in the member's books.** The CCP opens the first in the member's name (or, under some models, the participant's); the clearing broker opens the second for its client. They are linked only by an explicit, dated mapping, never by name.
 9. **Account holder versus maintaining party versus beneficiary.** Recording a position in an account does not prove who owns it.
-10. **Entity-level versus relationship-level classification.** EMIR counterparty status and LEI attach to the legal entity; MiFID client category attaches to the client role toward one provider for a service and can differ between providers.
+10. **Entity-level versus relationship-level classification.** EMIR counterparty status and LEI attach to the legal entity (counterparty status attaches to the fund instead where the regime treats the fund as the counterparty, LD-C0089); MiFID client category attaches to the client role toward one provider for a service and can differ between providers.
 11. **Party type versus client segment.** "Fund", "bank", "natural person" say what the party is; "hedge fund segment", "corporate segment" are a provider's commercial classification.
 12. **House versus client versus affiliate.** The CCP account type does not decide the economic relationship: an affiliate may be cleared as a client or in the house account depending on CCP rules and regime.
 

@@ -476,7 +476,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Party Role](#party-role)
 
-**Words people use:** “market operator” (MiFID II); “exchange” (Any): ambiguous, Trading Venue, its Market Operator Market Operator, or the exchange group
+**Words people use:** “market operator” (MiFID II); “exchange” (Any): ambiguous, Trading Venue, its Market Operator Market Operator, or the exchange group; “venue operator, exchange operator” (Any)
 
 **Before using it, know:** Venue or venues operated, period.
 
@@ -659,7 +659,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Client A is categorised as a professional client by Broker B's European entity and as an eligible counterparty for a different service.
 
-**Not to be confused with.** Counterparty Regulatory Status: that belongs to the legal entity and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection.
+**Not to be confused with.** Counterparty Regulatory Status: that belongs to the legal entity (or to the fund where the regime treats the fund as the counterparty) and drives obligations such as mandatory clearing; this belongs to the relationship and drives client protection.
 
 **Kind of:** [Regulatory Classification](../regulation-and-rule-changes/concepts.md#regulatory-classification)
 
@@ -718,7 +718,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** clearing scope: own account; affiliates; clients; non-clearing members · kind: trading; clearing; sponsored
 
-**Words people use:** “coverage” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route); ask; “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks): contextual, Membership Category (a category of Clearing Member)
+**Words people use:** “coverage, cover, covered” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “general clearing member, GCM, direct clearing member, DCM, individual clearing member” (CCP rulebooks): contextual, Membership Category (a category of Clearing Member)
 
 **Before using it, know:** Venue or clearing service, rule version, effective date.
 

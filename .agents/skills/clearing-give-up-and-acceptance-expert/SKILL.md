@@ -17,7 +17,7 @@ In scope (the ETD Clearing product owner approves these):
 - **CCP Interposition**: the legal moment the CCP becomes counterparty, by novation, open offer or another mechanism.
 - **Novation**: the generic legal replacement of a contract by new ones.
 - Also in scope: give-up line (with its statuses and rejection reasons as values), give-up designated in advance, give-up after first registration, giving and receiving clearing member, take-up, submission acceptance, clearing limit (a kind of Risk Limit), give-up registration, take-up deadline, clearing submission, execution agreement for cleared trades. CCP-facing trade and client back-to-back trade are on the clearing services page.
-- Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+- Knowledge layers: load layer 0 and 1 concepts for any give-up or acceptance question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Neighbouring domains (comment, do not approve):
 - **Execution** ends at the allocation instruction and the allocation line; it reviews the giving side of a give-up and the clearing designation on an order. This page starts where a quantity is handed to another clearing member.
@@ -27,6 +27,7 @@ Neighbouring domains (comment, do not approve):
 - **Parties and roles** owns the give-up reference as an account identifier and the investment manager who signs or instructs for a client.
 - **Regulation** owns the rule provisions on clearing acceptance timing and clearing-member risk controls.
 - **Margin and collateral** owns who is margined for a trade while a give-up is pending.
+- **Risk** owns Unaccepted Give-up Exposure (LD-C0245): the giving member keeps the margin and default risk of each quantity until its give-up registration is effective.
 
 ## 2. Distinctions an expert never blurs
 

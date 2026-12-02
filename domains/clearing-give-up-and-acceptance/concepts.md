@@ -160,7 +160,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** receiver decision: pending; accepted in full; accepted in part; rejected; lapsed (not taken up by the deadline; the quantity stays with the giving member); unknown (value asserted by the source; a missing record is the knowledge state 'missing', not a status) · registration status (CCP record): not registered; registered in part; registered in full (complete); reversed; unknown (asserted by the CCP record) · line event: cancelled (withdrawn by the giving side before registration) · remaining quantity disposition: stays with the giving member; new give-up line; under investigation as a break
 
-**Words people use:** “give-up instruction” (listed, giving side); “allocation” (Any): ambiguous, Allocation, Allocation Line or Give-up Line; ask (the ambiguity “Fill”); “alleged give-in” (receiving side, contextual)
+**Words people use:** “pending give-up, unaccepted give-up, give-up still pending, pending give-ups” (Giving clearing member before registration to the receiving member): contextual, Unaccepted Give-up Exposure for the exposure; the line itself is a Give-up Line with status pending; “successful give-up, successfully given up, failed give-up” (Listed give-up): ambiguous, Statuses of Give-up Line against completion as decided in the ambiguity “Successful give-up”; ask which status is meant; “give-up instruction” (listed, giving side); “allocation” (Any): ambiguous, Allocation, Allocation Line or Give-up Line; ask (the ambiguity “Fill”); “alleged give-in” (receiving side, contextual); “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed
 
 **Before using it, know:** Clearing service and clearing date; which side the firm is on (giving or receiving); for each status, whether it comes from the CCP record or an internal record; line, registered and remaining quantities at the as-of time.
 
@@ -180,7 +180,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 ### Give-up Registration
 
-*The moment the CCP actually books the given-up quantity into the receiving member's account; this is what makes a give-up complete.*
+*The moment the CCP actually books given-up quantity into the receiving member's account; the give-up is complete only when its full quantity is registered.*
 
 **Definition.** Step in a Give-up / Take-up Process: the CCP's recording of an accepted quantity of a give-up line in the receiving clearing member's CCP account. For a give-up after first registration, under the CCP's rules it ends or reduces the giving member's CCP-facing trade and creates a linked successor CCP-facing trade for the receiving member; for a give-up designated in advance, the first registration to the receiving member is the give-up registration. Completion is measured on it, per the CCP record. A reversal of an accepted give-up, or a late give-up, is a further step of the give-up process under the CCP's rules, not a Trade Amendment or a Position Transfer.
 
@@ -436,7 +436,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Cut-off](../post-trade-operations/concepts.md#cut-off)
 
-**Words people use:** “give-up deadline” (contextual); “claim deadline” (contextual)
+**Words people use:** “give-up acceptance deadline, acceptance deadline” (Listed give-up); “give-up deadline” (contextual); “claim deadline” (contextual)
 
 **Before using it, know:** Clearing service, rulebook version, clearing date and the CCP's time zone.
 

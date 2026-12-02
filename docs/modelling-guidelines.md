@@ -70,6 +70,8 @@ The ontology serves AI agents. A concept earns its place when it gives a distinc
 | 2 Specialist | Concepts with their own rules that only some questions need | Retrieved when the question names the topic |
 | 3 Reference | Value lists, venue-specific parameters, alignments, ambiguous words | Looked up, never loaded whole |
 
+Whatever its layer, a concept a task relies on brings its dependencies: the concepts listed for it in the [Load with](../ontology/concept-annotations.md#load-with) section and those named in its required context (short meaning only; decisions 40 and 42). Required context says what to ask for; Load with says what to read. When a test shows an agent missing a neighbour it needed, add a Load with row before considering a layer move.
+
 Before adding a concept, check whether a value on an existing concept, a usage note or an alias carries the same knowledge; prefer those. Market-specific rules and technical parameters are values or rule provisions, not concepts. The knowledge layer is not the "Level" column of the catalogue, which records the review round that added the concept (1: Phase 1 and the 2026-11 expert review; 2: the 2026-11 domain review).
 
 ## Classification axes

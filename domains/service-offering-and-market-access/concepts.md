@@ -20,7 +20,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** service kind: execution-only; clearing-only; execute-and-clear; related post-trade service (for example average pricing, handling of trades given in)
 
-**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “service” (Any): ambiguous, Clearing Service, Service Offering (the ambiguity “Service”)
+**Words people use:** “product” (Any): ambiguous, Product Family, Contract Specification, Instrument, Service Offering (the ambiguity “Product”); “service” (Any): ambiguous, Clearing Service, Service Offering (the ambiguity “Service”); “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 
 **Connected to:**
 
@@ -78,7 +78,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Service Offering](#service-offering)
 
-**Words people use:** “coverage” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route); ask; “market coverage” (Any)
+**Words people use:** “coverage, cover, covered” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route) (the ambiguity “Eligible, mandatory, offered, covered”); ask; “market coverage” (Any)
 
 **Before using it, know:** Offering, venue or clearing service, product scope, as-of date (default: clearing date of the relevant CCP) and the status of the arrangement it relies on.
 
@@ -110,7 +110,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** access model for execution: own venue membership by category; through a third-party executing member; direct electronic access (direct market access; sponsored access) · access model for clearing: own clearing membership by category; non-clearing member through a general clearing member; client clearing; indirect clearing; sponsored clearing or direct-client model · status: live; not live (only a live arrangement can be relied on)
 
-**Words people use:** “coverage” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route); ask
+**Words people use:** “coverage, cover, covered” (Service offering): ambiguous, Offering Coverage Line (offering), Membership Category (membership) or Market Access Arrangement (access route) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 
 **Connected to:**
 
@@ -140,7 +140,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (Execution): ambiguous, Direct Electronic Access Arrangement, or the direct market access value of Order Handling Channel; ask; “sponsored access” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access to a venue) or Sponsored Clearing Arrangement (if sponsored clearing is meant); ask; “naked access” (informal, avoid); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
+**Words people use:** “DEA” (EU); “DMA” (Execution): contextual, The direct market access value of Order Handling Channel when said of an order or a channel; Direct Electronic Access Arrangement when said of the permission to access the venue; “sponsored access” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access to a venue) or Sponsored Clearing Arrangement (if sponsored clearing is meant); ask; “naked access” (informal, avoid); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 
@@ -269,7 +269,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct, co-located; direct, remote; through an independent software vendor or service bureau; through another member's infrastructure; order-routing network
 
-**Words people use:** “connectivity” (Any); “session, gateway” (venue usage, contextual)
+**Words people use:** “connectivity” (Any); “session” (Venue usage): ambiguous, Trading Session (a trading session) or Connectivity Route (a technical connection session); ask; “gateway” (venue usage, contextual)
 
 **Before using it, know:** Venue or CCP, holder, purpose (trading, clearing, both).
 

@@ -18,7 +18,7 @@ In scope (the Collateral Manager approves these, with Risk and Legal as reviewer
 - **Collateral** (what is actually held), **Collateral Asset** (what could be held), the **Collateral Eligibility Schedule** with its **haircuts** and **concentration limits**, the **Collateral Arrangement** (legal terms), **collateral instructions** and **Collateral Movements**.
 - **Price alignment** amounts, **interest on cash collateral**, and **default fund contributions** (default resources, not margin, but owned here).
 - **Portfolio**, in its margin sense: the set of positions margined together.
-- Knowledge layers: load layer 0 and 1 concepts for any margin or collateral question and, with each concept a task relies on, the concepts named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
+- Knowledge layers: load layer 0 and 1 concepts for any margin or collateral question and, with each concept a task relies on, the concepts listed for it under "Load with" and named in its required context (their short meaning; their values are looked up). Open layer 2 cards when the question or such a dependency needs them; look up layer 3 values when needed. Each concept's layer is given only in the "Knowledge layers" section of the concept annotations (decisions 35, 39 and 40); do not rely on a list here.
 
 Two tiers always exist, and often three: CCP to clearing member (house account or client account), clearing member or clearing broker to client, and client to indirect client.
 
@@ -115,7 +115,7 @@ Never cite an article, section or URL you are not sure of. Write "to verify" nex
 6. The provider meets it with cash or eligible assets (collateral instructions, then collateral movements); variation margin under settled-to-market is paid and settled.
 7. Price alignment and interest on cash accrue and are paid on their own schedules.
 8. Excess may be returned on request; substitutions are requested and executed.
-9. A call not met by its deadline is an exception that can lead to default procedures.
+9. A call not met by its deadline is not itself a default: it may leave a settlement fail (LD-C0210) or raise an operational exception, and it can lead to default procedures under the agreement or the CCP's rules (LD-A0034).
 
 ## 8. Words people use and how to resolve them
 

@@ -318,7 +318,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** end: settled late; cancelled; replaced by close-out or default procedure; still open
 
-**Words people use:** “fail”; “failed payment”; “failed delivery”; “late payment” (contextual); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
+**Words people use:** “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed; “fail”; “failed payment”; “failed delivery”; “late payment” (contextual); “default” (Any): ambiguous, Client Default, Clearing Member Default, CCP Loss Allocation, CCP Recovery and Resolution, Settlement Fail or Margin Call; ask who defaults toward whom (see the ambiguity “Default”)
 
 **Before using it, know:** Obligation, its settlement deadline and calendar, the source asserting non-settlement, tier.
 
@@ -361,6 +361,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Example.** A give-up line to Clearing Broker Y lapsed at the cut-off; operations raises an exception to agree with Client A how to rebook the 40 lots.
 
 **Not to be confused with.** Reconciliation Break: a break says two records differ; it becomes an exception only if someone must act on it.
+
+**Words people use:** “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed
 
 **Note.** Exceptions are usually handled as cases with owner, priority and lifecycle; the case is a record of handling the exception. A break or a rejected give-up may raise one but is not one (the ambiguity “Break, exception, reject, fail”). [07]
 
@@ -438,7 +440,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** missing in one source; quantity difference; price or amount difference; account or attribution difference; status difference; date difference; open; under investigation; explained, awaiting correction; resolved; written off where allowed
 
-**Words people use:** “break”; “mismatch”; “unmatched item” (contextual); “difference”
+**Words people use:** “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed; “mismatch”; “unmatched item” (contextual); “difference” (Reconciliation usage only ("a difference between two records"))
 
 **Before using it, know:** Reconciliation type, business date by role and cycle, the sources compared, tolerance applied.
 

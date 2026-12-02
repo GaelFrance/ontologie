@@ -365,7 +365,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** pre-open; opening auction; continuous trading; closing auction; evening or overnight session; negotiated-trade registration window
 
-**Words people use:** “trading hours”; “trading phase”; “extended hours”
+**Words people use:** “trading hours”; “trading phase”; “extended hours”; “session” (Venue usage): ambiguous, Trading Session (a trading session) or Connectivity Route (a technical connection session); ask; “evening session, overnight session, trading session” (Venue calendars)
 
 **Before using it, know:** Venue time zone and daylight-saving rule; which contracts the session applies to.
 
@@ -499,7 +499,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Part of:** [Clearing Service](../clearing-services-and-accounts/concepts.md#clearing-service)
 
-**Words people use:** “clearing eligibility list” (contextual)
+**Words people use:** “clearing eligibility list” (contextual); “can clear, can we clear, clearable” (Any): ambiguous, Clearing Eligibility Schedule (CCP eligibility), Clearing Obligation (an obligation to clear) or Service Offering (the firm's offering) (the ambiguity “Eligible, mandatory, offered, covered”); ask
 
 **Before using it, know:** Clearing service, version and effective date; for OTC, the trade-term ranges.
 

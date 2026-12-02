@@ -335,6 +335,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Not to be confused with.** Legal protection: whether the client's assets would actually be safe in a default is a separate conclusion of Legal.
 
+**Words people use:** “client margin segregation, customer segregation, customer funds” (Any): ambiguous, Segregation Model (segregation at the CCP) or Client Funds Requirement (client funds rules in the firm's books); ask the regime
+
 **Note.** Public instances, not subclasses: EMIR omnibus and individual client segregation (Art. 39); indirect-clearing account structures (Delegated Regulations (EU) 2017/2154 for listed and 2017/2155 for OTC); US futures-customer segregation, cleared-swaps LSOC (17 CFR Part 22) and foreign-futures secured amount (Part 30); paragraphs to verify. State the level (CCP or member books). Legal protection is a Legal conclusion. [02, 03, 04, 06]
 
 **Connected to:**
@@ -495,7 +497,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** long; short; net; position effect on gross accounts: open, close
 
-**Words people use:** “open position” (listed)
+**Words people use:** “open position” (listed); “lots” (Listed usage): ambiguous, Activity Volume (a count of activity) or the quantity of a Listed Position (open lots); ask
 
 **Before using it, know:** Account and its level, clearing contract series (not only the venue instrument), gross or net basis, clearing date and cycle, source.
 
@@ -825,7 +827,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** account class: futures customer; cleared swaps customer; foreign futures; client money · result: excess; deficiency
 
-**Words people use:** “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement” (US, UK); “residual interest” (US): contextual, Not Client Funds Requirement itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately (Client Funds Requirement)
+**Words people use:** “client margin segregation, customer segregation, customer funds” (Any): ambiguous, Segregation Model (segregation at the CCP) or Client Funds Requirement (client funds rules in the firm's books); ask the regime; “excess” (margin statements and calls): contextual, Margin Excess or Shortfall (client funds: Client Funds Requirement; a limit excess: Limit Breach); “segregated funds requirement, secured amount, client money requirement” (US, UK); “residual interest” (US): contextual, Not Client Funds Requirement itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately (Client Funds Requirement)
 
 **Before using it, know:** Regime, account class, legal entity, as-of time, currency; client category (Client Regulatory Category) and collateral legal form (Collateral Arrangement) where the regime makes them conditions (for example title transfer under UK client money rules).
 

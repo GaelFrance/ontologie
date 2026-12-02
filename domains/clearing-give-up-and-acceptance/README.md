@@ -31,7 +31,7 @@ ETD, give-up after first registration: [Executed Trade](../execution/concepts.md
   - **[Give-up after First Registration](concepts.md#give-up-after-first-registration)** — A give-up where the trade first lands with the executing side's clearing member and is handed over afterwards.
   - **[Take-up](concepts.md#take-up)** *(In listed give-up workflows; it precedes or coincides with the Give-up Registration, as the CCP's rules state.)* — The receiving clearing member saying 'yes, I take this give-up line' (or part of it, or no).
   - **[Give-up Line](concepts.md#give-up-line)** — One request to hand a stated quantity of a trade to one other clearing member's account; give-up progress is tracked line by line.
-  - **[Give-up Registration](concepts.md#give-up-registration)** — The moment the CCP actually books the given-up quantity into the receiving member's account; this is what makes a give-up complete.
+  - **[Give-up Registration](concepts.md#give-up-registration)** — The moment the CCP actually books given-up quantity into the receiving member's account; the give-up is complete only when its full quantity is registered.
 - **[Clearing Member Acceptance](concepts.md#clearing-member-acceptance)** — The receiving clearing member's yes or no (or partial yes) to taking clearing responsibility for a trade, whether by an explicit take-up, automatically within a limit, or by consenting to an OTC clearing submission.
   - **[Submission Acceptance](concepts.md#submission-acceptance)** — The OTC clearing broker's yes or no to clearing a swap that has been sent for clearing.
 - **[Clearing Acceptance](concepts.md#clearing-acceptance)** — The CCP accepting a trade into one of its clearing services and registering it in a clearing member's account.
