@@ -111,7 +111,7 @@ Every change: on a branch, edit the hand-written sources only, rebuild, `--check
 | Before each merge | Scope and duplicate IDs | `/scope` |
 | Weekly | Report of merged changes, shared with the owners | `/weekly-report`, then commit `reports/weekly/<date>.md` |
 | Monthly | Stale branches deleted; open pull requests chased; open questions reviewed with the sponsor | Repository service; `governance/open-questions-for-owner.md` |
-| Each release | Change log section renamed from "Unreleased" to the version and date; tag created | `CHANGELOG.md`, tag in the repository service |
+| Each release | Change log section renamed from "Unreleased" to the version and date; `VERSION` set to the new tag (`vX.Y.Z`, optionally followed by the commit to tag). Merging the pull request runs the Release workflow, which creates the tag and release; an existing tag is never moved | `CHANGELOG.md`, `VERSION`, `.github/workflows/release.yml` |
 | When a tool is updated | Workbooks and pages rebuilt and checked | `build_question_workbooks.py`, `build_domain_views.py --check` |
 
 ## 5. When something goes wrong

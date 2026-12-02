@@ -1,0 +1,28 @@
+# Creates the release tag when a merged pull request changes VERSION.
+# VERSION holds one line: "vX.Y.Z" (tag the merge commit) or "vX.Y.Z <commit>" (tag that commit).
+# Merging the pull request is the approval; nothing is tagged otherwise. An existing tag is never moved.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create tag and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read -r TAG TARGET < VERSION
+          TARGET="${TARGET:-$GITHUB_SHA}"
+          if ! [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "VERSION must start with vX.Y.Z, got '$TAG'"; exit 1; fi
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then echo "$TAG already exists; nothing to do"; exit 0; fi
+          git merge-base --is-ancestor "$TARGET" "$GITHUB_SHA" || { echo "$TARGET is not on main"; exit 1; }
+          gh release create "$TAG" --target "$(git rev-parse "$TARGET")" --title "$TAG" \
+            --notes "See CHANGELOG.md. Created by the Release workflow from VERSION when the pull request that set it was merged."
