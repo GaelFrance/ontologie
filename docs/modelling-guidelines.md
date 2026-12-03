@@ -23,6 +23,7 @@ Concept types, with the working definitions adopted on 2026-11-01 (review 08):
 
 Type assignments in the catalogue are proposals requiring review. A Measure is not settled or secured; obligations are. Classes are not declared disjoint: one object may carry two classifications if it is counted once.
 
+<a name="business-objects-and-records"></a>
 ## Business objects and records
 
 A business object (for example a Trade, Position, Account or give-up) has one identity. Sources hold records of it, each with its own identifiers, version, status values and record time; a trade record is a representation of the trade, not the trade. Several records can represent one object: a difference between them is a discrepancy to reconcile, not a second object. No identifier *is* the identity; identifiers are unique only within their scheme's scope. Statuses are assertions by a stated source about an object, valid over a period; native status values are kept beside any harmonised value, and a missing record is a knowledge state, never a status.

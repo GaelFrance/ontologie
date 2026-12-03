@@ -4,6 +4,8 @@ Status: Draft, 2026-11-25
 
 Who does what on the ontology, and how to do it with **OpenCode** (terminal) or **VS Code with Roo Code**. Both use the firm's Qwen model and the same rules, skills and tools; pick the one you are comfortable with. Setup of the tools: [working with AI agents](working-with-ai-agents.md). Rules for merging: [governance, who merges](governance.md#who-merges).
 
+**Nobody edits the ontology by hand.** Every change is prepared by an AI agent on a branch, whether you run it on your computer (OpenCode, Roo Code) or it works on Bitbucket through an MCP server ([maintainer agent guide](maintainer-agent-guide.md)); you decide, read the diff and merge. The only text people type themselves is their answers to the questions for our firm. Overview in slides: [user guide](presentations/ontology-maintenance-user-guide.pptx).
+
 ## The roles at a glance
 
 | Role | Who | Expected of them | Time |
