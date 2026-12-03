@@ -14,7 +14,10 @@ The shared business vocabulary for **listed derivatives execution, ETD clearing 
 | Explain how our firm works | The **questions for our firm** in each domain's folder (answers are recorded in the domain's expert workbook; see the [contributor guide](docs/contributor-guide.md)) |
 | See what was decided | [Decision log](governance/decision-log.md) and [open questions for the sponsor](governance/open-questions-for-owner.md) |
 | Contribute as an owner or expert | **[Contributor guide](docs/contributor-guide.md)**: what each role does, in OpenCode or VS Code with Roo Code |
+| Maintain the ontology | **[User guide](docs/presentations/ontology-maintenance-user-guide.pptx)**: nobody edits by hand; you ask the maintaining agent, then review and merge |
 | Maintain the repository | [Architecture and maintenance guide](docs/maintenance-guide.md) and the [weekly reports](reports/weekly/) |
+| Build or run an agent that uses the ontology | **[Operating manual for agents](docs/agent-operating-manual.md)**: what to load when |
+| Find any guide or document | **[Guides and documents](docs/README.md)** |
 
 ## The eleven domains
 
@@ -47,8 +50,9 @@ ontology/             the registers: foundation.md (catalogue, one row per conce
 relationships/        relationships.md: how concepts connect
 governance/           ambiguity register, review domains (owners, reviewers, scope),
                       decision log, open questions, governance model proposal
-docs/                 architecture, scope and principles; modelling guidelines;
-                      governance and contributing
+docs/                 guides and documents (catalogue in docs/README.md): architecture,
+                      modelling, governance, contributor, maintainer agent guide,
+                      operating manual for agents; presentations/ for slide decks
 tools/                build_domain_views.py, build_question_workbooks.py,
                       build_owner_workbooks.py, read_answers.py,
                       merge_answers.py, pr_scope.py, weekly_report.py,
@@ -71,5 +75,6 @@ The registers are the single source of truth, maintained by the Ontology Lead; r
 ## More
 
 - [Architecture, scope and principles](docs/architecture.md), [modelling guidelines](docs/modelling-guidelines.md), [governance and contributing](docs/governance.md)
-- [Contributor guide](docs/contributor-guide.md), [architecture and maintenance guide](docs/maintenance-guide.md), [working with AI agents](docs/working-with-ai-agents.md)
+- [Contributor guide](docs/contributor-guide.md), [architecture and maintenance guide](docs/maintenance-guide.md), [working with AI agents](docs/working-with-ai-agents.md), [maintainer agent guide](docs/maintainer-agent-guide.md), [operating manual for agents](docs/agent-operating-manual.md)
+- [All guides and documents](docs/README.md)
 - [Change log](CHANGELOG.md). Earlier review reports (2026-11 expert, classification and level-2 reviews) are in the repository history; their outcomes are in the registers and the decision log.

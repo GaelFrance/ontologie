@@ -2,6 +2,8 @@
 
 This file is read automatically by OpenCode, Roo Code and other coding agents. It tells you what this repository is, the rules you must never break, and the exact steps for the usual tasks. Follow it even if the model you run on has not seen this project before.
 
+**Working through Bitbucket and an MCP server, without a local copy or without Python?** Also read [`docs/maintainer-agent-guide.md`](docs/maintainer-agent-guide.md): it gives the same procedures with passage-level edits, row formats and manual checks. **Using the ontology to answer questions, not changing it?** Read [`docs/agent-operating-manual.md`](docs/agent-operating-manual.md) instead. Every other guide is listed in [`docs/README.md`](docs/README.md).
+
 ## 1. What this repository is
 
 A governed business ontology for listed derivatives execution, ETD clearing and OTC client clearing: what each business word means, how concepts connect, and which questions are still open. It is Markdown only. People read the pages in `domains/`; AI agents use the registers to answer questions without guessing.
@@ -58,7 +60,7 @@ The eleven domain folder names are: `parties-and-roles`, `instruments-venues-and
 
 ## 4. Checks to run
 
-Run both after any change to a register or a hand-written page, and fix every failure before you say the work is done:
+Run them after any change to a register or a hand-written page, and fix every failure before you say the work is done. If you cannot run Python, do the manual checks of the [maintainer agent guide](docs/maintainer-agent-guide.md) and say in the pull request that the generated pages still need a rebuild:
 
 ```bash
 python3 tools/build_domain_views.py          # rebuild the generated pages
