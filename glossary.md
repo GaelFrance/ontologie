@@ -601,7 +601,7 @@ Informal words and abbreviations, and the concept they point to.
 - “lots” (Listed usage) → ambiguous: [Activity Volume](domains/fees-revenue-and-contribution/concepts.md#activity-volume) (a count of activity) or the quantity of a [Listed Position](domains/clearing-services-and-accounts/concepts.md#listed-position) (open lots); ask
 - “LP programme” (venue usage) → [Fee Incentive Programme](domains/fees-revenue-and-contribution/concepts.md#fee-incentive-programme)
 - “LP rebate” (venue usage) → [Fee Rebate](domains/fees-revenue-and-contribution/concepts.md#fee-rebate)
-- “maintenance margin, maintenance level” (US futures) → contextual: Call trigger level in [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms), not a requirement type (the ambiguity “Margin and initial margin”)
+- “maintenance margin, maintenance level” (US futures) → contextual: Minimum ongoing level and call trigger in [Margin Call Terms](domains/margin-and-collateral/concepts.md#margin-call-terms), not a requirement type (the ambiguity “Margin and initial margin”)
 - “management basis” (repository usage) → [Management Reporting Basis](domains/fees-revenue-and-contribution/concepts.md#management-reporting-basis)
 - “mandate” (US usage, contextual) → [Regulatory Obligation](domains/regulation-and-rule-changes/concepts.md#regulatory-obligation)
 - “mandatory clearing” (contextual) → [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation)
