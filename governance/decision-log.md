@@ -354,3 +354,13 @@ Evidence: Ontology Lead answer in the project conversation, 2026-12-02 (option "
 |---|---|---|---|
 | 44. Margin parameter changes | Whether a margin parameter change is a Rule Change depends on what changes, not on how it is announced. A routine recalibration under an unchanged method is a new version of the Margin Parameter Set, whatever the channel; a change to which parameters exist or how their values are set, or one needing supervisory validation, is a Rule Change. | Meaning change: definitions of LD-C0064 (list of specifications) and LD-C0160 (last sentence) reworded; margin skill aligned. Both stay Approved (interim) by this decision. | LD-C0064, LD-C0160 |
 
+
+## Ontology Lead decision — 2026-12-03 (US initial and maintenance levels)
+
+Evidence: a third review (ChatGPT) of the draft expected answers for the hub test questions, shared by the Ontology Lead on 2026-12-03, noted that calling US futures "initial" and "maintenance" two call-trigger levels is imprecise. Approved by the Ontology Lead's merge of the pull request that records this decision.
+
+| Point | Decision | Consequence in the ontology | Affected IDs |
+|---|---|---|---|
+| 45. US initial and maintenance levels | Under US futures margin terms, maintenance is the minimum ongoing level and the call trigger; initial is the opening requirement and the level a call restores after a maintenance breach. Maintenance is still not a separate requirement type (decision 34 unchanged). | Wording correction: the definition of Margin Call Terms names the level a call restores; usage notes on Initial Margin Requirement and Margin Call Terms, the maintenance margin alias, the plain-language summary, the margin skill and the ambiguity register (LD-A0027) no longer call initial a trigger level. | LD-C0044, LD-C0165 |
+
+The kind and structure of no concept changed and no concept was added.

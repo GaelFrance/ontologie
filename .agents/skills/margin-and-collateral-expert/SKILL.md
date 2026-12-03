@@ -45,7 +45,7 @@ Also primary here: the client statement measures Account Equity, Open Trade Equi
 8. **Eligible versus held.** An asset on the eligibility schedule is not collateral until it is delivered or pledged. Collateral value after haircut and after concentration limits is not market value.
 9. **Title transfer versus security interest.** Under title transfer the taker owns the asset and owes an equivalent back; under a security interest the provider keeps ownership and the taker holds a charge or pledge. The legal form comes from the arrangement, never from the asset.
 10. **Margin versus default fund.** Margin protects against the defaulter's own positions (defaulter pays); a default fund contribution is a mutualised resource. Neither is a fee.
-11. **US futures initial and maintenance** are two call-trigger levels of one requirement, not two kinds of requirement.
+11. **US futures initial and maintenance.** Maintenance is the minimum ongoing level and the call trigger; initial is the opening requirement and the level a call restores. They are not two kinds of requirement.
 12. **Returns are not negative calls.** A return of excess on request is a collateral movement; variation margin paid out by a CCP is a payment, not a call.
 
 ## 3. How reference CCPs, venues and regimes differ where it matters
@@ -125,7 +125,7 @@ Never cite an article, section or URL you are not sure of. Write "to verify" nex
 - "VM call": a variation margin call under collateralised-to-market, or the daily settlement under settled-to-market; check the treatment.
 - "PAI", "PAA": price alignment amounts.
 - "Excess", "deficit", "shortfall": margin excess or shortfall at a stated tier and time.
-- "Maintenance margin": US call-trigger level.
+- "Maintenance margin": US minimum ongoing level and call trigger.
 
 ## 9. Before you answer, obtain
 

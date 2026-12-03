@@ -130,11 +130,11 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Example.** Client A's futures portfolio at Clearing Broker Y needs initial margin for a two-day close-out under CCP Z's model.
 
-**Not to be confused with.** US maintenance margin: a call-trigger level of the same requirement, not a separate one.
+**Not to be confused with.** US maintenance margin: the minimum ongoing level that triggers a call, not a separate requirement.
 
 **Kind of:** [Margin Requirement](#margin-requirement)
 
-**Note.** A member–client IM derived from the CCP figure is still IM at the member–client tier. US futures "initial" and "maintenance" are two call-trigger levels of one requirement. [04]
+**Note.** A member–client IM derived from the CCP figure is still IM at the member–client tier. Under US futures margin terms, "initial" is the opening requirement and the level to restore after a maintenance breach; "maintenance" is the minimum ongoing level and the call trigger. Maintenance is not a separate requirement type. [04]
 
 **Connected to:**
 
@@ -435,7 +435,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 *The rules on when a margin call is made, how big it must be and how fast it must be paid.*
 
-**Definition.** Part of a collateral arrangement, CCP rulebook or client clearing agreement that governs when and how margin is called: call frequency and runs, call and maintenance trigger levels, thresholds, minimum transfer amount, rounding, call currency, deadline with its calendar and time zone, acceptable means of payment, and the consequence of a missed deadline.
+**Definition.** Part of a collateral arrangement, CCP rulebook or client clearing agreement that governs when and how margin is called: call frequency and runs, call trigger levels such as a maintenance level, the level a call restores, thresholds, minimum transfer amount, rounding, call currency, deadline with its calendar and time zone, acceptable means of payment, and the consequence of a missed deadline.
 
 **Example.** Client A's agreement with Clearing Broker Y sets one daily call, a minimum transfer amount and a deadline of noon local time.
 
@@ -445,9 +445,9 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** call frequency and run types; deadline: a Settlement Deadline (a kind of Cut-off) with calendar, time zone and consequence; threshold; minimum transfer amount; rounding; dispute process
 
-**Words people use:** “call parameters” (contextual); “margin terms” (contextual, client agreements); “maintenance margin, maintenance level” (US futures): contextual, Call trigger level in Margin Call Terms, not a requirement type (the ambiguity “Margin and initial margin”)
+**Words people use:** “call parameters” (contextual); “margin terms” (contextual, client agreements); “maintenance margin, maintenance level” (US futures): contextual, Minimum ongoing level and call trigger in Margin Call Terms, not a requirement type (the ambiguity “Margin and initial margin”)
 
-**Note.** 'Maintenance margin' is the lower of two call trigger levels in these terms (mainly US futures), not a separate requirement (the ambiguity “Margin and initial margin”). The US 'initial' level is the higher trigger level of the same requirement; neither level is by itself the [Initial Margin Requirement](#initial-margin-requirement) of another regime.
+**Note.** 'Maintenance margin' (mainly US futures) is the minimum ongoing level in these terms: falling below it triggers a call. The US 'initial' level is the opening requirement and the level a call restores. Maintenance is not a separate requirement (the ambiguity “Margin and initial margin”), and neither level is by itself the [Initial Margin Requirement](#initial-margin-requirement) of another regime.
 
 **Before using it, know:** Tier, arrangement or rulebook version, clearing service, client or client group.
 
