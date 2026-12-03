@@ -6,6 +6,7 @@ Status: Draft
 
 Domain owners approve meanings in their domain; the sponsor arbitrates across domains; the Ontology Lead maintains IDs, consistency, traceability and releases. Owners and reviewers per domain are in [review domains](../governance/review-domains.md); the full operating model (bodies, reviewer list, RACI, workflow) is in the [governance model proposal](../governance/governance-model-proposal.md), pending sponsor decision. Decisions are recorded with date and evidence in the [decision log](../governance/decision-log.md); questions only the business can answer are in [open questions](../governance/open-questions-for-owner.md). An ambiguity entry may carry a proposed answer but stays Open until a recorded decision resolves it.
 
+<a name="who-merges"></a>
 ## Who merges
 
 The repository has one main branch; every change reaches it through a pull request, after `python3 tools/build_domain_views.py --check` passes. `python3 tools/pr_scope.py` says who may merge a branch:

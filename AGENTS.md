@@ -63,7 +63,10 @@ Run both after any change to a register or a hand-written page, and fix every fa
 ```bash
 python3 tools/build_domain_views.py          # rebuild the generated pages
 python3 tools/build_domain_views.py --check  # must print nothing and exit 0
+python3 tools/check_links.py                 # every link must work on GitHub and Bitbucket
 ```
+
+Links: write relative paths (never starting with `/`). A link to a place in a page (`page.md#anchor`) needs `<a name="anchor"></a>` on the line before the target heading, because Bitbucket Server makes no heading anchors and ignores `<a id>`. The generator adds these anchors to the generated pages; in a hand-written page, add it yourself. Never use `#markdown-header-...` anchors.
 
 If you changed `company-questions.md` or the review questions, also run `python3 tools/build_question_workbooks.py` (needs `openpyxl`). It keeps the answers already entered; if it stops because an answer no longer matches a question, tell the person and never use `--force` unless they ask. Show the person the output of the checks; never claim a check passed without running it.
 

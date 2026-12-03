@@ -247,6 +247,26 @@ def slug(text):
     return s.replace(" ", "-")
 
 
+def add_anchors(text):
+    """Put an HTML anchor <a name="slug"></a> on the line before every heading.
+
+    GitHub makes heading anchors itself; Bitbucket Server does not, and keeps only
+    <a name> anchors (tested 2026-12-03, see docs/maintenance-guide.md, "Links").
+    The name is the GitHub heading anchor, so the same link works on both."""
+    out, seen, fence = [], {}, False
+    for line in text.split("\n"):
+        if line.startswith("```"):
+            fence = not fence
+        m = None if fence else re.match(r"^#{1,6} (.+)$", line)
+        if m:
+            s = slug(m.group(1))
+            n = seen.get(s, 0)
+            seen[s] = n + 1
+            out.append(f'<a name="{s if n == 0 else f"{s}-{n}"}"></a>')
+        out.append(line)
+    return "\n".join(out)
+
+
 class Ctx:
     def __init__(self, data):
         self.d = data
@@ -647,7 +667,7 @@ def build():
         files[f"domains/{p}/README.md"] = render_readme(ctx, dom)
         files[f"domains/{p}/concepts.md"] = render_concepts(ctx, dom)
         files[f"domains/{p}/review.md"] = render_review(ctx, dom)
-    files = {f: unmark(text, f) for f, text in files.items()}
+    files = {f: add_anchors(unmark(text, f)) for f, text in files.items()}
     return files, errors, data
 
 
