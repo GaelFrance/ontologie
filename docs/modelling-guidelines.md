@@ -53,6 +53,7 @@ Aliases must be marked exact, contextual or ambiguous, with their scope; an ambi
 
 Record debtor, creditor and service for a charge. Record payer/payee for a cash movement. A collecting party need not be the economic beneficiary. A source's positive/negative sign is not a business definition. Reversals must reference the original economic event and their own effect.
 
+<a name="authoring"></a>
 ## Authoring
 
 The catalogue deliberately holds short definitions; the other facts about a concept live in the annotations and are shown on the generated concept cards. A complete concept record covers these fields (key names in backticks are fixed for tooling): ID; canonical English name; business definition; owning and applicable domains; concept type; aliases (`aliases`, marked exact, contextual or ambiguous with scope); abbreviations; parents (`parents`, justified is_a); identity criteria and identifier schemes (`identity`); temporal pattern (`temporal_pattern`); required context (`required_context`); resolution (`resolution`); relationships; business rules; calculation (or Not applicable; never invented); unit and currency; sign convention and observing party; examples (synthetic) and counterexamples; ambiguities; sensitivity; owner; status; standard alignments (`alignments`, `verified: false` until checked); competency questions served; sources and decisions; version and effective period; validation questions. Write `Not applicable — reason` or `To validate — question` rather than silently omitting a field.
@@ -74,6 +75,7 @@ Whatever its layer, a concept a task relies on brings its dependencies: the conc
 
 Before adding a concept, check whether a value on an existing concept, a usage note or an alias carries the same knowledge; prefer those. Market-specific rules and technical parameters are values or rule provisions, not concepts. The knowledge layer is not the "Level" column of the catalogue, which records the review round that added the concept (1: Phase 1 and the 2026-11 expert review; 2: the 2026-11 domain review).
 
+<a name="classification-axes"></a>
 ## Classification axes
 
 Detailed taxonomies are Phase 3 work. Use several axes rather than one artificial tree; separate is_a specialisations from contextual categories and overlapping facets; assume no disjointness or exhaustiveness without review. Cleared is not exchange-traded, and regulatory "OTC" is not off-venue (LD-A0032). High-touch or low-touch describes a handling channel, not an asset class or venue. A charge's classification does not decide its accounting recognition. Named markets, entities and currencies are instances, not subclasses.

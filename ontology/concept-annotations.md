@@ -6,6 +6,7 @@ This page holds per-concept data that does not fit the catalogue's five-column t
 
 Standard alignments are "map, do not import" proposals: none has been checked against the published specification, so all are **to verify**, and no IRI or URL is asserted.
 
+<a name="specialisations"></a>
 ## Specialisations
 
 `is_a` is asserted only where every instance of the child meets the parent's definition. Classes are not declared disjoint: one object may carry two classifications (for example a cash collateral transfer is both LD-C0049 and LD-C0029, counted once).
@@ -1364,6 +1365,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0275 Position Limit Exceedance | A holder's positions pass a regulator's or venue's position level. | Fund F's spot-month position in a commodity future at Exchange X passes the limit; the venue requires it to reduce the position by the close. | Limit Breach: a firm's own limit exceeded. |
 | LD-C0276 Post-trade Control Check | A check on trades after they are done, which can raise an alert but not stop them. | Clearing Broker Y's check flags Client A's fills in Contract K as above the size it expected and asks Executing Broker X to confirm. | Pre-trade Control Check: before the order reaches the venue. |
 
+<a name="values"></a>
 ## Values
 
 Value lists carried by a concept, approved with it (decision 32); detailed taxonomies remain Phase 3 work. Values are not concepts and carry no IDs.
@@ -1523,6 +1525,7 @@ Value lists carried by a concept, approved with it (decision 32); detailed taxon
 | LD-C0275 Position Limit Exceedance | level kind: limit; accountability level; reportable level · response: reduce position; provide information; report |
 | LD-C0276 Post-trade Control Check | outcome: pass; alert |
 
+<a name="knowledge-layers"></a>
 ## Knowledge layers
 
 Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026-12-01 (decision 32); each domain owner may confirm or change the layers of their concepts. The layer says when an agent needs the concept: 0 Business Core (loaded for every task), 1 Domain Core (any task in the domain), 2 Specialist (only when the question names the topic), 3 Reference (looked up, never loaded whole). A concept whose meaning an agent needs to reason is never layer 3 only because its values (tables, dates, rates) are looked up; layer 3 is for concepts that are themselves reference data (decision 39). A concept's dependencies are the concepts listed for it in the Load with section and the concepts named in its required context: when a task relies on the concept, the agent loads their short meaning too and looks up their values as needed (decisions 40 and 42). When a word in a question matches an ambiguous alias, the agent also loads the short meaning of each candidate concept before asking which one is meant (decision 42). Layers were set for the execution domain first, then for the risk domain on 2026-12-01. The rows after LD-C0276 give the other nine domains a layer, decided by the Ontology Lead on 2026-12-01 (decision 35). Layer 0 is kept to the main roles and objects every task shares.
@@ -1794,6 +1797,7 @@ Proposed 2026-11-26 (decision 29), approved for now by the Ontology Lead on 2026
 | LD-C0226 Option Premium | 2 | Only for option premium. |
 | LD-C0227 Client Statement | 2 | Only for client statements. |
 
+<a name="load-with"></a>
 ## Load with
 
 Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent validation run of 2026-12-01. Each row lists the concepts an agent loads (short meaning) together with the concept when a task relies on it; required context still lists what the agent must ask for or state. A missing row means no dependency beyond the required context. The rows give no meaning; they tell an agent what to read.
@@ -1832,6 +1836,7 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0089 Counterparty Regulatory Status | LD-C0068 Regulatory Classification | The general kind it is one case of. |
 | LD-C0143 CCP-facing Trade | LD-C0054 CCP Interposition | The event that creates it, where the legal model has one. |
 
+<a name="approval-status"></a>
 ## Approval status
 
 Concepts not listed here are Draft; deprecated concepts are never approved. "Approved (interim)" means the Ontology Lead, as arbiter while the domain owners are not named, accepted the definition and its annotations (aliases, required context, summaries, values, knowledge layers) and relationships as they stood on that date. A domain owner may confirm it or reopen it with a meaning change. A concept added or changed later is Draft again until it is approved.

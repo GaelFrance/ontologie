@@ -90,6 +90,7 @@ Change only concepts whose primary domain is yours; for other concepts, write a 
 4. **Record decisions** with the sponsor in `governance/decision-log.md`, and releases in `CHANGELOG.md`.
 5. **Onboard** new owners and experts with this guide.
 
+<a name="commands-side-by-side"></a>
 ## Commands, side by side
 
 The same commands exist in OpenCode and in Roo Code.
