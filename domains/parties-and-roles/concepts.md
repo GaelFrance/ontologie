@@ -183,7 +183,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Indirect Client](#indirect-client) (kind of), [Intra-group Client](#intra-group-client) (kind of), [Non-Clearing Member](#non-clearing-member) (kind of)
 
-**Words people use:** “EMIR client” (EMIR Art. 2(15)): contextual, Client in a clearing relationship; “MiFID client” (MiFID II Art. 4(1)(9)): contextual, Client for an investment service; “CFTC customer” (US): contextual, Client toward an FCM; “order originator” (Execution): ambiguous, Authorised Representative (the person or system that instructs) or Client (the client for whom the order is placed); ask
+**Words people use:** “EMIR client” (EMIR Art. 2(15)): contextual, Client in a clearing relationship; “MiFID client” (MiFID II Art. 4(1)(9)): contextual, Client for an investment service; “CFTC customer” (US): contextual, Client toward an FCM; “order originator” (Execution): ambiguous, Authorised Representative (the person or system that instructs) or Client (the client for whom the order is placed); ask; “revenue by client, revenue per client, client revenue, top clients by revenue” (Management reporting): contextual, Revenue attributed to Client or Commercial Group (the ambiguity “Revenue by client”, the ambiguity “Client”)
 
 **Note.** Linked to a Service Offering or Clearing Service through a “within service” link. Client segment is the provider's commercial classification of a client, not a party type; its values are a question for the firm. [05, 06]
 
@@ -570,6 +570,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 **Example.** Broker B groups Investment Manager M and the twenty funds it manages into one commercial group.
 
 **Not to be confused with.** Ownership group: the commercial group is the provider's own choice and can sign nothing; the ownership group follows legal parents.
+
+**Words people use:** “revenue by client, revenue per client, client revenue, top clients by revenue” (Management reporting): contextual, Revenue attributed to Client or Commercial Group (the ambiguity “Revenue by client”, the ambiguity “Client”)
 
 **Connected to:**
 

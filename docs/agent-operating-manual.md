@@ -48,6 +48,7 @@ Each active concept has one layer, in the Knowledge layers section of the annota
 3. **Words in the question.** Match every business word against concept names and the **Aliases** section:
    - *exact* or *contextual* alias in scope: load that concept;
    - *ambiguous* alias: load the short meaning of **every** candidate, and the ambiguity entry if one is cited;
+   - when a longer alias covers the same words ("position limit", "exchange fee"), use it and do not also raise a shorter ambiguous alias inside it ("limit", "exchange");
    - a **blocked** word (Resolution flags: "transaction", "commission"): never resolve it to one concept; list the candidates and ask.
 4. **Dependencies.** For each concept the answer relies on, load the short meaning of the concepts listed for it in the **Load with** section and named in its **Required context**. One hop is enough; do not follow dependencies of dependencies.
 5. **Context to obtain.** Read the **Required context** row of each concept you rely on. Anything missing from the question is asked for, or stated as an assumption when the person wants an answer now (the default date role is the CCP clearing date).

@@ -150,7 +150,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | give-in | contextual | Listed give-up, receiving side's view | LD-C0022 |
 | OTC give-up, FX give-up, swap give-up, prime broker give-up | ambiguous | OTC and FX prime brokerage | Not LD-C0022 by default (LD-A0026) |
 | pending give-up, unaccepted give-up, give-up still pending, pending give-ups | contextual | Giving clearing member before registration to the receiving member | LD-C0245 for the exposure; the line itself is a LD-C0131 with status pending |
-| successful give-up, successfully given up, failed give-up | ambiguous | Listed give-up | Statuses of LD-C0131 against completion as decided in LD-A0010; ask which status is meant |
+| successful give-up, successfully given up, failed give-up, give-up successful, give-up failed | ambiguous | Listed give-up | Statuses of LD-C0131 against completion as decided in LD-A0010; ask which status is meant |
 | give-up acceptance deadline, acceptance deadline | contextual | Listed give-up | LD-C0140 |
 | cleared | derived status | Any clearing service | State resulting from LD-C0054 |
 | open offer | mechanism value | Clearing | Value of the mechanism of LD-C0054, not a concept |
@@ -237,6 +237,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | CCP contract | contextual | contextual | LD-C0100 |
 | clearing eligibility list | contextual | contextual | LD-C0101 |
 | trading hours | contextual | — | LD-C0102 |
+| exchange trading hours, exchange hours, exchange session | contextual | Listed markets (matched before the ambiguous word "exchange") | LD-C0102 of the venue LD-C0009 |
 | trading phase | contextual | — | LD-C0102 |
 | extended hours | contextual | — | LD-C0102 |
 | EDSP | contextual | exchange delivery settlement price, final kind | LD-C0103 |
@@ -264,7 +265,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | evening session, overnight session, trading session | contextual | Venue calendars | LD-C0102 |
 | DEA | contextual | EU | LD-C0112 |
 | DMA | contextual | Execution | The direct market access value of LD-C0061 when said of an order or a channel; LD-C0112 when said of the permission to access the venue |
-| sponsored access | ambiguous | Any | LD-C0112 (sponsored access to a venue) or LD-C0115 (if sponsored clearing is meant); ask |
+| sponsored access | contextual | Venue access | LD-C0112 (a form of direct electronic access to a venue); sponsored clearing is LD-C0115 |
 | naked access | contextual | informal, avoid | LD-C0112 |
 | third-party execution | contextual | sponsor usage | LD-C0113 |
 | order routing to another broker | contextual | Any | LD-C0113 |
@@ -418,6 +419,8 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | fee correction | contextual | any | LD-C0183 |
 | bill | contextual | any | LD-C0184 |
 | monthly statement | ambiguous | client usage | LD-C0227 (account statement) or LD-C0184 (fee invoice) |
+| position break, position difference, lots difference | contextual | Books against a CCP or client record | LD-C0207 found by LD-C0208; neither record is right by default: name the authoritative record for the question |
+| revenue by client, revenue per client, client revenue, top clients by revenue | contextual | Management reporting | LD-C0039 attributed to LD-C0004 or LD-C0073 (LD-A0014, LD-A0006) |
 | billing agent | contextual | any | LD-C0185 |
 | collecting organisation | contextual | repository usage | LD-C0185 |
 | lots | ambiguous | Listed usage | LD-C0186 (a count of activity) or the quantity of a LD-C0151 (open lots); ask |
@@ -469,7 +472,7 @@ Kinds: **exact** (same meaning everywhere in scope), **contextual** (same meanin
 | competent authority | contextual | EU usage, contextual | LD-C0203 |
 | supervisor | contextual | — | LD-C0203 |
 | book of record | contextual | when a rule makes the record authoritative | LD-C0205 |
-| statement | contextual | broker, bank or CCP | LD-C0205 |
+| statement | contextual | issuer decides | LD-C0227 when a broker issues it to its client; LD-C0205 for a bank or CCP statement |
 | report | contextual | CCP or venue | LD-C0205 |
 | CCP statement | contextual | — | LD-C0206 |
 | clearing report | contextual | — | LD-C0206 |
@@ -1103,7 +1106,7 @@ One sentence for a newcomer, a synthetic example and the nearest concept people 
 | LD-C0012 Agreement | Any arrangement that creates rights and duties between parties, whether signed or accepted by joining published rules. | Clearing Broker Y is bound to CCP Z by its membership documents and the CCP rulebook; Client A is bound to Clearing Broker Y by its client clearing agreement. | Rule Provision: a single rule within a rulebook or regulation, not the relationship it governs. |
 | LD-C0013 Product Family | A family of similar traded products, such as 'equity index futures' or 'fixed-to-floating interest rate swaps', described without reference to any exchange. | Index futures listed on Venue V and on Venue W both belong to the product family 'equity index future'. | Contract Specification: a family groups many venues' contracts; a contract specification is one venue's listing of one contract. |
 | LD-C0014 Instrument | One specific thing you can buy or sell that is the same for everybody: for listed derivatives, a series such as the March future or the June 100 call. | Contract K, June expiry, call, strike 100 on Venue V is one instrument; a spread buying June and selling September is another. | Trade: the instrument is what is traded; a trade is one deal in it between two parties. A bespoke swap has no instrument, only a trade. |
-| LD-C0015 Business Date | A day that a business event counts towards, always stated with its role (trade date, clearing date, value date) and the calendar it is read against. | A trade executed at 23:30 local time in Venue V's evening session has the next business day as its trade date. | Timestamp: the timestamp is the exact moment in UTC; the business date is the day the event counts for, which can differ. |
+| LD-C0015 Business Date | A day that a business event counts towards, always stated with its role (trade date, clearing date, value date) and the calendar it is read against. | A trade executed at 21:30 local time in Venue V's evening session, which counts towards the next business day, has that day as its trade date. | Timestamp: the timestamp is the exact moment in UTC; the business date is the day the event counts for, which can differ. |
 | LD-C0016 Order | A request to buy or sell a quantity of a listed contract, under conditions such as a price limit or how long it stays valid. | Client A asks Executing Broker X to buy 300 lots of an index future on Venue V at no more than a stated price, valid for the day. | Execution: the order is the request; the execution is the fill that answers it, and one order can have many fills or none. |
 | LD-C0017 Execution | The moment all or part of an order is filled at a price, by matching on the venue or by a privately negotiated trade then registered on the venue. | Executing Broker X's child order for 50 lots is filled in two pieces of 20 and 30 lots on Venue V: two executions. | Trade: the execution is an event on one order; the trade is the resulting agreement between two counterparties, and the two need not match one to one. |
 | LD-C0018 Trade | The agreed deal between two counterparties on a derivative contract, with its terms; later steps such as clearing create new linked trades rather than changing it. | After Client A's fills, the executed trade between Executing Broker X and the selling member exists; at CCP Z it is replaced by trades facing the CCP. | Execution: a trade is the agreement, an execution is the fill event; and a trade record in a system is only a representation of the trade. |
@@ -1825,14 +1828,14 @@ Approved by the Ontology Lead on 2026-12-02 (decision 42), after the agent valid
 | LD-C0046 Margin Call | LD-C0214 Settlement Deadline | When the call must be met. |
 | LD-C0160 Margin Parameter Set | LD-C0163 Client Margin Uplift | How a CCP parameter change reaches clients. |
 | LD-C0187 Collateral Revenue | LD-C0171 Cash Collateral Interest | The interest received and paid on cash collateral. |
-| LD-C0035 Executing Broker Brokerage Charge, LD-C0036 Exchange Fee Charge | LD-C0179 Pass-through Charge, LD-C0188 Management Reporting Basis | Who pays on whose behalf, and whether revenue counts it gross or net. |
+| LD-C0035 Executing Broker Brokerage Charge, LD-C0036 Exchange Fee Charge | LD-C0179 Pass-through Charge, LD-C0188 Management Reporting Basis, LD-C0185 Fee Collector | Who pays on whose behalf, whether revenue counts it gross or net, and who collects a fee without being its creditor. |
 | LD-C0052 Service Offering | LD-C0105 Service Component | The parts of a service the client buys. |
 | LD-C0079 Investment Manager | LD-C0078 Authorised Representative | The authority under which it instructs for each fund. |
 | LD-C0207 Reconciliation Break | LD-C0208 Position Reconciliation, LD-C0030 Operational Exception | The reconciliation that found the break, and the exception it may raise. |
 | LD-C0217 Exercise | LD-C0218 Exercise Instruction, LD-C0219 Assignment, LD-C0220 Final Settlement | Who instructs, who is assigned, and how the exercise settles. |
 | LD-C0229 Position Limit | LD-C0275 Position Limit Exceedance | What happens when the limit is breached. |
 | LD-C0130 Third-party Executing Member | LD-C0113 Third-Party Execution Arrangement | The arrangement under which it executes for a non-member. |
-| LD-C0139 Give-up Registration | LD-C0245 Unaccepted Give-up Exposure, LD-C0131 Give-up Line | What the giving member still carries for any quantity not yet registered, and the line whose values distinguish a missing record from a stated status. |
+| LD-C0139 Give-up Registration | LD-C0245 Unaccepted Give-up Exposure, LD-C0131 Give-up Line, LD-C0069 CCP Account, LD-C0206 CCP Report | What the giving member still carries for any quantity not yet registered, and the line whose values distinguish a missing record from a stated status; the CCP account and CCP record that evidence the registration. |
 | LD-C0089 Counterparty Regulatory Status | LD-C0068 Regulatory Classification | The general kind it is one case of. |
 | LD-C0143 CCP-facing Trade | LD-C0054 CCP Interposition | The event that creates it, where the legal model has one. |
 

@@ -25,7 +25,7 @@ Neighbouring domains (comment, do not approve):
 - **Post-trade operations** owns cut-offs, operational exceptions, reconciliation and breaks, and lifecycle events in general.
 - **Fees, revenue and contribution** owns executing brokerage, give-up fees charged by venues and CCPs, and give-up billing.
 - **Parties and roles** owns the give-up reference as an account identifier and the investment manager who signs or instructs for a client.
-- **Regulation** owns the rule provisions on clearing acceptance timing and clearing-member risk controls.
+- **Regulation** owns the rule provisions on clearing acceptance timing and clearing-member risk controls. A CCP change to a give-up cut-off or take-up deadline is a Rule Change (LD-C0064); its effect on clients and processes is a Change Impact Assessment (LD-C0200), owned there.
 - **Margin and collateral** owns who is margined for a trade while a give-up is pending.
 - **Risk** owns Unaccepted Give-up Exposure (LD-C0245): the giving member keeps the margin and default risk of each quantity until its give-up registration is effective.
 
@@ -36,7 +36,7 @@ Neighbouring domains (comment, do not approve):
 3. **"Cleared" is a legal state, not a message.** A trade is cleared when the CCP has interposed under the service's rules. A completed give-up changes which member faces the CCP; it does not make a trade cleared, and a lapsed give-up does not make it uncleared.
 4. **Complete, partial, rejected, lapsed.** Complete means the full allocated quantity is registered to the receiving member's CCP account per the CCP record (sponsor decision 5). Partial take-ups are reported separately. A lapsed give-up leaves the trade with the giving member: still valid, still cleared.
 5. **Give-up versus position transfer versus porting versus prime-brokerage give-up.** Give-up attributes a newly executed trade. Position transfer moves open positions between accounts under transfer rules, usually voluntarily. Porting is the default-triggered move of a defaulting member's client positions and collateral. In OTC and FX, "give-up" usually means a prime-brokerage give-up, a different process.
-6. **Give-up at registration versus after registration.** If the receiving member is designated in advance and accepts, the CCP registers the trade straight to it and the giving member never holds it. Otherwise the CCP first registers to the executing side's clearing member, which holds the trade, its margin and its default exposure until the give-up registration of the relevant quantity to the receiving member is effective, or until another discharge the applicable rules allow; after a lapse it keeps the trade.
+6. **Give-up at registration versus after registration.** If the receiving member is designated in advance and accepts, the CCP registers the trade straight to it and the giving member never holds it. Otherwise the CCP first registers to the executing side's clearing member, which holds the trade, its margin and its default exposure until the give-up registration of the relevant quantity to the receiving member is effective, or until another discharge the applicable rules allow; after a lapse it keeps the trade. Before CCP interposition there is an interval in which only the Executed Trade (LD-C0126) exists, between the parties the venue's execution model names; do not skip it when asked who holds a trade.
 7. **Give-up agreement versus client clearing agreement versus execution agreement for cleared trades.** The first allows give-ups and allocates responsibility; the second governs the clearing service to the client; the third is the OTC execution-side counterpart. None of them is an acceptance.
 8. **Novation is one mechanism, not the definition of clearing.** Many listed CCPs interpose by open offer at matching; OTC CCPs commonly novate at registration; "novation" in OTC also means bilateral step-in and step-out, which is not clearing.
 9. **Rejection, exception, break, fail.** A rejected or lapsed give-up is an event; it may raise an operational exception; it is not a trade failure. A break says two records disagree. A settlement fail concerns a settlement obligation.
@@ -96,7 +96,8 @@ State facts per clearing service and date, cite the public rulebook and version,
 
 - Treating "accepted" in a CCP report as the member's take-up, or the take-up as the legal moment of clearing.
 - Calling a give-up complete when only the claim is recorded internally; decision 5 uses the CCP record.
-- Showing "no record" as "pending". No record is the knowledge state *missing*; a source-asserted *unknown* is an observed business value.
+- Showing "no record" as "pending" or as "not registered". No record is the knowledge state *missing*; a source-asserted *unknown* is an observed business value. An absent or delayed registration record leaves completion unconfirmed; only a current CCP record stating "not registered" confirms it.
+- Reading registration status at a clearing date alone. Registration status and registered quantity are read as of a timestamp or processing window; corrected records count once and reversed ones not at all; say whether a historical view is as reported or restated.
 - Assuming the trade is not cleared until the give-up completes.
 - Assuming the giving member is the executing broker. It is the executing broker's clearing member, often a different party.
 - Reading OTC "give-up" as the listed process, or mapping an OTC clearing submission onto a give-up.
