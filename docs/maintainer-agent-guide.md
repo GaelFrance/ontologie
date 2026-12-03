@@ -116,7 +116,7 @@ Only when the person states it, with the date and where they said it. Add a sect
 
 ### Prepare a release
 
-Rename the first "Unreleased" heading of `CHANGELOG.md` to the version and date, and set `VERSION` to the new tag (`v0.3.9`), in a pull request of its own or at the end of one. On GitHub, merging creates the tag. **On Bitbucket Server there is no Release workflow**: after the merge, a person (or you, if your MCP server can create tags and the person asks) creates the tag on the merge commit. An existing tag is never moved.
+Rename the first "Unreleased" heading of `CHANGELOG.md` to the version and date, and set `VERSION` to the new tag (`v0.3.10`), in a pull request of its own or at the end of one. If the generated pages were not rebuilt since the last release, say so in the pull request: they are rebuilt on the release branch before merging ([when nobody can run Python](#when-nobody-can-run-python)). On GitHub, merging creates the tag. **On Bitbucket Server there is no Release workflow**: after the merge, a person (or you, if your MCP server can create tags and the person asks) creates the tag on the merge commit. An existing tag is never moved.
 
 ## 4. Checks
 
@@ -147,7 +147,18 @@ Do each check on the pull request diff and write the result in the pull request,
 | Content rules | English; no firm, client or internal system name; examples synthetic; no formula, source mapping or worked question-to-answer demonstration |
 | Change log | One bullet under "Unreleased" |
 
-Then write in the pull request: **"Generated pages not rebuilt: run `python3 tools/build_domain_views.py` before or after merging."** The registers are the source of truth, so the ontology stays correct; only the pages for people lag until someone with Python (or an automated job, if the firm sets one up) rebuilds them.
+Then write in the pull request: **"Generated pages not rebuilt; they will be rebuilt at the next release."** The registers are the source of truth and agents read them, so the ontology and the agents' answers stay correct; only the pages for people (and the Excel workbooks) lag until the rebuild.
+
+<a name="when-nobody-can-run-python"></a>
+### When nobody can run Python
+
+Rebuild the generated pages **at each release**, not after each pull request. Ways to get the rebuild done, best first:
+
+1. **A sandbox for the maintaining agent.** The build and link checks need only Python 3 with its standard library. If the custom agent gets a tool that runs the repository's scripts, it rebuilds and checks on every pull request, as with a local copy.
+2. **A job on the firm's build server** (for example Jenkins or Bamboo linked to Bitbucket) that runs the build and the checks on each pull request and reports pass or fail.
+3. **One person with Python** runs `python3 tools/build_domain_views.py` (and `python3 tools/build_question_workbooks.py` if questions changed) on the release branch and commits the result, before the release is merged.
+
+Never update a generated page by hand to make up for a missing rebuild: a concept appears on its card, on other domains' cards, on review sheets and in the glossary, and hand-made copies drift apart.
 
 ## 5. Files you never edit
 
