@@ -46,7 +46,7 @@ Also primary here: Client Default, Client Funds Requirement and Portability Asse
 8. **One position, several records.** The CCP statement and the internal books are two records of one position; a difference is a break, not a second position. State the source.
 9. **Position versus exposure.** A position is a quantity (listed) or a set of open trades (OTC) in an account. Risk sensitivities, notional sums and valuations are derived measures.
 10. **Give-up versus position transfer versus porting.** A give-up attributes a new trade to a receiving member. A position transfer moves open positions between CCP accounts on request. Porting moves a defaulting member's client positions and collateral to a back-up member, or they are closed out. Positions and collateral port as separate legs.
-11. **Executed trade versus CCP-facing trade versus client back-to-back trade.** Clearing creates successor trades; the member also faces the client in a back-to-back trade only where the client clearing legal model provides for one (the principal-to-principal model does; agency and models such as LCH SwapClear trust client clearing do not). Record lineage, not counts.
+11. **Executed trade versus CCP-facing trade versus client back-to-back trade.** Clearing creates successor trades; the member also faces the client in a back-to-back trade only where the client clearing legal model provides for one (the principal-to-principal model does; agency and models such as LCH SwapClear trust client clearing do not). Record lineage, not counts; when asked how many trades exist, answer per legal model rather than asking (principal-to-principal: one CCP-facing trade and one client back-to-back trade follow the executed trade).
 12. **Clearing tier.** Pre-clearing, CCP to member (house or client account), member to client, client to indirect client. State the tier for any trade, account, position or margin answer.
 
 ## 3. How reference CCPs and regimes differ where it matters
@@ -101,7 +101,7 @@ Treat these as ambiguous: list the candidates and ask, never pick one silently.
 
 1. Fix the regime, the CCP and the clearing service. Default date is the CCP clearing date in its time zone (sponsor decision).
 2. Identify the tier and the parties in their roles: CCP, clearing member, clearing broker, client, indirect client.
-3. Identify the access route (market access page), then the legal model and segregation election (client clearing agreement), then the CCP account kind and position account.
+3. Identify the access route (market access page), then the legal model and segregation election (client clearing agreement), then the CCP account kind and position account. A CCP criteria change reaches an account by its recorded kind and function, never by its name; clients are reached through their segregation election and the dated mapping of their account to the CCP account.
 4. Only then speak of positions, margin or collateral, and state which record (CCP or internal) you rely on.
 5. For any rule, cite the public source and its version, mark it "to verify", and say when it is specific to one CCP rather than general.
 6. If an answer depends on how the firm works (memberships, models offered, defaults), say that it is an internal fact and do not guess.

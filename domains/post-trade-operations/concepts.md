@@ -429,7 +429,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Kind of:** [Reconciliation](#reconciliation)
 
-**Words people use:** “position rec”; “open position reconciliation”
+**Words people use:** “position break, position difference, lots difference” (Books against a CCP or client record): contextual, Reconciliation Break found by Position Reconciliation; neither record is right by default: name the authoritative record for the question; “position rec”; “open position reconciliation”
 
 **Before using it, know:** CCP account or internal account, series, gross or net basis, clearing date and cycle, tier.
 
@@ -458,7 +458,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** missing in one source; quantity difference; price or amount difference; account or attribution difference; status difference; date difference; open; under investigation; explained, awaiting correction; resolved; written off where allowed
 
-**Words people use:** “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed; “mismatch”; “unmatched item” (contextual); “difference” (Reconciliation usage only ("a difference between two records"))
+**Words people use:** “position break, position difference, lots difference” (Books against a CCP or client record): contextual, Reconciliation Break found by Position Reconciliation; neither record is right by default: name the authoritative record for the question; “break” (Operations): ambiguous, Reconciliation Break, Operational Exception, a rejected or lapsed Give-up Line, or Settlement Fail (the ambiguity “Break, exception, reject, fail”); ask what disagrees or failed; “mismatch”; “unmatched item” (contextual); “difference” (Reconciliation usage only ("a difference between two records"))
 
 **Before using it, know:** Reconciliation type, business date by role and cycle, the sources compared, tolerance applied.
 
@@ -488,7 +488,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** firm books (by function: front office, middle office, clearing back office); CCP report; venue report; executing broker statement; clearing broker statement; settlement bank or payment system statement; client record or instruction
 
-**Words people use:** “registration message, CCP registration record” (Give-up): contextual, Give-up Registration as stated by a CCP Source Record; “book of record” (when a rule makes the record authoritative); “statement” (broker, bank or CCP); “report” (CCP or venue)
+**Words people use:** “registration message, CCP registration record” (Give-up): contextual, Give-up Registration as stated by a CCP Source Record; “book of record” (when a rule makes the record authoritative); “statement” (issuer decides): contextual, Client Statement when a broker issues it to its client; Source Record for a bank or CCP statement; “report” (CCP or venue)
 
 **Before using it, know:** The source, its record time and version, and whether a rule makes it authoritative for the question asked.
 
@@ -550,7 +550,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** daily; monthly; other periodic
 
-**Words people use:** “monthly statement” (client usage): ambiguous, Client Statement (account statement) or Fee Invoice (fee invoice); “daily statement” (broker to client)
+**Words people use:** “monthly statement” (client usage): ambiguous, Client Statement (account statement) or Fee Invoice (fee invoice); “statement” (issuer decides): contextual, Client Statement when a broker issues it to its client; Source Record for a bank or CCP statement; “daily statement” (broker to client)
 
 **Before using it, know:** Issuer, client, accounts covered, business date or period.
 

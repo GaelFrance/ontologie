@@ -69,6 +69,7 @@ Every standard alignment stays "to verify" until checked against the published t
 
 ## 5. Common pitfalls and misreadings
 
+- Assuming access for the firm's own trades permits clearing for its clients. Establish the contractual chain and whether the model permits downstream client clearing; where it does, those clients are Indirect Clients (LD-C0081). Sponsored access to a CCP is not automatically an alternative for that business.
 - Answering "do we offer X?" from a membership list. A membership is necessary for some routes and sufficient for none.
 - Answering "can we clear X at CCP Z?" from the CCP's eligibility list. Eligibility says what the CCP accepts, not what the firm offers.
 - Treating "DMA" as one thing. In MiFID II terms direct market access and sponsored access are both direct electronic access; in common usage "DMA" also means any low-touch electronic order flow.

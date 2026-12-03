@@ -452,6 +452,8 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Execution Revenue](#execution-revenue) (kind of), [Clearing Revenue](#clearing-revenue) (kind of), [Collateral Revenue](#collateral-revenue) (kind of)
 
+**Words people use:** “revenue by client, revenue per client, client revenue, top clients by revenue” (Management reporting): contextual, Revenue attributed to Client or Commercial Group (the ambiguity “Revenue by client”, the ambiguity “Client”)
+
 **Before using it, know:** Observing entity, attribution target, management basis, period, currency, gross or net of pass-through, service mix; for Execution Revenue also order handling channel (sponsor decision 2026-11-01); for Contribution also the cost perimeter and its version
 
 **Connected to:**

@@ -146,7 +146,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** direct market access; sponsored access
 
-**Words people use:** “DEA” (EU); “DMA” (Execution): contextual, The direct market access value of Order Handling Channel when said of an order or a channel; Direct Electronic Access Arrangement when said of the permission to access the venue; “sponsored access” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access to a venue) or Sponsored Clearing Arrangement (if sponsored clearing is meant); ask; “naked access” (informal, avoid); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
+**Words people use:** “DEA” (EU); “DMA” (Execution): contextual, The direct market access value of Order Handling Channel when said of an order or a channel; Direct Electronic Access Arrangement when said of the permission to access the venue; “sponsored access” (Venue access): contextual, Direct Electronic Access Arrangement (a form of direct electronic access to a venue); sponsored clearing is Sponsored Clearing Arrangement; “naked access” (informal, avoid); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
 
 **Before using it, know:** Venue, member granting access, client, form (direct market access or sponsored access), status and effective period.
 
@@ -225,7 +225,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** intermediary form: sponsoring clearing member; clearing agent (where the rulebook provides, to verify)
 
-**Words people use:** “sponsored access” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access to a venue) or Sponsored Clearing Arrangement (if sponsored clearing is meant); ask; “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
+**Words people use:** “sponsored access” (Venue access): contextual, Direct Electronic Access Arrangement (a form of direct electronic access to a venue); sponsored clearing is Sponsored Clearing Arrangement; “sponsored clearing” (CCP usage); “direct-client model” (CCP usage); “sponsored” (Any): ambiguous, Direct Electronic Access Arrangement (sponsored access) or Sponsored Clearing Arrangement (sponsored clearing); ask
 
 **Before using it, know:** CCP and clearing service, sponsor, participant, status, effective period; which CCP model applies.
 

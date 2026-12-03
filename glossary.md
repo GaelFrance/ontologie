@@ -524,6 +524,7 @@ Informal words and abbreviations, and the concept they point to.
 - “exchange product code, listed contract” (Listed markets) → [Contract Specification](domains/instruments-venues-and-calendars/concepts.md#contract-specification)
 - “exchange rules” → [Rulebook](domains/regulation-and-rule-changes/concepts.md#rulebook)
 - “exchange trade” (Any) → ambiguous: [Venue Execution](domains/execution/concepts.md#venue-execution) or [Executed Trade](domains/execution/concepts.md#executed-trade); ask
+- “exchange trading hours, exchange hours, exchange session” (Listed markets (matched before the ambiguous word "exchange")) → contextual: [Trading Session](domains/instruments-venues-and-calendars/concepts.md#trading-session) of the venue [Trading Venue](domains/instruments-venues-and-calendars/concepts.md#trading-venue)
 - “executing broker of the executing broker” (informal) → [Third-Party Execution Arrangement](domains/service-offering-and-market-access/concepts.md#third-party-execution-arrangement)
 - “executing clearing member” (contextual) → [Giving Clearing Member](domains/clearing-give-up-and-acceptance/concepts.md#giving-clearing-member)
 - “executing firm” (Execution) → ambiguous: [Executing Broker](domains/execution/concepts.md#executing-broker), [Trading Venue Member](domains/execution/concepts.md#trading-venue-member) (the ambiguity “Executing broker, firm, entity”)
@@ -678,6 +679,7 @@ Informal words and abbreviations, and the concept they point to.
 - “pending give-up, unaccepted give-up, give-up still pending, pending give-ups” (Giving clearing member before registration to the receiving member) → contextual: [Unaccepted Give-up Exposure](domains/risk/concepts.md#unaccepted-give-up-exposure) for the exposure; the line itself is a [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line) with status pending
 - “phase-in” → [Phase-in Step](domains/regulation-and-rule-changes/concepts.md#phase-in-step)
 - “portability” (regulatory, the property of being portable) → [Portability Assessment](domains/clearing-services-and-accounts/concepts.md#portability-assessment)
+- “position break, position difference, lots difference” (Books against a CCP or client record) → contextual: [Reconciliation Break](domains/post-trade-operations/concepts.md#reconciliation-break) found by [Position Reconciliation](domains/post-trade-operations/concepts.md#position-reconciliation); neither record is right by default: name the authoritative record for the question
 - “position change” → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
 - “position limit breach, position limit excess” (regulator or venue limits) → contextual: [Position Limit Exceedance](domains/regulation-and-rule-changes/concepts.md#position-limit-exceedance) (a level of [Position Limit](domains/regulation-and-rule-changes/concepts.md#position-limit) passed); never a Limit Breach
 - “position maintenance” → [Position Adjustment](domains/clearing-services-and-accounts/concepts.md#position-adjustment)
@@ -718,6 +720,7 @@ Informal words and abbreviations, and the concept they point to.
 - “request for comment” (US usage) → [Consultation](domains/regulation-and-rule-changes/concepts.md#consultation)
 - “required to clear, must clear, subject to clearing, mandatory clearing” (Regulation) → [Clearing Obligation](domains/regulation-and-rule-changes/concepts.md#clearing-obligation)
 - “residual interest” (US) → contextual: Not [Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement) itself: the clearing broker's own funds held in the client segregated accounts above that requirement, stated separately ([Client Funds Requirement](domains/clearing-services-and-accounts/concepts.md#client-funds-requirement))
+- “revenue by client, revenue per client, client revenue, top clients by revenue” (Management reporting) → contextual: [Revenue](domains/fees-revenue-and-contribution/concepts.md#revenue) attributed to [Client](domains/parties-and-roles/concepts.md#client) or [Commercial Group](domains/parties-and-roles/concepts.md#commercial-group) (the ambiguity “Revenue by client”, the ambiguity “Client”)
 - “risk” (Any) → ambiguous: Ask which risk area (client clearing, execution, CCP) and which measure (see the ambiguity “Risk”)
 - “risk appetite” (Firm governance) → [Risk Appetite Statement](domains/risk/concepts.md#risk-appetite-statement)
 - “risk parameters” (contextual, CCP) → [Margin Parameter Set](domains/margin-and-collateral/concepts.md#margin-parameter-set)
@@ -742,14 +745,14 @@ Informal words and abbreviations, and the concept they point to.
 - “special executive report” (one exchange group's usage) → [Change Notice](domains/regulation-and-rule-changes/concepts.md#change-notice)
 - “sponsor” (CCP sponsored clearing model; for sponsored access to a venue, the sponsoring venue member of LD-C0112) → [Sponsoring Clearing Member](domains/clearing-services-and-accounts/concepts.md#sponsoring-clearing-member)
 - “sponsored” (Any) → ambiguous: [Direct Electronic Access Arrangement](domains/service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) (sponsored access) or [Sponsored Clearing Arrangement](domains/service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) (sponsored clearing); ask
-- “sponsored access” (Any) → ambiguous: [Direct Electronic Access Arrangement](domains/service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) (sponsored access to a venue) or [Sponsored Clearing Arrangement](domains/service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement) (if sponsored clearing is meant); ask
+- “sponsored access” (Venue access) → contextual: [Direct Electronic Access Arrangement](domains/service-offering-and-market-access/concepts.md#direct-electronic-access-arrangement) (a form of direct electronic access to a venue); sponsored clearing is [Sponsored Clearing Arrangement](domains/service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
 - “sponsored clearing” (CCP usage) → [Sponsored Clearing Arrangement](domains/service-offering-and-market-access/concepts.md#sponsored-clearing-arrangement)
 - “sponsored member” (CCP usage) → [Sponsored Clearing Participant](domains/parties-and-roles/concepts.md#sponsored-clearing-participant)
 - “spread, combo, complex instrument” (venue usage) → [Listed Strategy](domains/instruments-venues-and-calendars/concepts.md#listed-strategy)
 - “SSI” (standing settlement instructions, contextual: the standing details, not the instruction) → [Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction)
 - “SSI account” → [Settlement Account](domains/post-trade-operations/concepts.md#settlement-account)
 - “standing instruction, SSI-style allocation” (Desk usage) → ambiguous: [Allocation Instruction](domains/execution/concepts.md#allocation-instruction) (form: standing) or the standing settlement details of [Payment Instruction](domains/post-trade-operations/concepts.md#payment-instruction); ask
-- “statement” (broker, bank or CCP) → [Source Record](domains/post-trade-operations/concepts.md#source-record)
+- “statement” (issuer decides) → contextual: [Client Statement](domains/post-trade-operations/concepts.md#client-statement) when a broker issues it to its client; [Source Record](domains/post-trade-operations/concepts.md#source-record) for a bank or CCP statement
 - “STOR, suspicious transaction and order report” (EU and UK) → contextual: [Regulatory Report](domains/regulation-and-rule-changes/concepts.md#regulatory-report) (report type suspicious order report)
 - “street-side order” (US usage) → [Child Order](domains/execution/concepts.md#child-order)
 - “stress test result, stress exposure” (Any) → contextual: [Risk Exposure](domains/risk/concepts.md#risk-exposure) (measure basis stress loss)
@@ -759,7 +762,7 @@ Informal words and abbreviations, and the concept they point to.
 - “submission” (contextual) → [Clearing Submission](domains/clearing-give-up-and-acceptance/concepts.md#clearing-submission)
 - “substituted compliance” (US usage, contextual) → [Equivalence Decision](domains/regulation-and-rule-changes/concepts.md#equivalence-decision)
 - “substitution request” (contextual) → [Collateral Instruction](domains/margin-and-collateral/concepts.md#collateral-instruction)
-- “successful give-up, successfully given up, failed give-up” (Listed give-up) → ambiguous: Statuses of [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line) against completion as decided in the ambiguity “Successful give-up”; ask which status is meant
+- “successful give-up, successfully given up, failed give-up, give-up successful, give-up failed” (Listed give-up) → ambiguous: Statuses of [Give-up Line](domains/clearing-give-up-and-acceptance/concepts.md#give-up-line) against completion as decided in the ambiguity “Successful give-up”; ask which status is meant
 - “supervisor” → [Regulatory Authority](domains/regulation-and-rule-changes/concepts.md#regulatory-authority)
 - “surveillance alert, market abuse alert” (Execution) → [Market Conduct Alert](domains/execution/concepts.md#market-conduct-alert)
 - “symbology” (market data) → [Identifier Scheme](domains/instruments-venues-and-calendars/concepts.md#identifier-scheme)

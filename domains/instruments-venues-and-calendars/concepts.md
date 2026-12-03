@@ -255,7 +255,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Breaks down into:** [Trading Venue Segment](#trading-venue-segment) (part of)
 
-**Words people use:** “exchange” (Any): ambiguous, Trading Venue, its Market Operator Market Operator, or the exchange group; “trading platform” (Venue usage): ambiguous, Trading Venue Segment or Trading Venue; ask
+**Words people use:** “exchange” (Any): ambiguous, Trading Venue, its Market Operator Market Operator, or the exchange group; “trading platform” (Venue usage): ambiguous, Trading Venue Segment or Trading Venue; ask; “exchange trading hours, exchange hours, exchange session” (Listed markets (matched before the ambiguous word "exchange")): contextual, Trading Session of the venue Trading Venue
 
 **Note.** Identify by ISO 10383 MIC; operating MIC for the venue, segment MIC for a segment (to verify per use). Venue type (regulated market, MTF, OTF; US DCM, SEF) is a Regulatory Classification. [01, 05, 06]
 
@@ -318,7 +318,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Definition.** Calendar day (not a timestamp) assigned to a business object or event under a stated date role, such as trade date, CCP clearing date, value date or last trading day, resolved against a named business calendar and time zone; the event's UTC timestamp is kept beside it and need not fall on the same calendar day.
 
-**Example.** A trade executed at 23:30 local time in Venue V's evening session has the next business day as its trade date.
+**Example.** A trade executed at 21:30 local time in Venue V's evening session, which counts towards the next business day, has that day as its trade date.
 
 **Not to be confused with.** Timestamp: the timestamp is the exact moment in UTC; the business date is the day the event counts for, which can differ.
 
@@ -379,7 +379,7 @@ Concepts are grouped by family: a broad concept first, then the kinds or parts i
 
 **Values (draft list):** pre-open; opening auction; continuous trading; closing auction; evening or overnight session; negotiated-trade registration window
 
-**Words people use:** “trading hours”; “trading phase”; “extended hours”; “session” (Venue usage): ambiguous, Trading Session (a trading session) or Connectivity Route (a technical connection session); ask; “evening session, overnight session, trading session” (Venue calendars)
+**Words people use:** “trading hours”; “exchange trading hours, exchange hours, exchange session” (Listed markets (matched before the ambiguous word "exchange")): contextual, Trading Session of the venue Trading Venue; “trading phase”; “extended hours”; “session” (Venue usage): ambiguous, Trading Session (a trading session) or Connectivity Route (a technical connection session); ask; “evening session, overnight session, trading session” (Venue calendars)
 
 **Before using it, know:** Venue time zone and daylight-saving rule; which contracts the session applies to.
 
