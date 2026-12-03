@@ -35,7 +35,7 @@ Also primary here (decision 31): Execution Quality Assessment, Market Conduct Al
 
 ## 2. Distinctions an expert never blurs
 
-1. **Client order versus venue order.** One client order can become many child orders on several venues; under DMA one order may pass straight through. Count each as its own order, linked parent to child.
+1. **Client order versus venue order.** One client order can become many child orders on several venues; under DMA one order may pass straight through. Count each as its own order, linked parent to child. For revenue by channel the channel is read on the client order (LD-C0117) (decision 46): child orders inherit it and are not counted as further client orders; a change of channel is recorded on the client order with its time.
 2. **Venue execution versus client execution versus allocation line.** A match on the venue fills a venue-facing order. The broker reports a client execution against the client order, possibly at an average price. An allocation line splits quantity to accounts. "Fill" means the first or the second depending on who speaks; an allocation line is never a fill.
 3. **Execution versus trade.** An execution is an event on an order. A trade is the agreement between one pair of counterparties. Record lineage between them; never assume one fill equals one trade.
 4. **Handling channel versus access permission versus execution method.** The channel describes how one order was worked. The client's DEA permission is part of its market access arrangement. Execution method says how the price was formed (on-book matching, request for quote, negotiated block, EFRP). A voice-negotiated block is an execution method, not a channel.
