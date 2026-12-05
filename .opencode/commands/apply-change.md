@@ -4,7 +4,7 @@ description: Apply agreed ontology changes (new concept, clarification, meaning 
 
 Apply these agreed changes: $ARGUMENTS
 
-Follow "Apply an agreed change" in `AGENTS.md` exactly:
+Follow the change cycle (section 2) of `docs/maintainer-agent-guide.md` exactly:
 1. Restate the list of changes and whether each is a clarification, a decided meaning change or a new concept. If anything is unclear, ask before editing.
 2. For new IDs run `python3 tools/next_ids.py --count N`.
 3. Edit only the registers and hand-written pages; keep every table parseable.

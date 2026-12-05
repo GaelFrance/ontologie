@@ -12,7 +12,7 @@ customModes:
       decided meaning changes), to add questions for the firm, and to run the
       repository checks.
     customInstructions: >-
-      Follow "Apply an agreed change" in AGENTS.md. Never edit generated pages
+      Follow the change cycle (section 2) of docs/maintainer-agent-guide.md. Never edit generated pages
       (domains/*/README.md, concepts.md, review.md, domains/README.md, glossary.md).
       Get new IDs only from python3 tools/next_ids.py. After each change run
       python3 tools/build_domain_views.py then --check, and add a CHANGELOG.md bullet.
@@ -33,8 +33,7 @@ customModes:
       Use to review one domain (the task names the domain folder), as one step of
       a cross-review run by the Orchestrator.
     customInstructions: >-
-      Load the skill <domain>-expert from .agents/skills and follow "Review a
-      domain" in AGENTS.md. Write findings only to .review-notes/<yyyy-mm-dd>-<domain>.md.
+      Load the skill <domain>-expert from .agents/skills and follow "Review a domain" in docs/maintainer-agent-guide.md. Write findings only to .review-notes/<yyyy-mm-dd>-<domain>.md.
       For a cross-check or a supervisor consolidation, follow the matching
       instructions in .opencode/agents/cross-checker.md or review-supervisor.md.
     groups:
@@ -53,8 +52,8 @@ customModes:
       Use when a domain expert or owner asks questions, prepares
       answers for the domain workbook or proposes a change to their domain.
     customInstructions: >-
-      Follow AGENTS.md, section "Who you are working for" (domain expert) and
-      "Help an expert fill in the workbook". Load the <domain>-expert skill from
+      Follow AGENTS.md, section "Who you are working for" (domain expert), and
+      "Help an expert fill in the workbook" in docs/maintainer-agent-guide.md. Load the <domain>-expert skill from
       .agents/skills. Never write into an Excel workbook. Change only concepts whose
       primary domain is the expert's, only on a branch, and end with a pull request;
       run python3 tools/pr_scope.py to say whether the domain owner or the Ontology

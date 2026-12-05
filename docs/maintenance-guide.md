@@ -67,7 +67,8 @@ The repository is read on GitHub and on the firm's Bitbucket Server, and a link 
 
 | Piece | Role |
 |---|---|
-| `AGENTS.md` | The rules and procedures every agent reads first (OpenCode and Roo Code load it automatically) |
+| `AGENTS.md` | The rules every agent reads first and which guide to open for each task (OpenCode and Roo Code load it automatically) |
+| [Maintainer agent guide](maintainer-agent-guide.md), [operating manual](agent-operating-manual.md) | The procedures: changing and reviewing the ontology; using it to answer questions |
 | `.agents/skills/<d>-expert/SKILL.md` | One expert per domain: scope, distinctions, venue and regime differences, pitfalls, review checklist, lifecycle, words, what to ask |
 | `.opencode/agents/` | Reviewer subagents for cross-reviews (domain reviewer, cross-checker, supervisor) |
 | `.opencode/commands/`, `.roo/commands/` | The same slash commands in both tools |
@@ -116,7 +117,7 @@ Every change: on a branch, edit the hand-written sources only, rebuild, `--check
 | Before each merge | Scope and duplicate IDs | `/scope` |
 | Weekly | Report of merged changes, shared with the owners | `/weekly-report`, then commit `reports/weekly/<date>.md` |
 | Monthly | Stale branches deleted; open pull requests chased; open questions reviewed with the sponsor | Repository service; `governance/open-questions-for-owner.md` |
-| Each release | Change log section renamed from "Unreleased" to the version and date; `VERSION` set to the new tag (`vX.Y.Z`, optionally followed by the commit to tag). On GitHub, merging the pull request runs the Release workflow, which creates the tag and release; on Bitbucket Server a person creates the tag on the merge commit. An existing tag is never moved | `CHANGELOG.md`, `VERSION`, `.github/workflows/release.yml` |
+| Each release | Change log: a heading `## vX.Y.Z — <date>` added below "Unreleased", over the release's bullets; `VERSION` set to the new tag (`vX.Y.Z`, optionally followed by the commit to tag). On GitHub, merging the pull request runs the Release workflow, which creates the tag and release; on Bitbucket Server a person creates the tag on the merge commit. An existing tag is never moved | `CHANGELOG.md`, `VERSION`, `.github/workflows/release.yml` |
 | When a tool is updated | Workbooks and pages rebuilt and checked | `build_question_workbooks.py`, `build_domain_views.py --check` |
 
 ## 5. When something goes wrong

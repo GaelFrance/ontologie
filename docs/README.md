@@ -1,6 +1,6 @@
 # Guides and documents
 
-Status: Draft, 2026-12-03
+Status: Draft, 2026-12-05
 
 Every document in this repository that is not the ontology itself, by reader. The ontology is the registers (`ontology/`, `relationships/relationships.md`, `governance/ambiguity-register.md`, `governance/review-domains.md`) and the pages generated from them; [how it is built](architecture.md#how-the-ontology-is-built).
 
@@ -25,8 +25,8 @@ When you add, rename or retire a guide, update this page in the same pull reques
 
 | Document | What it gives |
 |---|---|
-| [`AGENTS.md`](../AGENTS.md) | The rules never to break and the procedures for the usual tasks; read first by OpenCode, Roo Code and the custom agent |
-| [Maintainer agent guide](maintainer-agent-guide.md) | Working through Bitbucket and an MCP server without Python: the change cycle, row formats for each kind of change, manual checks, release, when to stop |
+| [`AGENTS.md`](../AGENTS.md) | The rules never to break, the checks and which guide to open for each task; read first by OpenCode, Roo Code and the custom agent |
+| [Maintainer agent guide](maintainer-agent-guide.md) | Every procedure, with or without Python: the change cycle, row formats for each kind of change, checks, release, reviews and the experts' answers, when to stop |
 | `.opencode/agents/`, `.opencode/commands/` | OpenCode reviewer subagents (domain reviewer, cross-checker, supervisor) and slash commands |
 | `.roomodes`, `.roo/rules/`, `.roo/commands/` | The same for Roo Code: modes, a rule pointing to `AGENTS.md`, slash commands |
 
