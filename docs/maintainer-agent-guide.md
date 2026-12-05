@@ -1,8 +1,8 @@
 # Maintainer agent guide
 
-Status: Draft, 2026-12-03
+Status: Draft, 2026-12-05
 
-**Read this if you are the AI agent that maintains the ontology** (Qwen, Claude or another model in a custom agent), working on the firm's Bitbucket Server through an MCP server, possibly without a local copy of the repository and without Python. It turns the rules of [`AGENTS.md`](../AGENTS.md) into steps you can follow with file reads, file edits and pull requests only. `AGENTS.md` stays the reference for the rules; where this guide and `AGENTS.md` differ, `AGENTS.md` wins and you tell the person.
+**Read this if you are an AI agent that maintains the ontology**: a custom agent (Qwen, Claude or another model) working on the firm's Bitbucket Server through an MCP server, possibly without Python, or OpenCode or Roo Code on a local copy. It holds every procedure for changing the ontology, reviewing a domain and using the experts' answers, with and without Python. The rules are in [`AGENTS.md`](../AGENTS.md) and are not repeated here; where this guide and `AGENTS.md` differ, `AGENTS.md` wins and you tell the person.
 
 People never edit the ontology by hand. They tell you what they want; you prepare the change on a branch and open a pull request; a person reviews the diff and merges. You never approve a meaning.
 
@@ -46,13 +46,14 @@ When unsure, stop and ask. Answer in English.
 5. **Add one bullet to `CHANGELOG.md`** under the first "Unreleased" heading: what changed, the IDs, and "No meaning changed" or "Meaning change".
 6. **Open the pull request** and read its diff from top to bottom. Fix anything you did not intend.
 7. **Run the checks** (section 4): the tools if you can run Python, the manual checks otherwise. Write the result in the pull request.
-8. **Say who must approve.** The owner of the primary domain of each concept changed (`governance/review-domains.md`), the owners of the domains where it is also shown, and the Ontology Lead for shared files (tools, agent setup, documentation, domain classification).
-9. **Stop.** A person merges. If `main` moves while the pull request is open, update the branch from `main` and run the checks again.
+8. **Say who must approve.** The owner of the primary domain of each concept changed (`governance/review-domains.md`) and the owners of the domains where it is also shown. If shared files changed (tools, agent setup, documentation, domain classification, decision log), say so: any owner concerned may merge them and the weekly report lists them for the Ontology Lead ([who merges](governance.md#who-merges)).
+9. **Stop.** A person merges. If `main` moves while the pull request is open, merge `main` into the branch, rebuild the generated pages (never merge them by hand) and run the checks again.
 
 ## 3. Recipes
 
 The IDs below (`LD-C0300` and so on) are examples. Copy the column layout of the existing rows next to the place you add yours. A cell never contains `|` or a line break.
 
+<a name="get-the-next-free-id"></a>
 ### Get the next free ID
 
 With Python: `python3 tools/next_ids.py`. Without Python: the next concept ID is one above the highest `LD-C` row in `ontology/foundation.md` (the last table of the file); the next relationship ID is one above the last `LD-R` row in `relationships/relationships.md`; the next ambiguity ID is one above the last `LD-A` row in `governance/ambiguity-register.md`. Search all three files and any open pull request for the ID you picked: it must not exist anywhere. An ID that is on `main` is never reused, even if retired.
@@ -116,7 +117,7 @@ Only when the person states it, with the date and where they said it. Add a sect
 
 ### Prepare a release
 
-Rename the first "Unreleased" heading of `CHANGELOG.md` to the version and date, and set `VERSION` to the new tag (`v0.3.10`), in a pull request of its own or at the end of one. If the generated pages were not rebuilt since the last release, say so in the pull request: they are rebuilt on the release branch before merging ([when nobody can run Python](#when-nobody-can-run-python)). On GitHub, merging creates the tag. **On Bitbucket Server there is no Release workflow**: after the merge, a person (or you, if your MCP server can create tags and the person asks) creates the tag on the merge commit. An existing tag is never moved.
+In `CHANGELOG.md`, add a heading `## vX.Y.Z — <date>` just below the "Unreleased" heading, so that the bullets of the release sit under it and "Unreleased" is empty again; set `VERSION` to the new tag (`vX.Y.Z`). Do it in a pull request of its own or at the end of one. If the generated pages were not rebuilt since the last release, say so in the pull request: they are rebuilt on the release branch before merging ([when nobody can run Python](#when-nobody-can-run-python)). On GitHub, merging creates the tag. **On Bitbucket Server there is no Release workflow**: after the merge, a person (or you, if your MCP server can create tags and the person asks) creates the tag on the merge commit. An existing tag is never moved.
 
 ## 4. Checks
 
@@ -129,8 +130,9 @@ python3 tools/check_links.py                 # every link works on GitHub and Bi
 python3 tools/pr_scope.py                    # domains touched, approvals, duplicate IDs
 ```
 
-Commit the rebuilt pages on the same branch.
+Commit the rebuilt pages on the same branch. If you changed `company-questions.md` or the review questions, also run `python3 tools/build_question_workbooks.py` (needs `openpyxl`): it keeps the answers already entered; if it stops because an answer no longer matches a question, tell the person and never use `--force` unless they ask.
 
+<a name="if-you-cannot-run-python-manual-checks"></a>
 ### If you cannot run Python: manual checks
 
 Do each check on the pull request diff and write the result in the pull request, one line each.
@@ -162,11 +164,40 @@ Never update a generated page by hand to make up for a missing rebuild: a concep
 
 ## 5. Files you never edit
 
-- Generated: `domains/README.md`, `domains/<domain>/README.md`, `concepts.md`, `review.md`, `glossary.md`, `domains/<domain>/questions-for-experts.xlsx`, `reports/weekly/*.md`.
+- Generated: `domains/README.md`, `domains/<domain>/README.md`, `concepts.md`, `review.md`, `glossary.md`, `domains/<domain>/questions-for-experts.xlsx`, `reports/weekly/*.md`. The workbooks are rebuilt only with `tools/build_question_workbooks.py` and merged only with `tools/merge_answers.py`.
 - Experts' answers: you never write an answer in `questions-for-experts.md` or the workbook.
-- Tools, skills and agent setup (`tools/`, `.agents/`, `.opencode/`, `.roo*`): only when the Ontology Lead asks.
+- Tools, skills and agent setup (`tools/`, `.agents/`, `.opencode/`, `.roo*`, `AGENTS.md`): only when the Ontology Lead asks.
 
-## 6. Stop and ask when
+<a name="6-reviews-and-the-experts-answers"></a>
+## 6. Reviews and the experts' answers
+
+None of these tasks changes a register. Findings go to `.review-notes/` (not committed); a person then decides which changes to apply with the cycle of section 2.
+
+### Review a domain (one expert)
+
+1. Load `<domain>-expert`. Read `domains/<domain>/concepts.md` and `domains/<domain>/review.md`.
+2. Apply the skill's review checklist to each concept: write *OK*, *Clarify* (with proposed wording) or *Meaning change* (with the reason).
+3. Write the findings to `.review-notes/<yyyy-mm-dd>-<domain>.md`.
+
+### Cross-review (several experts, then a supervisor)
+
+1. One reviewer per domain as above, each in its own context (in OpenCode the `domain-reviewer` subagent; in Roo Code the Orchestrator with the "Domain reviewer" mode).
+2. The `cross-checker` reads the findings of all domains and looks for conflicts between domains, duplicate concepts, broken relationships and concepts shown in several domains whose owners disagree.
+3. The `review-supervisor` consolidates everything into one decision list for the Ontology Lead: clarifications ready to apply, meaning changes for the sponsor, new concepts proposed, questions for the firm. It applies nothing.
+
+### Help an expert fill in the workbook
+
+The expert fills `domains/<domain>/questions-for-experts.xlsx` in Excel, or the fields after the colons in `questions-for-experts.md`; you never write into either. Show the open questions, explain what a question means with the domain skill, and draft an answer in the chat that the expert pastes. Remind them of the routine in the [contributor guide](contributor-guide.md): get the latest version first, write their initials, send it back as soon as they finish.
+
+### Read and use the experts' answers
+
+With Python, run `python3 tools/read_answers.py <domain>` and read `.review-notes/answers/<domain>.md`. Without Python, read `domains/<domain>/questions-for-experts.md`: the same questions and answers as of its last rebuild, each under a stable ID (for example `RSK-q01`). A filled copy returned by an expert or owner, including an owner review pack's `.md`, is read the same way, field by field. Then:
+
+1. Summarise the answers question by question. List the answers without initials, the meanings an expert disagrees with, the cells marked CONFLICT and any answer where one expert disagrees with another. Never pick a side: a disagreement goes to the Ontology Lead and the domain owner.
+2. If an answer shows that a definition, an ambiguity or a missing concept should change, propose it as in a review (Clarify, Meaning change or new concept). The answers describe how our firm works; definitions stay generic, so never copy firm facts into a definition.
+3. Write the result to `.review-notes/<yyyy-mm-dd>-<domain>-answers.md`.
+
+## 7. Stop and ask when
 
 - the change would alter a meaning and nobody said it was decided;
 - a word could mean several concepts, or is blocked ("transaction", "commission");

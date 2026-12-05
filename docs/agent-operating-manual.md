@@ -1,8 +1,8 @@
 # Operating manual for agents that use the ontology
 
-Status: Draft, 2026-12-03
+Status: Draft, 2026-12-05
 
-**Read this if you are an AI agent (or build one) that uses the ontology to understand or answer business questions** about listed derivatives execution, ETD clearing and OTC client clearing. It says how the ontology is organised, what to load for a task and how to answer. Agents that *change* the ontology follow the [maintainer agent guide](maintainer-agent-guide.md) instead.
+**Read this if you are an AI agent (or build one) that uses the ontology to understand or answer business questions** about listed derivatives execution, ETD clearing and OTC client clearing. It says how the ontology is organised, what to load for a task and how to answer. It is the only answering procedure: `AGENTS.md` and the `/ask` command point here. Agents that *change* the ontology follow the [maintainer agent guide](maintainer-agent-guide.md) instead.
 
 ## 1. What the ontology gives you, and what it does not
 
@@ -76,7 +76,7 @@ A typical question loads 10 to 15 thousand tokens this way. Loading a whole doma
 
 ## 6. Versions
 
-Use a released version, not whatever is on `main` today. The version is in `VERSION` and each release is tagged (`v0.3.8`); the changes are in `CHANGELOG.md`. When you move to a new release, read the change-log bullets marked "Meaning change" first: they are the ones that can change an answer.
+Use a released version, not whatever is on `main` today. The version is in `VERSION` and each release is tagged (`vX.Y.Z`); the changes are in `CHANGELOG.md`, under one heading per release. When you move to a new release, read the bullets of the releases in between marked "Meaning change" first: they are the ones that can change an answer.
 
 ## 7. Instructions to give a consuming agent
 
