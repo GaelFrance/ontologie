@@ -4,6 +4,10 @@ Short summary per release. The detail of each change is in the commit and pull r
 
 ## Unreleased
 
+## v0.3.14 — 2026-12-16
+
+- **Agent tests in the repository (2026-12-16), released as v0.3.14.** New `testing/` folder so that any agent can rerun the agent validation, by hand without Python, and compare with the last run: `process.md` (when to run, roles, prompts for the answering agent and the grader, scoring, regression rule, recording); 75 synthetic questions and 18 regression questions in three versions (54 cases), each with an answer key for graders only; a pointer to the 29 hub questions and their owner-approved answers, which stay in the hub; results of runs 1 to 3 and of the robustness run with per-question baselines; the optional reference loader `testing/tools/load_context.py`. Agents' answers are not kept (phase gates). `AGENTS.md` routes to it, `docs/README.md` lists it, and the release recipe of the maintainer guide asks for the regression questions when loading or meanings change. No meaning changed.
+
 ## v0.3.13 — 2026-12-05
 
 - **One home for each rule and procedure (2026-12-05).** `AGENTS.md` cut from 15 KB to about 7 KB: it keeps the rules, who you work for, the checks and a table of which guide to open for each task, and no longer repeats procedures. The answering recipe lives only in the agent operating manual (the old `AGENTS.md` version put the glossary first and ignored knowledge layers); the review, cross-review and experts' answers procedures move to the maintainer agent guide, which now covers agents with and without Python. Contradictions removed: new IDs may be taken without Python as the guide says; the Ontology Lead is informed of shared-file changes by the weekly report, not an approver (guide and governance page aligned with the "who merges" rule); the change log now has one heading per release, as the release recipe says, and earlier releases v0.3.0 to v0.3.12 got their headings. OpenCode and Roo Code commands and modes point to the guides; "eleven" domains and `check_links.py` in the working-with-agents page. No meaning changed.
