@@ -1,6 +1,6 @@
 # Guides and documents
 
-Status: Draft, 2026-12-05
+Status: Draft, 2026-12-16
 
 Every document in this repository that is not the ontology itself, by reader. The ontology is the registers (`ontology/`, `relationships/relationships.md`, `governance/ambiguity-register.md`, `governance/review-domains.md`) and the pages generated from them; [how it is built](architecture.md#how-the-ontology-is-built).
 
@@ -42,6 +42,15 @@ When you add, rename or retire a guide, update this page in the same pull reques
 | [Modelling guidelines](modelling-guidelines.md) | Concept types, records and knowledge states, time, relationships, labels, authoring, knowledge layers, classification axes |
 | [Presentations](presentations/README.md) | Executive deck and summaries, graph deck, business view |
 
+## Testing the ontology with agents
+
+| Document | What it gives |
+|---|---|
+| [Testing folder](../testing/README.md) | What is tested, the question sets, the rules, the results so far |
+| [Test process](../testing/process.md) | When to run, roles, prompts for the answering agent and the grader, scoring, comparing with the baseline, recording results; no Python needed |
+| `testing/questions/`, `testing/answer-keys/` | 75 synthetic and 18 regression questions (54 cases); answer keys for graders only; pointer to the 29 hub questions |
+| [Results](../testing/results/README.md) | Scores of each run and the per-question baseline |
+
 ## Governance records
 
 | Document | What it holds |
@@ -55,4 +64,4 @@ When you add, rename or retire a guide, update this page in the same pull reques
 
 ## Tools
 
-All in `tools/`, Python 3 (the workbook tools and the weekly report also need `openpyxl`). What each does: [maintenance guide, building blocks](maintenance-guide.md). `.github/workflows/release.yml` creates the release tag on GitHub when `VERSION` changes; on Bitbucket Server a person creates the tag.
+All in `tools/`, Python 3 (the workbook tools and the weekly report also need `openpyxl`). What each does: [maintenance guide, building blocks](maintenance-guide.md). `testing/tools/load_context.py` (optional) builds the context pack of one test question. `.github/workflows/release.yml` creates the release tag on GitHub when `VERSION` changes; on Bitbucket Server a person creates the tag.

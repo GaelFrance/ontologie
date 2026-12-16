@@ -9,6 +9,7 @@ OpenCode, Roo Code and other coding agents read this file automatically; a custo
 | Answer a business question or use the ontology in another agent | [Operating manual for agents](docs/agent-operating-manual.md) |
 | Change the ontology: add or change a concept, alias, relationship, layer or ambiguity; record a decision; prepare a release | [Maintainer agent guide](docs/maintainer-agent-guide.md), sections 2 to 5 |
 | Review a domain, run a cross-review, read or use the experts' answers | [Maintainer agent guide](docs/maintainer-agent-guide.md), section 6 |
+| Test how agents answer with the ontology: rerun the question sets, grade, compare with the last run | [`testing/README.md`](testing/README.md), then [`testing/process.md`](testing/process.md). Never show an answer key to an answering agent |
 | A domain question | The skill `.agents/skills/<domain>-expert/SKILL.md` of that domain |
 | Anything else | The catalogue [`docs/README.md`](docs/README.md) |
 
